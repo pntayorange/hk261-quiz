@@ -15,11 +15,21 @@
 <script>const $ = id => document.getElementById(id);
 const subjects = window.QUIZ_SUBJECTS || {};
 const subjectIds = Object.keys(subjects);
-let currentSubject = (() => { try { const saved = localStorage.getItem('quiz_arcade_subject'); return saved && subjects[saved] ? saved : (subjectIds[0] || ''); } catch { return subjectIds[0] || ''; } })();
+const RESUME_COOKIE = 'quiz_arcade_resume';
+const PROG_KEY = 'quiz_arcade_progress';
+function setCookie(name, val, days = 30){ try { document.cookie = name + '=' + encodeURIComponent(val) + '; Max-Age=' + (days * 86400) + '; Path=/; SameSite=Lax'; } catch {} }
+function getCookie(name){ try { const m = document.cookie.match(new RegExp('(?:^|; )' + name.replace(/[.$?*|{}()[\]\\/+^]/g, '\\$&') + '=([^;]*)')); return m ? decodeURIComponent(m[1]) : null; } catch { return null; } }
+let resumeData = (() => { try { return JSON.parse(getCookie(RESUME_COOKIE)) || null; } catch { return null; } })();
+let progStore = (() => { try { return JSON.parse(localStorage.getItem(PROG_KEY)) || {}; } catch { return {}; } })();
+let currentSubject = (() => {
+  if(resumeData && resumeData.s && subjects[resumeData.s]) return resumeData.s;
+  try { const saved = localStorage.getItem('quiz_arcade_subject'); return saved && subjects[saved] ? saved : (subjectIds[0] || ''); } catch { return subjectIds[0] || ''; }
+})();
 const chapterBySubject = new Map();
+if(resumeData && resumeData.s && subjects[resumeData.s] && Number.isInteger(resumeData.ch)) chapterBySubject.set(resumeData.s, resumeData.ch);
 const sessions = new Map();
-let shuffleMode = false;
-let advancedOnly = false;
+let shuffleMode = !!(resumeData && resumeData.shuf);
+let advancedOnly = !!(resumeData && resumeData.adv);
 let mode = 'practice'; // 'practice' | 'wrongList' | 'retry'
 let retryItems = [];
 let retryId = 0;
@@ -39,7 +49,40 @@ function filteredBank(subj){ return advancedOnly ? subj.bank.filter(q => q.level
 function chapterOf(q){ return parseInt(q.section, 10); }
 function baseItems(){ if(mode === 'retry') return retryItems; const b = filteredBank(activeSubject()), ch = activeChapter(); return ch ? b.filter(q => chapterOf(q) === ch) : b; }
 function shuffleArray(arr){ const a = arr.slice(); for(let i = a.length - 1; i > 0; i--){ const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; }
-function state(){ const key = sessionKey(); if(!sessions.has(key)){ const list = baseItems(); sessions.set(key, { index: 0, score: 0, picks: [], graded: false, revealed: false, order: shuffleMode ? shuffleArray(list.map((_, i) => i)) : list.map((_, i) => i) }); } return sessions.get(key); }
+function saveProgress(){
+  if(mode === 'retry') return;
+  const key = sessionKey(), s = sessions.get(key), base = baseItems();
+  const nextIdx = s ? (s.graded ? s.index + 1 : s.index) : 0;
+  const sc = s ? s.score : 0;
+  const safeIdx = base.length ? Math.min(nextIdx, base.length) : 0;
+  if(s){
+    progStore[key] = { index: safeIdx >= base.length ? 0 : safeIdx, score: safeIdx >= base.length ? 0 : sc, order: s.order };
+    try { localStorage.setItem(PROG_KEY, JSON.stringify(progStore)); } catch {}
+  }
+  const cookiePayload = { s: currentSubject, ch: activeChapter(), adv: advancedOnly ? 1 : 0, shuf: shuffleMode ? 1 : 0, idx: safeIdx >= base.length ? 0 : safeIdx, sc: safeIdx >= base.length ? 0 : sc };
+  setCookie(RESUME_COOKIE, JSON.stringify(cookiePayload), 30);
+}
+function state(){
+  const key = sessionKey();
+  if(!sessions.has(key)){
+    const list = baseItems();
+    let idx = 0, sc = 0, order = null;
+    if(mode !== 'retry'){
+      const saved = progStore[key];
+      if(saved && typeof saved.index === 'number'){
+        idx = Math.max(0, Math.min(saved.index, Math.max(list.length - 1, 0)));
+        sc = typeof saved.score === 'number' ? saved.score : 0;
+        if(Array.isArray(saved.order) && saved.order.length === list.length) order = saved.order.slice();
+      } else if(resumeData && resumeData.s === currentSubject && (resumeData.ch || 0) === activeChapter() && !!resumeData.adv === advancedOnly){
+        idx = Math.max(0, Math.min(resumeData.idx || 0, Math.max(list.length - 1, 0)));
+        sc = typeof resumeData.sc === 'number' ? resumeData.sc : 0;
+      }
+    }
+    if(!order) order = shuffleMode ? shuffleArray(list.map((_, i) => i)) : list.map((_, i) => i);
+    sessions.set(key, { index: idx, score: sc, picks: [], graded: false, revealed: false, order });
+  }
+  return sessions.get(key);
+}
 function node(tag, txt, cls){ const el = document.createElement(tag); el.textContent = txt; if(cls) el.className = cls; return el; }
 function scrollToQuestion(){ const p = document.querySelector('.play'); if(p) p.scrollIntoView({ behavior: 'smooth', block: 'start' }); }
 function goPractice(){ mode = 'practice'; updateWrongBtn(); }
@@ -63,6 +106,7 @@ function renderSubjects(){
       renderSubjects();
       showMenu();
       render();
+      saveProgress();
     };
     bar.append(btn);
   }
@@ -94,9 +138,11 @@ function updateSubjectChrome(){
 }
 $('shuffleBtn').onclick = () => {
   shuffleMode = !shuffleMode;
+  delete progStore[sessionKey()];
   sessions.delete(sessionKey());
   updateSubjectChrome();
   render();
+  saveProgress();
 };
 $('advBtn').onclick = () => {
   advancedOnly = !advancedOnly;
@@ -105,6 +151,7 @@ $('advBtn').onclick = () => {
   renderSubjects();
   showMenu();
   render();
+  saveProgress();
 };
 $('wrongBtn').onclick = () => {
   mode = mode === 'practice' ? 'wrongList' : 'practice';
@@ -131,7 +178,7 @@ function showMenu(){
     btn.onclick = () => {
       chapterBySubject.set(currentSubject, n);
       if(mode === 'retry') goPractice();
-      showMenu(); render();
+      showMenu(); render(); saveProgress();
     };
     menu.append(btn);
   }
@@ -227,7 +274,7 @@ function render(){
       btn.onclick = () => { mode = 'wrongList'; updateWrongBtn(); render(); scrollToQuestion(); };
     } else {
       btn.textContent = 'Luyện lại ↻';
-      btn.onclick = () => { sessions.delete(sessionKey()); render(); scrollToQuestion(); };
+      btn.onclick = () => { delete progStore[sessionKey()]; sessions.delete(sessionKey()); render(); saveProgress(); scrollToQuestion(); };
     }
     return;
   }
@@ -248,6 +295,7 @@ function render(){
     if(matches()){ s.score++; if(retry) clearWrong(q); }
     else recordWrong(q);
     updateWrongBtn();
+    saveProgress();
     render();
   };
   q.options.forEach((option, i) => {
@@ -284,7 +332,7 @@ function render(){
     panel.classList.toggle('revealed', s.revealed);
     fb.append(det);
     btn.textContent = s.index === list.length - 1 ? 'Xem kết quả →' : 'Câu tiếp theo →';
-    btn.onclick = () => { s.index++; s.picks = []; s.graded = false; s.revealed = false; render(); scrollToQuestion(); };
+    btn.onclick = () => { s.index++; s.picks = []; s.graded = false; s.revealed = false; saveProgress(); render(); scrollToQuestion(); };
   } else {
     btn.style.display = 'none';
   }
