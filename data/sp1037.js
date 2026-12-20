@@ -345,6 +345,36 @@ window.QUIZ_SUBJECTS["SP1037"] = {
       "why": "Tại Khóa họp lần thứ 24 ở Paris (10–11/1987), UNESCO thông qua Nghị quyết 24C/18.65 khuyến nghị các quốc gia thành viên cùng kỷ niệm 100 năm Ngày sinh Chủ tịch Hồ Chí Minh vào năm 1990 và tôn vinh Người là 'Anh hùng giải phóng dân tộc và Nhà văn hóa kiệt xuất của Việt Nam'."
     },
     {
+      "section": "1.1 Khái niệm tư tưởng Hồ Chí Minh",
+      "q": "Nhận định nào phản ánh nguồn gốc tư tưởng, lý luận của tư tưởng Hồ Chí Minh?",
+      "options": [
+        "Tư tưởng Hồ Chí Minh là hệ thống quan điểm toàn diện và sâu sắc về những vấn đề cơ bản của cách mạng Việt Nam",
+        "Tư tưởng Hồ Chí Minh là kết quả của sự vận dụng sáng tạo chủ nghĩa Mác - Lênin vào điều kiện cụ thể nước ta",
+        "Tư tưởng Hồ Chí Minh là sự kế thừa và phát triển các giá trị truyền thống dân tộc, tiếp thu tinh hoa văn hóa nhân loại",
+        "Tư tưởng Hồ Chí Minh là kết quả của sự vận dụng sáng tạo chủ nghĩa Mác - Lênin, kế thừa và phát triển giá trị truyền thống dân tộc, tinh hoa văn hóa nhân loại"
+      ],
+      "key": [
+        3
+      ],
+      "source": "Final Exam · Câu hỏi BKEL (có đáp án)",
+      "why": "Nguồn gốc tư tưởng, lý luận trong định nghĩa của Đại hội XI gồm đủ ba yếu tố: vận dụng sáng tạo chủ nghĩa Mác - Lênin, kế thừa giá trị truyền thống dân tộc và tiếp thu tinh hoa văn hóa nhân loại. Các phương án khác chỉ nêu một phần."
+    },
+    {
+      "section": "1.1 Khái niệm tư tưởng Hồ Chí Minh",
+      "q": "“Tư tưởng Hồ Chí Minh chính là kết quả của sự vận dụng sáng tạo chủ nghĩa Mác - Lênin trong điều kiện cụ thể nước ta, và trong thực tế tư tưởng Hồ Chí Minh đã trở thành một tài sản tinh thần quí báu của Đảng và của dâ n tộc”. Nhận định này lần đầu tiên được Đảng ta khẳng định tại:",
+      "options": [
+        "Đại hội đại biểu toàn quốc lần thứ VI (1986)",
+        "Đại hội đại biểu toàn quốc lần thứ VII (6-1991)",
+        "Đại hội đại biểu toàn quốc lần thứ IX (4-2001)",
+        "Đại hội đại biểu toàn quốc lần thứ XI (1-2011)"
+      ],
+      "key": [
+        1
+      ],
+      "source": "Final Exam · Bộ câu hỏi ôn tập (ĐH Thủ Dầu Một, đáp án in đậm) · đã đối chiếu giáo trình 2021",
+      "why": "Đáp án: Đại hội đại biểu toàn quốc lần thứ VII (6-1991)."
+    },
+    {
       "section": "1.2 Đối tượng nghiên cứu",
       "q": "Bản chất khoa học của đối tượng nghiên cứu môn học Tư tưởng Hồ Chí Minh đòi hỏi người học phải nhận thức tư tưởng của Người dưới góc độ nào?",
       "options": [
@@ -1038,6 +1068,126 @@ window.QUIZ_SUBJECTS["SP1037"] = {
       "why": "Hồ Chí Minh chắt lọc hạt nhân nhân văn, nhập thế của Nho giáo: triết lý hành động, ước vọng xã hội bình trị, tu dưỡng đạo đức của người quân tử và tinh thần 'tiên thiên hạ chi ưu nhi ưu, hậu thiên hạ chi lạc nhi lạc' để cách mạng hóa thành đạo đức phụng sự nhân dân."
     },
     {
+      "section": "2.1 Cơ sở hình thành tư tưởng Hồ Chí Minh",
+      "q": "Chọn câu trả lời đúng nhất:",
+      "options": [
+        "Chủ nghĩa Mác - Lênin là cơ sở thế giới quan, phương pháp luận, nguồn gốc chủ quan, quyết định bản chất cách mạng, khoa học của tư tưởng Hồ Chí Minh",
+        "Chủ nghĩa Mác - Lênin là cơ sở thế giới quan, phương pháp luận, nguồn gốc tư tưởng, lý luận trực tiếp quyết định bản chất cách mạng, khoa học của tư tưởng Hồ Chí Minh",
+        "Chủ nghĩa Mác - Lênin là cơ sở thế giới quan, phương pháp luận, trang bị cho Hồ Chí Minh phẩm chất đạo đức và năng lực hoạt động thực tiễn",
+        "Chủ nghĩa Mác - Lênin là cơ sở chủ quan, nguồn gốc tư tưởng, lý luận trực tiếp quyết định bản chất cách mạng, khoa học của tư tưởng Hồ Chí Minh"
+      ],
+      "key": [
+        1
+      ],
+      "source": "Final Exam · Câu hỏi BKEL (có đáp án)",
+      "why": "Chủ nghĩa Mác - Lênin là cơ sở thế giới quan, phương pháp luận, là nguồn gốc tư tưởng, lý luận trực tiếp quyết định bản chất cách mạng, khoa học của tư tưởng Hồ Chí Minh (không phải \"nguồn gốc chủ quan\" hay \"cơ sở chủ quan\")."
+    },
+    {
+      "section": "2.1 Cơ sở hình thành tư tưởng Hồ Chí Minh",
+      "q": "Việc xác định rõ bản chất, thủ đoạn của chủ nghĩa đế quốc, thực dân đã thể hiện điều gì ở Hồ Chí Minh?",
+      "options": [
+        "Bản lĩnh tư duy độc lập, tự chủ, sáng tạo, giàu tính phê phán.",
+        "Vốn sống và thực tiễn cách mạng phong phú, phi thường.",
+        "Lý tưởng cao cả, hoài bão lớn cứu nước và ý chí nghị lực to lớn.",
+        "Năng lực tổng kết thực tiễn và dự báo tương lai chính xác."
+      ],
+      "key": [
+        0
+      ],
+      "source": "Final Exam · Đề thi cuối kỳ HK222 (mã 3576)",
+      "why": "Thuộc nhân tố chủ quan: nhờ tư duy độc lập, tự chủ, sáng tạo, giàu tính phê phán, Người nhận rõ bản chất, thủ đoạn của chủ nghĩa đế quốc, thực dân."
+    },
+    {
+      "section": "2.1 Cơ sở hình thành tư tưởng Hồ Chí Minh",
+      "q": "“Chấn hưng dân khí, khai dân trí, hậu dân sinh”. Đây là chủ trương cứu nước của phong trào nào những năm cuối thế kỷ XIX?",
+      "options": [
+        "Phong trào Cần Vương",
+        "Phong trào Đông Du",
+        "Phong trào Duy Tân",
+        "Cuộc khởi nghĩa nông dân Yên Thế"
+      ],
+      "key": [
+        2
+      ],
+      "source": "Final Exam · Bộ câu hỏi ôn tập (ĐH Thủ Dầu Một, đáp án in đậm) · đã đối chiếu giáo trình 2021",
+      "why": "Đáp án: Phong trào Duy Tân."
+    },
+    {
+      "section": "2.1 Cơ sở hình thành tư tưởng Hồ Chí Minh",
+      "q": "“Ỷ Pháp cầu tiến bộ” là câu Bác Hồ nói về chủ trương cứu nước của ai?",
+      "options": [
+        "Phái chủ hoà trong triều đình nhà Nguyễn",
+        "Phan Văn Trường",
+        "Phan Châu Trinh",
+        "Nguyễn Thế Truyền"
+      ],
+      "key": [
+        2
+      ],
+      "source": "Final Exam · Bộ câu hỏi ôn tập (ĐH Thủ Dầu Một, đáp án in đậm) · đã đối chiếu giáo trình 2021",
+      "why": "Đáp án: Phan Châu Trinh."
+    },
+    {
+      "section": "2.1 Cơ sở hình thành tư tưởng Hồ Chí Minh",
+      "q": "Đâu là giá trị của văn hóa phương Tây mà Hồ Chí Minh đã kế thừ a để hình thành nên tư tưởng của mình?",
+      "options": [
+        "Phẩm chất cá nhân của Hồ Chí Minh",
+        "Lòng nhân ái, đức hy sinh của Thiên Chúa giáo",
+        "Lòng nhân ái, đức hy sinh của Hồi giáo",
+        "Toàn bộ tư tưởng Nho giáo"
+      ],
+      "key": [
+        1
+      ],
+      "source": "Final Exam · Bộ câu hỏi ôn tập (ĐH Thủ Dầu Một, đáp án in đậm) · đã đối chiếu giáo trình 2021",
+      "why": "Đáp án: Lòng nhân ái, đức hy sinh của Thiên Chúa giáo."
+    },
+    {
+      "section": "2.1 Cơ sở hình thành tư tưởng Hồ Chí Minh",
+      "q": "Tìm phương án sai: Điểm giống nhau ở các cuộc khởi nghĩa vũ trang của Nguyễn Thiện Thuật, Đinh Công Tráng, Nguyễn Quang Bích vào cuối thế kỷ XIX là",
+      "options": [
+        "đều do sĩ phu lãnh đạo.",
+        "đều diễn ra ở miền Trung.",
+        "đều bị thực dân đàn áp.",
+        "đều diễn ra ở miền Bắc."
+      ],
+      "key": [
+        1
+      ],
+      "source": "Final Exam · Đề thi cuối kỳ HK222 mã 3576 (không có đáp án; đáp án tra cứu) · Câu 22",
+      "why": "Bãi Sậy (Nguyễn Thiện Thuật, Hưng Yên), Ba Đình (Đinh Công Tráng, Thanh Hóa) và khởi nghĩa của Nguyễn Quang Bích (Tây Bắc) đều do sĩ phu lãnh đạo theo phong trào Cần Vương, diễn ra ở Bắc Kỳ và Bắc Trung Kỳ, và đều bị đàn áp. Câu \"đều diễn ra ở miền Trung\" là sai. Độ tin cậy đáp án: VỪA (suy luận theo giáo trình, đề gốc không có đáp án)."
+    },
+    {
+      "section": "2.1 Cơ sở hình thành tư tưởng Hồ Chí Minh",
+      "q": "Quan điểm nào sau đây thể hiện Hồ Chí Minh đã tiếp thu tư tưởng Phật giáo?",
+      "options": [
+        "Mỗi đảng viên và cán bộ phải thực sự thấm nhuần đạo đức cách mạng, thật sự cần kiệm liêm chính, chí công vô tư.",
+        "Đảng Cộng sản Việt Nam phải sẵn sàng vui vẻ làm trâu ngựa, làm tôi tớ trung thành của quần chúng nhân dân.",
+        "Đồng bào ta đại đoàn kết, hy sinh của cải xương máu, kháng chiến đến cùng để đánh tan thực dân phản động.",
+        "Con người nên sống gắn bó với thiên nhiên, hòa đồng với thiên nhiên, hơn nữa phải biết bảo vệ môi trường."
+      ],
+      "key": [
+        2
+      ],
+      "source": "Final Exam · Đề thi cuối kỳ HK222 mã 3576 (không có đáp án; đáp án tra cứu) · Câu 34",
+      "why": "Giáo trình tr.41: trong Thư gửi Hội Phật tử (1947), Người viết: \"Nay đồng bào ta đại đoàn kết, hy sinh của cải xương máu, kháng chiến đến cùng, để đánh tan thực dân phản động... Thế là chúng ta làm theo lòng đại từ đại bi của Đức Phật\". A và D thuộc tư tưởng Lão giáo (tr.42). Độ tin cậy đáp án: CAO (đối chiếu trực tiếp giáo trình)."
+    },
+    {
+      "section": "2.1 Cơ sở hình thành tư tưởng Hồ Chí Minh",
+      "q": "Theo Hồ Chí Minh, muốn làm người cộng sản thì phải có điều gì?",
+      "options": [
+        "Lòng yêu nước nhiệt thành và khát vọng cứu nước.",
+        "Hiểu biết sâu sắc kho tàng tri thức của nhân loại.",
+        "Tinh thần lạc quan, sáng tạo, vì nghĩa thương người.",
+        "Tinh thần đấu tranh anh dũng, bất khuất vì dân tộc."
+      ],
+      "key": [
+        1
+      ],
+      "source": "Final Exam · Đề thi cuối kỳ HK222 mã 3576 (không có đáp án; đáp án tra cứu) · Câu 39",
+      "why": "Theo tinh thần Lênin mà Hồ Chí Minh dẫn: chỉ có thể trở thành người cộng sản khi biết làm giàu trí óc bằng tất cả kho tàng hiểu biết mà nhân loại đã tạo ra. Độ tin cậy đáp án: VỪA (suy luận theo giáo trình, đề gốc không có đáp án)."
+    },
+    {
       "section": "2.2 Quá trình hình thành và phát triển tư tưởng Hồ Chí Minh",
       "q": "Năm 1921 tại Paris (Pháp), Nguyễn Ái Quốc cùng các nhà yêu nước của nhiều thuộc địa Pháp đã sáng lập tổ chức nào và xuất bản tờ báo nào làm cơ quan ngôn luận?",
       "options": [
@@ -1173,6 +1323,111 @@ window.QUIZ_SUBJECTS["SP1037"] = {
       "why": "5 thời kỳ hình thành và phát triển tư tưởng Hồ Chí Minh gắn với cuộc đời hoạt động của Người dừng ở mốc tháng 9/1969 (khi Chủ tịch Hồ Chí Minh từ trần); giai đoạn từ sau năm 1975 là quá trình Đảng và nhân dân tiếp tục vận dụng, phát triển tư tưởng của Người."
     },
     {
+      "section": "2.2 Quá trình hình thành và phát triển tư tưởng Hồ Chí Minh",
+      "q": "Việc lựa chọn khuynh hướng chính trị vô sản đã chứng tỏ điều gì ở Hồ Chí Minh?",
+      "options": [
+        "Sự nhiệt thành cách mạng, kiên trì theo đuổi mục tiêu chính trị giải phóng dân tộc",
+        "Sự khổ công tìm tòi, học tập để chiếm lĩnh đỉnh cao tri thức nhân loại và thời đại",
+        "Sự vượt qua hạn chế về tư tưởng của các sĩ phu và nhà cách mạng đương thời",
+        "Sự nhạy bén trong tiếp cận và phân tích các học thuyết chính trị phương Tây"
+      ],
+      "key": [
+        2
+      ],
+      "source": "Final Exam · Đề thi cuối kỳ HK203 (ảnh chụp, đáp án đối chiếu giáo trình 2021)",
+      "why": "Khác các sĩ phu đi theo khuynh hướng phong kiến hoặc dân chủ tư sản, Hồ Chí Minh chọn con đường cách mạng vô sản: đó là sự vượt qua hạn chế tư tưởng của các nhà yêu nước đương thời."
+    },
+    {
+      "section": "2.2 Quá trình hình thành và phát triển tư tưởng Hồ Chí Minh",
+      "q": "Tìm câu trả lời sai: Trong 10 năm đầu (1911-1920) của quá trình bôn ba tìm đường cứu nước, Nguyễn Ái Quốc đã:",
+      "options": [
+        "Vượt qua 3 đại dương, 4 châu lục",
+        "Đến khoảng gần 30 nước",
+        "Sống, làm thuê và tự học tại các nước Mỹ, Anh, Pháp",
+        "Đến Mátxcơva và dự Hội nghị quốc tế nông dân"
+      ],
+      "key": [
+        3
+      ],
+      "source": "Final Exam · Bộ câu hỏi ôn tập (ĐH Thủ Dầu Một, đáp án in đậm) · đã đối chiếu giáo trình 2021",
+      "why": "Đáp án: Đến Mátxcơva và dự Hội nghị quốc tế nông dân."
+    },
+    {
+      "section": "2.2 Quá trình hình thành và phát triển tư tưởng Hồ Chí Minh",
+      "q": "Việc biểu quyết tán thành Đệ tam Quốc tế (Quốc tế III) tham gia thành lập Đảng Cộng sản Pháp đánh dấu bước chuyển biến:",
+      "options": [
+        "Từ chủ nghĩa yêu nước đến với chủ nghĩa Lênin",
+        "Từ giác ngộ dân tộc đến giác ngộ giai cấp",
+        "Từ người yêu nước trở thành người cộng sản",
+        "Tất cả các phương án trên"
+      ],
+      "key": [
+        3
+      ],
+      "source": "Final Exam · Bộ câu hỏi ôn tập (ĐH Thủ Dầu Một, đáp án in đậm) · đã đối chiếu giáo trình 2021",
+      "why": "Đáp án: Tất cả các phương án trên."
+    },
+    {
+      "section": "2.1 Cơ sở hình thành tư tưởng Hồ Chí Minh",
+      "q": "Vì sao trong ba tiền đề lý luận hình thành tư tưởng Hồ Chí Minh, chủ nghĩa Mác – Lênin giữ vai trò quyết định nhất đối với việc hình thành và phát triển tư tưởng của Người?",
+      "options": [
+        "Vì chủ nghĩa Mác – Lênin thay thế và loại bỏ hoàn toàn các giá trị truyền thống tốt đẹp của dân tộc Việt Nam",
+        "Vì chủ nghĩa Mác – Lênin cung cấp sẵn mọi lời giải cụ thể, chi tiết cho từng vấn đề của xã hội thuộc địa phương Đông",
+        "Vì chủ nghĩa Mác – Lênin trang bị cho Hồ Chí Minh thế giới quan khoa học, nhân sinh quan cách mạng và phương pháp luận duy vật biện chứng để tổng kết tri thức nhân loại, thực tiễn dân tộc và tìm ra con đường cứu nước đúng đắn",
+        "Vì chủ nghĩa Mác – Lênin là học thuyết duy nhất đề cập đến lòng nhân ái và tu dưỡng đạo đức cá nhân"
+      ],
+      "key": [
+        2
+      ],
+      "source": "Thảo luận nhóm Câu 1 (TS. Phan Duy Anh, HK261); Giáo trình TTHCM (2021), Chương 2, mục I.2.c (tr.44–47)",
+      "why": "Chủ nghĩa Mác – Lênin là cơ sở thế giới quan, phương pháp luận khoa học và cách mạng giúp Hồ Chí Minh chuyển hóa, nâng tầm các giá trị truyền thống dân tộc và tinh hoa văn hóa nhân loại, tìm ra con đường cách mạng vô sản."
+    },
+    {
+      "section": "2.1 Cơ sở hình thành tư tưởng Hồ Chí Minh",
+      "q": "Việc tiếp thu và vận dụng sáng tạo chủ nghĩa Mác – Lênin đã tạo ra bước chuyển biến nhảy vọt nào về chất trong tư tưởng của Nguyễn Ái Quốc?",
+      "options": [
+        "Chuyển từ tư tưởng cải lương phong kiến sang tư tưởng quân chủ lập hiến kiểu Nhật Bản",
+        "Chuyển từ lập trường đấu tranh bạo lực quần chúng sang lập trường cải cách nghị trường ôn hòa",
+        "Tách rời nhiệm vụ giải phóng dân tộc khỏi phong trào cách mạng vô sản thế giới",
+        "Vượt qua hạn chế của các khuynh hướng cứu nước đương thời, chuyển biến từ người yêu nước chân chính trở thành người cộng sản, nâng chủ nghĩa yêu nước lên lập trường giai cấp công nhân"
+      ],
+      "key": [
+        3
+      ],
+      "source": "Thảo luận nhóm Câu 1 (TS. Phan Duy Anh, HK261); Giáo trình TTHCM (2021), Chương 2, mục I.2.c (tr.44–46)",
+      "why": "Nhờ tiếp thu chủ nghĩa Mác – Lênin (đặc biệt là Luận cương của Lênin năm 1920), Nguyễn Ái Quốc đã chấm dứt cuộc khủng hoảng đường lối cứu nước, thực hiện bước nhảy vọt từ người yêu nước truyền thống thành chiến sĩ cộng sản quốc tế."
+    },
+    {
+      "section": "2.1 Cơ sở hình thành tư tưởng Hồ Chí Minh",
+      "q": "Theo Hồ Chí Minh, phương pháp và thái độ đúng đắn nhất khi học tập, vận dụng chủ nghĩa Mác – Lênin là gì?",
+      "options": [
+        "Nắm lấy cái tinh thần, cái bản chất và phương pháp làm việc biện chứng của chủ nghĩa Mác – Lênin để giải quyết sáng tạo các vấn đề thực tiễn, chống giáo điều, kinh viện",
+        "Học thuộc lòng từng câu chữ kinh điển để áp dụng nguyên xi vào mọi hoàn cảnh lịch sử",
+        "Chỉ chọn học phần kinh tế học của C. Mác mà bỏ qua lý luận về cách mạng thuộc địa của V.I. Lênin",
+        "Coi chủ nghĩa Mác – Lênin là học thuyết đã khép kín, không cần bổ sung từ thực tiễn phương Đông"
+      ],
+      "key": [
+        0
+      ],
+      "source": "Thảo luận nhóm Câu 1 (TS. Phan Duy Anh, HK261); Giáo trình TTHCM (2021), Chương 2, mục I.2.c (tr.46)",
+      "why": "Hồ Chí Minh căn dặn: học chủ nghĩa Mác – Lênin là 'học tập cái tinh thần xử trí mọi việc, đối với mọi người và đối với bản thân mình', nắm vững lập trường, quan điểm, phương pháp biện chứng chứ không phải học thuộc lòng câu chữ để đem áp đặt máy móc."
+    },
+    {
+      "section": "2.1 Cơ sở hình thành tư tưởng Hồ Chí Minh",
+      "q": "Luận điểm của Hồ Chí Minh (1960): 'Lúc đầu, chính là chủ nghĩa yêu nước, chứ chưa phải chủ nghĩa cộng sản đã đưa tôi tin theo Lênin, tin theo Quốc tế thứ ba' làm sáng tỏ mối quan hệ nào giữa các tiền đề lý luận?",
+      "options": [
+        "Chủ nghĩa yêu nước truyền thống giữ vai trò quyết định bản chất khoa học của tư tưởng Hồ Chí Minh thay cho chủ nghĩa Mác – Lênin",
+        "Chủ nghĩa yêu nước là điểm xuất phát, động lực tinh thần ban đầu dẫn dắt Hồ Chí Minh đến với chủ nghĩa Mác – Lênin; còn chủ nghĩa Mác – Lênin là cơ sở quyết định nâng chủ nghĩa yêu nước lên tầm cao mới",
+        "Chủ nghĩa yêu nước và chủ nghĩa cộng sản là hai hệ tư tưởng đối lập, loại trừ nhau",
+        "Hồ Chí Minh chỉ tiếp thu chủ nghĩa yêu nước mà không tiếp thu chủ nghĩa cộng sản"
+      ],
+      "key": [
+        1
+      ],
+      "source": "Thảo luận nhóm Câu 1 (TS. Phan Duy Anh, HK261); Giáo trình TTHCM (2021), Chương 2, mục I.2 (tr.39, 45)",
+      "why": "Chủ nghĩa yêu nước Việt Nam là cội nguồn sâu xa, là động lực thúc đẩy Nguyễn Ái Quốc ra đi tìm đường cứu nước và bắt gặp chủ nghĩa Mác – Lênin; ngược lại, chủ nghĩa Mác – Lênin giúp chủ nghĩa yêu nước Việt Nam có cơ sở khoa học vững chắc, gắn độc lập dân tộc với chủ nghĩa xã hội."
+    },
+    {
       "section": "2.2 Bài tập nâng cao · Phân tích & So sánh",
       "q": "Trong Tuyên ngôn Độc lập (2/9/1945), khi trích dẫn Tuyên ngôn Độc lập của Mỹ (1776) và Tuyên ngôn Nhân quyền và Dân quyền của Pháp (1791), đâu là bước phát triển tư tưởng mang tính sáng tạo vượt trội của Hồ Chí Minh?",
       "options": [
@@ -1266,6 +1521,22 @@ window.QUIZ_SUBJECTS["SP1037"] = {
       ],
       "source": "SP1037 · Nâng cao · Giáo trình TTHCM 2021 · Chương 2, mục III.1.a (tr.65–66)",
       "why": "Tư tưởng Hồ Chí Minh không chỉ chấm dứt sự khủng hoảng về đường lối cứu nước cuối thế kỷ XIX – đầu thế kỷ XX mà còn mở ra kỷ nguyên mới: kỷ nguyên độc lập dân tộc gắn liền với chủ nghĩa xã hội, lần đầu tiên nhân dân lao động trở thành người chủ của nước nhà.",
+      "level": "advanced"
+    },
+    {
+      "section": "2.2 Bài tập nâng cao · Phân tích & So sánh",
+      "q": "Từ thực tiễn lịch sử Việt Nam cuối thế kỷ XIX – đầu thế kỷ XX, vì sao nếu chỉ dựa vào chủ nghĩa yêu nước truyền thống và tinh hoa văn hóa Đông – Tây mà thiếu chủ nghĩa Mác – Lênin thì chưa thể hình thành đường lối cứu nước thắng lợi?",
+      "options": [
+        "Vì nhân dân Việt Nam thời kỳ đó thiếu tinh thần yêu nước và ý chí bất khuất chống ngoại xâm",
+        "Vì văn hóa truyền thống dân tộc và tinh hoa văn hóa Đông – Tây hoàn toàn không có giá trị nhân văn nào",
+        "Vì trong bối cảnh chủ nghĩa đế quốc đã hình thành trên toàn cầu, các hệ tư tưởng phong kiến và dân chủ tư sản đều tỏ ra lỗi thời, bất lực trước mâu thuẫn thời đại; chỉ chủ nghĩa Mác – Lênin mới chỉ ra đúng lực lượng, phương pháp và quỹ đạo cách mạng vô sản",
+        "Vì các sĩ phu yêu nước như Phan Bội Châu, Phan Châu Trinh không có khát vọng giành độc lập cho dân tộc"
+      ],
+      "key": [
+        2
+      ],
+      "source": "SP1037 · Nâng cao · Thảo luận nhóm Câu 1 (TS. Phan Duy Anh) · Giáo trình TTHCM 2021 · Chương 2 (tr.34–47)",
+      "why": "Các phong trào Cần Vương (ý thức hệ phong kiến), Đông Du, Duy Tân (ý thức hệ dân chủ tư sản) đều rất anh dũng, giàu lòng yêu nước nhưng thất bại do thiếu một hệ lý luận khoa học phản ánh đúng quy luật thời đại mới sau Cách mạng Tháng Mười Nga (1917). Chủ nghĩa Mác – Lênin chính là nhân tố quyết định giải quyết sự khủng hoảng đường lối đó.",
       "level": "advanced"
     },
     {
@@ -1959,6 +2230,351 @@ window.QUIZ_SUBJECTS["SP1037"] = {
       "why": "Giáo trình TTHCM (2021, tr.104) nêu rõ quan điểm của Hồ Chí Minh: phải ưu tiên phát triển kinh tế quốc doanh (hình thức sở hữu của toàn dân) để tạo nền tảng vật chất cho chủ nghĩa xã hội và giữ vai trò lãnh đạo toàn bộ nền kinh tế quốc dân; bên cạnh đó đặc biệt khuyến khích, giúp đỡ kinh tế hợp tác xã."
     },
     {
+      "section": "3.2 Tư tưởng Hồ Chí Minh về chủ nghĩa xã hội và xây dựng chủ nghĩa xã hội ở Việt Nam",
+      "q": "Hồ Chí Minh tiếp thu lý luận về chủ nghĩa xã hội khoa học trước hết từ yêu cầu nào?",
+      "options": [
+        "Phát triển tất yếu của thời đại",
+        "Kết quả của việc nghiên cứu chủ nghĩa Mác - Lênin",
+        "Tất yếu của công cuộc giải phóng dân tộc Việt Nam",
+        "Trách nhiệm của người cộng sản"
+      ],
+      "key": [
+        2
+      ],
+      "source": "Final Exam · Câu hỏi BKEL (có đáp án)",
+      "why": "Hồ Chí Minh đến với chủ nghĩa xã hội từ yêu cầu tất yếu của công cuộc giải phóng dân tộc: chỉ có chủ nghĩa xã hội, chủ nghĩa cộng sản mới giải phóng được các dân tộc bị áp bức."
+    },
+    {
+      "section": "3.2 Tư tưởng Hồ Chí Minh về chủ nghĩa xã hội và xây dựng chủ nghĩa xã hội ở Việt Nam",
+      "q": "Trên phương diện đạo đức, Hồ Chí Minh tiếp cận chủ nghĩa xã hội xuất phát từ quan điểm nào của C. Mác và Ph. Ănghen?",
+      "options": [
+        "Sự phát triển tự do của mỗi người là điều kiện cho sự phát triển tự do của tất cả mọi người",
+        "Sứ mệnh lịch sử giải phóng giai cấp, giải phóng xã hội của giai cấp vô sản",
+        "Sự mâu thuẫn vốn có của chủ nghĩa tư bản",
+        "Quy luật phát triển khách quan của lịch sử nhân loại"
+      ],
+      "key": [
+        0
+      ],
+      "source": "Final Exam · Câu hỏi BKEL (có đáp án)",
+      "why": "Trên phương diện đạo đức, Hồ Chí Minh tiếp cận chủ nghĩa xã hội từ luận điểm của Mác - Ăngghen: sự phát triển tự do của mỗi người là điều kiện cho sự phát triển tự do của tất cả mọi người."
+    },
+    {
+      "section": "3.2 Tư tưởng Hồ Chí Minh về chủ nghĩa xã hội và xây dựng chủ nghĩa xã hội ở Việt Nam",
+      "q": "Theo Hồ Chí Minh, chủ nghĩa xã hội là một chế độ xã hội có nền kinh tế phát triển cao gắn liền với sự phát triển của yếu tố nào?",
+      "options": [
+        "Con người",
+        "Văn hóa",
+        "Khoa học - kỹ thuật",
+        "Đạo đức"
+      ],
+      "key": [
+        2
+      ],
+      "source": "Final Exam · Câu hỏi BKEL (có đáp án)",
+      "why": "Chủ nghĩa xã hội có nền kinh tế phát triển cao, dựa trên lực lượng sản xuất hiện đại, gắn liền với sự phát triển của khoa học - kỹ thuật."
+    },
+    {
+      "section": "3.2 Tư tưởng Hồ Chí Minh về chủ nghĩa xã hội và xây dựng chủ nghĩa xã hội ở Việt Nam",
+      "q": "Chọn phương án đúng nhất: Theo Hồ Chí Minh, động lực của chủ nghĩa xã hội gồm:",
+      "options": [
+        "Động lực vật chất và tinh thần",
+        "Động lực tinh thần và bên ngoài",
+        "Động lực vật chất và bên trong",
+        "Động lực tinh thần và nội sinh"
+      ],
+      "key": [
+        0
+      ],
+      "source": "Final Exam · Đề thi cuối kỳ HK203 (ảnh chụp, đáp án đối chiếu giáo trình 2021)",
+      "why": "Hồ Chí Minh nêu hệ thống động lực của chủ nghĩa xã hội gồm động lực vật chất và tinh thần, nội lực và ngoại lực; trong đó con người là động lực quyết định."
+    },
+    {
+      "section": "3.2 Tư tưởng Hồ Chí Minh về chủ nghĩa xã hội và xây dựng chủ nghĩa xã hội ở Việt Nam",
+      "q": "Theo tư tưởng Hồ Chí Minh, con đường xây dựng chủ nghĩa xã hội ở Việt Nam là một con đường như thế nào?",
+      "options": [
+        "Con đường học hỏi và đón nhận sự hỗ trợ từ các nước xã hội chủ nghĩa anh em",
+        "Con đường có nhiều khó khăn, chông gai, phức tạp",
+        "Con đường cần đến sự hy sinh của nhiều người",
+        "Con đường khẳng định sự lãnh đạo đúng đắn của Đảng Cộng sản Việt Nam"
+      ],
+      "key": [
+        1
+      ],
+      "source": "Final Exam · Đề thi cuối kỳ HK203 (ảnh chụp, đáp án đối chiếu giáo trình 2021)",
+      "why": "Xây dựng chủ nghĩa xã hội là cuộc cách mạng làm đảo lộn mọi mặt đời sống, chưa có kinh nghiệm, bị kẻ thù chống phá, nên là con đường lâu dài, khó khăn, gian khổ, phức tạp."
+    },
+    {
+      "section": "3.2 Tư tưởng Hồ Chí Minh về chủ nghĩa xã hội và xây dựng chủ nghĩa xã hội ở Việt Nam",
+      "q": "Trong xây dựng chủ nghĩa xã hội, Hồ Chí Minh chủ trương đối xử với giai cấp tư sản dân tộc như thế nào?",
+      "options": [
+        "Không xoá bỏ quyền sở hữu tư liệu sản xuất của họ",
+        "Phát triển giai cấp này cả về số lượng và chất lượng",
+        "Đánh đổ họ với tư cách là giai cấp bóc lột",
+        "Xoá bỏ quyền sở hữu về tư liệu sản xuất của họ"
+      ],
+      "key": [
+        0
+      ],
+      "source": "Final Exam · Đề thi cuối kỳ HK203 (ảnh chụp, đáp án đối chiếu giáo trình 2021)",
+      "why": "Đối với tư sản dân tộc, Hồ Chí Minh chủ trương không xóa bỏ quyền sở hữu tư liệu sản xuất của họ mà hướng dẫn, cải tạo họ theo chủ nghĩa xã hội bằng giáo dục, thuyết phục."
+    },
+    {
+      "section": "3.2 Tư tưởng Hồ Chí Minh về chủ nghĩa xã hội và xây dựng chủ nghĩa xã hội ở Việt Nam",
+      "q": "Chọn phương án sai: Đặc trưng bản chất tổng quát của chủ nghĩa xã hội ở Việt Nam là:",
+      "options": [
+        "Chủ nghĩa xã hội là một chế độ chính trị do giai cấp công nhân làm chủ",
+        "Chủ nghĩa xã hội là một chế độ xã hội có nền kinh tế phát triển cao gắn liền với sự phát triển của khoa học – kỹ thuật",
+        "Chủ nghĩa xã hội là chế độ không còn người bóc lột người",
+        "Chủ nghĩa xã hội là một xã hội phát triển cao về văn hóa, đạo đức"
+      ],
+      "key": [
+        0
+      ],
+      "source": "Final Exam · Đề thi cuối kỳ HK203 (ảnh chụp, đáp án đối chiếu giáo trình 2021)",
+      "why": "Chủ nghĩa xã hội là chế độ chính trị do nhân dân làm chủ (không phải chỉ giai cấp công nhân làm chủ); các phương án còn lại đều là đặc trưng đúng."
+    },
+    {
+      "section": "3.2 Tư tưởng Hồ Chí Minh về chủ nghĩa xã hội và xây dựng chủ nghĩa xã hội ở Việt Nam",
+      "q": "Mục tiêu kinh tế của chủ nghĩa xã hội theo Hồ Chí Minh là:",
+      "options": [
+        "Công nông nghiệp bền vững, khoa học – kĩ thuật tiên tiến, cách bóc lột theo chủ nghĩa tư bản được bỏ dần, đời sống vật chất của nhân dân ngày càng được cải thiện",
+        "Công nông nghiệp hiện đại, khoa học – kĩ thuật tiên tiến, cách bóc lột theo chủ nghĩa tư bản được bỏ dần, đời sống vật chất của nhân dân ngày càng được cải thiện",
+        "Công nông nghiệp tăng trưởng, khoa học – kĩ thuật tiên tiến, cách bóc lột theo chủ nghĩa tư bản được bỏ dần, đời sống vật chất của nhân dân ngày càng được cải thiện",
+        "Công nông nghiệp được chú trọng, khoa học – kĩ thuật tiên tiến, cách bóc lột theo chủ nghĩa tư bản được bỏ dần, đời sống vật chất của nhân dân ngày càng được cải thiện"
+      ],
+      "key": [
+        1
+      ],
+      "source": "Final Exam · Đề thi cuối kỳ HK203 (ảnh chụp, đáp án đối chiếu giáo trình 2021); đối chiếu bộ đề Thủ Dầu Một",
+      "why": "Mục tiêu kinh tế: nền kinh tế với công nông nghiệp hiện đại, khoa học - kỹ thuật tiên tiến, cách bóc lột theo chủ nghĩa tư bản được bỏ dần, đời sống vật chất của nhân dân ngày càng được cải thiện."
+    },
+    {
+      "section": "3.2 Tư tưởng Hồ Chí Minh về chủ nghĩa xã hội và xây dựng chủ nghĩa xã hội ở Việt Nam",
+      "q": "Trong hành trình tìm đường cứu nước, Hồ Chí Minh tìm thấy trong lý luận Mác - Lênin sự thống nhất biện chứng nào?",
+      "options": [
+        "Giữa giải phóng dân tộc, giải phóng xã hội và giải phóng con người",
+        "Giữa tính thời đại và tính khoa học",
+        "Giữa thuộc địa và chính quốc",
+        "Giữa dân chủ và nhà nước"
+      ],
+      "key": [
+        0
+      ],
+      "source": "Final Exam · Bộ câu hỏi ôn tập (ĐH Thủ Dầu Một, đáp án in đậm) · đã đối chiếu giáo trình 2021",
+      "why": "Đáp án: Giữa giải phóng dân tộc, giải phóng xã hội và giải phóng con người."
+    },
+    {
+      "section": "3.2 Tư tưởng Hồ Chí Minh về chủ nghĩa xã hội và xây dựng chủ nghĩa xã hội ở Việt Nam",
+      "q": "Theo Hồ Chí Minh, chủ nghĩa xã hội là giai đoạn phát triển cao hơn chủ nghĩa tư bản về các mặt nào?",
+      "options": [
+        "Văn hóa và giải phóng con người",
+        "Kinh tế và chính trị",
+        "Khoa hoc và kỹ thuật",
+        "Khoa học và văn hóa"
+      ],
+      "key": [
+        0
+      ],
+      "source": "Final Exam · Bộ câu hỏi ôn tập (ĐH Thủ Dầu Một, đáp án in đậm) · đã đối chiếu giáo trình 2021",
+      "why": "Đáp án: Văn hóa và giải phóng con người."
+    },
+    {
+      "section": "3.2 Tư tưởng Hồ Chí Minh về chủ nghĩa xã hội và xây dựng chủ nghĩa xã hội ở Việt Nam",
+      "q": "Quan niệm của Hồ Chí Minh về chủ nghĩa xã hội là sự thống nhất biện chứng giữa các nhân tố kinh tế, chính trị, xã hội với các nhân tố nào?",
+      "options": [
+        "Khoa học và kỹ thuật",
+        "Khoa học và tiến bộ",
+        "Nhân văn, đạo đức, văn hóa",
+        "Khoa học và văn hóa"
+      ],
+      "key": [
+        2
+      ],
+      "source": "Final Exam · Bộ câu hỏi ôn tập (ĐH Thủ Dầu Một, đáp án in đậm) · đã đối chiếu giáo trình 2021",
+      "why": "Đáp án: Nhân văn, đạo đức, văn hóa."
+    },
+    {
+      "section": "3.2 Tư tưởng Hồ Chí Minh về chủ nghĩa xã hội và xây dựng chủ nghĩa xã hội ở Việt Nam",
+      "q": "Theo Hồ Chí Minh, động lực xây dựng chủ nghĩa xã hội ở Việt Nam là sức mạnh dân tộc kết hợp với sức mạnh nào?",
+      "options": [
+        "Sức mạnh nhân dân",
+        "Sức mạnh thời đại",
+        "Sức mạnh khoa học - kỹ thuật",
+        "Sức mạnh vật chất"
+      ],
+      "key": [
+        1
+      ],
+      "source": "Final Exam · Bộ câu hỏi ôn tập (ĐH Thủ Dầu Một, đáp án in đậm) · đã đối chiếu giáo trình 2021",
+      "why": "Đáp án: Sức mạnh thời đại."
+    },
+    {
+      "section": "3.2 Tư tưởng Hồ Chí Minh về chủ nghĩa xã hội và xây dựng chủ nghĩa xã hội ở Việt Nam",
+      "q": "Chọn cụm từ phù hợp thay thế dấu ba chấm trong đoạn văn sau: “Hồ C hí Minh nhấn mạnh đặc điểm đầu tiên của chủ nghĩa xã hội ở Việt Nam: Chủ nghĩa xã hội có chế độ chính trị dân chủ, nhân dân lao động là chủ, nhân dân lao động làm chủ, Nhà nước là của dân, do dân, vì dân, dựa trên khối đại đoàn kết toàn dâ n tộc mà nòng cốt là …, do Đảng Cộng sản lãnh đạo”.",
+      "options": [
+        "Sự thống nhất các giai tầng trong xã hội",
+        "Liên ninh các giai cấp, tầng lớp trong xã hội",
+        "Liên minh công - nông - trí thức",
+        "Liên minh các lực lượng"
+      ],
+      "key": [
+        2
+      ],
+      "source": "Final Exam · Bộ câu hỏi ôn tập (ĐH Thủ Dầu Một, đáp án in đậm) · đã đối chiếu giáo trình 2021",
+      "why": "Đáp án: Liên minh công - nông - trí thức."
+    },
+    {
+      "section": "3.2 Tư tưởng Hồ Chí Minh về chủ nghĩa xã hội và xây dựng chủ nghĩa xã hội ở Việt Nam",
+      "q": "Theo Hồ Chí Minh, nhân tố nào là hạt nhân trong hệ động lực của quá trinh cách mạng xã hội chủ nghĩa ở Việt Nam?",
+      "options": [
+        "Con người, nhân dân lao động, mà nòng cốt là công - nông - trí thức",
+        "Sự lãnh đạo của Đảng Cộng sản Việt Nam",
+        "Sự quản lý của nhà nước",
+        "Đại đoàn kết dân tộc"
+      ],
+      "key": [
+        1
+      ],
+      "source": "Final Exam · Bộ câu hỏi ôn tập (ĐH Thủ Dầu Một, đáp án in đậm) · đã đối chiếu giáo trình 2021",
+      "why": "Đáp án: Sự lãnh đạo của Đảng Cộng sản Việt Nam."
+    },
+    {
+      "section": "3.2 Tư tưởng Hồ Chí Minh về chủ nghĩa xã hội và xây dựng chủ nghĩa xã hội ở Việt Nam",
+      "q": "Để xây dựng thành công chủ nghĩa xã hội ở Việt Nam, Hồ Chí Minh xá c định cần phải kết hợp giữa nội lực và ngoại lực, trong đó nội lực giữ vai trò quyết định. Vậy, ý nào dưới đây thể hiện rõ nhất quan điểm đó của Hồ Chí Minh?",
+      "options": [
+        "Vừa kháng chiến, vừa kiến quốc",
+        "Nêu cao tinh thần độc lập, tự chủ, tự lực cánh sinh",
+        "Không có gì quý hơn độc lập, tự do",
+        "Đoàn kết, đoàn kết, đại đoàn kết"
+      ],
+      "key": [
+        1
+      ],
+      "source": "Final Exam · Bộ câu hỏi ôn tập (ĐH Thủ Dầu Một, đáp án in đậm) · đã đối chiếu giáo trình 2021",
+      "why": "Đáp án: Nêu cao tinh thần độc lập, tự chủ, tự lực cánh sinh."
+    },
+    {
+      "section": "3.2 Tư tưởng Hồ Chí Minh về chủ nghĩa xã hội và xây dựng chủ nghĩa xã hội ở Việt Nam",
+      "q": "Hồ Chí Minh khẳng định con đường cách mạng Việt Nam là tiến hành giải phóng dân tộc, hoàn thành cách mạng dân tộc dân chủ nhân dân, tiến dần lên chủ nghĩa xã hội. Con đường đó thể hiện Hồ Chí Minh vận dụng lý luận nào c ủa chủ nghĩa Mác - Lênin?",
+      "options": [
+        "Hình thái kinh tế - xã hội",
+        "Sứ mệnh lịch sử của giai cấp công nhân",
+        "Đấu tranh giai cấp",
+        "Cách mạng không ngừng"
+      ],
+      "key": [
+        3
+      ],
+      "source": "Final Exam · Bộ câu hỏi ôn tập (ĐH Thủ Dầu Một, đáp án in đậm) · đã đối chiếu giáo trình 2021",
+      "why": "Đáp án: Cách mạng không ngừng."
+    },
+    {
+      "section": "3.2 Tư tưởng Hồ Chí Minh về chủ nghĩa xã hội và xây dựng chủ nghĩa xã hội ở Việt Nam",
+      "q": "Theo Hồ Chí Minh, mâu thuẫn cơ bản trong thời kỳ quá độ lên chủ nghĩa xã hội ở nước ta là gì?",
+      "options": [
+        "Mâu thuẫn giữa nhu cầu phát triển cao của đất nước, theo xu hướng t iến bộ và thực trạng kinh tế - xã hội quá thấp kém của nước ta",
+        "Mâu thuẫn giữa cái cũ và cái mới",
+        "Mâu thuẫn giữa chủ nghĩa tư bản và chủ nghĩa xã hội",
+        "Mâu thuẫn giữa lực lượng sản xuất và quan hệ sản xuất"
+      ],
+      "key": [
+        0
+      ],
+      "source": "Final Exam · Bộ câu hỏi ôn tập (ĐH Thủ Dầu Một, đáp án in đậm) · đã đối chiếu giáo trình 2021",
+      "why": "Đáp án: Mâu thuẫn giữa nhu cầu phát triển cao của đất nước, theo xu hướng t iến bộ và thực trạng kinh tế - xã hội quá thấp kém của nước ta."
+    },
+    {
+      "section": "3.2 Tư tưởng Hồ Chí Minh về chủ nghĩa xã hội và xây dựng chủ nghĩa xã hội ở Việt Nam",
+      "q": "Vì sao Hồ Chí Minh cho rằng xây dựng chủ nghĩa xã hội ở Việt Na m là một quá trình khó khăn, phức tạp?",
+      "options": [
+        "Đây là một thử thách vô cùng to lớn đối với Đảng ta, dân tộc ta",
+        "Đây là một cuộc cách mạng làm đảo lộn mọi mặt đời sống xã hội; Đảng, Nhà nước và nhân dân ta chưa có kinh nghiệm; các thế lực phản động luôn tìm cách chống phá sự nghiệp cách mạng xã hội chủ nghĩa của dân tộc ta",
+        "Đây là quá trình thay đổi từ tồn tại xã hội đến ý thức xã hội, từ cơ sở hạ tầng đến kiến trúc thượng tầng",
+        "Đây là quá trình tiếp tục đấu tranh giai cấp trong điều kiện mới"
+      ],
+      "key": [
+        1
+      ],
+      "source": "Final Exam · Bộ câu hỏi ôn tập (ĐH Thủ Dầu Một, đáp án in đậm) · đã đối chiếu giáo trình 2021",
+      "why": "Đáp án: Đây là một cuộc cách mạng làm đảo lộn mọi mặt đời sống xã hội; Đảng, Nhà nước và nhân dân ta chưa có kinh nghiệm; các thế lực phản động luôn tìm cách chống phá sự nghiệp cách mạng xã hội chủ nghĩa của dân tộc ta."
+    },
+    {
+      "section": "3.2 Tư tưởng Hồ Chí Minh về chủ nghĩa xã hội và xây dựng chủ nghĩa xã hội ở Việt Nam",
+      "q": "Xây dựng chủ nghĩa xã hội trong lĩnh vực chính trị, Hồ Chí Minh c hỉ ra nội dung quan trọng nhất là gì?",
+      "options": [
+        "Xây dựng các thể chế xã hội chủ nghĩa",
+        "Đấu tranh giai cấp",
+        "Giữ vững và phát huy vai trò lãnh đạo của Đảng",
+        "Đấu tranh giữa hai con đường tư bản chủ nghĩa và xã hội chủ nghĩa"
+      ],
+      "key": [
+        2
+      ],
+      "source": "Final Exam · Bộ câu hỏi ôn tập (ĐH Thủ Dầu Một, đáp án in đậm) · đã đối chiếu giáo trình 2021",
+      "why": "Đáp án: Giữ vững và phát huy vai trò lãnh đạo của Đảng."
+    },
+    {
+      "section": "3.2 Tư tưởng Hồ Chí Minh về chủ nghĩa xã hội và xây dựng chủ nghĩa xã hội ở Việt Nam",
+      "q": "Xây dựng chủ nghĩa xã hội trong lĩnh vực kinh tế, Hồ Chí Minh đề c ập đến cơ cấu của nền kinh tế như thế nào?",
+      "options": [
+        "Cơ cấu kinh tế công nghiệp - nông nhiệp - thương nghiệp",
+        "Cơ cấu kinh tế với nền khoa học - kỹ thuật hiện đại",
+        "Cơ cấu kinh tế nông thôn - thành thị, kinh tế miền núi với miền xuôi",
+        "Cơ cấu ngành, cơ cấu các thành phần kinh tế, cơ cấu kinh tế vùng, lãnh thổ"
+      ],
+      "key": [
+        3
+      ],
+      "source": "Final Exam · Bộ câu hỏi ôn tập (ĐH Thủ Dầu Một, đáp án in đậm) · đã đối chiếu giáo trình 2021",
+      "why": "Đáp án: Cơ cấu ngành, cơ cấu các thành phần kinh tế, cơ cấu kinh tế vùng, lãnh thổ."
+    },
+    {
+      "section": "3.2 Tư tưởng Hồ Chí Minh về chủ nghĩa xã hội và xây dựng chủ nghĩa xã hội ở Việt Nam",
+      "q": "Lên chủ nghĩa xã hội không qua giai đoạn phát triển tư bản chủ nghĩa, theo Hồ Chí Minh là:",
+      "options": [
+        "Con đường lên CNXH ở Việt Nam",
+        "Con đường trực tiếp lên CNXH ở Việt Nam",
+        "Con đường tiến thẳng lên CNXH ở Việt Nam",
+        "Con đường quá độ lên CNXH ở Việt Nam"
+      ],
+      "key": [
+        2
+      ],
+      "source": "Final Exam · Đề thi cuối kỳ HK203 (ảnh chụp, không có đáp án; đáp án tra cứu) · Câu 2",
+      "why": "Hồ Chí Minh: \"Đặc điểm to nhất của ta trong thời kỳ quá độ là từ một nước nông nghiệp lạc hậu tiến thẳng lên chủ nghĩa xã hội không phải kinh qua giai đoạn phát triển tư bản chủ nghĩa\". Độ tin cậy đáp án: VỪA (suy luận theo giáo trình, đề gốc không có đáp án)."
+    },
+    {
+      "section": "3.2 Tư tưởng Hồ Chí Minh về chủ nghĩa xã hội và xây dựng chủ nghĩa xã hội ở Việt Nam",
+      "q": "Theo Hồ Chí Minh, mọi người được phát triển toàn diện với tinh thần làm chủ là đặc trưng thuộc khía cạnh nào trong chủ nghĩa xã hội?",
+      "options": [
+        "Kinh tế",
+        "Xã hội",
+        "Văn hóa",
+        "Chính trị"
+      ],
+      "key": [
+        2
+      ],
+      "source": "Final Exam · Đề thi cuối kỳ HK203 (ảnh chụp, không có đáp án; đáp án tra cứu) · Câu 35",
+      "why": "Giáo trình tr.98-99: đặc trưng thứ ba \"về văn hóa, đạo đức và các quan hệ xã hội\": mỗi người có điều kiện cải thiện đời sống, phát huy tính cách riêng và sở trường của mình. Độ tin cậy đáp án: THẤP (đề gốc không có đáp án, giáo trình 2021 không nêu trực tiếp; nên hỏi lại giảng viên)."
+    },
+    {
+      "section": "3.2 Tư tưởng Hồ Chí Minh về chủ nghĩa xã hội và xây dựng chủ nghĩa xã hội ở Việt Nam",
+      "q": "Chọn phương án đúng nhất: Theo tư tưởng Hồ Chí Minh, sức mạnh dân tộc Việt Nam là gì?",
+      "options": [
+        "Sức mạnh của giai cấp công nhân dưới sự lãnh đạo của Đảng",
+        "Sức mạnh của các yếu tố nội sinh và ngoại sinh",
+        "Sức mạnh của các yếu tố vật chất và tinh thần",
+        "Sức mạnh của khối liên minh giai cấp công – nông – trí dưới sự lãnh đạo của Đảng"
+      ],
+      "key": [
+        2
+      ],
+      "source": "Final Exam · Đề thi cuối kỳ HK203 (ảnh chụp, không có đáp án; đáp án tra cứu) · Câu 40",
+      "why": "Sức mạnh dân tộc là sự tổng hợp các yếu tố vật chất và tinh thần, trước hết là sức mạnh của chủ nghĩa yêu nước; còn \"ngoại sinh\" thuộc về sức mạnh thời đại. Độ tin cậy đáp án: VỪA (suy luận theo giáo trình, đề gốc không có đáp án)."
+    },
+    {
       "section": "3.1 Tư tưởng Hồ Chí Minh về độc lập dân tộc",
       "q": "Quan điểm 'Nước độc lập mà dân không hưởng hạnh phúc tự do, thì độc lập cũng chẳng có nghĩa lý gì' nhấn mạnh mối quan hệ nào trong Tư tưởng Hồ Chí Minh?",
       "options": [
@@ -1987,6 +2603,366 @@ window.QUIZ_SUBJECTS["SP1037"] = {
       ],
       "source": "BK-LMS HK261 · Lớp L04 - Bài tập trắc nghiệm số 1 (19/09/2026, TS. Phan Duy Anh)",
       "why": "Xuất phát từ mâu thuẫn chủ yếu ở thuộc địa là mâu thuẫn dân tộc, Hồ Chí Minh đặt nhiệm vụ chống đế quốc, giải phóng dân tộc lên hàng đầu, còn nhiệm vụ chống phong kiến ('người cày có ruộng') được thực hiện từng bước phục tùng nhiệm vụ chống đế quốc."
+    },
+    {
+      "section": "3.1 Tư tưởng Hồ Chí Minh về độc lập dân tộc",
+      "q": "Trong Cương lĩnh chính trị đầu tiên của Đảng Cộng sản Việt Nam, Hồ Chí Minh đã khẳng định con đường của cách mạng Việt Nam là:",
+      "options": [
+        "Làm tư sản dân quyền cách mạng và thổ địa cách mạng để đi tới xã hội xã hội chủ nghĩa",
+        "Làm tư sản dân quyền cách mạng và thổ địa cách mạng để đi tới xã hội tư bản",
+        "Làm tư sản dân quyền cách mạng và thổ địa cách mạng",
+        "Làm tư sản dân quyền cách mạng và thổ địa cách mạng để đi tới xã hội cộng sản"
+      ],
+      "key": [
+        3
+      ],
+      "source": "Final Exam · Câu hỏi BKEL (có đáp án)",
+      "why": "Chánh cương vắn tắt (1930) xác định: làm tư sản dân quyền cách mạng và thổ địa cách mạng để đi tới xã hội cộng sản."
+    },
+    {
+      "section": "3.1 Tư tưởng Hồ Chí Minh về độc lập dân tộc",
+      "q": "Thực chất vấn đề dân tộc thuộc địa theo tư tưởng Hồ Chí Minh là",
+      "options": [
+        "Đấu tranh chống chủ nghĩa thực dân, giải phóng dân tộc",
+        "Đấu tranh chống chủ nghĩa phong kiến và thực dân",
+        "Đấu tranh chống chủ nghĩa tư bản, giải phóng dân tộc",
+        "Vấn đề dân tộc nói chung"
+      ],
+      "key": [
+        0
+      ],
+      "source": "Final Exam · Câu hỏi BKEL (có đáp án)",
+      "why": "Theo Hồ Chí Minh, thực chất của vấn đề dân tộc thuộc địa là đấu tranh chống chủ nghĩa thực dân, giải phóng dân tộc, giành độc lập."
+    },
+    {
+      "section": "3.1 Tư tưởng Hồ Chí Minh về độc lập dân tộc",
+      "q": "Theo tư tưởng Hồ Chí Minh, giải phóng dân tộc là vấn đề trên hết, trước hết vì:",
+      "options": [
+        "Ở Việt Nam, mâu thuẫn giữa dân tộc Việt Nam với đế quốc nổi trội hơn",
+        "Ở Việt Nam, mâu thuẫn giữa dân tộc Việt Nam với phong kiến nổi trội hơn",
+        "Ở Việt Nam, mâu thuẫn giữa dân tộc Việt Nam với đế quốc không sâu sắc bằng mâu thuẫn giữa giữa địa chủ và nông dân",
+        "Ở Việt Nam, mâu thuẫn giữa nông dân với đế quốc nổi trội hơn"
+      ],
+      "key": [
+        0
+      ],
+      "source": "Final Exam · Câu hỏi BKEL (có đáp án)",
+      "why": "Trong xã hội thuộc địa, mâu thuẫn giữa dân tộc Việt Nam với đế quốc xâm lược và tay sai là mâu thuẫn chủ yếu, nổi trội nhất, nên giải phóng dân tộc được đặt lên trên hết, trước hết."
+    },
+    {
+      "section": "3.1 Tư tưởng Hồ Chí Minh về độc lập dân tộc",
+      "q": "Theo Hồ Chí Minh, Đảng Cộng sản có vai trò như thế nào trong cách mạng giải phóng dân tộc?",
+      "options": [
+        "Là lực lượng lãnh đạo, đảm bảo thắng lợi của cách mạng",
+        "Là một trong những lực lượng không thể thiếu đảm bảo thắng lợi của cách mạng",
+        "Là lực lượng nòng cốt, đảm bảo thắng lợi của cách mạng",
+        "Là lực lượng lãnh đạo, giữ vai trò quan trọng cho thắng lợi của cách mạng"
+      ],
+      "key": [
+        0
+      ],
+      "source": "Final Exam · BKEL quiz review (đáp án hệ thống)",
+      "why": "Cách mạng giải phóng dân tộc phải do Đảng Cộng sản lãnh đạo; Đảng là nhân tố quyết định, bảo đảm thắng lợi của cách mạng."
+    },
+    {
+      "section": "3.1 Tư tưởng Hồ Chí Minh về độc lập dân tộc",
+      "q": "Quan điểm nào của Quốc tế Cộng sản làm giảm đi tính sáng tạo, chủ động của nhân dân các nước thuộc địa chống thực dân?",
+      "options": [
+        "Cuộc đấu tranh của nhân dân thuộc địa phải chú trọng thâu hết ruộng đất của đế quốc làm của công.",
+        "Hai nhiệm vụ chống đế quốc và chống phong kiến phải được thực hiện đồng thời, khăng khít, nương tựa với nhau.",
+        "Cách mạng giải phóng các dân tộc thuộc địa chỉ thắng lợi khi gắn bó chặt chẽ với phong trào vô sản thế giới.",
+        "Chỉ khi giai cấp vô sản giành thắng lợi ở các nước tư bản tiên tiến thì các nước thuộc địa mới được giải phóng."
+      ],
+      "key": [
+        3
+      ],
+      "source": "Final Exam · Đề thi cuối kỳ HK222 (mã 3576)",
+      "why": "Quan điểm cho rằng thuộc địa chỉ được giải phóng sau khi vô sản chính quốc thắng lợi đã làm giảm tính chủ động; Hồ Chí Minh khẳng định cách mạng thuộc địa có thể giành thắng lợi trước."
+    },
+    {
+      "section": "3.1 Tư tưởng Hồ Chí Minh về độc lập dân tộc",
+      "q": "Trong Tuyên ngôn Độc lập (1945), Hồ Chí Minh khẳng định: \"Người ta sinh ra tự do và bình đẳng về quyền lợi, và phải luôn luôn được tự do và bình đẳng về quyền lợi\". Người gọi đó là gì?",
+      "options": [
+        "Những lẽ phải không ai chối cãi được",
+        "Quyền thiêng liêng, bất khả xâm phạm",
+        "Chân lý của thời đại",
+        "Mục tiêu cuối cùng của cách mạng"
+      ],
+      "key": [
+        0
+      ],
+      "source": "Final Exam · Đề thi HK232 (đề nhớ lại)",
+      "why": "Sau khi dẫn Tuyên ngôn Nhân quyền và Dân quyền của Pháp (1791), Hồ Chí Minh viết: \"Đó là những lẽ phải không ai chối cãi được\"."
+    },
+    {
+      "section": "3.1 Tư tưởng Hồ Chí Minh về độc lập dân tộc",
+      "q": "Nội dung nào đúng theo tư tưởng Hồ Chí Minh?",
+      "options": [
+        "Phải kết hợp nhuần nhuyễn dân tộc với giai cấp, độc lập dân tộc và chủ nghĩa xã hội, chủ nghĩa yêu nước với chủ nghĩa dân tộc",
+        "Phải kết hợp nhuần nhuyễn dân tộc với giai cấp, độc lập dân tộc và chủ nghĩa xã hội, chủ nghĩa yêu nước với chủ nghĩa nhân văn",
+        "Phải kết hợp nhuần nhuyễn dân tộc với giai cấp, độc lập dân tộc và chủ nghĩa xã hội, chủ nghĩa yêu nước với chủ nghĩa nhân đạo",
+        "Phải kết hợp nhuần nhuyễn dân tộc với giai cấp, độc lập dân tộc và chủ nghĩa xã hội, chủ nghĩa yêu nước với chủ nghĩa quốc tế"
+      ],
+      "key": [
+        3
+      ],
+      "source": "Final Exam · Đề thi cuối kỳ HK203 (ảnh chụp, đáp án đối chiếu giáo trình 2021)",
+      "why": "Hồ Chí Minh kết hợp nhuần nhuyễn dân tộc với giai cấp, độc lập dân tộc với chủ nghĩa xã hội, chủ nghĩa yêu nước với chủ nghĩa quốc tế vô sản."
+    },
+    {
+      "section": "3.1 Tư tưởng Hồ Chí Minh về độc lập dân tộc",
+      "q": "Theo tư tưởng Hồ Chí Minh, đặc điểm xã hội nào quy định tính chất, nhiệm vụ hàng đầu của cuộc cách mạng giải phóng dân tộc?",
+      "options": [
+        "Các phong trào đấu tranh yêu nước đều bị thực dân Pháp dìm trong biển máu",
+        "Giai cấp công nhân và nông dân bị áp bức, bóc lột nặng nề nhất",
+        "Chế độ phong kiến chấp nhận nền bảo hộ, hệ tư tưởng phong kiến tỏ ra lỗi thời",
+        "Mâu thuẫn sâu sắc giữa dân tộc bị áp bức với chủ nghĩa thực dân"
+      ],
+      "key": [
+        3
+      ],
+      "source": "Final Exam · Đề thi cuối kỳ HK203 (ảnh chụp, đáp án đối chiếu giáo trình 2021)",
+      "why": "Ở thuộc địa, mâu thuẫn chủ yếu là giữa dân tộc bị áp bức với chủ nghĩa thực dân; điều đó quy định tính chất và nhiệm vụ hàng đầu là giải phóng dân tộc."
+    },
+    {
+      "section": "3.1 Tư tưởng Hồ Chí Minh về độc lập dân tộc",
+      "q": "Kiên trì con đường Hồ Chí Minh đã lựa chọn trong cách mạng Việt Nam nghĩa là gì?",
+      "options": [
+        "Hội nhập với thế giới",
+        "Thực hiện triệt để cuộc cách mạng dân tộc dân chủ nhân dân",
+        "Giữ vững nền độc lập dân tộc",
+        "Thực hiện mục tiêu độc lập dân tộc gắn liền với chủ nghĩa xã hội"
+      ],
+      "key": [
+        3
+      ],
+      "source": "Final Exam · Đề thi cuối kỳ HK203 (ảnh chụp, đáp án đối chiếu giáo trình 2021)",
+      "why": "Con đường Hồ Chí Minh lựa chọn là độc lập dân tộc gắn liền với chủ nghĩa xã hội."
+    },
+    {
+      "section": "3.1 Tư tưởng Hồ Chí Minh về độc lập dân tộc",
+      "q": "Khác với C.Mác và V .I.Lênin, Hồ Chí Minh tập trung bàn nhiều đến",
+      "options": [
+        "Cuộc đấu tranh chống chủ nghĩa tư bản",
+        "Cuộc đấu tranh chống chủ nghĩa đế quốc",
+        "Cuộc đấu tranh chống chủ nghĩa thực dân",
+        "Cuộc đấu tranh chống phong kiến và tay sai"
+      ],
+      "key": [
+        2
+      ],
+      "source": "Final Exam · Bộ câu hỏi ôn tập (ĐH Thủ Dầu Một, đáp án in đậm) · đã đối chiếu giáo trình 2021",
+      "why": "Đáp án: Cuộc đấu tranh chống chủ nghĩa thực dân."
+    },
+    {
+      "section": "3.1 Tư tưởng Hồ Chí Minh về độc lập dân tộc",
+      "q": "Lựa chọn phương án sai: Theo Hồ Chí Minh, ở nước ta “Đi tới xã hội cộng sản” là hướng phát triển lâu dài, bởi vì:",
+      "options": [
+        "Con đường này phù hợp hoàn cảnh lịch sử cụ thể ở thuộc địa",
+        "Là nét độc đáo, khác biệt so với con đường phát triển các dân t ộc phương Tây",
+        "Nó quy định vai trò lãnh đạo của Đảng Cộng sản",
+        "Vì không còn sự lựa chọn nào khác"
+      ],
+      "key": [
+        3
+      ],
+      "source": "Final Exam · Bộ câu hỏi ôn tập (ĐH Thủ Dầu Một, đáp án in đậm) · đã đối chiếu giáo trình 2021",
+      "why": "Đáp án: Vì không còn sự lựa chọn nào khác."
+    },
+    {
+      "section": "3.1 Tư tưởng Hồ Chí Minh về độc lập dân tộc",
+      "q": "Trong cách mạng giải phóng dân tộc thuộc địa, theo Hồ Chí Minh, yêu cầu bức thiết của nhân dân các nước thuộc địa là:",
+      "options": [
+        "Lật đổ giai cấp tư sản bản xứ",
+        "Lật đổ giai cấp địa chủ nói chung",
+        "Đánh đổ chủ nghĩa thực dân và tay sai phản động",
+        "Độc lập dân tộc"
+      ],
+      "key": [
+        3
+      ],
+      "source": "Final Exam · Bộ câu hỏi ôn tập (ĐH Thủ Dầu Một, đáp án in đậm) · đã đối chiếu giáo trình 2021",
+      "why": "Đáp án: Độc lập dân tộc."
+    },
+    {
+      "section": "3.1 Tư tưởng Hồ Chí Minh về độc lập dân tộc",
+      "q": "“Tất cả các dân tộc trên thế giới đều sinh ra bình đẳng, dân tộc nào cũng có quyền sống, quyền sung sướng và quyền tự do”. Câu trên trích từ tác phẩm nào của Hồ Chí Minh?",
+      "options": [
+        "Bản án chế độ thực dân pháp",
+        "Chính cương sách lược vắn tắt",
+        "Tuyên ngôn độc lập",
+        "Đường cách mệnh"
+      ],
+      "key": [
+        2
+      ],
+      "source": "Final Exam · Bộ câu hỏi ôn tập (ĐH Thủ Dầu Một, đáp án in đậm) · đã đối chiếu giáo trình 2021",
+      "why": "Đáp án: Tuyên ngôn độc lập."
+    },
+    {
+      "section": "3.1 Tư tưởng Hồ Chí Minh về độc lập dân tộc",
+      "q": "“… là phá cái cũ đổi ra cái mới, cái xấu đổi ra cái tốt”. Hãy hoàn thiện quan điểm trên của Hồ Chí Minh",
+      "options": [
+        "Cải cách",
+        "Cách mạng xã hội",
+        "Cách mạng",
+        "Cách mạng vô sản"
+      ],
+      "key": [
+        2
+      ],
+      "source": "Final Exam · Bộ câu hỏi ôn tập (ĐH Thủ Dầu Một, đáp án in đậm) · đã đối chiếu giáo trình 2021",
+      "why": "Đáp án: Cách mạng."
+    },
+    {
+      "section": "3.1 Tư tưởng Hồ Chí Minh về độc lập dân tộc",
+      "q": "Chủ nghĩa dân tộc mà Hồ Chí Minh coi là động lực lớn của đất nước. Đó là:",
+      "options": [
+        "Chủ nghĩa dân tộc nước lớn",
+        "Chủ nghĩa dân tộc nhược tiểu",
+        "Chủ nghĩa quốc gia",
+        "Chủ nghĩa dân tộc chân chính"
+      ],
+      "key": [
+        3
+      ],
+      "source": "Final Exam · Bộ câu hỏi ôn tập (ĐH Thủ Dầu Một, đáp án in đậm) · đã đối chiếu giáo trình 2021",
+      "why": "Đáp án: Chủ nghĩa dân tộc chân chính."
+    },
+    {
+      "section": "3.1 Tư tưởng Hồ Chí Minh về độc lập dân tộc",
+      "q": "“Cách mệnh thành công đã hơn 150 năm, nhưng công nông vẫn cực khổ, vẫn cứ lo tính cách mệnh lần thứ hai”. Đây là kết luận của Hồ Chí Minh khi nghiên cứu cuộc cách mạng nào?",
+      "options": [
+        "Cách mạng tư sản Mỹ (1776)",
+        "Cách mạng tư sản Pháp (1789)",
+        "Cách mạng Tân Hợi",
+        "Cách mạng tháng Mười Nga"
+      ],
+      "key": [
+        0
+      ],
+      "source": "Final Exam · Bộ câu hỏi ôn tập (ĐH Thủ Dầu Một, đáp án in đậm) · đã đối chiếu giáo trình 2021",
+      "why": "Đáp án: Cách mạng tư sản Mỹ (1776)."
+    },
+    {
+      "section": "3.1 Tư tưởng Hồ Chí Minh về độc lập dân tộc",
+      "q": "Điền từ còn thiếu vào đoạn trích: “Trong thế giới bây giờ chỉ có cách mạng ……….. là đã thành công, và thành công …………………., nghĩa là dân chúng được hưởng cái hạnh phúc tự do, bình đẳng thật, không phải tự do bình đẳng giả dối như đế quốc Pháp khoe khoang bên An Nam”.",
+      "options": [
+        "Tư sản Pháp - đến nơi",
+        "Tư sản Mỹ - đến chốn",
+        "Nga - đến nơi",
+        "Tháng Mười Nga - đến nơi"
+      ],
+      "key": [
+        2
+      ],
+      "source": "Final Exam · Bộ câu hỏi ôn tập (ĐH Thủ Dầu Một, đáp án in đậm) · đã đối chiếu giáo trình 2021",
+      "why": "Đáp án: Nga - đến nơi."
+    },
+    {
+      "section": "3.1 Tư tưởng Hồ Chí Minh về độc lập dân tộc",
+      "q": "Theo tư tưởng Hồ Chí Minh, phương thức hành động để giành độc lập cho dân tộc Việt Nam là gì?",
+      "options": [
+        "Kháng chiến quần chúng",
+        "Bạo động quần chúng",
+        "Nổi loạn quần chúng",
+        "Khởi nghĩa quần chúng"
+      ],
+      "key": [
+        3
+      ],
+      "source": "Final Exam · Đề thi cuối kỳ HK203 (ảnh chụp, không có đáp án; đáp án tra cứu) · Câu 9",
+      "why": "Giáo trình tr.92: Cách mạng Tháng Tám thắng lợi \"với hình thức khởi nghĩa của quần chúng nhân dân\", chủ yếu dựa vào lực lượng chính trị, kết hợp lực lượng vũ trang. Độ tin cậy đáp án: CAO (đối chiếu trực tiếp giáo trình)."
+    },
+    {
+      "section": "3.1 Tư tưởng Hồ Chí Minh về độc lập dân tộc",
+      "q": "Hồ Chí Minh coi sức mạnh và năng lực sáng tạo của nhân dân có vai trò gì đối với cuộc cách mạng giải phóng dân tộc?",
+      "options": [
+        "Nhân tố vững chắc đảm bảo thắng lợi",
+        "Nhân tố then chốt đảm bảo thắng lợi",
+        "Nhân tố cơ bản đảm bảo thắng lợi",
+        "Nhân tố quan trọng đảm bảo thắng lợi"
+      ],
+      "key": [
+        1
+      ],
+      "source": "Final Exam · Đề thi cuối kỳ HK203 (ảnh chụp, không có đáp án; đáp án tra cứu) · Câu 21",
+      "why": "Hồ Chí Minh coi cách mạng là sự nghiệp của quần chúng; sức mạnh và năng lực sáng tạo của nhân dân là then chốt bảo đảm thắng lợi. Độ tin cậy đáp án: THẤP (đề gốc không có đáp án, giáo trình 2021 không nêu trực tiếp; nên hỏi lại giảng viên)."
+    },
+    {
+      "section": "3.1 Tư tưởng Hồ Chí Minh về độc lập dân tộc",
+      "q": "Đâu là điểm độc đáo trong phương pháp cách mạng giải phóng dân tộc của Hồ Chí Minh?",
+      "options": [
+        "Xác định trung, tiểu địa chủ và tư sản dân tộc là \"bầu bạn cách mạng\"",
+        "Lấy liên minh công – nông làm nền tảng cách mạng",
+        "Trường kỳ kháng chiến tiêu hao sinh lực địch",
+        "Kết hợp các quy luật của khởi nghĩa và chiến tranh"
+      ],
+      "key": [
+        3
+      ],
+      "source": "Final Exam · Đề thi cuối kỳ HK203 (ảnh chụp, không có đáp án; đáp án tra cứu) · Câu 23",
+      "why": "Phương pháp cách mạng của Hồ Chí Minh kết hợp đấu tranh chính trị với đấu tranh vũ trang, khởi nghĩa từng phần tiến lên tổng khởi nghĩa, kết hợp quy luật khởi nghĩa với quy luật chiến tranh. Độ tin cậy đáp án: THẤP (đề gốc không có đáp án, giáo trình 2021 không nêu trực tiếp; nên hỏi lại giảng viên)."
+    },
+    {
+      "section": "3.2 Tư tưởng Hồ Chí Minh về chủ nghĩa xã hội và xây dựng chủ nghĩa xã hội ở Việt Nam",
+      "q": "Trong hệ thống các động lực xây dựng chủ nghĩa xã hội ở Việt Nam, Hồ Chí Minh xác định mối quan hệ vai trò giữa nội lực dân tộc và ngoại lực thời đại như thế nào?",
+      "options": [
+        "Ngoại lực (viện trợ và giúp đỡ quốc tế) là nhân tố quyết định nhất, nội lực chỉ đóng vai trò bổ trợ",
+        "Chỉ cần dựa hoàn toàn vào nội lực tự cung tự cấp, đóng cửa không hợp tác quốc tế",
+        "Nội lực và ngoại lực có vai trò quyết định ngang bằng nhau trong mọi giai đoạn",
+        "Nội lực dân tộc là quyết định nhất, ngoại lực là rất quan trọng; phải phát huy tối đa nội lực để tranh thủ và sử dụng hiệu quả ngoại lực"
+      ],
+      "key": [
+        3
+      ],
+      "source": "Thảo luận nhóm Câu 2 (TS. Phan Duy Anh, HK261); Giáo trình TTHCM (2021), Chương 3, mục II.2.b (tr.106)",
+      "why": "Hồ Chí Minh khẳng định hệ thống động lực xây dựng CNXH rất phong phú, kết hợp nội lực với ngoại lực, trong đó nguồn lực bên trong (nội lực của dân tộc, của nhân dân) giữ vai trò quyết định nhất, trên tinh thần 'tự lực cánh sinh là chính' kết hợp mở rộng đoàn kết, hợp tác quốc tế."
+    },
+    {
+      "section": "3.2 Tư tưởng Hồ Chí Minh về chủ nghĩa xã hội và xây dựng chủ nghĩa xã hội ở Việt Nam",
+      "q": "Theo Giáo trình Tư tưởng Hồ Chí Minh (2021, tr.106–107), ba yếu tố cốt lõi hợp thành hệ động lực to lớn từ chủ thể nhân dân trong xây dựng chủ nghĩa xã hội là gì?",
+      "options": [
+        "Lợi ích của dân, dân chủ của dân và sức mạnh đoàn kết toàn dân",
+        "Tài nguyên thiên nhiên, vốn vay nước ngoài và thuế khóa hành chính",
+        "Mệnh lệnh hành chính, phân phối bình quân và kỷ luật cưỡng bức",
+        "Kinh tế cá thể, thương nghiệp tự do và cạnh tranh tư nhân"
+      ],
+      "key": [
+        0
+      ],
+      "source": "Thảo luận nhóm Câu 2 (TS. Phan Duy Anh, HK261); Slide 46 Chương 3 & Giáo trình TTHCM (2021), tr.106–107",
+      "why": "Trong mục 'Động lực của chủ nghĩa xã hội ở Việt Nam' (Slide 46 Chương 3 & Giáo trình tr.106–107), Hồ Chí Minh nhấn mạnh ba trụ cột động lực gắn liền với nhân dân: (1) Về lợi ích của dân; (2) Về dân chủ của dân; (3) Về sức mạnh đoàn kết toàn dân."
+    },
+    {
+      "section": "3.2 Tư tưởng Hồ Chí Minh về chủ nghĩa xã hội và xây dựng chủ nghĩa xã hội ở Việt Nam",
+      "q": "Khi phân tích động lực 'về lợi ích của dân' trong xây dựng chủ nghĩa xã hội, Hồ Chí Minh chỉ rõ điểm khác biệt căn bản của chủ nghĩa xã hội so với các chế độ cũ là gì?",
+      "options": [
+        "Đòi hỏi mỗi cá nhân phải hy sinh toàn bộ nhu cầu đời sống thường nhật mà không cần quan tâm cải thiện dân sinh",
+        "Quan tâm chăm lo hài hòa cả lợi ích của cộng đồng xã hội lẫn lợi ích thiết thực, chính đáng của từng con người cụ thể ('thiết thực hàng ngày')",
+        "Chỉ ưu tiên lợi ích vật chất cho tầng lớp quản lý trước rồi mới phân bổ cho người lao động sau",
+        "Thực hiện chế độ hưởng thụ ngang nhau tuyệt đối không phụ thuộc vào năng suất lao động"
+      ],
+      "key": [
+        1
+      ],
+      "source": "Thảo luận nhóm Câu 2 (TS. Phan Duy Anh, HK261); Slide 46 Chương 3 & Giáo trình TTHCM (2021), tr.106",
+      "why": "Giáo trình (tr.106) chỉ rõ: Hồ Chí Minh quan tâm đến lợi ích của cả cộng đồng người và lợi ích của những con người cụ thể (ăn, mặc, ở, đi lại, học hành, chữa bệnh...), coi sự thống nhất hài hòa giữa lợi ích chung và lợi ích cá nhân chính đáng là động lực trực tiếp thúc đẩy nhân dân hăng hái xây dựng CNXH."
+    },
+    {
+      "section": "3.2 Tư tưởng Hồ Chí Minh về chủ nghĩa xã hội và xây dựng chủ nghĩa xã hội ở Việt Nam",
+      "q": "Theo tư tưởng Hồ Chí Minh, để quy tụ và phát huy hiệu quả các nguồn động lực vật chất – tinh thần trong xây dựng chủ nghĩa xã hội, nhân tố nào giữ vai trò là 'hạt nhân' lãnh đạo trong hệ thống tổ chức?",
+      "options": [
+        "Các hội đoàn nghề nghiệp tự phát ở địa phương",
+        "Các tập đoàn kinh tế tư nhân quy mô lớn",
+        "Sự lãnh đạo đúng đắn của Đảng Cộng sản Việt Nam (gắn với hiệu lực quản lý của Nhà nước và vai trò các đoàn thể chính trị – xã hội)",
+        "Cơ chế vận hành tự phát của thị trường không cần định hướng chính trị"
+      ],
+      "key": [
+        2
+      ],
+      "source": "Thảo luận nhóm Câu 2 (TS. Phan Duy Anh, HK261); Giáo trình TTHCM (2021), Chương 3, mục II.2.b (tr.107)",
+      "why": "Về phương diện hoạt động của các tổ chức trong hệ thống động lực xây dựng CNXH, Hồ Chí Minh khẳng định sự lãnh đạo của Đảng Cộng sản giữ vai trò hạt nhân quyết định, Nhà nước tổ chức quản lý hiệu quả và các tổ chức chính trị – xã hội vận động, tập hợp quần chúng cùng hành động vì lợi ích nhân dân."
     },
     {
       "section": "3.2 Bài tập nâng cao · Phân tích & So sánh",
@@ -2066,6 +3042,22 @@ window.QUIZ_SUBJECTS["SP1037"] = {
       ],
       "source": "SP1037 · Nâng cao · Giáo trình TTHCM 2021 · Chương 3, mục II.3 (tr.112–114)",
       "why": "Xuất phát từ đặc điểm lớn nhất (từ nước nông nghiệp lạc hậu tiến thẳng lên CNXH không qua giai đoạn TBCN), Hồ Chí Minh nhấn mạnh phương châm tiến dần từng bước, không chủ quan duy ý chí, đồng thời lấy nhân dân làm động lực quyết định ('đem tài dân, sức dân, của dân làm lợi cho dân').",
+      "level": "advanced"
+    },
+    {
+      "section": "3.2 Bài tập nâng cao · Vận dụng thực tiễn",
+      "q": "Theo tư tưởng Hồ Chí Minh, vì sao để phát huy mạnh mẽ các động lực xây dựng chủ nghĩa xã hội trong thực tiễn thì bắt buộc phải đồng thời nhận diện và kiên quyết đấu tranh khắc phục các 'trở lực' (lực cản) bên trong?",
+      "options": [
+        "Vì trong thời kỳ quá độ chỉ cần chống các tệ nạn cũ là kinh tế tự động phát triển mà không cần xây dựng cơ sở vật chất mới",
+        "Vì các trở lực nội sinh chỉ xuất hiện ở người dân thường chứ không bao giờ xuất hiện trong bộ máy quản lý",
+        "Vì chỉ khi xóa sạch hoàn toàn mọi dấu vết xã hội cũ ngay lập tức thì mới được phép bắt đầu công cuộc xây dựng kinh tế",
+        "Vì các trở lực như chủ nghĩa cá nhân, tham ô, lãng phí, quan liêu, chia rẽ, bảo thủ, lười biếng sẽ trực tiếp xâm hại lợi ích của dân, bóp nghẹt dân chủ, làm rạn nứt khối đại đoàn kết và triệt tiêu sức sáng tạo của xã hội"
+      ],
+      "key": [
+        3
+      ],
+      "source": "SP1037 · Nâng cao · Thảo luận nhóm Câu 2 (TS. Phan Duy Anh) · Giáo trình TTHCM 2021 · Chương 3 (tr.106–108)",
+      "why": "Trong tư tưởng Hồ Chí Minh, 'phát huy động lực' và 'khắc phục trở lực' là hai mặt thống nhất biện chứng (tương ứng nguyên tắc 'xây đi đôi với chống'): không thể khơi dậy lòng hăng hái của nhân dân nếu để tham ô, lãng phí, quan liêu và chủ nghĩa cá nhân làm xói mòn niềm tin và thành quả lao động của nhân dân.",
       "level": "advanced"
     },
     {
@@ -2654,6 +3646,216 @@ window.QUIZ_SUBJECTS["SP1037"] = {
       "why": "Đoạn văn nổi tiếng về Đảng cầm quyền và trách nhiệm giữ gìn đạo đức cách mạng của cán bộ, đảng viên được Chủ tịch Hồ Chí Minh đặt ngay phần đầu ('Trước hết nói về Đảng') trong bản Di chúc lịch sử công bố năm 1969."
     },
     {
+      "section": "4.1 Tư tưởng Hồ Chí Minh về Đảng Cộng sản Việt Nam",
+      "q": "Hồ Chí Minh đã chỉ rõ đặc điểm của giai cấp công nhân Việt Nam như thế nào?",
+      "options": [
+        "Ra đời muộn và chiếm 1 tỷ lệ ít trong dân cư, có mối liên hệ mật thiết với nông dân, trình độ thấp",
+        "Kiên quyết, triệt để, tập thể, có tổ chức, có kỷ luật",
+        "Yêu nước, ra đời trước giai cấp tư sản dân tộc, sớm tiếp thu chủ nghĩa Mác - Lênin",
+        "Xuất thân từ nông dân, có bản chất cách mạng, \"trí thức hóa\" giai cấp công nhân diễn ra mạnh mẽ"
+      ],
+      "key": [
+        1
+      ],
+      "source": "Final Exam · BKEL quiz review (đáp án hệ thống)",
+      "why": "Hồ Chí Minh nhấn mạnh phẩm chất của giai cấp công nhân: kiên quyết, triệt để, có tinh thần tập thể, có tổ chức và kỷ luật, vì vậy là giai cấp lãnh đạo cách mạng."
+    },
+    {
+      "section": "4.1 Tư tưởng Hồ Chí Minh về Đảng Cộng sản Việt Nam",
+      "q": "\"Kiên quyết nhất, hăng hái nhất, trong sạch nhất, tận tâm tận lực phụng sự Tổ quốc và nhân dân\" là nhận xét của Hồ Chí Minh về",
+      "options": [
+        "đảng viên.",
+        "thanh niên.",
+        "công nhân.",
+        "nông dân."
+      ],
+      "key": [
+        0
+      ],
+      "source": "Final Exam · Đề thi cuối kỳ HK222 (mã 3576)",
+      "why": "Hồ Chí Minh nói Đảng gồm những người kiên quyết nhất, hăng hái nhất, trong sạch nhất, tận tâm tận lực phụng sự Tổ quốc và nhân dân: đó là yêu cầu đối với đảng viên."
+    },
+    {
+      "section": "4.1 Tư tưởng Hồ Chí Minh về Đảng Cộng sản Việt Nam",
+      "q": "Dựa trên cơ sở nào để Đảng Cộng sản Việt Nam có thể đề ra những mục tiêu, nhiệm vụ, phương pháp cách mạng phù hợp với từng giai đoạn lịch sử?",
+      "options": [
+        "Cơ sở thực tiễn sinh động",
+        "Cơ sở lợi ích của nhân dân",
+        "Cơ sở lý luận chủ nghĩa Mác-Lênin",
+        "Cơ sở đường lối đúng"
+      ],
+      "key": [
+        2
+      ],
+      "source": "Final Exam · Đề thi cuối kỳ HK203 (ảnh chụp, đáp án đối chiếu giáo trình 2021)",
+      "why": "Đảng lấy chủ nghĩa Mác - Lênin làm nền tảng tư tưởng, kim chỉ nam cho hành động; nhờ đó vận dụng sáng tạo vào thực tiễn để đề ra mục tiêu, nhiệm vụ, phương pháp cách mạng phù hợp."
+    },
+    {
+      "section": "4.1 Tư tưởng Hồ Chí Minh về Đảng Cộng sản Việt Nam",
+      "q": "Theo Hồ Chí Minh, điều kiện để Đảng giành được địa vị cầm quyền là:",
+      "options": [
+        "Đảng phải lãnh đạo nhân dân giành chính quyền",
+        "Đảng phải được dân tin, dân yêu, dân quý",
+        "Đảng phải có tư cách, phẩm chất, năng lực cần thiết",
+        "Đảng phải được sự thừa nhận rộng rãi của quần chúng nhân dân"
+      ],
+      "key": [
+        0
+      ],
+      "source": "Final Exam · Đề thi cuối kỳ HK203 (ảnh chụp, đáp án đối chiếu giáo trình 2021); đối chiếu bộ đề Thủ Dầu Một",
+      "why": "Đảng trở thành Đảng cầm quyền bằng con đường lãnh đạo nhân dân làm cách mạng giành chính quyền (Cách mạng Tháng Tám 1945)."
+    },
+    {
+      "section": "4.1 Tư tưởng Hồ Chí Minh về Đảng Cộng sản Việt Nam",
+      "q": "Chọn cụm từ thích hợp thay thế dấu ba chấm để hoàn chỉnh một nội dung Hồ Chí Minh viết trong tác phẩm “Đường cách mệnh”: “Bây giờ học thuyết nhiều, chủ nghĩa nhiều, nhưng chủ nghĩa chân chính nhất, chắc chắn nhất, cách mệnh nhấ t là …”.",
+      "options": [
+        "Chủ nghĩa Lênin",
+        "Chủ nghĩa Mác",
+        "Chủ nghĩa Mác - Lênin",
+        "Chủ nghĩa cộng sản"
+      ],
+      "key": [
+        0
+      ],
+      "source": "Final Exam · Bộ câu hỏi ôn tập (ĐH Thủ Dầu Một, đáp án in đậm) · đã đối chiếu giáo trình 2021",
+      "why": "Đáp án: Chủ nghĩa Lênin."
+    },
+    {
+      "section": "4.1 Tư tưởng Hồ Chí Minh về Đảng Cộng sản Việt Nam",
+      "q": "Hồ Chí Minh đề cập nội dung sau trong tác phẩm nào: “Một Đảng mà giấu giếm khuyết điểm của mình là một Đảng hỏng. Một Đảng có gan thừa nhận khuyết điểm của mình, vạch rõ những cái đó, vì đâu mà có khuyết điểm đó, xét rõ hoàn cảnh sinh ra khuyết điểm đó, rồi tìm kiếm mọi cách để sửa chữa khuyết điểm đó. Như thế là một Đảng tiến bộ, mạnh dạn, chắc chắn, chân chính.”?",
+      "options": [
+        "Bài nói chuyện với cán bộ tỉnh Thanh Hóa (1947)",
+        "Đời sống mới (1947)",
+        "Cán bộ và đời sống mới (1947)",
+        "Sửa đổi lối làm việc (1947)"
+      ],
+      "key": [
+        3
+      ],
+      "source": "Final Exam · Bộ câu hỏi ôn tập (ĐH Thủ Dầu Một, đáp án in đậm) · đã đối chiếu giáo trình 2021",
+      "why": "Đáp án: Sửa đổi lối làm việc (1947)."
+    },
+    {
+      "section": "4.1 Tư tưởng Hồ Chí Minh về Đảng Cộng sản Việt Nam",
+      "q": "Hồ Chí Minh nói về bản chất của Đảng trong tác phẩm nào: “Trong gi ai đoạn này, quyền lợi của giai cấp công nhân và nhân dân lao động và của dân t ộc là một. Chính vì Đảng Lao động Việt Nam là Đảng của giai cấp công nhân và nhân dân lao động, cho nên nó phải là Đảng của dân tộc Việt Nam”?",
+      "options": [
+        "Sửa đổi lối làm việc (1947)",
+        "Báo cáo chính trị tại Đại hội Đại biểu toàn quốc lần thứ II của Đảng (1951)",
+        "Thường thức chính trị (1953)",
+        "Bài nói tại Quốc hội Nước Việt Nam Dân chủ Cộng hòa, Khoá I, Kỳ họp thứ ba (1953)"
+      ],
+      "key": [
+        1
+      ],
+      "source": "Final Exam · Bộ câu hỏi ôn tập (ĐH Thủ Dầu Một, đáp án in đậm) · đã đối chiếu giáo trình 2021",
+      "why": "Đáp án: Báo cáo chính trị tại Đại hội Đại biểu toàn quốc lần thứ II của Đảng (1951)."
+    },
+    {
+      "section": "4.1 Tư tưởng Hồ Chí Minh về Đảng Cộng sản Việt Nam",
+      "q": "Theo Hồ Chí Minh, sức mạnh của Đảng không chỉ bắt nguồn từ giai cấp công nhân, mà còn bắt nguồn từ đâu?",
+      "options": [
+        "Ý thức chính trị - tư tưởng",
+        "Nông dân",
+        "Các tầng lớp nhân dân lao động khác",
+        "Trí thức"
+      ],
+      "key": [
+        2
+      ],
+      "source": "Final Exam · Bộ câu hỏi ôn tập (ĐH Thủ Dầu Một, đáp án in đậm) · đã đối chiếu giáo trình 2021",
+      "why": "Đáp án: Các tầng lớp nhân dân lao động khác."
+    },
+    {
+      "section": "4.1 Tư tưởng Hồ Chí Minh về Đảng Cộng sản Việt Nam",
+      "q": "Hồ Chí Minh cho rằng: Đảng lãnh đạo, nhưng quyền hành và lực lượng đề u ở nơi dân. Do đó, …",
+      "options": [
+        "Đảng phải đi đường lối quần chúng, không được quan liêu, mệnh lệnh và gò ép nhân dân",
+        "Nhân dân là lực lượng đông đảo, là chủ thể của lịch sử",
+        "Đảng phải tỏ rỏ khả năng lãnh đạo của mình",
+        "Đảng phải tỏ ra là một bộ phận trung thành nhất, hoạt động nhất và châ n thực nhất trong Mặt trận"
+      ],
+      "key": [
+        0
+      ],
+      "source": "Final Exam · Bộ câu hỏi ôn tập (ĐH Thủ Dầu Một, đáp án in đậm) · đã đối chiếu giáo trình 2021",
+      "why": "Đáp án: Đảng phải đi đường lối quần chúng, không được quan liêu, mệnh lệnh và gò ép nhân dân."
+    },
+    {
+      "section": "4.1 Tư tưởng Hồ Chí Minh về Đảng Cộng sản Việt Nam",
+      "q": "Hồ Chí Minh viết: \"Sự lãnh đạo trong mọi công tác thiết thực của Đảng, ắt phải từ trong quần chúng ra, trở lại nơi quần chúng\" trong tác phẩm nào?",
+      "options": [
+        "Sửa đổi lối làm việc",
+        "Thường thức chính trị",
+        "Đạo đức cách mạng",
+        "Di chúc"
+      ],
+      "key": [
+        0
+      ],
+      "source": "Final Exam · Bộ câu hỏi ôn tập (ĐH Thủ Dầu Một, đáp án in đậm) · đã đối chiếu giáo trình 2021",
+      "why": "Đáp án: Sửa đổi lối làm việc."
+    },
+    {
+      "section": "4.1 Tư tưởng Hồ Chí Minh về Đảng Cộng sản Việt Nam",
+      "q": "Theo tư tưởng Hồ Chí Minh, đâu là đánh giá về giai cấp công nhân?",
+      "options": [
+        "Là giai cấp thúc đẩy sự canh tân và chấn hưng đất nước",
+        "Là giai cấp bắt gặp nguyên lý cách mạng sớm nhất",
+        "Là giai cấp có số lượng đông đảo nhất trong xã hội",
+        "Là giai cấp tiên tiến nhất trong sản xuất"
+      ],
+      "key": [
+        3
+      ],
+      "source": "Final Exam · Đề thi cuối kỳ HK203 (ảnh chụp, không có đáp án; đáp án tra cứu) · Câu 5",
+      "why": "Hồ Chí Minh (Thường thức chính trị): giai cấp công nhân là giai cấp tiên tiến nhất trong sức sản xuất, có tinh thần cách mạng triệt để, nên giữ vai trò lãnh đạo. Giai cấp công nhân Việt Nam không phải giai cấp đông nhất. Độ tin cậy đáp án: VỪA (suy luận theo giáo trình, đề gốc không có đáp án)."
+    },
+    {
+      "section": "4.1 Tư tưởng Hồ Chí Minh về Đảng Cộng sản Việt Nam",
+      "q": "Xuất phát từ cơ sở nào để Hồ Chí Minh nhận thấy cần phải có một đảng cộng sản để lãnh đạo phong trào cách mạng Việt Nam?",
+      "options": [
+        "Từ chỉ dẫn của chủ nghĩa Mác – Lênin về vấn đề dân tộc và cách mạng giải phóng giai cấp vô sản",
+        "Từ khát vọng làm cho nước nhà được hoàn toàn độc lập, người dân được hoàn toàn tự do",
+        "Từ lý tưởng độc lập dân tộc gắn liền với chủ nghĩa xã hội là con đường tất yếu của cách mạng Việt Nam",
+        "Từ thực tiễn thất bại của các phong trào đấu tranh theo ý thức hệ phong kiến và ý thức hệ dân chủ tư sản"
+      ],
+      "key": [
+        3
+      ],
+      "source": "Final Exam · Đề thi cuối kỳ HK203 (ảnh chụp, không có đáp án; đáp án tra cứu) · Câu 33",
+      "why": "Các phong trào yêu nước theo hệ tư tưởng phong kiến và dân chủ tư sản đều thất bại vì thiếu giai cấp và đường lối lãnh đạo đúng; từ thực tiễn đó Hồ Chí Minh thấy cần có đảng cộng sản lãnh đạo (giáo trình tr.125). Độ tin cậy đáp án: VỪA (suy luận theo giáo trình, đề gốc không có đáp án)."
+    },
+    {
+      "section": "4.1 Tư tưởng Hồ Chí Minh về Đảng Cộng sản Việt Nam",
+      "q": "Một trong những nguyên nhân thúc đẩy sự ra đời của các đảng cộng sản ở nhiều nước trên thế giới vào đầu thế kỷ XX là",
+      "options": [
+        "Cách mạng Tháng Mười Nga và phong trào công nhân thành công.",
+        "Liên Xô thành lập nhà nước Xô viết và xây dựng chủ nghĩa xã hội.",
+        "Giai cấp công nhân thế giới phát triển vượt bậc về mặt số lượng.",
+        "Đẩy mạnh việc truyền bá chủ nghĩa Mác - Lênin ra khắp thế giới."
+      ],
+      "key": [
+        0
+      ],
+      "source": "Final Exam · Đề thi cuối kỳ HK222 mã 3576 (không có đáp án; đáp án tra cứu) · Câu 2",
+      "why": "Thắng lợi của Cách mạng Tháng Mười Nga (1917) và sự phát triển của phong trào công nhân đã thúc đẩy các đảng cộng sản lần lượt ra đời. Liên Xô thành lập năm 1922, sau nhiều đảng cộng sản. Độ tin cậy đáp án: VỪA (suy luận theo giáo trình, đề gốc không có đáp án)."
+    },
+    {
+      "section": "4.1 Tư tưởng Hồ Chí Minh về Đảng Cộng sản Việt Nam",
+      "q": "Theo Hồ Chí Minh, \"Đảng phải luôn luôn tẩy bỏ những phần tử hủ hoá ra ngoài\" sẽ giúp cho Đảng luôn luôn",
+      "options": [
+        "tạo ra không khí dân chủ ở trong Đảng.",
+        "cùng một ý chí, muôn người như một.",
+        "giữ được tính kỷ luật sắt ở trong Đảng.",
+        "lớn mạnh cả về số lượng và chất lượng."
+      ],
+      "key": [
+        3
+      ],
+      "source": "Final Exam · Đề thi cuối kỳ HK222 mã 3576 (không có đáp án; đáp án tra cứu) · Câu 20",
+      "why": "Giáo trình tr.133-134 (Sửa đổi lối làm việc, điều 10): \"Đảng phải luôn luôn tẩy bỏ những phần tử hủ hóa ra ngoài\". Nếu thực hiện được như thế, Đảng sẽ luôn luôn lớn mạnh cả về số lượng và chất lượng. Độ tin cậy đáp án: CAO (đối chiếu trực tiếp giáo trình)."
+    },
+    {
       "section": "4.2 Tư tưởng Hồ Chí Minh về Nhà nước của nhân dân, do nhân dân, vì nhân dân",
       "q": "Trong tư tưởng Hồ Chí Minh, khi khẳng định cán bộ, đảng viên và các cơ quan chính phủ đều là 'công bộc', là 'đầy tớ thật trung thành' của nhân dân, điều đó được hiểu đúng nhất là gì?",
       "options": [
@@ -2879,6 +4081,336 @@ window.QUIZ_SUBJECTS["SP1037"] = {
       "why": "Cơ sở khách quan sâu xa tạo nên sự thống nhất biện chứng giữa bản chất giai cấp công nhân với tính nhân dân và tính dân tộc của Nhà nước Việt Nam là do lợi ích cơ bản của giai cấp công nhân hoàn toàn thống nhất với lợi ích của nhân dân lao động và của toàn dân tộc Việt Nam."
     },
     {
+      "section": "4.2 Tư tưởng Hồ Chí Minh về Nhà nước của nhân dân, do nhân dân, vì nhân dân",
+      "q": "Theo quan niệm của Hồ Chí Minh: dân là chủ, nghĩa là xác định điều gì?",
+      "options": [
+        "Trách nhiệm của dân",
+        "Quyền hạn của dân",
+        "Vị thế của dân",
+        "Nghĩa vụ của dân"
+      ],
+      "key": [
+        2
+      ],
+      "source": "Final Exam · Câu hỏi BKEL (có đáp án)",
+      "why": "\"Dân là chủ\" xác định vị thế của dân (nhân dân là chủ thể tối cao của quyền lực); còn \"dân làm chủ\" nói đến quyền và nghĩa vụ của dân."
+    },
+    {
+      "section": "4.2 Tư tưởng Hồ Chí Minh về Nhà nước của nhân dân, do nhân dân, vì nhân dân",
+      "q": "Theo Hồ Chí Minh, nguồn gốc và lực lượng tạo ra quyền hành của xã hội là ai?",
+      "options": [
+        "Nhân dân",
+        "Giai cấp lãnh đạo",
+        "Công nhân",
+        "Liên minh công – nông – trí"
+      ],
+      "key": [
+        0
+      ],
+      "source": "Final Exam · Câu hỏi BKEL (có đáp án)",
+      "why": "Theo Hồ Chí Minh, mọi quyền lực trong Nhà nước và trong xã hội đều thuộc về nhân dân; nhân dân là nguồn gốc và lực lượng tạo ra quyền hành."
+    },
+    {
+      "section": "4.2 Tư tưởng Hồ Chí Minh về Nhà nước của nhân dân, do nhân dân, vì nhân dân",
+      "q": "Chọn phương án sai: Theo tư tưởng Hồ Chí Minh, Nhà nước vì dân là nhà nước:",
+      "options": [
+        "Trong sạch, không có đặc quyền",
+        "Do dân làm chủ, tổ chức nên",
+        "Chăm lo mọi mặt đời sống nhân dân",
+        "Phục vụ nhân dân, đem lại lợi ích cho dân"
+      ],
+      "key": [
+        1
+      ],
+      "source": "Final Exam · Câu hỏi BKEL (có đáp án)",
+      "why": "\"Do dân làm chủ, tổ chức nên\" là đặc trưng của Nhà nước do nhân dân; Nhà nước vì dân là nhà nước trong sạch, không đặc quyền, phục vụ và chăm lo mọi mặt đời sống nhân dân."
+    },
+    {
+      "section": "4.2 Tư tưởng Hồ Chí Minh về Nhà nước của nhân dân, do nhân dân, vì nhân dân",
+      "q": "Theo Hồ Chí Minh, để người cán bộ, công chức thạo công việc, giỏi chuyên môn nghiệp vụ thì phải làm gì?",
+      "options": [
+        "Được gần gũi với nhân dân, học hỏi quần chúng",
+        "Được rèn luyện trong thực tiễn đấu tranh cách mạng",
+        "Được đào tạo và tự mình luôn luôn học hỏi",
+        "Được bổ nhiệm vào những vị trí quan trọng"
+      ],
+      "key": [
+        2
+      ],
+      "source": "Final Exam · Đề thi cuối kỳ HK203 (ảnh chụp, đáp án đối chiếu giáo trình 2021); đối chiếu bộ đề Thủ Dầu Một",
+      "why": "Tính chuyên nghiệp của cán bộ, công chức là do được đào tạo và luôn biết tự học hỏi."
+    },
+    {
+      "section": "4.2 Tư tưởng Hồ Chí Minh về Nhà nước của nhân dân, do nhân dân, vì nhân dân",
+      "q": "Theo Hồ Chí Minh, nếu đội ngũ cán bộ, công chức có các biểu hiện tư túng, chia rẽ, kiêu ngạo trong công việc Nhà nước thì sẽ dẫn đến điều gì?",
+      "options": [
+        "Sa vào chủ nghĩa cá nhân",
+        "Mất đoàn kết, gây rối cho công tác",
+        "Tình trạng đặc quyền, đặc lợi càng nặng nề",
+        "Tình trạng tham ô, lãng phí càng gia tăng"
+      ],
+      "key": [
+        1
+      ],
+      "source": "Final Exam · Đề thi cuối kỳ HK203 (ảnh chụp, đáp án đối chiếu giáo trình 2021); đối chiếu bộ đề Thủ Dầu Một",
+      "why": "Trong Thư gửi Ủy ban nhân dân các kỳ, tỉnh, huyện và làng (1945), các bệnh tư túng, chia rẽ, kiêu ngạo gây mất đoàn kết, gây rối cho công tác."
+    },
+    {
+      "section": "4.2 Tư tưởng Hồ Chí Minh về Nhà nước của nhân dân, do nhân dân, vì nhân dân",
+      "q": "Hồ Chí Minh đã viết về vấn đề quyền lực nhà nước: \"làm sao cách mệnh rồi thì quyền giao cho dân chúng số nhiều, chớ để trong tay một bọn ít người\" tr ong tác phẩm nào?",
+      "options": [
+        "Đường cách mệnh",
+        "Cương lĩnh đầu tiên của Đảng",
+        "Sử đổi lối làm việc",
+        "Thường thức chính trị"
+      ],
+      "key": [
+        0
+      ],
+      "source": "Final Exam · Bộ câu hỏi ôn tập (ĐH Thủ Dầu Một, đáp án in đậm) · đã đối chiếu giáo trình 2021",
+      "why": "Đáp án: Đường cách mệnh."
+    },
+    {
+      "section": "4.2 Tư tưởng Hồ Chí Minh về Nhà nước của nhân dân, do nhân dân, vì nhân dân",
+      "q": "Quan điểm nhất quán của Hồ Chí Minh về xây dựng một nhà nước mới ở Việt Nam là:",
+      "options": [
+        "Nhà nước dân chủ cộng hòa",
+        "Nhà nước do nhân dân lao động làm chủ",
+        "Nhà nước Việt Nam dân chủ cộng hòa",
+        "Nhà nước pháp quyền tư sản"
+      ],
+      "key": [
+        1
+      ],
+      "source": "Final Exam · Bộ câu hỏi ôn tập (ĐH Thủ Dầu Một, đáp án in đậm) · đã đối chiếu giáo trình 2021",
+      "why": "Đáp án: Nhà nước do nhân dân lao động làm chủ."
+    },
+    {
+      "section": "4.2 Tư tưởng Hồ Chí Minh về Nhà nước của nhân dân, do nhân dân, vì nhân dân",
+      "q": "Điền cụm từ còn thiếu trong dấu… về câu nói của Hồ Chí Minh: “ Nước ta là nước dân chủ nghĩa là…….do nhân dân làm chủ”",
+      "options": [
+        "Nhà nước",
+        "Nước nhà",
+        "Nước ta",
+        "Đất nước"
+      ],
+      "key": [
+        1
+      ],
+      "source": "Final Exam · Bộ câu hỏi ôn tập (ĐH Thủ Dầu Một, đáp án in đậm) · đã đối chiếu giáo trình 2021",
+      "why": "Đáp án: Nước nhà."
+    },
+    {
+      "section": "4.2 Tư tưởng Hồ Chí Minh về Nhà nước của nhân dân, do nhân dân, vì nhân dân",
+      "q": "Theo quan niệm của Hồ Chí Minh: dân làm chủ, nghĩa là xác định điều gì?",
+      "options": [
+        "Quyền và nghĩa vụ của dân",
+        "Nghĩa vụ và quyền hạn của dân",
+        "Bổn phận và trách nhiệm của dân",
+        "Vị thế của dân"
+      ],
+      "key": [
+        0
+      ],
+      "source": "Final Exam · Bộ câu hỏi ôn tập (ĐH Thủ Dầu Một, đáp án in đậm) · đã đối chiếu giáo trình 2021",
+      "why": "Đáp án: Quyền và nghĩa vụ của dân."
+    },
+    {
+      "section": "4.2 Tư tưởng Hồ Chí Minh về Nhà nước của nhân dân, do nhân dân, vì nhân dân",
+      "q": "Theo quan niệm của Hồ Chí Minh, Nhà nước ta mang bản chất giai cấp công nhân được thể hiện trước tiên như thế nào?",
+      "options": [
+        "Do giai cấp công nhân lãnh đạo",
+        "Do Đảng cộng sản lãnh đạo",
+        "Do nguyên tắc tổ chức qui định",
+        "Do thành phần xuất thân của cán bộ quy định"
+      ],
+      "key": [
+        1
+      ],
+      "source": "Final Exam · Bộ câu hỏi ôn tập (ĐH Thủ Dầu Một, đáp án in đậm) · đã đối chiếu giáo trình 2021",
+      "why": "Đáp án: Do Đảng cộng sản lãnh đạo."
+    },
+    {
+      "section": "4.2 Tư tưởng Hồ Chí Minh về Nhà nước của nhân dân, do nhân dân, vì nhân dân",
+      "q": "Theo quan điểm của Hồ Chí Minh, Đảng lãnh đạo Nhà nước trước hế t bằng phương thức gì?",
+      "options": [
+        "Hoạt động của tổ chức Đảng",
+        "Đường lối, quan điểm, chủ trương",
+        "Đảng viên tham gia vào bộ máy nhà nước",
+        "Công tác kiểm tra"
+      ],
+      "key": [
+        1
+      ],
+      "source": "Final Exam · Bộ câu hỏi ôn tập (ĐH Thủ Dầu Một, đáp án in đậm) · đã đối chiếu giáo trình 2021",
+      "why": "Đáp án: Đường lối, quan điểm, chủ trương."
+    },
+    {
+      "section": "4.2 Tư tưởng Hồ Chí Minh về Nhà nước của nhân dân, do nhân dân, vì nhân dân",
+      "q": "Theo Hồ Chí Minh, để bảo đảm quyền làm chủ thật sự của nhân dân t hì cần làm gì?",
+      "options": [
+        "Chăm lo xây dựng một nền pháp chế xã hội chủ nghĩa",
+        "Chấp hành nghiêm chỉnh Hiến pháp, pháp luật",
+        "Xây dựng Hiến pháp",
+        "Xây dựng Hiến pháp và hệ thống pháp luật"
+      ],
+      "key": [
+        0
+      ],
+      "source": "Final Exam · Bộ câu hỏi ôn tập (ĐH Thủ Dầu Một, đáp án in đậm) · đã đối chiếu giáo trình 2021",
+      "why": "Đáp án: Chăm lo xây dựng một nền pháp chế xã hội chủ nghĩa."
+    },
+    {
+      "section": "4.2 Tư tưởng Hồ Chí Minh về Nhà nước của nhân dân, do nhân dân, vì nhân dân",
+      "q": "Theo Hồ Chí Minh, chức vụ, quyền hạn của cán bộ, công chức trong bộ m áy nhà nước là do đâu?",
+      "options": [
+        "Có phẩm chất đạo đức tốt",
+        "Có năng lực",
+        "Tổ chức sắp xếp",
+        "Dân ủy thác, ủy quyền"
+      ],
+      "key": [
+        3
+      ],
+      "source": "Final Exam · Bộ câu hỏi ôn tập (ĐH Thủ Dầu Một, đáp án in đậm) · đã đối chiếu giáo trình 2021",
+      "why": "Đáp án: Dân ủy thác, ủy quyền."
+    },
+    {
+      "section": "4.2 Tư tưởng Hồ Chí Minh về Nhà nước của nhân dân, do nhân dân, vì nhân dân",
+      "q": "Thói cậy mình là người trong cơ quan chính quyền để cửa quyền, hách dịch với dân, theo Hồ Chí Minh đó là căn bệnh gì của cán bộ, công chức?",
+      "options": [
+        "Quan liêu",
+        "Hủ hóa",
+        "Chủ nghĩa cá nhân",
+        "Đặc quyền, đặc lợi"
+      ],
+      "key": [
+        3
+      ],
+      "source": "Final Exam · Bộ câu hỏi ôn tập (ĐH Thủ Dầu Một, đáp án in đậm) · đã đối chiếu giáo trình 2021",
+      "why": "Đáp án: Đặc quyền, đặc lợi."
+    },
+    {
+      "section": "4.2 Tư tưởng Hồ Chí Minh về Nhà nước của nhân dân, do nhân dân, vì nhân dân",
+      "q": "Theo Hồ Chí Minh, vấn đề thuộc về quốc sách của mọi quốc gia, đồng thời cũng là biện pháp để tiết kiệm là vấn đề gì?",
+      "options": [
+        "Chống tham ô",
+        "Chống lãng phí",
+        "Chống quan liêu",
+        "Chống tư túng"
+      ],
+      "key": [
+        1
+      ],
+      "source": "Final Exam · Bộ câu hỏi ôn tập (ĐH Thủ Dầu Một, đáp án in đậm) · đã đối chiếu giáo trình 2021",
+      "why": "Đáp án: Chống lãng phí."
+    },
+    {
+      "section": "4.2 Tư tưởng Hồ Chí Minh về Nhà nước của nhân dân, do nhân dân, vì nhân dân",
+      "q": "Điền cụm từ còn thiếu trong dấu…. về quan điểm của Hồ Chí Minh: việc nước là việc chung, mỗi người đều phải có trách nhiệm….. một phần",
+      "options": [
+        "Chung tay gánh vác",
+        "Ghé vai gánh vác",
+        "Góp sức",
+        "Lo liệu"
+      ],
+      "key": [
+        1
+      ],
+      "source": "Final Exam · Bộ câu hỏi ôn tập (ĐH Thủ Dầu Một, đáp án in đậm) · đã đối chiếu giáo trình 2021",
+      "why": "Đáp án: Ghé vai gánh vác."
+    },
+    {
+      "section": "4.2 Tư tưởng Hồ Chí Minh về Nhà nước của nhân dân, do nhân dân, vì nhân dân",
+      "q": "Theo Hồ Chí Minh, đâu là biểu hiện của bệnh quan liêu trong đội ngũ cán bộ, công chức?",
+      "options": [
+        "Cậy mình trong cơ quan chính quyền để hách dịch với dân",
+        "Trọng hình thức mà không xem xét mọi mặt của công việc",
+        "Thấy người có tài có đức nhưng không vừa lòng mình thì đẩy ra",
+        "Lấy của công dùng vào việc tư quên cả thanh liêm, đạo đức"
+      ],
+      "key": [
+        1
+      ],
+      "source": "Final Exam · Đề thi cuối kỳ HK203 (ảnh chụp, không có đáp án; đáp án tra cứu) · Câu 14",
+      "why": "Quan liêu là xa rời thực tế, xa quần chúng, chỉ trọng hình thức, giấy tờ, không đi sâu xem xét công việc. A là bệnh cậy thế/đặc quyền, C là tư túng, D là hủ hóa/tham ô. Độ tin cậy đáp án: VỪA (suy luận theo giáo trình, đề gốc không có đáp án)."
+    },
+    {
+      "section": "4.2 Tư tưởng Hồ Chí Minh về Nhà nước của nhân dân, do nhân dân, vì nhân dân",
+      "q": "Theo tư tưởng Hồ Chí Minh, trong mối quan hệ giữa bản thân mình với công việc, người cán bộ, công chức phải có tinh thần như thế nào?",
+      "options": [
+        "Mẫn cán",
+        "Khoa học",
+        "Nghiêm chính",
+        "Sáng tạo"
+      ],
+      "key": [
+        2
+      ],
+      "source": "Final Exam · Đề thi cuối kỳ HK203 (ảnh chụp, không có đáp án; đáp án tra cứu) · Câu 30",
+      "why": "Chữ \"Chính\" của Hồ Chí Minh có ba mặt: đối với mình, đối với người, đối với việc; với công việc phải đặt việc công lên trên, đã phụ trách việc gì thì làm cho kỳ được, tức là tinh thần nghiêm chính. Độ tin cậy đáp án: THẤP (đề gốc không có đáp án, giáo trình 2021 không nêu trực tiếp; nên hỏi lại giảng viên)."
+    },
+    {
+      "section": "4.2 Tư tưởng Hồ Chí Minh về Nhà nước của nhân dân, do nhân dân, vì nhân dân",
+      "q": "Theo Giáo trình Tư tưởng Hồ Chí Minh (2021, tr.162–164), nội dung nào sau đây KHÔNG thuộc 5 biện pháp chủ yếu do Hồ Chí Minh nêu ra để phòng, chống tiêu cực trong bộ máy Nhà nước?",
+      "options": [
+        "Hạn chế công khai thông tin và thu hẹp quyền phê bình, giám sát của quần chúng để bảo vệ uy tín cơ quan nhà nước",
+        "Nâng cao trình độ dân chủ trong xã hội, thực hành dân chủ rộng rãi, phát huy quyền làm chủ của nhân dân",
+        "Pháp luật của Nhà nước, kỷ luật của Đảng phải nghiêm minh; kết hợp coi trọng giáo dục, lấy giáo dục, cảm hóa làm chủ yếu",
+        "Cán bộ phải đi trước làm gương; và huy động sức mạnh của chủ nghĩa yêu nước vào cuộc chiến chống tiêu cực"
+      ],
+      "key": [
+        0
+      ],
+      "source": "Thảo luận nhóm Câu 3 (TS. Phan Duy Anh, HK261); Slide 56 Chương 4 & Giáo trình TTHCM (2021), tr.162–164",
+      "why": "5 biện pháp phòng, chống tiêu cực trong Nhà nước theo Hồ Chí Minh (Slide 56 Chương 4) là: (1) Nâng cao trình độ dân chủ trong xã hội; (2) Pháp luật của Nhà nước, kỷ luật của Đảng phải nghiêm minh; (3) Coi trọng giáo dục, lấy giáo dục, cảm hóa làm chủ yếu; (4) Cán bộ phải đi trước làm gương; (5) Huy động sức mạnh của chủ nghĩa yêu nước. Việc giấu giếm thông tin, hạn chế dân giám sát là đi ngược lại hoàn toàn tư tưởng của Người."
+    },
+    {
+      "section": "4.2 Tư tưởng Hồ Chí Minh về Nhà nước của nhân dân, do nhân dân, vì nhân dân",
+      "q": "Trong hệ thống biện pháp phòng, chống tiêu cực trong bộ máy Nhà nước, Hồ Chí Minh giải quyết mối quan hệ giữa xử phạt pháp luật và giáo dục đạo đức như thế nào?",
+      "options": [
+        "Chỉ cần dùng hình phạt thật nặng, không cần tốn thời gian giáo dục hay biểu dương gương người tốt, việc tốt",
+        "Phạt nghiêm minh, nghiêm khắc, đúng người đúng tội là cần thiết; song không phải việc gì cũng xử phạt mà phải coi trọng giáo dục, lấy giáo dục, cảm hóa làm chủ yếu",
+        "Chỉ dùng lời khuyên nhủ đạo đức, tuyệt đối không xử phạt kỷ luật hay truy tố pháp luật đối với cán bộ có công",
+        "Áp dụng giáo dục cho cán bộ cấp cao và chỉ áp dụng hình phạt pháp luật cho nhân viên cấp dưới"
+      ],
+      "key": [
+        1
+      ],
+      "source": "Thảo luận nhóm Câu 3 (TS. Phan Duy Anh, HK261); Giáo trình TTHCM (2021), Chương 4, mục II.3.b (tr.163)",
+      "why": "Giáo trình TTHCM (2021, tr.163) nêu rõ sự kết hợp nhuần nhuyễn giữa 'pháp trị' và 'đức trị' của Hồ Chí Minh: pháp luật Nhà nước, kỷ luật Đảng phải thật nghiêm minh, công tác kiểm tra phải thường xuyên; đồng thời lấy giáo dục, cảm hóa làm chủ yếu, dùng gương 'người tốt, việc tốt' hằng ngày để đẩy lùi cái xấu."
+    },
+    {
+      "section": "4.2 Tư tưởng Hồ Chí Minh về Nhà nước của nhân dân, do nhân dân, vì nhân dân",
+      "q": "Khi nhấn mạnh biện pháp 'cán bộ phải đi trước làm gương' trong phòng, chống tiêu cực của bộ máy Nhà nước, Hồ Chí Minh đặt ra yêu cầu như thế nào đối với cán bộ lãnh đạo?",
+      "options": [
+        "Chỉ cán bộ cơ sở trực tiếp tiếp xúc với dân mới cần nêu gương, còn cán bộ hoạch định chính sách thì không cần",
+        "Trách nhiệm nêu gương chỉ đặt ra trong thời kỳ đất nước có chiến tranh",
+        "Cán bộ giữ chức vụ càng cao thì trách nhiệm nêu gương về cần, kiệm, liêm, chính càng lớn",
+        "Cán bộ có tài năng chuyên môn giỏi thì có thể châm chước những thiếu sót về tính liêm chính"
+      ],
+      "key": [
+        2
+      ],
+      "source": "Thảo luận nhóm Câu 3 (TS. Phan Duy Anh, HK261); Giáo trình TTHCM (2021), Chương 4, mục II.3.b (tr.163)",
+      "why": "Giáo trình TTHCM (2021, tr.163) khẳng định: 'Cán bộ phải đi trước làm gương, cán bộ giữ chức vụ càng cao, trách nhiệm nêu gương càng lớn'. Người đứng đầu có trong sạch, gương mẫu thì mới đủ uy tín giáo dục cấp dưới và củng cố niềm tin của nhân dân vào Nhà nước."
+    },
+    {
+      "section": "4.2 Tư tưởng Hồ Chí Minh về Nhà nước của nhân dân, do nhân dân, vì nhân dân",
+      "q": "Vì sao trong biện pháp thứ năm để phòng, chống tiêu cực trong bộ máy Nhà nước, Hồ Chí Minh chủ trương phải huy động sức mạnh của chủ nghĩa yêu nước?",
+      "options": [
+        "Vì chủ nghĩa yêu nước chỉ dùng để vận động quyên góp tài chính cho ngân sách nhà nước",
+        "Vì chủ nghĩa yêu nước có thể thay thế hoàn toàn hệ thống Hiến pháp và pháp luật trong quản lý nhà nước",
+        "Vì chỉ những người làm công tác đối ngoại mới cần phát huy chủ nghĩa yêu nước",
+        "Vì tham ô, lãng phí, quan liêu là 'giặc nội xâm', 'bạn đồng minh của thực dân, phong kiến' phá hoại Tổ quốc từ bên trong, nên chống tiêu cực cũng chính là hành động yêu nước bảo vệ chế độ và nhân dân"
+      ],
+      "key": [
+        3
+      ],
+      "source": "Thảo luận nhóm Câu 3 (TS. Phan Duy Anh, HK261); Slide 54, 56 Chương 4 & Giáo trình TTHCM (2021), tr.163–164",
+      "why": "Hồ Chí Minh nâng cuộc đấu tranh chống tham ô, lãng phí, quan liêu lên tầm cuộc chiến chống 'giặc nội xâm' (thứ giặc ở trong lòng còn nguy hiểm và khó đánh hơn giặc ngoại xâm), từ đó khơi dậy lòng tự trọng dân tộc và chủ nghĩa yêu nước của mỗi cán bộ, người dân để tự giác đấu tranh loại bỏ cái xấu."
+    },
+    {
       "section": "4.2 Bài tập nâng cao · Phân tích & So sánh",
       "q": "So với quy luật phổ biến về sự ra đời của Đảng Cộng sản ở các nước phương Tây theo lý luận Mác – Lênin (chủ nghĩa Mác – Lênin kết hợp với phong trào công nhân), Hồ Chí Minh đã phát hiện và bổ sung yếu tố nào vào quy luật ra đời của Đảng Cộng sản Việt Nam?",
       "options": [
@@ -2956,6 +4488,22 @@ window.QUIZ_SUBJECTS["SP1037"] = {
       ],
       "source": "SP1037 · Nâng cao · Giáo trình TTHCM 2021 · Chương 4, mục II.1 (tr.146–149)",
       "why": "Hồ Chí Minh phân biệt tinh tế: 'Nhân dân là chủ' khẳng định vị thế, địa vị tối thượng của nhân dân là chủ thể quyền lực nhà nước; còn 'Nhân dân làm chủ' khẳng định năng lực, quyền và nghĩa vụ công dân (bổn phận công dân) để thực thi quyền làm chủ đó trên thực tế.",
+      "level": "advanced"
+    },
+    {
+      "section": "4.2 Bài tập nâng cao · Phân tích & So sánh",
+      "q": "Trong 5 biện pháp phòng, chống tiêu cực trong bộ máy Nhà nước theo tư tưởng Hồ Chí Minh, vì sao 'nâng cao trình độ dân chủ trong xã hội, thực hành dân chủ rộng rãi, phát huy quyền làm chủ của nhân dân' được xác định là giải pháp căn bản và có ý nghĩa lâu dài nhất?",
+      "options": [
+        "Vì nhân dân là chủ thể tối cao ủy thác quyền lực cho Nhà nước; khi dân trí và dân chủ được mở rộng, tai mắt và quyền giám sát, phê bình, bãi miễn của hàng chục triệu nhân dân sẽ tạo thành cơ chế kiểm soát quyền lực rộng lớn, bền vững nhất ngăn chặn sự tha hóa của cán bộ",
+        "Vì khi thực hành dân chủ rộng rãi thì Nhà nước không còn cần đến công tác thanh tra, kiểm tra của Đảng và pháp luật",
+        "Vì giải pháp này giúp chuyển giao toàn bộ công việc hành chính chuyên môn hằng ngày cho người dân tự giải quyết",
+        "Vì dân chủ xã hội chỉ là biện pháp tình thế ngắn hạn khi hệ thống pháp luật chưa kịp ban hành"
+      ],
+      "key": [
+        0
+      ],
+      "source": "SP1037 · Nâng cao · Thảo luận nhóm Câu 3 (TS. Phan Duy Anh) · Giáo trình TTHCM 2021 · Chương 4 (tr.162–164)",
+      "why": "Quan liêu, tham ô, đặc quyền đặc lợi nảy sinh khi quyền lực bị bưng bít và cán bộ đứng trên nhân dân. Do đó, mở rộng dân chủ thực chất để nhân dân 'biết hưởng quyền dân chủ, biết dùng quyền dân chủ của mình, dám nói, dám làm', trực tiếp kiểm soát bộ máy nhà nước chính là giải pháp gốc rễ và lâu dài nhất.",
       "level": "advanced"
     },
     {
@@ -3454,6 +5002,366 @@ window.QUIZ_SUBJECTS["SP1037"] = {
       "why": "Theo nguyên tắc cốt lõi thứ nhất trong xây dựng và hoạt động của Mặt trận dân tộc thống nhất (Giáo trình TTHCM 2021, tr.178–179; Slide 15 Chương 5), Mặt trận phải được xây dựng trên nền tảng liên minh công - nông - trí thức và đặt dưới sự lãnh đạo của Đảng Cộng sản Việt Nam."
     },
     {
+      "section": "5.1 Tư tưởng Hồ Chí Minh về đại đoàn kết toàn dân tộc",
+      "q": "Đại đoàn kết dân tộc theo Hồ Chí Minh thực chất là:",
+      "options": [
+        "Đoàn kết các lực lượng cách mạng",
+        "Đoàn kết nhân dân lao động",
+        "Đoàn kết công - nông - trí",
+        "Đại đoàn kết toàn dân"
+      ],
+      "key": [
+        3
+      ],
+      "source": "Final Exam · Câu hỏi BKEL (có đáp án)",
+      "why": "Đại đoàn kết dân tộc theo Hồ Chí Minh thực chất là đại đoàn kết toàn dân: mọi người Việt Nam yêu nước, không phân biệt giai cấp, tôn giáo, dân tộc, đảng phái."
+    },
+    {
+      "section": "5.1 Tư tưởng Hồ Chí Minh về đại đoàn kết toàn dân tộc",
+      "q": "Chọn cụm từ thích hợp thay thế các dấu ba chấm để làm rõ quan điểm sau đây của Hồ Chí Minh: “Ta … để đấu tranh cho thống nhất và độc lập của Tổ quốc; ta còn phải … để xây dựng nước nhà. Ai có tài, có đức, có sức, có lòng phụng sự Tổ quốc và phục vụ nhân dân thì ta … với họ”.",
+      "options": [
+        "Thực hiện/thực hiện/đoàn kết",
+        "Thực hiện/tổ chức/đoàn kết",
+        "Tổ chức/tổ chức/đoàn kết",
+        "Đoàn kết/đoàn kết/đoàn kết"
+      ],
+      "key": [
+        3
+      ],
+      "source": "Final Exam · Câu hỏi BKEL (có đáp án)",
+      "why": "Nguyên văn: \"Ta đoàn kết để đấu tranh cho thống nhất và độc lập của Tổ quốc; ta còn phải đoàn kết để xây dựng nước nhà. Ai có tài, có đức, có sức, có lòng phụng sự Tổ quốc và phục vụ nhân dân thì ta đoàn kết với họ\"."
+    },
+    {
+      "section": "5.1 Tư tưởng Hồ Chí Minh về đại đoàn kết toàn dân tộc",
+      "q": "Theo quan điểm Hồ Chí Minh, nguyên tắc bất di bất dịch cũng là ngọn cờ đoàn kết dân tộc là gì?",
+      "options": [
+        "Chủ nghĩa Mác - Lênin",
+        "\"Dĩ bất biến, ứng vạn biến\"",
+        "Quan điểm quần chúng",
+        "Độc lập, tự do"
+      ],
+      "key": [
+        3
+      ],
+      "source": "Final Exam · BKEL quiz review (đáp án hệ thống)",
+      "why": "Độc lập, tự do là nguyên tắc bất di bất dịch, là ngọn cờ quy tụ khối đại đoàn kết toàn dân tộc."
+    },
+    {
+      "section": "5.1 Tư tưởng Hồ Chí Minh về đại đoàn kết toàn dân tộc",
+      "q": "Theo Hồ Chí Minh, ngọn cờ đoàn kết của Mặt trận dân tộc thống nhất là:",
+      "options": [
+        "lợi ích tối cao của dân tộc, lợi ích căn bản của nhân dân.",
+        "xây dựng chủ nghĩa xã hội dưới sự lãnh đạo của Đảng.",
+        "chính quyền của nhân dân, xây dựng nhà nước dân chủ.",
+        "đấu tranh vì thắng lợi của cách mạng giải phóng dân tộc."
+      ],
+      "key": [
+        0
+      ],
+      "source": "Final Exam · Đề thi cuối kỳ HK222 (mã 3576)",
+      "why": "Mặt trận lấy lợi ích chung làm điểm quy tụ: lợi ích tối cao của dân tộc và lợi ích căn bản của nhân dân lao động."
+    },
+    {
+      "section": "5.1 Tư tưởng Hồ Chí Minh về đại đoàn kết toàn dân tộc",
+      "q": "Theo Hồ Chí Minh, để đưa quần chúng nhân dân tham gia vào cuộc đấu tranh giành độc lập tự do cho dân tộc, trước hết cần phải?",
+      "options": [
+        "Đoàn kết họ, tổ chức họ, huấn luyện họ, thức tỉnh họ",
+        "Thức tỉnh họ, tổ chức họ, đoàn kết họ, huấn luyện họ",
+        "Tổ chức họ, huấn luyện họ, thức tỉnh họ, đoàn kết họ",
+        "Huấn luyện họ, đoàn kết họ, thức tỉnh họ, tổ chức họ"
+      ],
+      "key": [
+        1
+      ],
+      "source": "Final Exam · Đề thi cuối kỳ HK203 (ảnh chụp, đáp án đối chiếu giáo trình 2021)",
+      "why": "Trình tự công tác vận động quần chúng theo Hồ Chí Minh: thức tỉnh họ, tổ chức họ, đoàn kết họ, huấn luyện họ, rồi đưa họ ra đấu tranh."
+    },
+    {
+      "section": "5.1 Tư tưởng Hồ Chí Minh về đại đoàn kết toàn dân tộc",
+      "q": "Hồ Chí Minh từng căn dặn: Đại đoàn kết dân tộc phải luôn luôn được nhận thức là vấn đề … , quyết định thành bại của cách mạng\".",
+      "options": [
+        "Cơ bản",
+        "Then chốt",
+        "Sống còn",
+        "Quan trọng"
+      ],
+      "key": [
+        2
+      ],
+      "source": "Final Exam · Bộ câu hỏi ôn tập (ĐH Thủ Dầu Một, đáp án in đậm) · đã đối chiếu giáo trình 2021",
+      "why": "Đáp án: Sống còn."
+    },
+    {
+      "section": "5.1 Tư tưởng Hồ Chí Minh về đại đoàn kết toàn dân tộc",
+      "q": "Để thực hiện mục tiêu đại đoàn kết dân tộc theo quan điểm Hồ Chí Minh, cán bộ, đảng viên của Đảng phải làm gì?",
+      "options": [
+        "Gần gũi quần chúng, lắng nghe quần chúng; vận động, tổ chức, giáo dục quần chúng; luôn luôn dựa vào quần chúng, phát huy sức mạnh của quần chúng",
+        "Lãnh đạo quần chúng; thấm nhuần quan điểm quần chúng; luôn luôn phát huy sức mạnh của quần chúng",
+        "Lãnh đạo quần chúng; thấm nhuần quan điểm quần chúng, vận động, tổ chức, giáo dục quần chúng",
+        "Nói tiếng nói của quần chúng; vận động, giáo dục quần chúng; phát huy sức mạnh của quần chúng"
+      ],
+      "key": [
+        0
+      ],
+      "source": "Final Exam · Bộ câu hỏi ôn tập (ĐH Thủ Dầu Một, đáp án in đậm) · đã đối chiếu giáo trình 2021",
+      "why": "Đáp án: Gần gũi quần chúng, lắng nghe quần chúng; vận động, tổ chức, giáo dục quần chúng; luôn luôn dựa vào quần chúng, phát huy sức mạnh của quần chúng."
+    },
+    {
+      "section": "5.1 Tư tưởng Hồ Chí Minh về đại đoàn kết toàn dân tộc",
+      "q": "Đứng trên lập trường giai cấp công nhân, Hồ Chí Minh đã giải quyết hài hòa mối quan hệ gì để tập hợp lực lượng vào khối đại đoàn kết dân tộc?",
+      "options": [
+        "Giai cấp - tôn giáo",
+        "Giai cấp - dân tộc",
+        "Giai cấp - đảng phái",
+        "Dân tộc - đảng phái"
+      ],
+      "key": [
+        1
+      ],
+      "source": "Final Exam · Bộ câu hỏi ôn tập (ĐH Thủ Dầu Một, đáp án in đậm) · đã đối chiếu giáo trình 2021",
+      "why": "Đáp án: Giai cấp - dân tộc."
+    },
+    {
+      "section": "5.1 Tư tưởng Hồ Chí Minh về đại đoàn kết toàn dân tộc",
+      "q": "Chọn cụm từ thích hợp thay thế dấu ba chấm để hoàn chỉnh quan điểm của Hồ Chí Minh trong đoạn trích sau: “Sông to, biển rộng, thì bao nhiêu nước cũng chứa được, vì … nó rộng và sâu. Cái chén nhỏ, cái đĩa cạn, thì một chút nư ớc cũng đầy tràn, vì … nó hẹp nhỏ. Người mà tự kiêu, tự mãn, cũng như cái chén, cái đĩa cạn”.",
+      "options": [
+        "Độ lượng",
+        "Lòng",
+        "Phạm vi",
+        "Giới hạn"
+      ],
+      "key": [
+        0
+      ],
+      "source": "Final Exam · Bộ câu hỏi ôn tập (ĐH Thủ Dầu Một, đáp án in đậm) · đã đối chiếu giáo trình 2021",
+      "why": "Đáp án: Độ lượng."
+    },
+    {
+      "section": "5.1 Tư tưởng Hồ Chí Minh về đại đoàn kết toàn dân tộc",
+      "q": "Chọn cụm từ thích hợp thay thế dấu ba chấm để hoàn chỉootjh quan đi ểm sau đây: \"Lòng … , độ lượng ở Hồ Chí Minh không phải là một chiến lược nhất thời, một thủ đoạn chính trị mà là sự tiếp nối và phát triển truyền thống nhân ái, bao dung của dân tộc, từ chính mục tiêu của cuộc cách mạng mà Người s uốt đời theo đuổi\".",
+      "options": [
+        "Khoan dung",
+        "Nhân ái",
+        "Thương người",
+        "Từ bi"
+      ],
+      "key": [
+        0
+      ],
+      "source": "Final Exam · Bộ câu hỏi ôn tập (ĐH Thủ Dầu Một, đáp án in đậm) · đã đối chiếu giáo trình 2021",
+      "why": "Đáp án: Khoan dung."
+    },
+    {
+      "section": "5.1 Tư tưởng Hồ Chí Minh về đại đoàn kết toàn dân tộc",
+      "q": "Chọn cụm từ thích hợp thay thế dấu ba chấm để hoàn chỉnh quan điểm đại đoàn kết của Hồ Chí Minh trong đoạn trích sau: “Trong mấy triệu người cũng có người thế này thế khác, nhưng thế này hay thế khác đều dòng dõi của tổ tiê n ta. Vậy nên ta phải … đại độ. Ta phải nhận rằng đã là con Lạc cháu Hồng thì ai cũng có ít hay nhiều lòng ái quốc. Đối với những đồng bào lạc lối lầm đường, ta phải lấy tình thân ái mà cảm hoá họ. Có như thế mới thành đại đoàn kết, có đại đoàn kết thì tương lai chắc sẽ vẻ vang”.",
+      "options": [
+        "Tha thứ",
+        "Bao dung",
+        "Độ lượng",
+        "Khoan hồng"
+      ],
+      "key": [
+        3
+      ],
+      "source": "Final Exam · Bộ câu hỏi ôn tập (ĐH Thủ Dầu Một, đáp án in đậm) · đã đối chiếu giáo trình 2021",
+      "why": "Đáp án: Khoan hồng."
+    },
+    {
+      "section": "5.1 Tư tưởng Hồ Chí Minh về đại đoàn kết toàn dân tộc",
+      "q": "Chọn cụm từ thích hợp thay thế dấu ba chấm để hoàn chỉnh lời phát biểu của Hồ Chí Minh trong đoạn trích sau: \"Đại đoàn kết tức là trước hết phải đoàn kết …, mà … ta là công nhân, nông dân và các tầng lớp nhân dân lao động khác\".",
+      "options": [
+        "Mọi tầng lớp nhân dân",
+        "Toàn thể dân tộc Việt Nam",
+        "Các dân tộc",
+        "Đại đa số nhân dân"
+      ],
+      "key": [
+        3
+      ],
+      "source": "Final Exam · Bộ câu hỏi ôn tập (ĐH Thủ Dầu Một, đáp án in đậm) · đã đối chiếu giáo trình 2021",
+      "why": "Đáp án: Đại đa số nhân dân."
+    },
+    {
+      "section": "5.1 Tư tưởng Hồ Chí Minh về đại đoàn kết toàn dân tộc",
+      "q": "Theo Hồ Chí Minh, lực lượng nào là nền, là gốc và là chủ thể c ủa Mặt trận dân tộc thống nhất?",
+      "options": [
+        "Nhân dân",
+        "Đảng Cộng sản Việt Nam",
+        "Các đoàn thể chính trị - xã hội",
+        "Liên minh công - nông - trí"
+      ],
+      "key": [
+        0
+      ],
+      "source": "Final Exam · Bộ câu hỏi ôn tập (ĐH Thủ Dầu Một, đáp án in đậm) · đã đối chiếu giáo trình 2021",
+      "why": "Đáp án: Nhân dân."
+    },
+    {
+      "section": "5.1 Tư tưởng Hồ Chí Minh về đại đoàn kết toàn dân tộc",
+      "q": "Chọn cụm từ thích hợp thay thế dấu ba chấm trong đoạn trích sa u: \"Theo quan điểm của Hồ Chí Minh, để lãnh đạo mặt trận, Đảng phái có … đúng dắn, phù hợp với từng giai đoạn, từng thời kỳ cách mạng, phù hợp với quyền lợi và nguyện vọng của đại đa số nhân dân\".",
+      "options": [
+        "Chính sách mặt trận",
+        "Cách thức lãnh đạo",
+        "Quyết định",
+        "Tổ chức"
+      ],
+      "key": [
+        0
+      ],
+      "source": "Final Exam · Bộ câu hỏi ôn tập (ĐH Thủ Dầu Một, đáp án in đậm) · đã đối chiếu giáo trình 2021",
+      "why": "Đáp án: Chính sách mặt trận."
+    },
+    {
+      "section": "5.1 Tư tưởng Hồ Chí Minh về đại đoàn kết toàn dân tộc",
+      "q": "Theo Hồ Chí Minh, để phát huy mọi khả năng trí tuệ sáng tạo của quần chúng, Đảng Cộng sản Việt Nam cần phải làm gì?",
+      "options": [
+        "Chăm lo phát triển giáo dục, bồi dưỡng nhân tài",
+        "Nâng cao đạo đức cách mạng, quét sạch chủ nghĩa cá nhân",
+        "Nâng cao đời sống vật chất và tinh thần của quần chúng",
+        "Thực hành triệt để dân chủ trong nội bộ Đảng"
+      ],
+      "key": [
+        3
+      ],
+      "source": "Final Exam · Đề thi cuối kỳ HK203 (ảnh chụp, không có đáp án; đáp án tra cứu) · Câu 22",
+      "why": "Hồ Chí Minh coi thực hành dân chủ là \"chìa khóa vạn năng\" để khơi dậy sáng kiến, trí tuệ của cán bộ, đảng viên và quần chúng. Độ tin cậy đáp án: THẤP (đề gốc không có đáp án, giáo trình 2021 không nêu trực tiếp; nên hỏi lại giảng viên)."
+    },
+    {
+      "section": "5.1 Tư tưởng Hồ Chí Minh về đại đoàn kết toàn dân tộc",
+      "q": "Theo Hồ Chí Minh, Đảng Cộng sản sẽ cung cấp cho Mặt trận dân tộc thống nhất điều gì?",
+      "options": [
+        "Lực lượng cách mạng đúng đắn",
+        "Phương hướng hoạt động đúng đắn",
+        "Sách lược hoạt động đúng đắn",
+        "Lý luận cách mạng đúng đắn"
+      ],
+      "key": [
+        1
+      ],
+      "source": "Final Exam · Đề thi cuối kỳ HK203 (ảnh chụp, không có đáp án; đáp án tra cứu) · Câu 34",
+      "why": "Giáo trình tr.179: Đảng lãnh đạo Mặt trận bằng năng lực nắm bắt thực tiễn, vạch ra đường lối và phương pháp cách mạng phù hợp, tức là định ra phương hướng hoạt động đúng đắn. Độ tin cậy đáp án: VỪA (suy luận theo giáo trình, đề gốc không có đáp án)."
+    },
+    {
+      "section": "5.1 Tư tưởng Hồ Chí Minh về đại đoàn kết toàn dân tộc",
+      "q": "Theo Hồ Chí Minh, trước khi đưa quần chúng ra đấu tranh, Đảng Cộng sản Việt Nam cần phải làm gì?",
+      "options": [
+        "Thuyết phục, đoàn kết, giác ngộ họ.",
+        "Giác ngộ, tập hợp, huấn luyện họ.",
+        "Tập hợp, đoàn kết, huấn luyện họ.",
+        "Giác ngộ, huấn luyện, đoàn kết họ."
+      ],
+      "key": [
+        1
+      ],
+      "source": "Final Exam · Đề thi cuối kỳ HK222 mã 3576 (không có đáp án; đáp án tra cứu) · Câu 10",
+      "why": "Trình tự vận động quần chúng: trước hết giác ngộ họ, rồi tập hợp (tổ chức) họ và huấn luyện họ, sau đó mới đưa họ ra đấu tranh (khớp đề nhớ lại HK232: \"phải giác ngộ, tập hợp\"). Độ tin cậy đáp án: VỪA (suy luận theo giáo trình, đề gốc không có đáp án)."
+    },
+    {
+      "section": "5.1 Tư tưởng Hồ Chí Minh về đại đoàn kết toàn dân tộc",
+      "q": "Theo Hồ Chí Minh, kết quả của việc làm tốt công tác giáo dục, tuyên truyền, hướng dẫn, giúp đỡ, vận động quần chúng là gì?",
+      "options": [
+        "Mở rộng được khối đại đoàn kết trong mặt trận dân tộc thống nhất.",
+        "Phát huy đầy đủ vai trò, trí tuệ, khả năng to lớn của quần chúng.",
+        "Nâng cao lòng yêu nước và tinh thần đấu tranh của quần chúng.",
+        "Tạo ra sự đoàn kết, gắn bó lâu dài các thành viên trong mặt trận."
+      ],
+      "key": [
+        1
+      ],
+      "source": "Final Exam · Đề thi cuối kỳ HK222 mã 3576 (không có đáp án; đáp án tra cứu) · Câu 12",
+      "why": "Giáo trình tr.181: \"để phát huy đầy đủ vai trò, trí tuệ, khả năng to lớn của quần chúng... phải biết làm tốt công tác giáo dục, tuyên truyền, hướng dẫn, giúp đỡ và vận động quần chúng\". Độ tin cậy đáp án: CAO (đối chiếu trực tiếp giáo trình)."
+    },
+    {
+      "section": "5.1 Tư tưởng Hồ Chí Minh về đại đoàn kết toàn dân tộc",
+      "q": "Trong tư tưởng Hồ Chí Minh, một nguyên tắc chiến lược quyết định thắng lợi của cách mạng Việt Nam là",
+      "options": [
+        "chủ nghĩa yêu nước là sức mạnh của cách mạng.",
+        "không có gì quý hơn độc lập, tự do, hạnh phúc.",
+        "đoàn kết dân tộc gắn liền với đoàn kết quốc tế.",
+        "khoan dung và hòa hiếu với các dân tộc lân bang."
+      ],
+      "key": [
+        2
+      ],
+      "source": "Final Exam · Đề thi cuối kỳ HK222 mã 3576 (không có đáp án; đáp án tra cứu) · Câu 31",
+      "why": "Đại đoàn kết dân tộc gắn với đoàn kết quốc tế, kết hợp sức mạnh dân tộc với sức mạnh thời đại, là nguyên tắc chiến lược bảo đảm thắng lợi của cách mạng Việt Nam. Độ tin cậy đáp án: THẤP (đề gốc không có đáp án, giáo trình 2021 không nêu trực tiếp; nên hỏi lại giảng viên)."
+    },
+    {
+      "section": "5.1 Tư tưởng Hồ Chí Minh về đại đoàn kết toàn dân tộc",
+      "q": "Tìm phương án sai: Theo Hồ Chí Minh, đại đoàn kết toàn dân tộc thực sự được biểu hiện ở:",
+      "options": [
+        "nền tảng liên minh công-nông-trí.",
+        "nhất trí ở mục đích và lập trường.",
+        "vừa đoàn kết và vừa đấu tranh.",
+        "phê bình trên lập trường vì nước."
+      ],
+      "key": [
+        0
+      ],
+      "source": "Final Exam · Đề thi cuối kỳ HK222 mã 3576 (không có đáp án; đáp án tra cứu) · Câu 38",
+      "why": "Giáo trình tr.180-181: \"Đoàn kết thực sự nghĩa là mục đích phải nhất trí và lập trường cũng phải nhất trí... vừa đoàn kết, vừa đấu tranh... phê bình trên lập trường thân ái, vì nước, vì dân\". Liên minh công-nông-trí là nền tảng của Mặt trận, không phải biểu hiện của đoàn kết thực sự. Độ tin cậy đáp án: CAO (đối chiếu trực tiếp giáo trình)."
+    },
+    {
+      "section": "5.1 Tư tưởng Hồ Chí Minh về đại đoàn kết toàn dân tộc",
+      "q": "Theo Giáo trình Tư tưởng Hồ Chí Minh (2021, tr.175), điều kiện đầu tiên trong 4 điều kiện để xây dựng khối đại đoàn kết toàn dân tộc là gì?",
+      "options": [
+        "Phải đồng nhất hoàn toàn mức thu nhập và thành phần xuất thân của mọi tầng lớp xã hội",
+        "Phải lấy lợi ích chung làm điểm quy tụ, đồng thời tôn trọng các lợi ích khác biệt chính đáng",
+        "Chỉ tập hợp những người đã được đào tạo lý luận chính trị cao cấp vào Mặt trận",
+        "Tách rời lợi ích dân tộc khỏi lợi ích thiết thân của từng giai cấp, tầng lớp lao động"
+      ],
+      "key": [
+        1
+      ],
+      "source": "Thảo luận nhóm Câu 4 (TS. Phan Duy Anh, HK261); Giáo trình TTHCM (2021), Chương 5, mục I.3 (tr.175)",
+      "why": "Giáo trình TTHCM (2021, tr.175) mở đầu mục 'Điều kiện để xây dựng khối đại đoàn kết toàn dân tộc' bằng điều kiện tiên quyết: 'Một là, phải lấy lợi ích chung làm điểm quy tụ, đồng thời tôn trọng các lợi ích khác biệt chính đáng'."
+    },
+    {
+      "section": "5.1 Tư tưởng Hồ Chí Minh về đại đoàn kết toàn dân tộc",
+      "q": "Theo tư tưởng Hồ Chí Minh, để giải quyết hài hòa các lợi ích khác biệt giữa các giai cấp, tầng lớp, tôn giáo trong khối đại đoàn kết toàn dân tộc, cần xử lý theo phương thức biện chứng nào?",
+      "options": [
+        "Dùng biện pháp hành chính cưỡng bức xóa bỏ ngay lập tức mọi lợi ích riêng của từng tầng lớp, bộ phận",
+        "Đặt lợi ích riêng của từng nhóm nhỏ lên trên lợi ích chung về độc lập, chủ quyền của quốc gia – dân tộc",
+        "Tôn trọng và bảo đảm thực hiện những lợi ích khác biệt chính đáng phù hợp với lợi ích chung của dân tộc; còn những lợi ích mâu thuẫn sẽ dần được giải quyết, điều chỉnh qua quá trình phát triển đất nước, nhận thức và hiệp thương dân chủ",
+        "Tránh đề cập đến vấn đề lợi ích vật chất và chỉ kêu gọi đoàn kết thuần túy trên phương diện tinh thần"
+      ],
+      "key": [
+        2
+      ],
+      "source": "Thảo luận nhóm Câu 4 (TS. Phan Duy Anh, HK261); Giáo trình TTHCM (2021), Chương 5, mục I.3 (tr.175)",
+      "why": "Giáo trình TTHCM (2021, tr.175) phân tích rõ: đoàn kết phải lấy lợi ích tối cao của dân tộc, lợi ích căn bản của nhân dân lao động làm mục tiêu chung; những lợi ích cụ thể khác biệt nhưng chính đáng thì phải tôn trọng, còn những mặt mâu thuẫn sẽ từng bước được hóa giải cùng sự vận động đi lên của đất nước và sự đồng thuận dân chủ."
+    },
+    {
+      "section": "5.1 Tư tưởng Hồ Chí Minh về đại đoàn kết toàn dân tộc",
+      "q": "Trong 4 điều kiện xây dựng khối đại đoàn kết toàn dân tộc, luận điểm 'Nhân dân là chỗ dựa vững chắc đồng thời cũng là nguồn sức mạnh vô địch của khối đại đoàn kết toàn dân tộc, quyết định thắng lợi của cách mạng' phản ánh trực tiếp điều kiện nào?",
+      "options": [
+        "Phải ưu tiên vận động ngoại giao quốc tế trước khi vận động trong nước",
+        "Phải thu hẹp quy mô các đoàn thể quần chúng để dễ quản lý",
+        "Phải lấy kỷ luật hành chính làm điều kiện duy nhất để quy tụ nhân dân",
+        "Phải có niềm tin vào nhân dân"
+      ],
+      "key": [
+        3
+      ],
+      "source": "Thảo luận nhóm Câu 4 (TS. Phan Duy Anh, HK261); Slide 11 Chương 5 & Giáo trình TTHCM (2021), tr.177",
+      "why": "Theo Hồ Chí Minh, tiếp nối truyền thống 'Nước lấy dân làm gốc', 'Chở thuyền là dân, lật thuyền cũng là dân', muốn thực hiện đại đoàn kết toàn dân tộc thì người cách mạng trước hết phải có niềm tin vững chắc vào sức mạnh, trí tuệ và lòng yêu nước của nhân dân."
+    },
+    {
+      "section": "5.1 Tư tưởng Hồ Chí Minh về đại đoàn kết toàn dân tộc",
+      "q": "Khi quán triệt nguyên tắc 'đoàn kết lâu dài, chặt chẽ, đoàn kết thật sự, chân thành, thân ái giúp đỡ nhau cùng tiến bộ' trong Mặt trận dân tộc thống nhất, cần kiên quyết đấu tranh khắc phục hai khuynh hướng lệch lạc nào?",
+      "options": [
+        "Khuynh hướng cô độc, hẹp hòi (coi nhẹ việc tranh thủ mọi lực lượng có thể đoàn kết); và khuynh hướng đoàn kết một chiều, xuôi chiều, vô nguyên tắc (thiếu đấu tranh phê bình thân ái)",
+        "Khuynh hướng mở rộng Mặt trận ra kiều bào ở nước ngoài; và khuynh hướng thành lập nhiều đoàn thể theo lứa tuổi, nghề nghiệp",
+        "Khuynh hướng tôn trọng tự do tín ngưỡng; và khuynh hướng hiệp thương bàn bạc công khai",
+        "Khuynh hướng lấy liên minh công – nông – trí làm nền tảng; và khuynh hướng phát huy truyền thống nhân nghĩa"
+      ],
+      "key": [
+        0
+      ],
+      "source": "Thảo luận nhóm Câu 4 (TS. Phan Duy Anh, HK261); Slide 17 Chương 5 & Giáo trình TTHCM (2021), tr.181",
+      "why": "Slide 17 Chương 5 và Giáo trình (tr.181) nhấn mạnh: trong quá trình xây dựng, củng cố Mặt trận dân tộc thống nhất, phải luôn đấu tranh chống hai khuynh hướng sai lầm là khuynh hướng cô độc, hẹp hòi và khuynh hướng đoàn kết một chiều, xuôi chiều, tập hợp vô nguyên tắc."
+    },
+    {
       "section": "5.2 Bài tập nâng cao · Vận dụng thực tiễn",
       "q": "Trong bối cảnh cộng đồng người Việt Nam ở trong nước và nước ngoài có sự đa dạng về tôn giáo, thành phần kinh tế và trải nghiệm lịch sử, việc vận dụng đúng đắn nguyên tắc đại đoàn kết toàn dân tộc của Hồ Chí Minh đòi hỏi phải lấy yếu tố nào làm 'điểm tương đồng' để quy tụ mọi lực lượng?",
       "options": [
@@ -3531,6 +5439,22 @@ window.QUIZ_SUBJECTS["SP1037"] = {
       ],
       "source": "SP1037 · Nâng cao · Quiz TS. Phan Duy Anh · Giáo trình TTHCM 2021 · Chương 5, mục I.4",
       "why": "Mặt trận Việt Minh (1941), Mặt trận Dân tộc Giải phóng miền Nam Việt Nam (1960) và Mặt trận Tổ quốc Việt Nam (1955, 1977) đều là các tên gọi của Mặt trận Dân tộc Thống nhất ở Việt Nam. Còn Mặt trận Việt – Miên – Lào là tổ chức mặt trận đoàn kết quốc tế của ba nước Đông Dương.",
+      "level": "advanced"
+    },
+    {
+      "section": "5.2 Bài tập nâng cao · Phân tích & So sánh",
+      "q": "Trong tư tưởng Hồ Chí Minh về xây dựng khối đại đoàn kết toàn dân tộc, điều kiện 'lấy lợi ích chung làm điểm quy tụ, tôn trọng các lợi ích khác biệt chính đáng' và nguyên tắc 'hiệp thương dân chủ' có mối quan hệ gắn kết như thế nào?",
+      "options": [
+        "Nguyên tắc hiệp thương dân chủ chỉ dùng để xóa bỏ hoàn toàn mọi lợi ích riêng của các thành viên ngoài liên minh công – nông",
+        "Lợi ích chung tối cao của dân tộc xác lập 'mẫu số chung' để quy tụ mọi giai tầng dưới một ngọn cờ, còn hiệp thương dân chủ cung cấp phương thức bàn bạc công khai, bình đẳng, không áp đặt để dung hợp các lợi ích khác biệt chính đáng thành sự thống nhất ý chí và hành động",
+        "Khi đã xác định được lợi ích chung của dân tộc thì Mặt trận chỉ cần ra mệnh lệnh tập trung mà không cần bàn bạc hiệp thương dân chủ",
+        "Hai nội dung này tách rời nhau: điều kiện quy tụ lợi ích chỉ áp dụng trước năm 1945, còn hiệp thương dân chủ chỉ áp dụng sau năm 1975"
+      ],
+      "key": [
+        1
+      ],
+      "source": "SP1037 · Nâng cao · Thảo luận nhóm Câu 4 (TS. Phan Duy Anh) · Giáo trình TTHCM 2021 · Chương 5 (tr.175–181)",
+      "why": "Mặt trận dân tộc thống nhất bao gồm nhiều giai cấp, tầng lớp, dân tộc, tôn giáo có lợi ích cụ thể khác nhau. Xác lập 'mẫu số chung' (độc lập, tự do, hạnh phúc của dân tộc) là cơ sở nội dung để quy tụ, còn 'hiệp thương dân chủ' (bàn bạc công khai, tôn trọng lẫn nhau đi đến đồng thuận) là cơ chế vận hành để giải quyết hài hòa các khác biệt mà không rơi vào áp đặt hay chia rẽ.",
       "level": "advanced"
     },
     {
@@ -4134,6 +6058,66 @@ window.QUIZ_SUBJECTS["SP1037"] = {
       "why": "Theo Giáo trình TTHCM (2021, tr.228), 'Chí công vô tư' là hoàn toàn vì lợi ích chung, không vì tư lợi; là hết sức công bằng, không chút thiên tư, thiên vị, công tâm, luôn đặt lợi ích của Đảng, của nhân dân, của dân tộc lên trên hết, trước hết."
     },
     {
+      "section": "6.2 Tư tưởng Hồ Chí Minh về đạo đức",
+      "q": "Theo tư tưởng Hồ Chí Minh, phẩm chất đạo đức gắn liền với hoạt động hàng ngày của mỗi người là phẩm chất nào ?",
+      "options": [
+        "Cần, kiệm, liêm, chính, chí công vô tư",
+        "Thương yêu con người, sống có tình nghĩa",
+        "Trung với nước, hiếu với dân",
+        "Có tinh thần quốc tế trong sáng"
+      ],
+      "key": [
+        0
+      ],
+      "source": "Final Exam · Câu hỏi BKEL (có đáp án)",
+      "why": "Cần, kiệm, liêm, chính, chí công vô tư là phẩm chất đạo đức gắn liền với hoạt động hằng ngày của mỗi người; \"trung với nước, hiếu với dân\" là phẩm chất quan trọng nhất, bao trùm nhất."
+    },
+    {
+      "section": "6.2 Tư tưởng Hồ Chí Minh về đạo đức",
+      "q": "Điền từ còn thiếu tại dấu… trong câu nói của Hồ Chí Minh: “ Sức có mạnh mới gánh được nặng và đi được xa. Người cách mạng phải có …. làm nền t ảng, mới hoàn thành được nhiệm vụ cách mạng vẽ vang”",
+      "options": [
+        "Trí tuệ",
+        "Đạo đức",
+        "Nhân cách",
+        "Đạo đức cách mạng"
+      ],
+      "key": [
+        3
+      ],
+      "source": "Final Exam · Bộ câu hỏi ôn tập (ĐH Thủ Dầu Một, đáp án in đậm) · đã đối chiếu giáo trình 2021",
+      "why": "Đáp án: Đạo đức cách mạng."
+    },
+    {
+      "section": "6.2 Tư tưởng Hồ Chí Minh về đạo đức",
+      "q": "Theo tư tưởng Hồ Chí Minh: đức là gốc của tài, hồng là gốc của c huyên, phẩm chất là gốc của….?",
+      "options": [
+        "Đạo đức",
+        "Phong cách",
+        "Tác phong",
+        "Năng lực"
+      ],
+      "key": [
+        3
+      ],
+      "source": "Final Exam · Bộ câu hỏi ôn tập (ĐH Thủ Dầu Một, đáp án in đậm) · đã đối chiếu giáo trình 2021",
+      "why": "Đáp án: Năng lực."
+    },
+    {
+      "section": "6.2 Tư tưởng Hồ Chí Minh về đạo đức",
+      "q": "Trong nhiều bài nói, bài viết, Hồ Chí Minh nêu lên và phân tích 5 đức tính chủ yếu của người cách mạng. Đó là các đức tính:",
+      "options": [
+        "Nhân - Nghĩa - Lễ - Trí – Tín",
+        "Nhân - Nghĩa - Trí - Dũng – Tín",
+        "Nhân - Nghĩa - Trí - Dũng – Liêm",
+        "Cần - Kiệm - Liêm - Chính – Dũng"
+      ],
+      "key": [
+        2
+      ],
+      "source": "Final Exam · Bộ câu hỏi ôn tập (ĐH Thủ Dầu Một, đáp án in đậm) · đã đối chiếu giáo trình 2021",
+      "why": "Đáp án: Nhân - Nghĩa - Trí - Dũng – Liêm."
+    },
+    {
       "section": "6.3 Tư tưởng Hồ Chí Minh về con người",
       "q": "Trong quan điểm về con người, Hồ Chí Minh đã có cái nhìn biện chứng, đa dạng như thế nào về đối tượng này?",
       "options": [
@@ -4177,6 +6161,201 @@ window.QUIZ_SUBJECTS["SP1037"] = {
       ],
       "source": "BK-LMS HK261 · Lớp L04 - Bài tập trắc nghiệm số 3 (31/10/2026, TS. Phan Duy Anh)",
       "why": "Tháng 8/1943, cùng với định nghĩa văn hóa, Hồ Chí Minh đề ra 5 điểm lớn định hướng xây dựng nền văn hóa dân tộc: xây dựng tâm lý (tinh thần độc lập tự cường), xây dựng luân lý, xây dựng xã hội, xây dựng chính trị (dân quyền) và xây dựng kinh tế."
+    },
+    {
+      "section": "6.1 Tư tưởng Hồ Chí Minh về văn hóa",
+      "q": "Điều khẳng định của Hồ Chí Minh: “bồi dưỡng tư tưởng đúng đắn và những tình cảm cao đẹp”. Đó là:",
+      "options": [
+        "Nhiệm vụ của văn hóa",
+        "Vai trò của văn hóa",
+        "Tính chất của văn hóa",
+        "Chức năng của văn hóa"
+      ],
+      "key": [
+        3
+      ],
+      "source": "Final Exam · Bộ câu hỏi ôn tập (ĐH Thủ Dầu Một, đáp án in đậm) · đã đối chiếu giáo trình 2021",
+      "why": "Đáp án: Chức năng của văn hóa."
+    },
+    {
+      "section": "6.1 Tư tưởng Hồ Chí Minh về văn hóa",
+      "q": "Theo tư tưởng Hồ Chí Minh, nền giáo dục mới của nước Việt Na m độc lập là nền giáo dục sẽ làm cho dân tộc chúng ta trở nên:",
+      "options": [
+        "Yêu nước",
+        "Yêu chủ nghĩa xã hội",
+        "Yêu nước, yêu chủ nghĩa xã hội",
+        "Dũng cảm, yêu nước, yêu lao động"
+      ],
+      "key": [
+        3
+      ],
+      "source": "Final Exam · Bộ câu hỏi ôn tập (ĐH Thủ Dầu Một, đáp án in đậm) · đã đối chiếu giáo trình 2021",
+      "why": "Đáp án: Dũng cảm, yêu nước, yêu lao động."
+    },
+    {
+      "section": "6.1 Tư tưởng Hồ Chí Minh về văn hóa",
+      "q": "Theo tư tưởng Hồ Chí Minh: Học đi đôi với hành, lý luận phải liên hệ với thực tế, học tập phải kết hợp với lao động. Đó là:",
+      "options": [
+        "Phương pháp giáo dục",
+        "Phương châm giáo dục",
+        "Nội dung giáo dục",
+        "Nguyên tắc giáo dục"
+      ],
+      "key": [
+        1
+      ],
+      "source": "Final Exam · Bộ câu hỏi ôn tập (ĐH Thủ Dầu Một, đáp án in đậm) · đã đối chiếu giáo trình 2021",
+      "why": "Đáp án: Phương châm giáo dục."
+    },
+    {
+      "section": "6.1 Tư tưởng Hồ Chí Minh về văn hóa",
+      "q": "Điền từ còn thiếu vào dấu …theo tư tưởng Hồ Chí Minh: mỗi giá o viên phải là tấm gương sáng về đạo đức, về học tập, “học không biết chán,….”",
+      "options": [
+        "Học suốt đời",
+        "Học nữa, học mãi",
+        "Dạy không biết mỏi",
+        "Dạy không biết ngán"
+      ],
+      "key": [
+        2
+      ],
+      "source": "Final Exam · Bộ câu hỏi ôn tập (ĐH Thủ Dầu Một, đáp án in đậm) · đã đối chiếu giáo trình 2021",
+      "why": "Đáp án: Dạy không biết mỏi."
+    },
+    {
+      "section": "6.1 Tư tưởng Hồ Chí Minh về văn hóa",
+      "q": "Theo tư tưởng Hồ Chí Minh, biểu hiện tập trung nhất của nền văn hóa, đỉnh cao của đời sống tinh thần, hình ảnh của tâm hồn dân tộc, đó là:",
+      "options": [
+        "Văn học",
+        "Giáo dục",
+        "Nghệ thuật",
+        "Văn nghệ"
+      ],
+      "key": [
+        3
+      ],
+      "source": "Final Exam · Bộ câu hỏi ôn tập (ĐH Thủ Dầu Một, đáp án in đậm) · đã đối chiếu giáo trình 2021",
+      "why": "Đáp án: Văn nghệ."
+    },
+    {
+      "section": "6.1 Tư tưởng Hồ Chí Minh về văn hóa",
+      "q": "Hồ Chí Minh đã ví tác phẩm văn nghệ là:",
+      "options": [
+        "Đời sống tinh thần",
+        "Một mặt trận",
+        "Đỉnh cao của văn hóa",
+        "Vũ khí sắc bén"
+      ],
+      "key": [
+        3
+      ],
+      "source": "Final Exam · Bộ câu hỏi ôn tập (ĐH Thủ Dầu Một, đáp án in đậm) · đã đối chiếu giáo trình 2021",
+      "why": "Đáp án: Vũ khí sắc bén."
+    },
+    {
+      "section": "6.1 Tư tưởng Hồ Chí Minh về văn hóa",
+      "q": "Nội dung nào không thể hiện đúng quan điểm của Hồ Chí Minh về đời sống mới?",
+      "options": [
+        "Nếp sống mới",
+        "Đạo đức mới",
+        "Phong cách mới",
+        "Lối sống mới"
+      ],
+      "key": [
+        2
+      ],
+      "source": "Final Exam · Bộ câu hỏi ôn tập (ĐH Thủ Dầu Một, đáp án in đậm) · đã đối chiếu giáo trình 2021",
+      "why": "Đáp án: Phong cách mới."
+    },
+    {
+      "section": "6.1 Tư tưởng Hồ Chí Minh về văn hóa",
+      "q": "Hồ Chí Minh yêu cầu phải sửa đổi “cách ăn, cách mặc, cách ở, cách đi lại” nhằm mục đích xây dựng:",
+      "options": [
+        "Nếp sống mới",
+        "Đạo đức mới",
+        "Phong cách mới",
+        "Lối sống mới"
+      ],
+      "key": [
+        3
+      ],
+      "source": "Final Exam · Bộ câu hỏi ôn tập (ĐH Thủ Dầu Một, đáp án in đậm) · đã đối chiếu giáo trình 2021",
+      "why": "Đáp án: Lối sống mới."
+    },
+    {
+      "section": "6.1 Tư tưởng Hồ Chí Minh về văn hóa",
+      "q": "Chủ trương xây dựng văn hoá của Hồ Chí Minh trong giai đoạn trước Cách mạng Tháng Tám 1945 là gì?",
+      "options": [
+        "Xây dựng tinh thần độc lập tự cường, biết làm lợi cho quần chúng.",
+        "Xây dựng đời sống tinh thần, đạo đức phục vụ quần chúng nhân dân.",
+        "Xây dựng nền văn hóa mang tính chất dân tộc, khoa học, đại chúng.",
+        "Xây dựng nền văn hoá có nội dung xã hội chủ nghĩa và toàn dân."
+      ],
+      "key": [
+        0
+      ],
+      "source": "Final Exam · Đề thi cuối kỳ HK222 mã 3576 (không có đáp án; đáp án tra cứu) · Câu 23",
+      "why": "Năm 1943 Hồ Chí Minh nêu \"năm điểm lớn\", trong đó xây dựng tâm lý là tinh thần độc lập tự cường, và xây dựng xã hội là mọi sự nghiệp liên quan đến phúc lợi của nhân dân. Ba tính chất \"dân tộc, khoa học, đại chúng\" được Người nhấn mạnh trong kháng chiến chống Pháp. Độ tin cậy đáp án: THẤP (đề gốc không có đáp án, giáo trình 2021 không nêu trực tiếp; nên hỏi lại giảng viên)."
+    },
+    {
+      "section": "6.1 Tư tưởng Hồ Chí Minh về văn hóa",
+      "q": "Theo tư tưởng Hồ Chí Minh, trong thời kỳ quá độ lên chủ nghĩa xã hội (tiêu biểu từ khi miền Bắc bước vào xây dựng chủ nghĩa xã hội), nền văn hóa mới Việt Nam được xác định có đặc trưng cốt lõi nào?",
+      "options": [
+        "Là nền văn hóa có nội dung tư sản hiện đại và hình thức phương Tây hóa",
+        "Là nền văn hóa chỉ giữ lại nguyên trạng các phong tục truyền thống cổ xưa, tách rời khoa học – kỹ thuật",
+        "Là nền văn hóa có nội dung xã hội chủ nghĩa và tính chất dân tộc",
+        "Là nền văn hóa phi giai cấp, tách rời mục tiêu độc lập dân tộc và chủ nghĩa xã hội"
+      ],
+      "key": [
+        2
+      ],
+      "source": "Thảo luận nhóm Câu 5 (TS. Phan Duy Anh, HK261); Slide 21 Chương 6 & Giáo trình TTHCM (2021), tr.217",
+      "why": "Giáo trình TTHCM (2021, tr.217) và Slide 21 Chương 6 nêu rõ: Trong thời kỳ nhân dân miền Bắc quá độ lên chủ nghĩa xã hội, Hồ Chí Minh chủ trương xây dựng nền văn hóa có nội dung xã hội chủ nghĩa và tính chất dân tộc."
+    },
+    {
+      "section": "6.1 Tư tưởng Hồ Chí Minh về văn hóa",
+      "q": "Khi bàn về nhiệm vụ xây dựng văn hóa trong thời kỳ quá độ lên chủ nghĩa xã hội (1960), Hồ Chí Minh giải thích: 'Muốn tiến lên chủ nghĩa xã hội thì phải phát triển kinh tế và văn hóa. Vì sao không nói phát triển văn hóa và kinh tế? Tục ngữ ta có câu: Có thực mới vực được đạo; vì thế kinh tế phải đi trước'. Luận điểm này khẳng định đặc điểm nào?",
+      "options": [
+        "Chỉ cần tập trung phát triển kinh tế xong hoàn toàn rồi mới bắt đầu xây dựng văn hóa và giáo dục",
+        "Văn hóa hoàn toàn phụ thuộc thụ động vào kinh tế và không có khả năng tác động ngược trở lại kinh tế",
+        "Trong thời kỳ quá độ, nhiệm vụ văn hóa không còn giữ vai trò động lực của sự phát triển xã hội",
+        "Phát triển kinh tế là cơ sở vật chất nền tảng để xây dựng và phát triển văn hóa; đồng thời văn hóa phải gắn chặt ở trong kinh tế, nâng cao dân trí và đạo đức lao động để thúc đẩy kinh tế xã hội chủ nghĩa"
+      ],
+      "key": [
+        3
+      ],
+      "source": "Thảo luận nhóm Câu 5 (TS. Phan Duy Anh, HK261); Slide 10 Chương 6 & Giáo trình TTHCM (2021), tr.209",
+      "why": "Theo Hồ Chí Minh, kinh tế thuộc cơ sở hạ tầng nên phải đi trước một bước để tạo nền tảng vật chất cho văn hóa (kiến trúc thượng tầng); nhưng hai lĩnh vực phải đồng hành ('phát triển kinh tế và văn hóa'), văn hóa phải ở trong kinh tế, khai sáng và tạo động lực tinh thần – trí tuệ thúc đẩy kinh tế phát triển bền vững."
+    },
+    {
+      "section": "6.1 Tư tưởng Hồ Chí Minh về văn hóa",
+      "q": "Trong các nhiệm vụ xây dựng nền văn hóa thời kỳ quá độ lên chủ nghĩa xã hội theo tư tưởng Hồ Chí Minh, nhiệm vụ nào gắn trực tiếp với việc tạo lập nền tảng tri thức và chủ thể xây dựng xã hội mới?",
+      "options": [
+        "Nâng cao dân trí, phát triển giáo dục, khoa học – kỹ thuật, bồi dưỡng con người mới và xây dựng đời sống văn hóa mới ('Đời sống mới'), đi đôi với tẩy trừ di hại văn hóa thực dân, phong kiến nô dịch",
+        "Khôi phục lối học tầm chương, trích cú và chế độ khoa cử truyền thống",
+        "Chỉ tập trung phát triển nghệ thuật biểu diễn chuyên nghiệp ở các đô thị lớn",
+        "Sao chép nguyên vẹn lối sống tiêu dùng của các xã hội tư bản phương Tây"
+      ],
+      "key": [
+        0
+      ],
+      "source": "Thảo luận nhóm Câu 5 (TS. Phan Duy Anh, HK261); Giáo trình TTHCM (2021), Chương 6, mục I.2 & I.3 (tr.213–217)",
+      "why": "Muốn xây dựng CNXH từ một nước nông nghiệp lạc hậu, Hồ Chí Minh coi nâng cao dân trí ('Một dân tộc dốt là một dân tộc yếu'), phát triển văn hóa giáo dục, khoa học – kỹ thuật, xây dựng nếp sống mới văn minh và cải tạo triệt để tàn tích văn hóa cũ lạc hậu là nhiệm vụ nền tảng xuyên suốt."
+    },
+    {
+      "section": "6.1 Tư tưởng Hồ Chí Minh về văn hóa",
+      "q": "Để thực hiện vai trò 'Văn hóa phục vụ quần chúng nhân dân' (nhân dân vừa là chủ thể sáng tạo, vừa là người hưởng thụ và thẩm định giá trị văn hóa), Hồ Chí Minh yêu cầu người làm công tác văn hóa, tuyên truyền, văn nghệ luôn phải trả lời rõ 4 câu hỏi nào?",
+      "options": [
+        "Viết ở đâu? Viết khi nào? In bao nhiêu bản? Nộp cho cơ quan nào?",
+        "Viết cho ai? Mục đích viết là gì? Lấy tài liệu đâu mà viết? Cách viết như thế nào?",
+        "Học trường nào? Viết thể loại gì? Theo trường phái nào? Dịch ra thứ tiếng nào?",
+        "Ai phê duyệt? Kinh phí bao nhiêu? Phát hành ở đâu? Ai trao giải thưởng?"
+      ],
+      "key": [
+        1
+      ],
+      "source": "Thảo luận nhóm Câu 5 (TS. Phan Duy Anh, HK261); Slide 17 Chương 6 & Giáo trình TTHCM (2021), tr.216",
+      "why": "Trong tác phẩm Sửa đổi lối làm việc và các bài nói với văn nghệ sĩ, báo chí (Slide 17 Chương 6), Hồ Chí Minh căn dặn mọi hoạt động văn hóa phải trở về với cuộc sống thực tại của quần chúng, luôn đặt 4 câu hỏi: Viết cho ai (cho đại đa số công – nông – binh)? Mục đích viết là gì (để giáo dục, cổ vũ, phục vụ nhân dân)? Lấy tài liệu đâu mà viết (từ thực tiễn đời sống nhân dân)? Cách viết như thế nào (thiết thực, giản dị, dễ hiểu)?"
     },
     {
       "section": "6.2 Bài tập nâng cao · Vận dụng thực tiễn",
@@ -4273,7 +6452,23 @@ window.QUIZ_SUBJECTS["SP1037"] = {
       "source": "SP1037 · Nâng cao · Giáo trình TTHCM 2021 · Chương 6, mục II.3 (tr.235–238)",
       "why": "Hồ Chí Minh phân biệt rạch ròi: đấu tranh chống chủ nghĩa cá nhân KHÔNG phải là 'giày xéo lên lợi ích cá nhân' chính đáng, mà là chống lối sống ích kỷ, đặt lợi ích riêng lên trên lợi ích chung — nguồn gốc đẻ ra tham ô, lãng phí, quan liêu và làm suy yếu cách mạng từ bên trong.",
       "level": "advanced"
+    },
+    {
+      "section": "6.2 Bài tập nâng cao · Phân tích & So sánh",
+      "q": "Nhìn xuyên suốt sự phát triển tư tưởng Hồ Chí Minh về xây dựng nền văn hóa mới qua ba thời kỳ (trước năm 1945 với '5 điểm lớn'; trong kháng chiến với 3 tính chất 'dân tộc, khoa học, đại chúng'; và trong thời kỳ quá độ lên CNXH với 'nội dung xã hội chủ nghĩa và tính chất dân tộc'), đặc điểm thống nhất nhất quán nhất là gì?",
+      "options": [
+        "Mỗi thời kỳ Hồ Chí Minh thay đổi hoàn toàn bản chất của nền văn hóa mới và phủ nhận các nguyên tắc của thời kỳ trước",
+        "Nền văn hóa trong thời kỳ quá độ lên chủ nghĩa xã hội chỉ còn giữ nội dung giai cấp mà không cần giữ tính chất dân tộc",
+        "Đó là việc xây dựng một nền văn hóa toàn diện, luôn giữ gìn cốt cách và bản sắc văn hóa dân tộc làm gốc, đồng thời bảo đảm tính khoa học, đại chúng, tiến bộ và nhân văn gắn liền với sự nghiệp độc lập dân tộc và chủ nghĩa xã hội",
+        "Văn hóa được tách riêng thành lĩnh vực giải trí tinh thần, đứng ngoài các nhiệm vụ chính trị và xây dựng kinh tế"
+      ],
+      "key": [
+        2
+      ],
+      "source": "SP1037 · Nâng cao · Thảo luận nhóm Câu 5 (TS. Phan Duy Anh) · Giáo trình TTHCM 2021 · Chương 6 (tr.216–217)",
+      "why": "Giáo trình TTHCM (2021, tr.217) và Slide 21 Chương 6 đúc kết nguyên văn: 'Tóm lại, quan điểm của Hồ Chí Minh về xây dựng nền văn hóa mới Việt Nam, đó là một nền văn hóa toàn diện, giữ gìn được cốt cách văn hóa dân tộc, bảo đảm tính khoa học, tiến bộ và nhân văn'.",
+      "level": "advanced"
     }
   ],
-  "scope": "Phạm vi ôn tập theo 'Nhiệm vụ trước khi lên lớp' (TS. Phan Duy Anh, HK261): C1 mục I–II (tr.12–20); C2 mục I–II + III.1.a (tr.33–66); C3 mục I–II + III.1 (tr.73–116); C4 mục I–II (tr.124–164); C5 mục I (tr.170–184); C6 mục I–III (tr.206–248)."
+  "scope": "Phạm vi ôn tập theo 'Nhiệm vụ trước khi lên lớp' (TS. Phan Duy Anh, HK261): C1 mục I–II (tr.12–20); C2 mục I–II + III.1.a (tr.33–66); C3 mục I–II + III.1 (tr.73–116); C4 mục I–II (tr.124–164); C5 mục I (tr.170–184); C6 mục I–III (tr.206–248). Bổ sung câu hỏi từ thư mục Final Exam (BKEL, đề thi HK222, đề nhớ lại HK232/HK241) thuộc phạm vi trên."
 };
