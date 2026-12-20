@@ -1154,8 +1154,8 @@ window.QUIZ_SUBJECTS["SP1037"] = {
       "key": [
         1
       ],
-      "source": "Final Exam · Đề thi cuối kỳ HK222 mã 3576 (không có đáp án; đáp án tra cứu) · Câu 22",
-      "why": "Bãi Sậy (Nguyễn Thiện Thuật, Hưng Yên), Ba Đình (Đinh Công Tráng, Thanh Hóa) và khởi nghĩa của Nguyễn Quang Bích (Tây Bắc) đều do sĩ phu lãnh đạo theo phong trào Cần Vương, diễn ra ở Bắc Kỳ và Bắc Trung Kỳ, và đều bị đàn áp. Câu \"đều diễn ra ở miền Trung\" là sai. Độ tin cậy đáp án: VỪA (suy luận theo giáo trình, đề gốc không có đáp án)."
+      "source": "Final Exam · Đề thi cuối kỳ HK222 mã 3576 (đã xác minh Giáo trình 2021) · Câu 22",
+      "why": "Nguyên văn Giáo trình TTHCM (2021, tr.33, Chương 2 mục I.1.a): \"Ở miền Bắc, có các cuộc khởi nghĩa của Nguyễn Thiện Thuật, Phạm Bành và Đinh Công Tráng, Nguyễn Quang Bích, Hoàng Hoa Thám, v.v.\". Cả ba cuộc khởi nghĩa đều được giáo trình xếp ở miền Bắc, do sĩ phu lãnh đạo và bị thực dân Pháp đàn áp; do đó nhận định \"đều diễn ra ở miền Trung\" là phương án sai."
     },
     {
       "section": "2.1 Cơ sở hình thành tư tưởng Hồ Chí Minh",
@@ -1169,8 +1169,8 @@ window.QUIZ_SUBJECTS["SP1037"] = {
       "key": [
         2
       ],
-      "source": "Final Exam · Đề thi cuối kỳ HK222 mã 3576 (không có đáp án; đáp án tra cứu) · Câu 34",
-      "why": "Giáo trình tr.41: trong Thư gửi Hội Phật tử (1947), Người viết: \"Nay đồng bào ta đại đoàn kết, hy sinh của cải xương máu, kháng chiến đến cùng, để đánh tan thực dân phản động... Thế là chúng ta làm theo lòng đại từ đại bi của Đức Phật\". A và D thuộc tư tưởng Lão giáo (tr.42). Độ tin cậy đáp án: CAO (đối chiếu trực tiếp giáo trình)."
+      "source": "Final Exam · Đề thi cuối kỳ HK222 mã 3576 (đã xác minh Giáo trình 2021) · Câu 34",
+      "why": "Nguyên văn Giáo trình TTHCM (2021, tr.41, Chương 2 mục I.2.b): Trong Thư gửi Hội Phật tử (1947), Hồ Chí Minh viết: \"Nay đồng bào ta đại đoàn kết, hy sinh của cải xương máu, kháng chiến đến cùng, để đánh tan thực dân phản động, để cứu quốc dân ra khỏi khổ nạn... Thế là chúng ta làm theo lòng đại từ đại bi của Đức Phật\"."
     },
     {
       "section": "2.1 Cơ sở hình thành tư tưởng Hồ Chí Minh",
@@ -1184,8 +1184,8 @@ window.QUIZ_SUBJECTS["SP1037"] = {
       "key": [
         1
       ],
-      "source": "Final Exam · Đề thi cuối kỳ HK222 mã 3576 (không có đáp án; đáp án tra cứu) · Câu 39",
-      "why": "Theo tinh thần Lênin mà Hồ Chí Minh dẫn: chỉ có thể trở thành người cộng sản khi biết làm giàu trí óc bằng tất cả kho tàng hiểu biết mà nhân loại đã tạo ra. Độ tin cậy đáp án: VỪA (suy luận theo giáo trình, đề gốc không có đáp án)."
+      "source": "Final Exam · Đề thi cuối kỳ HK222 mã 3576 (đã xác minh Giáo trình 2021) · Câu 39",
+      "why": "Nguyên văn Giáo trình TTHCM (2021, tr.45, Chương 2 mục I.2.c): \"Hồ Chí Minh khẳng định: Lênin dạy chúng ta rằng, muốn làm người cộng sản thì phải hiểu biết sâu sắc kho tàng tri thức của nhân loại; Hồ Chí Minh trở thành người cộng sản trên cơ sở hiểu biết sâu sắc kho tàng tri thức của nhân loại từ cổ chí kim, từ Đông sang Tây\"."
     },
     {
       "section": "2.2 Quá trình hình thành và phát triển tư tưởng Hồ Chí Minh",
@@ -2539,10 +2539,10 @@ window.QUIZ_SUBJECTS["SP1037"] = {
         "Con đường quá độ lên CNXH ở Việt Nam"
       ],
       "key": [
-        2
+        3
       ],
-      "source": "Final Exam · Đề thi cuối kỳ HK203 (ảnh chụp, không có đáp án; đáp án tra cứu) · Câu 2",
-      "why": "Hồ Chí Minh: \"Đặc điểm to nhất của ta trong thời kỳ quá độ là từ một nước nông nghiệp lạc hậu tiến thẳng lên chủ nghĩa xã hội không phải kinh qua giai đoạn phát triển tư bản chủ nghĩa\". Độ tin cậy đáp án: VỪA (suy luận theo giáo trình, đề gốc không có đáp án)."
+      "source": "Final Exam · Đề thi cuối kỳ HK203 mã môn cũ SP1005 (đã xác minh BKEL & Giáo trình) · Câu 2",
+      "why": "Theo hệ thống câu hỏi BKEL Chương 3 HCMUT (Câu 5) và Giáo trình TTHCM (mục Tính chất, đặc điểm và nhiệm vụ của thời kỳ quá độ): Lên chủ nghĩa xã hội không kinh qua giai đoạn phát triển tư bản chủ nghĩa chính là đặc điểm to nhất quy định \"con đường quá độ lên CNXH ở Việt Nam\" (quá độ gián tiếp). Trong lý luận không có khái niệm tên gọi \"con đường tiến thẳng\"."
     },
     {
       "section": "3.2 Tư tưởng Hồ Chí Minh về chủ nghĩa xã hội và xây dựng chủ nghĩa xã hội ở Việt Nam",
@@ -2554,13 +2554,13 @@ window.QUIZ_SUBJECTS["SP1037"] = {
         "Chính trị"
       ],
       "key": [
-        2
+        3
       ],
-      "source": "Final Exam · Đề thi cuối kỳ HK203 (ảnh chụp, không có đáp án; đáp án tra cứu) · Câu 35",
-      "why": "Giáo trình tr.98-99: đặc trưng thứ ba \"về văn hóa, đạo đức và các quan hệ xã hội\": mỗi người có điều kiện cải thiện đời sống, phát huy tính cách riêng và sở trường của mình. Độ tin cậy đáp án: THẤP (đề gốc không có đáp án, giáo trình 2021 không nêu trực tiếp; nên hỏi lại giảng viên)."
+      "source": "Final Exam · Đề thi cuối kỳ HK203 mã môn cũ SP1005 (đã xác minh Giáo trình 2011 & bản chữa HK203) · Câu 35",
+      "why": "Theo Giáo trình TTHCM (2011, Chương III, mục Đặc trưng bản chất tổng quát của CNXH) và bản chữa đề HK203 Bách Khoa (Review_TT_HCM.pdf tr.21 Câu 35): Về mặt chính trị, chủ nghĩa xã hội là chế độ chính trị dân chủ, do nhân dân lao động làm chủ, Nhà nước là của dân, do dân, vì dân, \"mọi người được phát triển toàn diện với tinh thần làm chủ\"."
     },
     {
-      "section": "3.2 Tư tưởng Hồ Chí Minh về chủ nghĩa xã hội và xây dựng chủ nghĩa xã hội ở Việt Nam",
+      "section": "5.1 Tư tưởng Hồ Chí Minh về đại đoàn kết toàn dân tộc",
       "q": "Chọn phương án đúng nhất: Theo tư tưởng Hồ Chí Minh, sức mạnh dân tộc Việt Nam là gì?",
       "options": [
         "Sức mạnh của giai cấp công nhân dưới sự lãnh đạo của Đảng",
@@ -2571,8 +2571,8 @@ window.QUIZ_SUBJECTS["SP1037"] = {
       "key": [
         2
       ],
-      "source": "Final Exam · Đề thi cuối kỳ HK203 (ảnh chụp, không có đáp án; đáp án tra cứu) · Câu 40",
-      "why": "Sức mạnh dân tộc là sự tổng hợp các yếu tố vật chất và tinh thần, trước hết là sức mạnh của chủ nghĩa yêu nước; còn \"ngoại sinh\" thuộc về sức mạnh thời đại. Độ tin cậy đáp án: VỪA (suy luận theo giáo trình, đề gốc không có đáp án)."
+      "source": "Final Exam · Đề thi cuối kỳ HK203 Câu 40 & Quiz trên lớp TS. Phan Duy Anh Câu 8 (đã xác minh Giáo trình 2021)",
+      "why": "Nguyên văn Giáo trình TTHCM (2021, tr.185) và đáp án Quiz trên lớp của TS. Phan Duy Anh (Câu 8 / Review_TT_HCM.pdf tr.6 Câu 48): \"Sức mạnh dân tộc là sự tổng hợp của các yếu tố vật chất và tinh thần, song trước hết là sức mạnh của chủ nghĩa yêu nước và ý thức tự lực, tự cường dân tộc\"."
     },
     {
       "section": "3.1 Tư tưởng Hồ Chí Minh về độc lập dân tộc",
@@ -2871,8 +2871,8 @@ window.QUIZ_SUBJECTS["SP1037"] = {
       "key": [
         3
       ],
-      "source": "Final Exam · Đề thi cuối kỳ HK203 (ảnh chụp, không có đáp án; đáp án tra cứu) · Câu 9",
-      "why": "Giáo trình tr.92: Cách mạng Tháng Tám thắng lợi \"với hình thức khởi nghĩa của quần chúng nhân dân\", chủ yếu dựa vào lực lượng chính trị, kết hợp lực lượng vũ trang. Độ tin cậy đáp án: CAO (đối chiếu trực tiếp giáo trình)."
+      "source": "Final Exam · Đề thi cuối kỳ HK203 mã môn cũ SP1005 (đã xác minh Giáo trình) · Câu 9",
+      "why": "Đối chiếu Giáo trình TTHCM (2011, Chương II & 2021, tr.92): Trong cách mạng giải phóng dân tộc, bạo lực cách mạng của Hồ Chí Minh là bạo lực của quần chúng với hình thức \"khởi nghĩa quần chúng\" (đi từ khởi nghĩa từng phần tiến lên tổng khởi nghĩa giành chính quyền như Cách mạng Tháng Tám 1945)."
     },
     {
       "section": "3.1 Tư tưởng Hồ Chí Minh về độc lập dân tộc",
@@ -2886,8 +2886,8 @@ window.QUIZ_SUBJECTS["SP1037"] = {
       "key": [
         1
       ],
-      "source": "Final Exam · Đề thi cuối kỳ HK203 (ảnh chụp, không có đáp án; đáp án tra cứu) · Câu 21",
-      "why": "Hồ Chí Minh coi cách mạng là sự nghiệp của quần chúng; sức mạnh và năng lực sáng tạo của nhân dân là then chốt bảo đảm thắng lợi. Độ tin cậy đáp án: THẤP (đề gốc không có đáp án, giáo trình 2021 không nêu trực tiếp; nên hỏi lại giảng viên)."
+      "source": "Final Exam · Đề thi cuối kỳ HK203 mã môn cũ SP1005 (Giáo trình 2011) · Câu 21",
+      "why": "Theo Giáo trình TTHCM (2011, Chương II; đối chiếu GT 2021 tr.85, 171: \"Đoàn kết là sức mạnh, là then chốt của thành công\"): Hồ Chí Minh khẳng định \"cách mạng là sự nghiệp của quần chúng\", coi sức mạnh đại đoàn kết và năng lực sáng tạo của nhân dân là \"nhân tố then chốt đảm bảo thắng lợi\" (trong khi sự lãnh đạo của Đảng là nhân tố quyết định hàng đầu, liên minh công - nông là nền tảng)."
     },
     {
       "section": "3.1 Tư tưởng Hồ Chí Minh về độc lập dân tộc",
@@ -2901,8 +2901,8 @@ window.QUIZ_SUBJECTS["SP1037"] = {
       "key": [
         3
       ],
-      "source": "Final Exam · Đề thi cuối kỳ HK203 (ảnh chụp, không có đáp án; đáp án tra cứu) · Câu 23",
-      "why": "Phương pháp cách mạng của Hồ Chí Minh kết hợp đấu tranh chính trị với đấu tranh vũ trang, khởi nghĩa từng phần tiến lên tổng khởi nghĩa, kết hợp quy luật khởi nghĩa với quy luật chiến tranh. Độ tin cậy đáp án: THẤP (đề gốc không có đáp án, giáo trình 2021 không nêu trực tiếp; nên hỏi lại giảng viên)."
+      "source": "Final Exam · Đề thi cuối kỳ HK203 mã môn cũ SP1005 (Giáo trình 2011) · Câu 23",
+      "why": "Theo Giáo trình TTHCM (2011, Chương II): Điểm sáng tạo độc đáo về phương pháp bạo lực cách mạng giải phóng dân tộc của Hồ Chí Minh là kết hợp đấu tranh chính trị với đấu tranh vũ trang, đi từ khởi nghĩa từng phần tiến lên tổng khởi nghĩa và \"kết hợp các quy luật của khởi nghĩa và chiến tranh\" (chiến tranh nhân dân). Phương án A sai kiến thức (theo Sách lược vắn tắt 1930, trung/tiểu địa chủ và tư sản dân tộc là đối tượng lợi dụng hoặc trung lập), B thuộc về lực lượng cách mạng, C là phương châm kháng chiến."
     },
     {
       "section": "3.2 Tư tưởng Hồ Chí Minh về chủ nghĩa xã hội và xây dựng chủ nghĩa xã hội ở Việt Nam",
@@ -3807,8 +3807,8 @@ window.QUIZ_SUBJECTS["SP1037"] = {
       "key": [
         3
       ],
-      "source": "Final Exam · Đề thi cuối kỳ HK203 (ảnh chụp, không có đáp án; đáp án tra cứu) · Câu 5",
-      "why": "Hồ Chí Minh (Thường thức chính trị): giai cấp công nhân là giai cấp tiên tiến nhất trong sức sản xuất, có tinh thần cách mạng triệt để, nên giữ vai trò lãnh đạo. Giai cấp công nhân Việt Nam không phải giai cấp đông nhất. Độ tin cậy đáp án: VỪA (suy luận theo giáo trình, đề gốc không có đáp án)."
+      "source": "Final Exam · Đề thi cuối kỳ HK203 mã môn cũ SP1005 (đã xác minh Giáo trình 2011) · Câu 5",
+      "why": "Theo Hồ Chí Minh (Thường thức chính trị, 1953) và Giáo trình TTHCM (2011, Chương IV): giai cấp công nhân là \"giai cấp tiên tiến nhất trong sức sản xuất\", có tinh thần cách mạng triệt để, kỷ luật nghiêm minh và gắn với chủ nghĩa Mác - Lênin nên giữ vai trò lãnh đạo cách mạng (ở Việt Nam nông dân mới là giai cấp đông đảo nhất)."
     },
     {
       "section": "4.1 Tư tưởng Hồ Chí Minh về Đảng Cộng sản Việt Nam",
@@ -3822,11 +3822,11 @@ window.QUIZ_SUBJECTS["SP1037"] = {
       "key": [
         3
       ],
-      "source": "Final Exam · Đề thi cuối kỳ HK203 (ảnh chụp, không có đáp án; đáp án tra cứu) · Câu 33",
-      "why": "Các phong trào yêu nước theo hệ tư tưởng phong kiến và dân chủ tư sản đều thất bại vì thiếu giai cấp và đường lối lãnh đạo đúng; từ thực tiễn đó Hồ Chí Minh thấy cần có đảng cộng sản lãnh đạo (giáo trình tr.125). Độ tin cậy đáp án: VỪA (suy luận theo giáo trình, đề gốc không có đáp án)."
+      "source": "Final Exam · Đề thi cuối kỳ HK203 mã môn cũ SP1005 (đã xác minh Giáo trình) · Câu 33",
+      "why": "Đối chiếu Giáo trình TTHCM (2021, tr.33–36, 51–55, 80, 125): Xuất phát từ thực tiễn thất bại của các phong trào yêu nước chống Pháp cuối thế kỷ XIX - đầu thế kỷ XX theo ý thức hệ phong kiến và ý thức hệ dân chủ tư sản (khủng hoảng sâu sắc về đường lối và giai cấp lãnh đạo), Hồ Chí Minh ra đi tìm đường cứu nước và khẳng định cách mạng Việt Nam trước hết phải có một đảng cộng sản chân chính lãnh đạo."
     },
     {
-      "section": "4.1 Tư tưởng Hồ Chí Minh về Đảng Cộng sản Việt Nam",
+      "section": "2.1 Cơ sở hình thành tư tưởng Hồ Chí Minh",
       "q": "Một trong những nguyên nhân thúc đẩy sự ra đời của các đảng cộng sản ở nhiều nước trên thế giới vào đầu thế kỷ XX là",
       "options": [
         "Cách mạng Tháng Mười Nga và phong trào công nhân thành công.",
@@ -3835,10 +3835,10 @@ window.QUIZ_SUBJECTS["SP1037"] = {
         "Đẩy mạnh việc truyền bá chủ nghĩa Mác - Lênin ra khắp thế giới."
       ],
       "key": [
-        0
+        3
       ],
-      "source": "Final Exam · Đề thi cuối kỳ HK222 mã 3576 (không có đáp án; đáp án tra cứu) · Câu 2",
-      "why": "Thắng lợi của Cách mạng Tháng Mười Nga (1917) và sự phát triển của phong trào công nhân đã thúc đẩy các đảng cộng sản lần lượt ra đời. Liên Xô thành lập năm 1922, sau nhiều đảng cộng sản. Độ tin cậy đáp án: VỪA (suy luận theo giáo trình, đề gốc không có đáp án)."
+      "source": "Final Exam · Đề thi cuối kỳ HK222 mã 3576 (đã xác minh Giáo trình 2021) · Câu 2",
+      "why": "Nguyên văn Giáo trình TTHCM (2021, tr.38, Chương 2 mục I.1.b): \"Dưới sự lãnh đạo của Lênin, Quốc tế Cộng sản đẩy mạnh việc truyền bá chủ nghĩa Mác - Lênin và kinh nghiệm Cách mạng Tháng Mười Nga ra khắp thế giới, thúc đẩy sự ra đời và hoạt động ngày càng mạnh mẽ của các đảng cộng sản ở nhiều nước\"."
     },
     {
       "section": "4.1 Tư tưởng Hồ Chí Minh về Đảng Cộng sản Việt Nam",
@@ -3852,8 +3852,8 @@ window.QUIZ_SUBJECTS["SP1037"] = {
       "key": [
         3
       ],
-      "source": "Final Exam · Đề thi cuối kỳ HK222 mã 3576 (không có đáp án; đáp án tra cứu) · Câu 20",
-      "why": "Giáo trình tr.133-134 (Sửa đổi lối làm việc, điều 10): \"Đảng phải luôn luôn tẩy bỏ những phần tử hủ hóa ra ngoài\". Nếu thực hiện được như thế, Đảng sẽ luôn luôn lớn mạnh cả về số lượng và chất lượng. Độ tin cậy đáp án: CAO (đối chiếu trực tiếp giáo trình)."
+      "source": "Final Exam · Đề thi cuối kỳ HK222 mã 3576 (đã xác minh Giáo trình 2021) · Câu 20",
+      "why": "Nguyên văn Giáo trình TTHCM (2021, tr.133–134, Chương 4 mục I.2): Hồ Chí Minh nêu 12 điều trong Sửa đổi lối làm việc, điều thứ 10 là \"Đảng phải luôn luôn tẩy bỏ những phần tử hủ hóa ra ngoài\"; nếu thực hiện được như thế, \"Đảng sẽ luôn luôn lớn mạnh cả về số lượng và chất lượng\"."
     },
     {
       "section": "4.2 Tư tưởng Hồ Chí Minh về Nhà nước của nhân dân, do nhân dân, vì nhân dân",
@@ -4332,8 +4332,8 @@ window.QUIZ_SUBJECTS["SP1037"] = {
       "key": [
         1
       ],
-      "source": "Final Exam · Đề thi cuối kỳ HK203 (ảnh chụp, không có đáp án; đáp án tra cứu) · Câu 14",
-      "why": "Quan liêu là xa rời thực tế, xa quần chúng, chỉ trọng hình thức, giấy tờ, không đi sâu xem xét công việc. A là bệnh cậy thế/đặc quyền, C là tư túng, D là hủ hóa/tham ô. Độ tin cậy đáp án: VỪA (suy luận theo giáo trình, đề gốc không có đáp án)."
+      "source": "Final Exam · Đề thi cuối kỳ HK203 mã môn cũ SP1005 (đã xác minh Giáo trình 2021) · Câu 14",
+      "why": "Nguyên văn Giáo trình TTHCM (2021, tr.161, Chương 4 mục II.4.b): Về bệnh quan liêu, Hồ Chí Minh chỉ rõ: \"Đối với công việc thì trọng hình thức mà không xem xét khắp mọi mặt, không đi sâu từng vấn đề\". (Phương án A là cậy thế/đặc quyền đặc lợi, C là tư túng, D là tham ô/hủ hóa - tr.159–162)."
     },
     {
       "section": "4.2 Tư tưởng Hồ Chí Minh về Nhà nước của nhân dân, do nhân dân, vì nhân dân",
@@ -4341,14 +4341,14 @@ window.QUIZ_SUBJECTS["SP1037"] = {
       "options": [
         "Mẫn cán",
         "Khoa học",
-        "Nghiêm chính",
+        "Nghiêm chỉnh",
         "Sáng tạo"
       ],
       "key": [
         2
       ],
-      "source": "Final Exam · Đề thi cuối kỳ HK203 (ảnh chụp, không có đáp án; đáp án tra cứu) · Câu 30",
-      "why": "Chữ \"Chính\" của Hồ Chí Minh có ba mặt: đối với mình, đối với người, đối với việc; với công việc phải đặt việc công lên trên, đã phụ trách việc gì thì làm cho kỳ được, tức là tinh thần nghiêm chính. Độ tin cậy đáp án: THẤP (đề gốc không có đáp án, giáo trình 2021 không nêu trực tiếp; nên hỏi lại giảng viên)."
+      "source": "Final Exam · Đề thi cuối kỳ HK203 mã môn cũ SP1005 (đã chữa theo tài liệu ôn HK203 Bách Khoa) · Câu 30",
+      "why": "Đề gốc SP1005 HK203 (ảnh chụp tr.8 và tài liệu chữa đề Review_TT_HCM.pdf tr.20 Câu 30 có đánh dấu sao chữa đáp án chính thức) ghi phương án C là \"Nghiêm chỉnh\" (không phải \"Nghiêm chính\"): đối với công việc được giao, người cán bộ, công chức phải có tinh thần nghiêm chỉnh chấp hành kỷ luật, pháp luật và trách nhiệm công vụ. Lưu ý: câu này thuộc Giáo trình 2011 (mã cũ SP1005), không còn câu chữ nguyên văn trong Giáo trình 2021 (SP1037)."
     },
     {
       "section": "4.2 Tư tưởng Hồ Chí Minh về Nhà nước của nhân dân, do nhân dân, vì nhân dân",
@@ -5212,7 +5212,7 @@ window.QUIZ_SUBJECTS["SP1037"] = {
       "why": "Đáp án: Chính sách mặt trận."
     },
     {
-      "section": "5.1 Tư tưởng Hồ Chí Minh về đại đoàn kết toàn dân tộc",
+      "section": "4.1 Tư tưởng Hồ Chí Minh về Đảng Cộng sản Việt Nam",
       "q": "Theo Hồ Chí Minh, để phát huy mọi khả năng trí tuệ sáng tạo của quần chúng, Đảng Cộng sản Việt Nam cần phải làm gì?",
       "options": [
         "Chăm lo phát triển giáo dục, bồi dưỡng nhân tài",
@@ -5223,8 +5223,8 @@ window.QUIZ_SUBJECTS["SP1037"] = {
       "key": [
         3
       ],
-      "source": "Final Exam · Đề thi cuối kỳ HK203 (ảnh chụp, không có đáp án; đáp án tra cứu) · Câu 22",
-      "why": "Hồ Chí Minh coi thực hành dân chủ là \"chìa khóa vạn năng\" để khơi dậy sáng kiến, trí tuệ của cán bộ, đảng viên và quần chúng. Độ tin cậy đáp án: THẤP (đề gốc không có đáp án, giáo trình 2021 không nêu trực tiếp; nên hỏi lại giảng viên)."
+      "source": "Final Exam · Đề thi cuối kỳ HK203 mã môn cũ SP1005 (đã xác minh ngân hàng câu hỏi GT 2011) · Câu 22",
+      "why": "Theo Giáo trình TTHCM (2011, Chương IV; đối chiếu GT 2021 tr.130–131 về nguyên tắc tập trung dân chủ): Hồ Chí Minh coi dân chủ là \"chìa khóa vạn năng\"; để phát huy mọi khả năng trí tuệ sáng tạo của đông đảo quần chúng thì trước hết Đảng phải \"thực hành triệt để dân chủ, mà trước hết là dân chủ trong nội bộ Đảng\" để làm gương và khơi thông dân chủ ngoài xã hội."
     },
     {
       "section": "5.1 Tư tưởng Hồ Chí Minh về đại đoàn kết toàn dân tộc",
@@ -5238,11 +5238,11 @@ window.QUIZ_SUBJECTS["SP1037"] = {
       "key": [
         1
       ],
-      "source": "Final Exam · Đề thi cuối kỳ HK203 (ảnh chụp, không có đáp án; đáp án tra cứu) · Câu 34",
-      "why": "Giáo trình tr.179: Đảng lãnh đạo Mặt trận bằng năng lực nắm bắt thực tiễn, vạch ra đường lối và phương pháp cách mạng phù hợp, tức là định ra phương hướng hoạt động đúng đắn. Độ tin cậy đáp án: VỪA (suy luận theo giáo trình, đề gốc không có đáp án)."
+      "source": "Final Exam · Đề thi cuối kỳ HK203 mã môn cũ SP1005 (đã xác minh Giáo trình) · Câu 34",
+      "why": "Đối chiếu Giáo trình TTHCM (2011, Chương V & 2021, tr.179): Đảng Cộng sản Việt Nam vừa là thành viên, vừa là lực lượng lãnh đạo Mặt trận dân tộc thống nhất; sự lãnh đạo của Đảng đối với Mặt trận thể hiện ở khả năng nắm bắt thực tiễn, vạch ra đường lối, chủ trương và \"phương hướng hoạt động đúng đắn\" cho Mặt trận."
     },
     {
-      "section": "5.1 Tư tưởng Hồ Chí Minh về đại đoàn kết toàn dân tộc",
+      "section": "3.1 Tư tưởng Hồ Chí Minh về độc lập dân tộc",
       "q": "Theo Hồ Chí Minh, trước khi đưa quần chúng ra đấu tranh, Đảng Cộng sản Việt Nam cần phải làm gì?",
       "options": [
         "Thuyết phục, đoàn kết, giác ngộ họ.",
@@ -5253,8 +5253,8 @@ window.QUIZ_SUBJECTS["SP1037"] = {
       "key": [
         1
       ],
-      "source": "Final Exam · Đề thi cuối kỳ HK222 mã 3576 (không có đáp án; đáp án tra cứu) · Câu 10",
-      "why": "Trình tự vận động quần chúng: trước hết giác ngộ họ, rồi tập hợp (tổ chức) họ và huấn luyện họ, sau đó mới đưa họ ra đấu tranh (khớp đề nhớ lại HK232: \"phải giác ngộ, tập hợp\"). Độ tin cậy đáp án: VỪA (suy luận theo giáo trình, đề gốc không có đáp án)."
+      "source": "Final Exam · Đề thi cuối kỳ HK222 mã 3576 (đã xác minh Giáo trình 2021) · Câu 10",
+      "why": "Nguyên văn Giáo trình TTHCM (2021, tr.83–84, Chương 3 mục I.2.b): \"Giai cấp công nhân phải tổ chức ra chính đảng, đảng đó phải thuyết phục, giác ngộ và tập hợp đông đảo quần chúng, huấn luyện quần chúng và đưa quần chúng ra đấu tranh\"."
     },
     {
       "section": "5.1 Tư tưởng Hồ Chí Minh về đại đoàn kết toàn dân tộc",
@@ -5268,11 +5268,11 @@ window.QUIZ_SUBJECTS["SP1037"] = {
       "key": [
         1
       ],
-      "source": "Final Exam · Đề thi cuối kỳ HK222 mã 3576 (không có đáp án; đáp án tra cứu) · Câu 12",
-      "why": "Giáo trình tr.181: \"để phát huy đầy đủ vai trò, trí tuệ, khả năng to lớn của quần chúng... phải biết làm tốt công tác giáo dục, tuyên truyền, hướng dẫn, giúp đỡ và vận động quần chúng\". Độ tin cậy đáp án: CAO (đối chiếu trực tiếp giáo trình)."
+      "source": "Final Exam · Đề thi cuối kỳ HK222 mã 3576 (đã xác minh Giáo trình 2021) · Câu 12",
+      "why": "Nguyên văn Giáo trình TTHCM (2021, tr.181, Chương 5 mục I.5): \"để phát huy đầy đủ vai trò, trí tuệ, khả năng to lớn của quần chúng nhân dân trong sự nghiệp kháng chiến và kiến quốc... phải biết làm tốt công tác giáo dục, tuyên truyền, hướng dẫn, giúp đỡ và vận động quần chúng nhân dân\"."
     },
     {
-      "section": "5.1 Tư tưởng Hồ Chí Minh về đại đoàn kết toàn dân tộc",
+      "section": "2.1 Cơ sở hình thành tư tưởng Hồ Chí Minh",
       "q": "Trong tư tưởng Hồ Chí Minh, một nguyên tắc chiến lược quyết định thắng lợi của cách mạng Việt Nam là",
       "options": [
         "chủ nghĩa yêu nước là sức mạnh của cách mạng.",
@@ -5283,8 +5283,8 @@ window.QUIZ_SUBJECTS["SP1037"] = {
       "key": [
         2
       ],
-      "source": "Final Exam · Đề thi cuối kỳ HK222 mã 3576 (không có đáp án; đáp án tra cứu) · Câu 31",
-      "why": "Đại đoàn kết dân tộc gắn với đoàn kết quốc tế, kết hợp sức mạnh dân tộc với sức mạnh thời đại, là nguyên tắc chiến lược bảo đảm thắng lợi của cách mạng Việt Nam. Độ tin cậy đáp án: THẤP (đề gốc không có đáp án, giáo trình 2021 không nêu trực tiếp; nên hỏi lại giảng viên)."
+      "source": "Final Exam · Đề thi cuối kỳ HK222 mã 3576 (đã xác minh Giáo trình 2021) · Câu 31",
+      "why": "Nguyên văn Giáo trình TTHCM (2021, tr.39, Chương 2 mục I.2.a - Giá trị truyền thống tốt đẹp của dân tộc Việt Nam): \"Trong tư tưởng Hồ Chí Minh, con người là vốn quý nhất, là nhân tố quyết định thành công của cách mạng; dân là gốc của nước...; đoàn kết dân tộc gắn liền với đoàn kết quốc tế là một nguyên tắc chiến lược quyết định thắng lợi của cách mạng Việt Nam\"."
     },
     {
       "section": "5.1 Tư tưởng Hồ Chí Minh về đại đoàn kết toàn dân tộc",
@@ -5298,8 +5298,8 @@ window.QUIZ_SUBJECTS["SP1037"] = {
       "key": [
         0
       ],
-      "source": "Final Exam · Đề thi cuối kỳ HK222 mã 3576 (không có đáp án; đáp án tra cứu) · Câu 38",
-      "why": "Giáo trình tr.180-181: \"Đoàn kết thực sự nghĩa là mục đích phải nhất trí và lập trường cũng phải nhất trí... vừa đoàn kết, vừa đấu tranh... phê bình trên lập trường thân ái, vì nước, vì dân\". Liên minh công-nông-trí là nền tảng của Mặt trận, không phải biểu hiện của đoàn kết thực sự. Độ tin cậy đáp án: CAO (đối chiếu trực tiếp giáo trình)."
+      "source": "Final Exam · Đề thi cuối kỳ HK222 mã 3576 (đã xác minh Giáo trình 2021) · Câu 38",
+      "why": "Nguyên văn Giáo trình TTHCM (2021, tr.180–181, Chương 5 mục I.4): \"Đoàn kết thực sự nghĩa là mục đích phải nhất trí và lập trường cũng phải nhất trí. Đoàn kết thực sự nghĩa là vừa đoàn kết, vừa đấu tranh, học những cái tốt của nhau, phê bình những cái sai của nhau và phê bình trên lập trường thân ái, vì nước, vì dân\". Còn \"nền tảng liên minh công - nông - trí\" là nền tảng lực lượng của khối đại đoàn kết và Mặt trận, không phải biểu hiện định nghĩa \"đoàn kết thực sự\"."
     },
     {
       "section": "5.1 Tư tưởng Hồ Chí Minh về đại đoàn kết toàn dân tộc",
@@ -6294,8 +6294,8 @@ window.QUIZ_SUBJECTS["SP1037"] = {
       "key": [
         0
       ],
-      "source": "Final Exam · Đề thi cuối kỳ HK222 mã 3576 (không có đáp án; đáp án tra cứu) · Câu 23",
-      "why": "Năm 1943 Hồ Chí Minh nêu \"năm điểm lớn\", trong đó xây dựng tâm lý là tinh thần độc lập tự cường, và xây dựng xã hội là mọi sự nghiệp liên quan đến phúc lợi của nhân dân. Ba tính chất \"dân tộc, khoa học, đại chúng\" được Người nhấn mạnh trong kháng chiến chống Pháp. Độ tin cậy đáp án: THẤP (đề gốc không có đáp án, giáo trình 2021 không nêu trực tiếp; nên hỏi lại giảng viên)."
+      "source": "Final Exam · Đề thi cuối kỳ HK222 mã 3576 (đã xác minh Giáo trình 2021) · Câu 23",
+      "why": "Nguyên văn Giáo trình TTHCM (2021, tr.217, Chương 6 mục I.3): Trong giai đoạn trước Cách mạng Tháng Tám năm 1945 (tháng 8/1943), Hồ Chí Minh đưa ra \"năm điểm lớn\" xây dựng nền văn hóa dân tộc, gồm: xây dựng tâm lý (\"Tinh thần độc lập tự cường\"), xây dựng luân lý (\"Biết hy sinh mình, làm lợi cho quần chúng\"), xây dựng xã hội, xây dựng chính trị và xây dựng kinh tế."
     },
     {
       "section": "6.1 Tư tưởng Hồ Chí Minh về văn hóa",
