@@ -1961,22 +1961,6 @@ window.QUIZ_SUBJECTS["SP1037"] = {
     },
     {
       "section": "2.2 Bài tập nâng cao · Phân tích & So sánh",
-      "q": "Trong các cơ sở khách quan và chủ quan hình thành Tư tưởng Hồ Chí Minh, nhân tố nào giữ vai trò là cơ sở lý luận QUYẾT ĐỊNH bước phát triển mới về chất, quyết định bản chất cách mạng và khoa học của Tư tưởng Hồ Chí Minh?",
-      "options": [
-        "Giá trị truyền thống yêu nước, đoàn kết, nhân nghĩa của dân tộc Việt Nam.",
-        "Chủ nghĩa Mác – Lênin.",
-        "Tinh hoa văn hóa phương Đông và tinh hoa văn hóa phương Tây thời kỳ Khai sáng.",
-        "Bối cảnh thực tiễn xã hội Việt Nam thuộc địa nửa phong kiến cuối thế kỷ XIX – đầu thế kỷ XX."
-      ],
-      "key": [
-        1
-      ],
-      "source": "SP1037 · Vận dụng & Nâng cao · Giáo trình TTHCM 2021 · Chương 2",
-      "why": "Giáo trình TTHCM 2021 (Chương 2) phân biệt rõ vai trò từng tiền đề: truyền thống yêu nước Việt Nam là điểm xuất phát, động lực tinh thần xuyên suốt; tinh hoa văn hóa nhân loại làm phong phú chiều sâu nhân văn; còn chủ nghĩa Mác – Lênin là cơ sở lý luận quyết định bản chất cách mạng, khoa học và bước phát triển mới về chất của Tư tưởng Hồ Chí Minh.",
-      "level": "advanced"
-    },
-    {
-      "section": "2.2 Bài tập nâng cao · Phân tích & So sánh",
       "q": "Vì sao trong mục III.1.a (tr.65–66), Giáo trình khẳng định tư tưởng Hồ Chí Minh đã đưa cách mạng giải phóng dân tộc Việt Nam đến thắng lợi đồng thời mở ra một kỷ nguyên mới trong lịch sử dân tộc?",
       "options": [
         "Vì tư tưởng Hồ Chí Minh đã giải quyết đúng đắn cuộc khủng hoảng đường lối cứu nước, gắn độc lập dân tộc với chủ nghĩa xã hội, đưa nhân dân từ thân phận nô lệ lên địa vị người làm chủ đất nước và bắt đầu xây dựng một chế độ xã hội mới",
@@ -2351,21 +2335,6 @@ window.QUIZ_SUBJECTS["SP1037"] = {
       ],
       "source": "Đề thi cuối kỳ SP1037 HCMUT (HK222 Câu 8, HK232 Câu 14)",
       "why": "Hồ Chí Minh chỉ ra rằng ở thuộc địa, đấu tranh giai cấp gắn liền và phục tùng yêu cầu giải phóng dân tộc, nhưng giữa phong trào đấu tranh giai cấp thuần túy và phong trào đấu tranh dân tộc có sự khác nhau cụ thể về lực lượng tập hợp, phương thức tiến hành và khẩu hiệu đấu tranh trong từng giai đoạn."
-    },
-    {
-      "section": "3.1 Tư tưởng Hồ Chí Minh về độc lập dân tộc",
-      "q": "Quan điểm 'Nước độc lập mà dân không hưởng hạnh phúc tự do, thì độc lập cũng chẳng có nghĩa lý gì' nhấn mạnh mối quan hệ nào trong Tư tưởng Hồ Chí Minh?",
-      "options": [
-        "Độc lập dân tộc và chủ nghĩa Mác - Lênin.",
-        "Độc lập dân tộc và đoàn kết quốc tế.",
-        "Độc lập dân tộc và thống nhất Tổ quốc.",
-        "Độc lập dân tộc và tự do, hạnh phúc của nhân dân."
-      ],
-      "key": [
-        3
-      ],
-      "source": "BK-LMS HK261 · Lớp L04 - Bài tập trắc nghiệm số 1 (19/09/2026, TS. Phan Duy Anh)",
-      "why": "Câu nói trong Thư gửi Ủy ban nhân dân các kỳ, tỉnh, huyện và làng (17/10/1945) khẳng định mối quan hệ máu thịt giữa độc lập dân tộc với tự do, cơm no, áo ấm và hạnh phúc thực chất của nhân dân."
     },
     {
       "section": "3.1 Tư tưởng Hồ Chí Minh về độc lập dân tộc",
@@ -4818,21 +4787,6 @@ window.QUIZ_SUBJECTS["SP1037"] = {
       ],
       "source": "Bài soạn TT HCM CK.pdf · Chương 4: (trang 124 - trang 141) · Câu 41 (tr.13, đáp án tô vàng gốc — chưa xác minh độc lập)",
       "why": "Đáp án lấy theo phương án được tô màu vàng trong tài liệu gốc Bài soạn TT HCM CK.pdf (Chương 4: (trang 124 - trang 141), Câu 41, tr.13). Chưa xác minh độc lập — bạn có thể tự đối chiếu thêm với Giáo trình TTHCM (2021)."
-    },
-    {
-      "section": "4.1 Tư tưởng Hồ Chí Minh về Đảng Cộng sản Việt Nam",
-      "q": "Theo Hồ Chí Minh, “thang thuốc” tốt nhất để làm cho phần tốt trong mỗi tổ chức và mỗi con người nảy nở và phần xấu bị mất dần đi là gì?",
-      "options": [
-        "Đoàn kết quốc tế",
-        "Tự phê bình và phê bình",
-        "Tập trung dân chủ",
-        "Đoàn kết, thống nhất trong Đảng"
-      ],
-      "key": [
-        1
-      ],
-      "source": "Bài soạn TT HCM CK.pdf · Chương 4: (trang 124 - trang 141) · Câu 42 (tr.13, đáp án tô vàng gốc — chưa xác minh độc lập)",
-      "why": "Đáp án lấy theo phương án được tô màu vàng trong tài liệu gốc Bài soạn TT HCM CK.pdf (Chương 4: (trang 124 - trang 141), Câu 42, tr.13). Chưa xác minh độc lập — bạn có thể tự đối chiếu thêm với Giáo trình TTHCM (2021)."
     },
     {
       "section": "4.1 Tư tưởng Hồ Chí Minh về Đảng Cộng sản Việt Nam",
@@ -7858,21 +7812,6 @@ window.QUIZ_SUBJECTS["SP1037"] = {
     },
     {
       "section": "5.1 Tư tưởng Hồ Chí Minh về đại đoàn kết toàn dân tộc",
-      "q": "Khối đại đoàn kết toàn dân tộc cần được xây dựng “đứng vững” trên lập trường của giai cấp nào?",
-      "options": [
-        "Nông dân",
-        "Trí thức",
-        "Tiểu tư sản",
-        "Công nhân"
-      ],
-      "key": [
-        3
-      ],
-      "source": "Bài soạn TT HCM CK.pdf · Chương 5: (trang 170 - trang 203) · Câu 53 (tr.42, đáp án tô vàng gốc — chưa xác minh độc lập)",
-      "why": "Đáp án lấy theo phương án được tô màu vàng trong tài liệu gốc Bài soạn TT HCM CK.pdf (Chương 5: (trang 170 - trang 203), Câu 53, tr.42). Chưa xác minh độc lập — bạn có thể tự đối chiếu thêm với Giáo trình TTHCM (2021)."
-    },
-    {
-      "section": "5.1 Tư tưởng Hồ Chí Minh về đại đoàn kết toàn dân tộc",
       "q": "Từ cách mạng dân tộc dân chủ nhân dân đến cách mạng xã hội chủ nghĩa ở Việt Nam, theo Hồ Chí Minh, đại đoàn kết toàn dân tộc là vấn đề có ý nghĩa:",
       "options": [
         "Chiến lược trong một thời gian nhất định",
@@ -9273,21 +9212,6 @@ window.QUIZ_SUBJECTS["SP1037"] = {
       ],
       "source": "Bài soạn TT HCM CK.pdf · Chương 6: (trang 206 – trang 218) · Câu 12 (tr.48, đáp án tô vàng gốc — chưa xác minh độc lập)",
       "why": "Đáp án lấy theo phương án được tô màu vàng trong tài liệu gốc Bài soạn TT HCM CK.pdf (Chương 6: (trang 206 – trang 218), Câu 12, tr.48). Chưa xác minh độc lập — bạn có thể tự đối chiếu thêm với Giáo trình TTHCM (2021)."
-    },
-    {
-      "section": "6.1 Tư tưởng Hồ Chí Minh về văn hóa",
-      "q": "Trong kháng chiến chống Pháp, nền văn hóa Việt Nam được xác định có tính chất gì?",
-      "options": [
-        "Dân chủ, nhân văn, đại chúng",
-        "Dân tộc, khoa học, đại chúng",
-        "Nhân văn, tiến bộ, vì con người",
-        "Khoa học, tiên tiến, đậm đà bản sắc dân tộc"
-      ],
-      "key": [
-        1
-      ],
-      "source": "Bài soạn TT HCM CK.pdf · Chương 6: (trang 206 – trang 218) · Câu 13 (tr.48, đáp án tô vàng gốc — chưa xác minh độc lập)",
-      "why": "Đáp án lấy theo phương án được tô màu vàng trong tài liệu gốc Bài soạn TT HCM CK.pdf (Chương 6: (trang 206 – trang 218), Câu 13, tr.48). Chưa xác minh độc lập — bạn có thể tự đối chiếu thêm với Giáo trình TTHCM (2021)."
     },
     {
       "section": "6.1 Tư tưởng Hồ Chí Minh về văn hóa",
