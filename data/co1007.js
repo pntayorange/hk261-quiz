@@ -1,5 +1,5 @@
 // CO1007 - Cấu trúc rời rạc (Discrete Structures) Quiz Bank
-// Tổng hợp từ tài liệu môn học + BK-LMS HK242 + Đề thi GK/CK CO1007 (HK222, HK231, HK232)
+// Tổng hợp từ tài liệu môn học + BK-LMS HK242 + Đề thi GK/CK + Cheat Sheet + BTL A* HK261
 window.QUIZ_SUBJECTS = window.QUIZ_SUBJECTS || {};
 window.QUIZ_SUBJECTS["CO1007"] = {
   "code": "CO1007",
@@ -551,6 +551,21 @@ window.QUIZ_SUBJECTS["CO1007"] = {
       "source": "BK-LMS HK242 · Quiz 1 Logic / Ôn GK HK232 (Mã đề 2010)"
     },
     {
+      "section": "2.1 Predicate Logic & Quantifiers",
+      "q": "[BTL A* · Task 4] Trong bài toán điều hướng 8 hướng trên lưới M (ô 1 là vật cản), bước đi chéo từ (r, c) sang (r + Δr, c + Δc) (|Δr| = |Δc| = 1) chỉ hợp lệ (không cắt góc chéo) khi thỏa mãn vị từ logic nào?",
+      "options": [
+        "InBounds(r+Δr, c+Δc) ∧ (M[r+Δr][c+Δc] ≠ 1) ∧ (M[r+Δr][c] ≠ 1) ∧ (M[r][c+Δc] ≠ 1)",
+        "InBounds(r+Δr, c+Δc) ∧ (M[r+Δr][c+Δc] ≠ 1) ∧ ((M[r+Δr][c] ≠ 1) ∨ (M[r][c+Δc] ≠ 1))",
+        "InBounds(r+Δr, c+Δc) ∧ (M[r+Δr][c+Δc] ≠ 1)",
+        "(M[r+Δr][c] = 1) ∧ (M[r][c+Δc] = 1)"
+      ],
+      "key": [
+        0
+      ],
+      "why": "Luật chống cắt góc chéo yêu cầu ô đích hợp lệ VÀ cả hai ô kề trực giao (r+Δr, c) và (r, c+Δc) đồng thời không phải vật cản (phép hội ∧, không phải phép tuyển ∨).",
+      "source": "BTL CO1007 HK261 (Thuật toán A*) · Task 4 Multi-Terrain Navigation"
+    },
+    {
       "section": "2.2 Rules of Inference & Fallacies",
       "q": "Những cặp tiền đề và kết luận nào sau đây là quy tắc suy diễn hợp lệ (valid rules of inference)?",
       "options": [
@@ -942,6 +957,21 @@ window.QUIZ_SUBJECTS["CO1007"] = {
       "source": "Ôn thi Giữa kỳ CO1007 HK232 (Mã đề 2010)"
     },
     {
+      "section": "3.1 Methods of Proof",
+      "q": "Để chứng minh log₅(2) là số vô tỉ: giả sử log₅(2) = a/b (a, b ∈ ℤ⁺) ⇒ 5^a = 2^b. Vế trái 5^a luôn là số lẻ còn vế phải 2^b luôn là số chẵn (vì b ≥ 1), dẫn đến mâu thuẫn. Đây là phương pháp chứng minh nào?",
+      "options": [
+        "Chứng minh trực tiếp",
+        "Chứng minh phản đảo",
+        "Chứng minh phản chứng (Proof by Contradiction)",
+        "Chứng minh quy nạp"
+      ],
+      "key": [
+        2
+      ],
+      "why": "Giả sử điều cần chứng minh là sai (log₅(2) hữu tỉ) rồi suy ra một mâu thuẫn (số lẻ bằng số chẵn) chính là chứng minh phản chứng.",
+      "source": "CO1007 Note · Phương pháp chứng minh"
+    },
+    {
       "section": "3.2 Mathematical Induction",
       "q": "Nguyên lý quy nạp toán học thông thường (Weak Induction) chứng minh ∀n ≥ n₀, P(n) gồm hai bước nào?",
       "options": [
@@ -1208,6 +1238,21 @@ window.QUIZ_SUBJECTS["CO1007"] = {
       ],
       "why": "(1) Đúng vì (a, c) ∈ A × B nhưng (a, c) ∉ B × A; (2) Sai vì ∅ × A = ∅ ≠ A; (3) Sai vì {a} ⊆ A chứ không thuộc A; (4) Đúng vì mọi phần tử của A đều thuộc B.",
       "source": "Ôn thi Giữa kỳ CO1007 HK232 (Mã đề 2010)"
+    },
+    {
+      "section": "4.1 Sets & Cardinality",
+      "q": "[BTL A* · Task 5] Để tính đúng phí bẻ góc B = 0.5 khi định tuyến 8 hướng trên mạch PCB có tối đa |V| = 100 đỉnh, ta mở rộng không gian trạng thái thành tích Descartes S = V × D với D = {0, 1, ..., 8} (0: khởi đầu, 1..8: 8 hướng đi vào). Số trạng thái tối đa |S| bằng:",
+      "options": [
+        "109",
+        "800",
+        "900",
+        "1000"
+      ],
+      "key": [
+        2
+      ],
+      "why": "Theo lực lượng tích Descartes: |S| = |V × D| = |V| · |D| = 100 × 9 = 900 trạng thái.",
+      "source": "BTL CO1007 HK261 (Thuật toán A*) · Task 5 VLSI PCB Routing"
     },
     {
       "section": "4.2 Set Operations & Identities",
@@ -1635,6 +1680,21 @@ window.QUIZ_SUBJECTS["CO1007"] = {
       ],
       "why": "Với mọi x ∈ A, (g ◦ f)(x) = ⌊2x / 2⌋ = x, tức g ◦ f là ánh xạ đồng nhất trên A. Do đó (g ◦ f)⁻¹ = {(0,0), (1,1), (2,2), (3,3), (4,4)}.",
       "source": "BK-LMS HK242 · Quiz 2 Proof-Set-Function / Ôn GK HK232"
+    },
+    {
+      "section": "5.1 Functions, Injectivity, Surjectivity & Bijection",
+      "q": "[BTL A* · Task 5] Khi chuyển lưới PCB kích thước m × n = 6 × 8 thành đồ thị bằng song ánh φ(r, c) = r · n + c (chỉ số hàng r ∈ {0..5}, cột c ∈ {0..7}), chỉ số đỉnh u = 29 tương ứng với tọa độ (r, c) nào?",
+      "options": [
+        "(3, 5)",
+        "(4, 5)",
+        "(3, 6)",
+        "(5, 3)"
+      ],
+      "key": [
+        0
+      ],
+      "why": "Áp dụng hàm ngược φ⁻¹(u) = (⌊u / n⌋, u mod n) với n = 8: r = ⌊29 / 8⌋ = 3, c = 29 mod 8 = 5 ⇒ (3, 5). Kiểm tra: 3 × 8 + 5 = 29.",
+      "source": "BTL CO1007 HK261 (Thuật toán A*) · Task 5 VLSI PCB Routing"
     },
     {
       "section": "5.2 Sequences, Summations & Recursion",
@@ -2344,6 +2404,21 @@ window.QUIZ_SUBJECTS["CO1007"] = {
       "source": "Đề thi Cuối kỳ CO1007 HK222 (Mã đề 2221)"
     },
     {
+      "section": "7.1 Basic Counting & Inclusion-Exclusion",
+      "q": "Một trung tâm dữ liệu có 32 bộ định tuyến (routers), mỗi bộ định tuyến có 24 cổng mạng (ports). Theo quy tắc nhân, tổng số cổng mạng có trong trung tâm là:",
+      "options": [
+        "56",
+        "768",
+        "744",
+        "512"
+      ],
+      "key": [
+        1
+      ],
+      "why": "Theo quy tắc nhân (Product Rule): 32 × 24 = 768 cổng mạng.",
+      "source": "CO1007 Note · Quy tắc đếm cơ bản"
+    },
+    {
       "section": "7.2 Permutations & Combinations",
       "q": "Những đẳng thức tổ hợp nào sau đây luôn ĐÚNG (với 0 ≤ r ≤ n)?",
       "options": [
@@ -2526,6 +2601,21 @@ window.QUIZ_SUBJECTS["CO1007"] = {
       ],
       "why": "Tổ hợp lặp chọn 5 phần tử từ 7 loại: C(5 + 7 − 1, 5) = C(11, 5) = 462.",
       "source": "Đề thi Cuối kỳ CO1007 HK222 (Mã đề 2221)"
+    },
+    {
+      "section": "7.2 Permutations & Combinations",
+      "q": "Số nghiệm nguyên không âm của phương trình x₁ + x₂ + x₃ = 11 là bao nhiêu?",
+      "options": [
+        "66",
+        "78",
+        "55",
+        "132"
+      ],
+      "key": [
+        1
+      ],
+      "why": "Áp dụng công thức tổ hợp có lặp: C(n + r − 1, r) = C(3 + 11 − 1, 11) = C(13, 11) = C(13, 2) = 13 × 12 / 2 = 78.",
+      "source": "CO1007 Note · Tổ hợp có lặp"
     },
     {
       "section": "7.1 Bài tập nâng cao · Chia kẹo Euler có cận dưới & cận trên (Bù trừ)",
@@ -2916,6 +3006,66 @@ window.QUIZ_SUBJECTS["CO1007"] = {
       "source": "Đề thi Cuối kỳ CO1007 HK231 (Mã đề 3111)"
     },
     {
+      "section": "8.1 Axioms, Rules & Conditional Probability",
+      "q": "Cho không gian mẫu hữu hạn S có |S| = 5 kết quả sơ cấp. Tập tất cả các sự kiện Q = 2^S (σ-đại số đầy đủ trên S) chứa bao nhiêu sự kiện khác nhau?",
+      "options": [
+        "5",
+        "25",
+        "32",
+        "31"
+      ],
+      "key": [
+        2
+      ],
+      "why": "Mỗi sự kiện E là một tập con của không gian mẫu S (kể cả sự kiện rỗng ∅ và sự kiện chắc chắn S). Do đó |Q| = |2^S| = 2^5 = 32 sự kiện.",
+      "source": "CO1007 Cheat Sheet · Mục 1.2 Hàm xác suất & Không gian mẫu"
+    },
+    {
+      "section": "8.1 Axioms, Rules & Conditional Probability",
+      "q": "Ba tín hiệu giao thông A, B, C mở nối tiếp nhau: P(A mở) = 0.8; P(B mở | A mở) = 0.75; P(C mở | A và B cùng mở) = 0.5. Theo quy tắc dây chuyền (Chain Rule), xác suất cả ba tín hiệu cùng mở là:",
+      "options": [
+        "0.30",
+        "0.40",
+        "0.60",
+        "0.25"
+      ],
+      "key": [
+        0
+      ],
+      "why": "Áp dụng Chain Rule: P(X₁ ∩ X₂ ∩ X₃) = P(X₁) · P(X₂ | X₁) · P(X₃ | X₁ ∩ X₂) = 0.8 × 0.75 × 0.5 = 0.30.",
+      "source": "CO1007 Cheat Sheet · Mục 1.3 Quy tắc dây chuyền (Chain Rule)"
+    },
+    {
+      "section": "8.1 Axioms, Rules & Conditional Probability",
+      "q": "Biết P(A) = 0.2, P(B | A) = 0.9 và P(B | ¬A) = 0.1. Áp dụng công thức xác suất đầy đủ và định lý Bayes, giá trị P(A | B) bằng:",
+      "options": [
+        "0.692",
+        "0.180",
+        "0.260",
+        "0.900"
+      ],
+      "key": [
+        0
+      ],
+      "why": "P(B) = P(B|A)P(A) + P(B|¬A)P(¬A) = 0.9(0.2) + 0.1(0.8) = 0.18 + 0.08 = 0.26. Suy ra P(A|B) = 0.18 / 0.26 = 9/13 ≈ 0.692.",
+      "source": "CO1007 Cheat Sheet · Mục 1.1 Định lý Bayes & Xác suất đầy đủ"
+    },
+    {
+      "section": "8.1 Axioms, Rules & Conditional Probability",
+      "q": "[BTL A* · Task 3] Một tuyến đường gồm 3 cạnh độc lập có xác suất gặp rủi ro lần lượt là 0.04, 0.02 và 0.04. Xác suất đi trọn vẹn tuyến đường an toàn P_safe(path) bằng:",
+      "options": [
+        "0.9000",
+        "0.9032",
+        "0.1000",
+        "0.9600"
+      ],
+      "key": [
+        1
+      ],
+      "why": "Vì rủi ro các cạnh độc lập nhau, P_safe = (1 − 0.04)(1 − 0.02)(1 − 0.04) = 0.96 × 0.98 × 0.96 = 0.903168 ≈ 0.9032.",
+      "source": "BTL CO1007 HK261 (Thuật toán A*) · Task 3 Probabilistic Pathfinding"
+    },
+    {
       "section": "8.2 Random Variables, Expectation & Models",
       "q": "Cho biến ngẫu nhiên rời rạc X nhận các giá trị 0, 1, 2 với phân bố P(X=0) = 0.2, P(X=1) = 0.5, P(X=2) = 0.3. Kỳ vọng E[X] bằng bao nhiêu?",
       "options": [
@@ -3148,6 +3298,111 @@ window.QUIZ_SUBJECTS["CO1007"] = {
       "source": "Đề thi Cuối kỳ CO1007 HK231 (Mã đề 3111)"
     },
     {
+      "section": "8.2 Random Variables, Expectation & Models",
+      "q": "Cho biến ngẫu nhiên rời rạc X nhận giá trị {−1, 0, 2} với xác suất tương ứng {0.3, 0.2, 0.5}. Đặt Y = X² + 1. Kỳ vọng E[Y] bằng:",
+      "options": [
+        "3.3",
+        "2.3",
+        "2.8",
+        "3.0"
+      ],
+      "key": [
+        0
+      ],
+      "why": "Theo công thức kỳ vọng hàm của biến ngẫu nhiên E[g(X)] = ∑ g(x)p(x): E[X² + 1] = ((−1)²+1)(0.3) + (0²+1)(0.2) + (2²+1)(0.5) = 2(0.3) + 1(0.2) + 5(0.5) = 0.6 + 0.2 + 2.5 = 3.3.",
+      "source": "CO1007 Cheat Sheet · Mục 1.4 Kỳ vọng hàm của biến ngẫu nhiên"
+    },
+    {
+      "section": "8.2 Random Variables, Expectation & Models",
+      "q": "Cho hai biến ngẫu nhiên rời rạc ĐỘC LẬP X, Y với E[X] = 3 và E[Y] = 4. Giá trị của E[2X − 3Y + XY] bằng:",
+      "options": [
+        "6",
+        "−6",
+        "18",
+        "Không đủ dữ kiện để tính E[XY]"
+      ],
+      "key": [
+        0
+      ],
+      "why": "Do tính tuyến tính của kỳ vọng và tính độc lập (E[XY] = E[X]·E[Y]): E[2X − 3Y + XY] = 2(3) − 3(4) + 3×4 = 6 − 12 + 12 = 6.",
+      "source": "CO1007 Cheat Sheet · Mục 1.4 Quy tắc kỳ vọng"
+    },
+    {
+      "section": "8.2 Random Variables, Expectation & Models",
+      "q": "Cho biến ngẫu nhiên rời rạc X có bảng phân phối: P(X=1)=0.15, P(X=2)=0.25, P(X=3)=0.35, P(X=4)=0.25. Giá trị hàm phân phối tích lũy (CDF) tại x = 3, tức F(3) = P(X ≤ 3), bằng:",
+      "options": [
+        "0.35",
+        "0.75",
+        "0.40",
+        "0.60"
+      ],
+      "key": [
+        1
+      ],
+      "why": "Hàm phân phối tích lũy F(3) = P(X ≤ 3) = P(X=1) + P(X=2) + P(X=3) = 0.15 + 0.25 + 0.35 = 0.75.",
+      "source": "CO1007 Cheat Sheet · Mục 1.4 Hàm phân phối tích lũy (CDF)"
+    },
+    {
+      "section": "8.2 Random Variables, Expectation & Models",
+      "q": "Phát biểu nào sau đây phân biệt ĐÚNG giữa kỳ vọng của phân phối Bernoulli(p) và phân phối Hình học Geometric(p) (với 0 < p < 1)?",
+      "options": [
+        "Bernoulli(p) có kỳ vọng p; Geometric(p) có kỳ vọng 1/p (số phép thử trung bình đến khi thành công lần đầu).",
+        "Bernoulli(p) có kỳ vọng 1/p; Geometric(p) có kỳ vọng p.",
+        "Cả hai phân phối đều có kỳ vọng bằng p.",
+        "Bernoulli(p) có kỳ vọng p(1 − p); Geometric(p) có kỳ vọng 1/(1 − p)."
+      ],
+      "key": [
+        0
+      ],
+      "why": "Với X ~ Bernoulli(p), E[X] = 1·p + 0·(1−p) = p. Còn 1/p là kỳ vọng của phân phối Hình học (số phép thử Bernoulli độc lập trung bình cho đến lần thành công đầu tiên).",
+      "source": "CO1007 Cheat Sheet · Mục 1.5 Phân phối Bernoulli (Lưu ý hiệu đính)"
+    },
+    {
+      "section": "8.2 Random Variables, Expectation & Models",
+      "q": "Gọi I_A là biến chỉ thị (indicator) của biến cố A (I_A = 1 nếu A xảy ra, I_A = 0 nếu A không xảy ra). Khẳng định nào sau đây luôn ĐÚNG?",
+      "options": [
+        "E[I_A] = P(A) và Var(I_A) = P(A)(1 − P(A))",
+        "E[I_A] = 1 − P(A) và Var(I_A) = P(A)²",
+        "E[I_A] = 1 / P(A) với mọi P(A) > 0",
+        "E[I_A + I_B] = P(A) + P(B) chỉ khi A và B độc lập"
+      ],
+      "key": [
+        0
+      ],
+      "why": "I_A ~ Bernoulli(P(A)) nên E[I_A] = P(A) và Var(I_A) = P(A)(1 − P(A)). Tính tuyến tính E[I_A + I_B] = P(A) + P(B) đúng ngay cả khi A, B không độc lập.",
+      "source": "CO1007 Cheat Sheet · Mục 1.4 Biến chỉ thị (Indicator)"
+    },
+    {
+      "section": "8.2 Random Variables, Expectation & Models",
+      "q": "[BTL A* · Task 3] Xét hai tuyến đường từ Start đến Goal với chi phí kỳ vọng g(path) = ∑ [d(e) + λ · P_risk(e)]: Tuyến A có tổng độ dài 20 và tổng rủi ro 1.20; Tuyến B có tổng độ dài 31 và tổng rủi ro 0.10. Ngưỡng phạt rủi ro λ* để hai tuyến có chi phí kỳ vọng bằng nhau là:",
+      "options": [
+        "λ* = 5.0",
+        "λ* = 10.0",
+        "λ* = 11.0",
+        "λ* = 15.0"
+      ],
+      "key": [
+        1
+      ],
+      "why": "Giải phương trình g_A(λ*) = g_B(λ*): 20 + 1.20λ* = 31 + 0.10λ* ⇔ 1.10λ* = 11 ⇔ λ* = 10.0. Khi λ > 10.0, A* tự động chọn tuyến B an toàn hơn.",
+      "source": "BTL CO1007 HK261 (Thuật toán A*) · Task 3 Probabilistic Pathfinding"
+    },
+    {
+      "section": "8.2 Random Variables, Expectation & Models",
+      "q": "[BTL A* · Task 3] Xét hai tuyến đường: Tuyến 1 dài 15 km với tổng rủi ro 0.8; Tuyến 2 dài 24 km với tổng rủi ro 0.2. Với tham số phạt λ = 20, thuật toán A* sẽ chọn tuyến nào và tổng chi phí kỳ vọng bằng bao nhiêu?",
+      "options": [
+        "Tuyến 1 với chi phí kỳ vọng 31",
+        "Tuyến 2 với chi phí kỳ vọng 28",
+        "Tuyến 1 với chi phí kỳ vọng 28",
+        "Hai tuyến có chi phí kỳ vọng bằng nhau là 30"
+      ],
+      "key": [
+        1
+      ],
+      "why": "Tại λ = 20: g₁ = 15 + 20(0.8) = 31; g₂ = 24 + 20(0.2) = 28. Vì 28 < 31 nên A* chọn Tuyến 2 với chi phí kỳ vọng 28.",
+      "source": "BTL CO1007 HK261 (Thuật toán A*) · Task 3 Probabilistic Pathfinding"
+    },
+    {
       "section": "8.1 Axioms, Rules & Conditional Probability",
       "q": "Chọn ngẫu nhiên x, y, z độc lập và đồng đều từ tập {0, 1, ..., p − 1} (với p là số nguyên tố lẻ). Xác suất để x + y + z ≡ 1 (mod p) là:",
       "options": [
@@ -3257,6 +3512,22 @@ window.QUIZ_SUBJECTS["CO1007"] = {
       ],
       "why": "Xác suất dương tính ở xét nghiệm 1 là P(+) = (1/500)·1 + (499/500)·0.01 = 0.002 + 0.00998 = 0.01198 ≈ 0.012. Chi phí kỳ vọng = 100 + 10000 × 0.01198 = $219.8 ≈ $220.",
       "source": "Đề thi Cuối kỳ CO1007 HK231 (Mã đề 3111)",
+      "level": "advanced"
+    },
+    {
+      "section": "8.2 Random Variables, Expectation & Models",
+      "q": "[BTL A* · Task 3] Tuyến A gồm 2 cạnh độc lập, mỗi cạnh có xác suất rủi ro p = 0.60 và hệ số phạt λ = 10. Với biến chi phí ngẫu nhiên C_e = d(e) + λ·B_e (B_e ~ Bernoulli(p)), phương sai tổng chi phí V[C_A] của Tuyến A bằng:",
+      "options": [
+        "24",
+        "48",
+        "120",
+        "12"
+      ],
+      "key": [
+        1
+      ],
+      "why": "Phương sai trên mỗi cạnh là Var(d(e) + λB_e) = λ² · p(1 − p) = 10² × 0.6 × 0.4 = 24. Do 2 cạnh độc lập, V[C_A] = 24 + 24 = 48.",
+      "source": "BTL CO1007 HK261 (Thuật toán A*) · Task 3 Probabilistic Pathfinding",
       "level": "advanced"
     },
     {
@@ -3452,6 +3723,21 @@ window.QUIZ_SUBJECTS["CO1007"] = {
       "source": "Đề thi Cuối kỳ CO1007 HK222 (Mã đề 2221)"
     },
     {
+      "section": "9.1 Graph Terminology & Handshaking Theorem",
+      "q": "Một đa đồ thị vô hướng có 5 đỉnh, gồm 6 cạnh thường và 2 khuyên (self-loops). Theo định lý bắt tay (mỗi khuyên đóng góp 2 vào bậc đỉnh), tổng bậc của tất cả 5 đỉnh bằng:",
+      "options": [
+        "12",
+        "14",
+        "16",
+        "18"
+      ],
+      "key": [
+        2
+      ],
+      "why": "Tổng số cạnh |E| = 6 + 2 = 8. Mỗi cạnh thường đóng góp 2 (1 cho mỗi đầu mút) và mỗi khuyên đóng góp 2 vào đỉnh chứa nó, nên ∑ deg(v) = 2|E| = 2 × 8 = 16.",
+      "source": "CO1007 Cheat Sheet · Mục 2.1 Quy tắc bậc & Khuyên (Loop)"
+    },
+    {
       "section": "9.2 Planar Graphs, Representations & Isomorphism",
       "q": "Cho một đơn đồ thị phẳng liên thông G có v đỉnh, e cạnh và chia mặt phẳng thành r miền (regions). Công thức Euler phát biểu mối liên hệ nào?",
       "options": [
@@ -3579,6 +3865,22 @@ window.QUIZ_SUBJECTS["CO1007"] = {
       ],
       "source": "CO1007 · Bài tập nâng cao · Chương 9",
       "why": "• (A) (5, 4, 3, 2, 1, 1): bỏ 5, trừ 1 vào 5 số còn lại → (3, 2, 1, 0, 0). Bỏ 3, trừ 1 vào 3 số kế → (1, 0, −1, 0) xuất hiện số âm ⇒ KHÔNG là dãy bậc.\n• (B) (4, 4, 3, 3, 2, 2): bỏ 4 → (3, 2, 2, 1, 2) sắp xếp (3, 2, 2, 2, 1) → bỏ 3 → (1, 1, 1, 1) → bỏ 1 → (0, 1, 1) → (0, 0) ⇒ LÀ dãy bậc.\n• (C) (5, 5, 3, 3, 2, 2): bỏ 5 → (4, 2, 2, 1, 1) → bỏ 4 → (1, 1, 0, 0) → bỏ 1 → (0, 0, 0) ⇒ LÀ dãy bậc.\n• (D) (5, 4, 3, 3, 2, 2): tổng bậc = 19 (lẻ), vi phạm định lý bắt tay (Σ deg = 2e chẵn) ⇒ KHÔNG là dãy bậc.",
+      "level": "advanced"
+    },
+    {
+      "section": "9.1 Graph Terminology & Handshaking Theorem",
+      "q": "Áp dụng điều kiện Erdős–Gallai ∑_{i=1}^{k} d_i ≤ k(k − 1) + ∑_{i=k+1}^{n} min(d_i, k) cho dãy bậc (5, 5, 4, 2, 1, 1) tại k = 2. Kết luận nào đúng?",
+      "options": [
+        "Vi phạm điều kiện vì vế trái = 10 > vế phải = 8, nên không phải dãy bậc đơn đồ thị.",
+        "Thỏa điều kiện vì vế trái = 10 ≤ vế phải = 10, nên là dãy bậc đơn đồ thị.",
+        "Vi phạm vì tổng bậc là số lẻ.",
+        "Thỏa điều kiện vì bậc lớn nhất nhỏ hơn 6."
+      ],
+      "key": [
+        0
+      ],
+      "why": "Với k = 2: vế trái = d₁ + d₂ = 5 + 5 = 10. Vế phải = 2(2 − 1) + min(4,2) + min(2,2) + min(1,2) + min(1,2) = 2 + 2 + 2 + 1 + 1 = 8. Vì 10 > 8 nên vi phạm Erdős–Gallai.",
+      "source": "CO1007 Cheat Sheet · Mục 2.1 Điều kiện Erdős–Gallai",
       "level": "advanced"
     },
     {
@@ -3982,6 +4284,126 @@ window.QUIZ_SUBJECTS["CO1007"] = {
       "source": "Đề thi Cuối kỳ CO1007 HK222 (Mã đề 2221)"
     },
     {
+      "section": "10.2 Shortest Paths & Graph Coloring",
+      "q": "[BTL A* · Task 1] Trong mạng Mesh với chi phí bước chuyển Cost(u → v) = W[u][v] + 0.1 × deg(v), xét đồ thị 5 đỉnh có các cạnh W[0][1]=2.0, W[0][2]=3.5, W[1][2]=2.5, W[1][3]=1.5, W[2][4]=3.0, W[3][4]=2.5. Chi phí bước chuyển Cost(0 → 1) và Cost(1 → 3) lần lượt là:",
+      "options": [
+        "2.3 và 1.7",
+        "2.2 và 1.8",
+        "2.3 và 1.8",
+        "2.0 và 1.5"
+      ],
+      "key": [
+        0
+      ],
+      "why": "Bậc các đỉnh: deg(1) = 3 (kề 0, 2, 3) và deg(3) = 2 (kề 1, 4). Do đó Cost(0 → 1) = 2.0 + 0.1×3 = 2.3 và Cost(1 → 3) = 1.5 + 0.1×2 = 1.7.",
+      "source": "BTL CO1007 HK261 (Thuật toán A*) · Task 1 Mesh Network"
+    },
+    {
+      "section": "10.2 Shortest Paths & Graph Coloring",
+      "q": "[BTL A* · Task 1] Trong bài toán định tuyến Mesh Network, ta định nghĩa heuristic h(u) = d_BFS(u, goal) × w_min (với w_min là trọng số cạnh dương nhỏ nhất toàn mạng và d_BFS tính bằng BFS ngược từ đích). Vì sao h(u) đảm bảo thuật toán A* luôn tìm được đường đi tối ưu?",
+      "options": [
+        "Vì h(u) luôn thỏa tính chấp nhận được h(u) ≤ h*(u) và nhất quán h(u) ≤ Cost(u → v) + h(v) với mọi cạnh (u, v).",
+        "Vì h(u) luôn lớn hơn h*(u) nên cắt tỉa được tất cả các đỉnh không cần thiết.",
+        "Vì BFS ngược đã tìm sẵn đường đi ngắn nhất có trọng số nên A* không cần xét lại.",
+        "Vì hệ số tắc nghẽn 0.1 × deg(v) luôn bằng 0 trên đồ thị liên thông."
+      ],
+      "key": [
+        0
+      ],
+      "why": "Mọi đường đi từ u đến đích qua ít nhất d_BFS(u, goal) cạnh và mỗi cạnh tốn Cost(x→y) ≥ W[x][y] ≥ w_min, nên h(u) ≤ h*(u). Ngoài ra d_BFS(u, g) ≤ 1 + d_BFS(v, g) ⇒ h(u) ≤ w_min + h(v) ≤ Cost(u→v) + h(v) (nhất quán).",
+      "source": "BTL CO1007 HK261 (Thuật toán A*) · Task 1 Mesh Network"
+    },
+    {
+      "section": "10.2 Shortest Paths & Graph Coloring",
+      "q": "[BTL A* · Task 1] Với mạng Mesh 5 đỉnh (W[0][1]=2.0, W[0][2]=3.5, W[1][2]=2.5, W[1][3]=1.5, W[2][4]=3.0, W[3][4]=2.5; start=0, goal=4) và chi phí bước W[u][v] + 0.1·deg(v), tổng chi phí g(4) của đường đi tối ưu 0 → 1 → 3 → 4 là:",
+      "options": [
+        "6.0",
+        "6.7",
+        "7.0",
+        "6.5"
+      ],
+      "key": [
+        1
+      ],
+      "why": "deg(1)=3, deg(3)=2, deg(4)=2. Chi phí từng chặng: 0→1 là 2.0 + 0.3 = 2.3; 1→3 là 1.5 + 0.2 = 1.7 (g(3)=4.0); 3→4 là 2.5 + 0.2 = 2.7 ⇒ g(4) = 6.7 (nhỏ hơn nhánh 0→2→4 tốn 3.8 + 3.2 = 7.0).",
+      "source": "BTL CO1007 HK261 (Thuật toán A*) · Task 1 Mesh Network"
+    },
+    {
+      "section": "10.2 Shortest Paths & Graph Coloring",
+      "q": "[BTL A* · Task 1] Trong hàng đợi ưu tiên (min-heap) của A*, giả sử tại một bước có hai trạng thái (u=1: g=2.3, h=3.0, f=5.3) và (u=2: g=3.8, h=1.5, f=5.3) cùng có giá trị f nhỏ nhất. Theo quy tắc phá hòa chuẩn của A* (ưu tiên h nhỏ hơn khi f bằng nhau), đỉnh nào được lấy ra trước?",
+      "options": [
+        "Đỉnh 2, vì có h(2) = 1.5 < h(1) = 3.0 (gần đích hơn).",
+        "Đỉnh 1, vì có g(1) = 2.3 < g(2) = 3.8.",
+        "Đỉnh 1, vì chỉ số đỉnh 1 < 2 được xét trước giá trị h.",
+        "Cả hai đỉnh đều bị loại khỏi tập mở."
+      ],
+      "key": [
+        0
+      ],
+      "why": "Khi hai nút hòa nhau về f = g + h, ưu tiên nút có h nhỏ hơn (tức g lớn hơn, ước lượng gần đích hơn) giúp hướng tìm kiếm tiến thẳng về đích nhanh hơn.",
+      "source": "BTL CO1007 HK261 (Thuật toán A*) · Task 1 & StateComparator"
+    },
+    {
+      "section": "10.2 Shortest Paths & Graph Coloring",
+      "q": "[BTL A* · Task 2] Tàu lặn AUV di chuyển từ trạm u = (10, 5, 30) sang trạm v = (20, 20, 50) trên cạnh có trọng số năng lượng cơ sở w(u, v) = 18. Với công thức chi phí độ sâu Cost(u → v) = w(u, v) × (1 + |z_v − z_u| / 100), chi phí bước di chuyển này bằng:",
+      "options": [
+        "18.0",
+        "21.6",
+        "23.4",
+        "27.0"
+      ],
+      "key": [
+        1
+      ],
+      "why": "Độ chênh độ sâu |z_v − z_u| = |50 − 30| = 20. Hệ số áp suất = 1 + 20/100 = 1.2 ⇒ Cost(u → v) = 18 × 1.2 = 21.6.",
+      "source": "BTL CO1007 HK261 (Thuật toán A*) · Task 2 AUV 3D Navigation"
+    },
+    {
+      "section": "10.2 Shortest Paths & Graph Coloring",
+      "q": "[BTL A* · Task 2] Cho trạm hiện tại n = (20, 20, 50) và trạm đích g = (30, 30, 80). Giá trị ba hàm heuristic 3D theo chuẩn L₁ (Manhattan), L₂ (Euclidean) và L_∞ (Chebyshev) lần lượt là:",
+      "options": [
+        "50, √1100 (≈ 33.17), và 30",
+        "30, √1100 (≈ 33.17), và 50",
+        "50, 30, và √1100 (≈ 33.17)",
+        "40, 30, và 20"
+      ],
+      "key": [
+        0
+      ],
+      "why": "Δx = 10, Δy = 10, Δz = 30. L₁ = 10 + 10 + 30 = 50; L₂ = √(10² + 10² + 30²) = √1100 ≈ 33.17; L_∞ = max(10, 10, 30) = 30.",
+      "source": "BTL CO1007 HK261 (Thuật toán A*) · Task 2 AUV 3D Navigation"
+    },
+    {
+      "section": "10.2 Shortest Paths & Graph Coloring",
+      "q": "[BTL A* · Task 4] Trên bản đồ lưới 8 hướng, đất bằng (0) có chi phí cơ sở 1.0, đầm lầy (2) có chi phí cơ sở 2.0; hướng thẳng nhân hệ số 1.0 và hướng chéo nhân hệ số 1.5. Chi phí của một bước đi CHÉO vào ô đầm lầy bằng bao nhiêu?",
+      "options": [
+        "2.0",
+        "2.5",
+        "3.0",
+        "3.5"
+      ],
+      "key": [
+        2
+      ],
+      "why": "Chi phí bước = hệ số hướng × chi phí cơ sở ô đích = 1.5 × 2.0 = 3.0.",
+      "source": "BTL CO1007 HK261 (Thuật toán A*) · Task 4 Multi-Terrain Navigation"
+    },
+    {
+      "section": "10.2 Shortest Paths & Graph Coloring",
+      "q": "[BTL A* · Task 5] Xét đường mạch PCB đi qua chuỗi ô: (0,0) → (1,0) [Down] → (2,1) [Down-Right] → (3,2) [Down-Right] → (4,3) [Down-Right] → (4,4) [Right]. Biết bước thẳng tốn 1.0, bước chéo tốn 1.5, đổi hướng cộng phí bẻ góc 0.5 (bước đầu từ trạng thái khởi đầu không phạt). Tổng chi phí g của đường mạch bằng:",
+      "options": [
+        "6.5",
+        "7.0",
+        "7.5",
+        "8.0"
+      ],
+      "key": [
+        2
+      ],
+      "why": "Bước 1 (Down): 1.0 + 0 = 1.0; Bước 2 (Down-Right, đổi hướng): 1.5 + 0.5 = 2.0 (g=3.0); Bước 3 (Down-Right, giữ hướng): 1.5 (g=4.5); Bước 4 (Down-Right, giữ hướng): 1.5 (g=6.0); Bước 5 (Right, đổi hướng): 1.0 + 0.5 = 1.5 ⇒ Tổng g = 7.5.",
+      "source": "BTL CO1007 HK261 (Thuật toán A*) · Task 5 VLSI PCB Routing"
+    },
+    {
       "section": "10.1 Bài tập nâng cao · Thuật toán Dijkstra tìm đường đi ngắn nhất",
       "q": "Cho đồ thị vô hướng có trọng số dương gồm 6 đỉnh {A, B, C, D, E, F} và các cạnh (đỉnh, đỉnh, trọng số):\n(A,B,4), (A,C,2), (B,C,1), (B,D,5), (C,D,8), (C,E,10), (D,E,2), (D,F,6), (E,F,3).\nÁp dụng thuật toán Dijkstra từ đỉnh nguồn A, độ dài đường đi ngắn nhất từ A đến F và đường đi tương ứng là gì?",
       "options": [
@@ -4059,6 +4481,54 @@ window.QUIZ_SUBJECTS["CO1007"] = {
       ],
       "source": "CO1007 · Bài tập nâng cao · Chương 10",
       "why": "• Kiểm tra (A) Sai: K_{3,4} có 3 đỉnh bậc 4 và 4 đỉnh bậc 3 (4 đỉnh bậc lẻ > 2), nên không có cả chu trình lẫn đường đi Euler.\n• Kiểm tra (B) Đúng: Q₃ có chu trình Hamilton (mã Gray 3-bit: 000→001→011→010→110→111→101→100→000), nhưng mọi đỉnh đều có bậc 3 (8 đỉnh bậc lẻ) nên không có chu trình Euler.\n• Kiểm tra (C) Sai: K₅ có mọi đỉnh bậc 4 (chẵn) nên có chu trình Euler, và là đồ thị đầy đủ n = 5 ≥ 3 nên luôn có chu trình Hamilton.\n• Kiểm tra (D) Sai: K_{3,4} là đồ thị hai phía với hai phân hoạch khác kích thước (3 ≠ 4) nên không thể có chu trình Hamilton.",
+      "level": "advanced"
+    },
+    {
+      "section": "10.2 Shortest Paths & Graph Coloring",
+      "q": "[BTL A* · Task 2] Với ba hàm heuristic 3D h₁ (Manhattan), h₂ (Euclidean), h₃ (Chebyshev) trên cùng hai điểm bất kỳ trong ℝ³, bất đẳng thức nào luôn ĐÚNG và nhận xét nào về tính trội (dominance) là chính xác?",
+      "options": [
+        "0 ≤ h₃(n) ≤ h₂(n) ≤ h₁(n); khi w(u, v) ≥ d_Euclidean(u, v), h₂ trội hơn h₃ và cùng chấp nhận được, còn h₁ có thể không chấp nhận được.",
+        "0 ≤ h₁(n) ≤ h₂(n) ≤ h₃(n); h₁ luôn chấp nhận được và tối ưu nhất.",
+        "0 ≤ h₂(n) ≤ h₃(n) ≤ h₁(n); chỉ có h₃ chấp nhận được.",
+        "h₁(n) = h₂(n) = h₃(n) với mọi cặp điểm có Δz > 0."
+      ],
+      "key": [
+        0
+      ],
+      "why": "Vì Δx, Δy, Δz ≥ 0 nên max(Δx,Δy,Δz)² ≤ Δx²+Δy²+Δz² ≤ (Δx+Δy+Δz)² ⇒ h₃ ≤ h₂ ≤ h₁. Do h₂ ≤ h* và h₂ ≥ h₃, Euclidean trội hơn Chebyshev (mở rộng ít nút hơn) mà vẫn đảm bảo tối ưu; còn Manhattan có thể vượt Euclidean tới √3 lần.",
+      "source": "BTL CO1007 HK261 (Thuật toán A*) · Task 2 AUV 3D Navigation",
+      "level": "advanced"
+    },
+    {
+      "section": "10.2 Shortest Paths & Graph Coloring",
+      "q": "[BTL A* · Task 4] Trên bản đồ lưới 8 hướng (bước thẳng tốn ≥ 1.0, bước chéo tốn ≥ 1.5), vì sao hàm heuristic Chebyshev h = max(|Δr|, |Δc|) luôn chấp nhận được (admissible), còn Manhattan h = |Δr| + |Δc| thì KHÔNG?",
+      "options": [
+        "Mỗi bước di chuyển giảm Chebyshev tối đa 1 (≤ chi phí bước ≥ 1.0), còn 1 bước chéo tốn 1.5 nhưng có thể giảm Manhattan tới 2 (> 1.5).",
+        "Vì Chebyshev luôn lớn hơn Manhattan tại mọi ô trên lưới.",
+        "Vì Manhattan không tính được cho tọa độ số nguyên.",
+        "Vì mỗi bước chéo làm tăng giá trị Chebyshev lên 1.5."
+      ],
+      "key": [
+        0
+      ],
+      "why": "Trên lưới 8 hướng, 1 bước đi chéo tốn 1.5 (đất bằng) nhưng giảm |Δr| + |Δc| tới 2, nên Manhattan đánh giá vượt chi phí thực h* (không chấp nhận được). Ngược lại, Chebyshev giảm tối đa 1 mỗi bước nên luôn ≤ h*.",
+      "source": "BTL CO1007 HK261 (Thuật toán A*) · Task 4 Multi-Terrain Navigation",
+      "level": "advanced"
+    },
+    {
+      "section": "10.2 Shortest Paths & Graph Coloring",
+      "q": "[BTL A* · Task 5] Vì sao trong bài toán định tuyến PCB có phí bẻ góc B = 0.5, nếu chỉ lưu một giá trị g[u] duy nhất cho mỗi đỉnh u (không lưu hướng vào d_prev) thì thuật toán A* có thể trả về kết quả SAI?",
+      "options": [
+        "Vì hai đường đi tới cùng đỉnh u từ hai hướng khác nhau có thể dẫn tới chi phí khác nhau ở bước tiếp theo (một đường đi thẳng tiếp không bị phạt, đường kia phải bẻ góc +0.5), phá vỡ cấu trúc con tối ưu nếu chỉ giữ 1 giá trị g[u].",
+        "Vì ma trận trọng số W[u][v] không còn đối xứng khi có phí bẻ góc.",
+        "Vì hàm heuristic Chebyshev sẽ trả về giá trị âm nếu không lưu hướng vào.",
+        "Vì đồ thị lưới 8 hướng không liên thông nếu thiếu hướng vào."
+      ],
+      "key": [
+        0
+      ],
+      "why": "Một đường đi tới u hơi dài hơn nhưng đang đúng hướng tới đích có thể tránh được phí bẻ góc 0.5 ở bước sau và trở thành đường tối ưu toàn cục. Lưu trạng thái (u, d_prev) trong V × D khôi phục cấu trúc con tối ưu.",
+      "source": "BTL CO1007 HK261 (Thuật toán A*) · Task 5 VLSI PCB Routing",
       "level": "advanced"
     },
     {
@@ -4234,6 +4704,21 @@ window.QUIZ_SUBJECTS["CO1007"] = {
       ],
       "why": "Theo công thức Cayley, số cây khung có nhãn của K_n là n^(n−2). Với n = 5: 5^(5−2) = 5³ = 125 cây khung.",
       "source": "BK-LMS HK242 · Quiz 5 Graph & Tree"
+    },
+    {
+      "section": "11.1 Trees, Rooted Trees & Properties",
+      "q": "Một cây tam phân đầy đủ (full 3-ary tree) có chiều cao h = 4. Số lượng lá TỐI ĐA mà cây có thể đạt được và số đỉnh nội tương ứng khi đạt tối đa lá là:",
+      "options": [
+        "81 lá và 40 đỉnh nội",
+        "81 lá và 27 đỉnh nội",
+        "64 lá và 31 đỉnh nội",
+        "243 lá và 121 đỉnh nội"
+      ],
+      "key": [
+        0
+      ],
+      "why": "Cây m-phân chiều cao h có tối đa L = m^h = 3⁴ = 81 lá. Từ công thức L = (m − 1)i + 1 ⇒ 81 = 2i + 1 ⇒ i = 40 đỉnh nội (tổng số đỉnh n = 3(40) + 1 = 121).",
+      "source": "CO1007 Cheat Sheet · Mục 3.4 Cây m-phân"
     },
     {
       "section": "11.2 Traversals, BST, Decision Trees & MST",
@@ -4443,6 +4928,21 @@ window.QUIZ_SUBJECTS["CO1007"] = {
       "source": "Đề thi Cuối kỳ CO1007 HK232 (Mã đề 3111)"
     },
     {
+      "section": "11.2 Traversals, BST, Decision Trees & MST",
+      "q": "Khi chèn lần lượt các khóa 50, 30, 70, 20, 40, 60, 80 vào một cây tìm kiếm nhị phân (BST) ban đầu rỗng, kết quả duyệt trung thứ tự (In-order) của BST là:",
+      "options": [
+        "50, 30, 20, 40, 70, 60, 80",
+        "20, 30, 40, 50, 60, 70, 80",
+        "20, 40, 30, 60, 80, 70, 50",
+        "50, 30, 70, 20, 40, 60, 80"
+      ],
+      "key": [
+        1
+      ],
+      "why": "Tính chất cơ bản của BST: mọi đỉnh con trái đều nhỏ hơn gốc và mọi đỉnh con phải đều lớn hơn gốc, nên duyệt In-order (Trái → Gốc → Phải) luôn trả về dãy khóa sắp xếp tăng dần.",
+      "source": "CO1007 Cheat Sheet · Mục 3.1 & 3.3 BST & Duyệt cây"
+    },
+    {
       "section": "11.1 Bài tập nâng cao · Cây khung nhỏ nhất (Thuật toán Kruskal)",
       "q": "Cho đồ thị liên thông có trọng số gồm 6 đỉnh {A, B, C, D, E, F} và 10 cạnh:\n(E,F,1), (B,C,2), (A,C,3), (A,B,4), (C,D,5), (B,E,6), (C,E,7), (A,D,8), (D,F,9), (C,F,10).\nTổng trọng số của cây khung nhỏ nhất (MST) tìm được bằng thuật toán Kruskal là bao nhiêu?",
       "options": [
@@ -4472,6 +4972,22 @@ window.QUIZ_SUBJECTS["CO1007"] = {
       ],
       "why": "Cây m-phân cân bằng chiều cao h = 4 có số lá l thỏa m^(h−1) < l ≤ m^h, tức m³ < 81 ≤ m⁴. Với m = 3: 27 < 81 ≤ 81 (thỏa mãn!). Với m ≥ 4 thì m³ ≥ 64 < 81... khoan: 4³ = 64 < 81 ≤ 256 cũng thỏa bất đẳng thức, nhưng với cây FULL m-ary cân bằng thì l = 81 ≡ 1 (mod m−1) ⇒ (m − 1) | 80: m = 3 cho 2|80 (nhận), m = 4 cho 3 không chia hết 80 (loại!), m = 5 cho 5³ = 125 > 81 (loại!). Vậy duy nhất m = 3!",
       "source": "Đề thi Cuối kỳ CO1007 HK231 (Mã đề 3111)",
+      "level": "advanced"
+    },
+    {
+      "section": "11.1 Trees, Rooted Trees & Properties",
+      "q": "Cho cây m-phân đầy đủ có tổng cộng n = 100 đỉnh với m = 3. Áp dụng công thức cận dưới chiều cao theo tổng số đỉnh h ≥ ⌈log_m(n(m − 1) + 1)⌉ − 1, chiều cao tối thiểu có thể của cây là:",
+      "options": [
+        "4",
+        "5",
+        "6",
+        "3"
+      ],
+      "key": [
+        0
+      ],
+      "why": "Ta có n(m − 1) + 1 = 100(2) + 1 = 201. Vì 3⁴ = 81 < 201 ≤ 243 = 3⁵ nên ⌈log₃(201)⌉ = 5. Do đó h ≥ 5 − 1 = 4.",
+      "source": "CO1007 Cheat Sheet · Mục 3.4 Hiệu đính công thức chiều cao cây m-phân",
       "level": "advanced"
     },
     {
