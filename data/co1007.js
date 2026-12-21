@@ -1,5 +1,5 @@
-// CO1007 - Cấu trúc rời rạc (Discrete Structures) Quiz Bank
-// Tổng hợp từ tài liệu môn học + BK-LMS HK242 + Đề thi GK/CK + Cheat Sheet + BTL A* HK261
+// CO1007 - Cấu trúc rời rạc (Discrete Structures) Quiz Bank (100% 1-đáp-án)
+// Tổng hợp từ tài liệu môn học + BK-LMS HK242 + Đề thi GK/CK (HK172–HK232) + Cheat Sheet + BTL A* HK261
 window.QUIZ_SUBJECTS = window.QUIZ_SUBJECTS || {};
 window.QUIZ_SUBJECTS["CO1007"] = {
   "code": "CO1007",
@@ -22,16 +22,15 @@ window.QUIZ_SUBJECTS["CO1007"] = {
   "bank": [
     {
       "section": "1.1 Propositional Logic",
-      "q": "Trong các phát biểu sau, những phát biểu nào là mệnh đề (proposition)?",
+      "q": "Trong các phát biểu sau, phát biểu nào là MỆNH ĐỀ (proposition)?",
       "options": [
         "2 + 3 = 6.",
         "Hãy đóng cửa lại!",
         "x + 1 = 5.",
-        "Hà Nội là thủ đô của Việt Nam."
+        "Bạn đã ăn cơm chưa?"
       ],
       "key": [
-        0,
-        3
+        0
       ],
       "source": "ds1propositional.pdf · Chương 1. Logic mệnh đề · trang PDF 6–7",
       "why": "Mệnh đề là câu khẳng định có giá trị chân lý xác định (đúng hoặc sai). '2 + 3 = 6' là mệnh đề sai; câu mệnh lệnh và câu chứa biến tự do x chưa xác định chân trị không phải mệnh đề."
@@ -53,7 +52,7 @@ window.QUIZ_SUBJECTS["CO1007"] = {
     },
     {
       "section": "1.1 Propositional Logic",
-      "q": "Những cách diễn đạt tiếng Anh nào sau đây tương đương với mệnh đề kéo theo p → q?",
+      "q": "Cách diễn đạt tiếng Anh nào sau đây KHÔNG tương đương với mệnh đề kéo theo p → q?",
       "options": [
         "p only if q.",
         "q is necessary for p.",
@@ -61,25 +60,22 @@ window.QUIZ_SUBJECTS["CO1007"] = {
         "q whenever p."
       ],
       "key": [
-        0,
-        1,
-        3
+        2
       ],
       "source": "ds1propositional.pdf · Chương 1. Logic mệnh đề · trang PDF 12",
       "why": "'p only if q', 'q is necessary for p' và 'q whenever p' đều diễn đạt p → q. Riêng 'p is necessary for q' tương ứng với q → p."
     },
     {
       "section": "1.1 Propositional Logic",
-      "q": "Khi p đúng (T) và q sai (F), những biểu thức nào sau đây nhận giá trị ĐÚNG (T)?",
+      "q": "Khi p đúng (T) và q sai (F), biểu thức nào sau đây nhận giá trị ĐÚNG (T)?",
       "options": [
         "p → q.",
         "p ⊕ q.",
         "p ↔ q.",
-        "q → p."
+        "¬p ∨ q."
       ],
       "key": [
-        1,
-        3
+        1
       ],
       "source": "ds1propositional.pdf · Chương 1. Logic mệnh đề · trang PDF 9–15",
       "why": "Với p = T, q = F: p ⊕ q = T (hai vế khác chân trị), q → p = (F → T) = T. Còn p → q = F và p ↔ q = F."
@@ -180,12 +176,11 @@ window.QUIZ_SUBJECTS["CO1007"] = {
       "options": [
         "(p ∧ (p → q)) → q.",
         "p ∧ ¬p.",
-        "(p → q) ↔ (¬q → ¬p).",
+        "(p → q) ↔ (q → p).",
         "(p ∨ q) → p."
       ],
       "key": [
-        0,
-        2
+        0
       ],
       "source": "ds1propositional.pdf · Chương 1. Logic mệnh đề · trang PDF 23–28",
       "why": "(p ∧ (p → q)) → q (Modus Ponens) và (p → q) ↔ (¬q → ¬p) (luật phản đảo) luôn đúng với mọi chân trị. p ∧ ¬p là mâu thuẫn, còn (p ∨ q) → p sai khi p = F, q = T."
@@ -207,7 +202,7 @@ window.QUIZ_SUBJECTS["CO1007"] = {
     },
     {
       "section": "1.2 Logical Equivalences",
-      "q": "Những cặp biểu thức nào sau đây tương đương logic với nhau?",
+      "q": "Cặp biểu thức nào sau đây KHÔNG tương đương logic với nhau?",
       "options": [
         "p ∨ (p ∧ q) và p.",
         "p → q và ¬p ∨ q.",
@@ -215,9 +210,7 @@ window.QUIZ_SUBJECTS["CO1007"] = {
         "p ↔ q và (p → q) ∧ (q → p)."
       ],
       "key": [
-        0,
-        1,
-        3
+        2
       ],
       "source": "ds1propositional.pdf · Chương 1. Logic mệnh đề · trang PDF 26–29",
       "why": "p ∨ (p ∧ q) ≡ p là luật hấp thụ; p → q ≡ ¬p ∨ q và p ↔ q ≡ (p → q) ∧ (q → p) đều đúng. Phép kéo theo không có tính kết hợp: với p = F, q = F, r = F thì (p → q) → r = F còn p → (q → r) = T."
@@ -271,14 +264,13 @@ window.QUIZ_SUBJECTS["CO1007"] = {
       "section": "1.2 Logical Equivalences",
       "q": "Một đặc tả hệ thống (system specification) được gọi là nhất quán (consistent) khi nào?",
       "options": [
-        "Khi tồn tại ít nhất một phép gán chân trị cho các biến làm TẤT CẢ các mệnh đề đặc tả đều ĐÚNG đồng thời.",
+        "Khi tồn tại ít nhất một phép gán chân trị làm TẤT CẢ các mệnh đề đặc tả đều ĐÚNG đồng thời.",
         "Khi mọi mệnh đề trong đặc tả đều là hằng đúng (tautology).",
-        "Khi phép hội của tất cả các mệnh đề đặc tả là khả thỏa (satisfiable).",
+        "Khi không có hai mệnh đề nào cùng dùng chung một biến logic.",
         "Khi không có mệnh đề nào dùng phép phủ định."
       ],
       "key": [
-        0,
-        2
+        0
       ],
       "source": "ds1propositional.pdf · Chương 1. Logic mệnh đề · System Specifications",
       "why": "Hệ đặc tả nhất quán khi các yêu cầu không mâu thuẫn nhau, tức tồn tại ít nhất một bộ giá trị chân trị thỏa mãn đồng thời mọi yêu cầu (phép hội của chúng khả thỏa)."
@@ -331,7 +323,7 @@ window.QUIZ_SUBJECTS["CO1007"] = {
     },
     {
       "section": "1.2 Bài tập nâng cao · Tương đương logic & Bảng chân trị",
-      "q": "Cho công thức mệnh đề F(p, q, r) = (p ∨ ¬q) → (q ∧ r). Chọn TẤT CẢ các khẳng định đúng về F:",
+      "q": "Cho công thức mệnh đề F(p, q, r) = (p ∨ ¬q) → (q ∧ r). Khẳng định nào sau đây SAI về F?",
       "options": [
         "Có đúng 3 bộ giá trị chân trị của (p, q, r) làm F nhận giá trị Đúng.",
         "F tương đương logic với công thức q ∧ (¬p ∨ r).",
@@ -339,9 +331,7 @@ window.QUIZ_SUBJECTS["CO1007"] = {
         "F tương đương logic với công thức p → (q ∧ r)."
       ],
       "key": [
-        0,
-        1,
-        2
+        3
       ],
       "source": "CO1007 · Bài tập nâng cao · Chương 1",
       "why": "Biến đổi F = ¬(p ∨ ¬q) ∨ (q ∧ r) = (¬p ∧ q) ∨ (q ∧ r) = q ∧ (¬p ∨ r).\n• (A) Đúng: F đúng khi q = T và (p = F hoặc r = T). Các bộ thỏa mãn trong 8 bộ là: (T, T, T), (F, T, T), (F, T, F) — đúng 3 bộ.\n• (B) Đúng: đã chứng minh ở bước biến đổi trên.\n• (C) Đúng: vì F ≡ q ∧ (¬p ∨ r), mỗi khi F đúng thì bắt buộc q đúng, nên F → q luôn đúng (hằng đúng).\n• (D) Sai: với (p, q, r) = (F, F, F), F = (F ∨ T) → F = F, trong khi p → (q ∧ r) = F → F = T.",
@@ -365,16 +355,15 @@ window.QUIZ_SUBJECTS["CO1007"] = {
     },
     {
       "section": "2.1 Predicate Logic & Quantifiers",
-      "q": "Với miền xác định là tập số nguyên ℤ, những mệnh đề lượng từ nào sau đây có giá trị ĐÚNG?",
+      "q": "Với miền xác định là tập số nguyên ℤ, mệnh đề lượng từ nào sau đây có giá trị ĐÚNG?",
       "options": [
-        "∀x (x² ≥ x).",
         "∃x (x² = 2).",
         "∀x ∃y (x + y = 0).",
-        "∃y ∀x (x + y = 0)."
+        "∃y ∀x (x + y = 0).",
+        "∀x (x² > x)."
       ],
       "key": [
-        0,
-        2
+        1
       ],
       "source": "ds2predicate.pdf · Chương 2. Logic vị từ · trang PDF 7–12",
       "why": "Trên ℤ: x² ≥ x luôn đúng (vì không có số nguyên trong khoảng (0,1)); với mọi x luôn chọn được y = −x để x + y = 0. Không tồn tại số nguyên nào bình phương bằng 2, và không có một y cố định làm x + y = 0 với mọi x."
@@ -396,32 +385,30 @@ window.QUIZ_SUBJECTS["CO1007"] = {
     },
     {
       "section": "2.1 Predicate Logic & Quantifiers",
-      "q": "Gọi S(x) là 'x là sinh viên Bách Khoa' và C(x) là 'x biết lập trình C++' (miền xác định: tất cả mọi người). Cách dịch nào đúng cho câu 'Mọi sinh viên Bách Khoa đều biết lập trình C++' và 'Có một sinh viên Bách Khoa biết lập trình C++'?",
+      "q": "Gọi S(x) là 'x là sinh viên Bách Khoa' và C(x) là 'x biết lập trình C++' (miền: tất cả mọi người). Cách dịch đúng lần lượt cho 'Mọi sinh viên Bách Khoa đều biết C++' và 'Có sinh viên Bách Khoa biết C++' là:",
       "options": [
-        "∀x (S(x) → C(x)) cho câu thứ nhất.",
-        "∀x (S(x) ∧ C(x)) cho câu thứ nhất.",
-        "∃x (S(x) ∧ C(x)) cho câu thứ hai.",
-        "∃x (S(x) → C(x)) cho câu thứ hai."
+        "∀x (S(x) → C(x))  và  ∃x (S(x) ∧ C(x)).",
+        "∀x (S(x) ∧ C(x))  và  ∃x (S(x) → C(x)).",
+        "∀x (S(x) → C(x))  và  ∃x (S(x) → C(x)).",
+        "∀x (S(x) ∧ C(x))  và  ∃x (S(x) ∧ C(x))."
       ],
       "key": [
-        0,
-        2
+        0
       ],
       "source": "ds2predicate.pdf · Chương 2. Logic vị từ · trang PDF 15–17",
       "why": "Với lượng từ phổ quát ∀ ta dùng phép kéo theo → (∀x (S(x) → C(x))); với lượng từ tồn tại ∃ ta dùng phép hội ∧ (∃x (S(x) ∧ C(x)))."
     },
     {
       "section": "2.1 Predicate Logic & Quantifiers",
-      "q": "Gọi L(x, y) là 'x yêu y' trên tập tất cả mọi người. Mệnh đề ∀x ∃y L(x, y) và ∃y ∀x L(x, y) có ý nghĩa tương ứng là gì?",
+      "q": "Gọi L(x, y) là 'x yêu y' trên tập tất cả mọi người. Ý nghĩa đúng lần lượt của ∀x ∃y L(x, y) và ∃y ∀x L(x, y) là:",
       "options": [
-        "∀x ∃y L(x, y): Ai cũng yêu ít nhất một người nào đó.",
-        "∃y ∀x L(x, y): Có một người được tất cả mọi người yêu.",
-        "Hai mệnh đề tương đương logic với nhau.",
-        "∀x ∃y L(x, y): Có một người yêu tất cả mọi người."
+        "Ai cũng yêu ít nhất một người; và Có một người được tất cả mọi người yêu.",
+        "Có một người yêu tất cả mọi người; và Ai cũng được ít nhất một người yêu.",
+        "Hai mệnh đề hoàn toàn tương đương logic với nhau.",
+        "Mọi người đều yêu tất cả mọi người; và Có ít nhất một cặp yêu nhau."
       ],
       "key": [
-        0,
-        1
+        0
       ],
       "source": "ds2predicate.pdf · Chương 2. Logic vị từ · trang PDF 12–14, 38",
       "why": "Thứ tự của ∀ và ∃ rất quan trọng: ∀x ∃y L(x, y) cho phép y phụ thuộc x, còn ∃y ∀x L(x, y) đòi hỏi tồn tại một y chung cho mọi x. Do đó ∃y ∀x kéo theo ∀x ∃y nhưng chiều ngược lại không đúng."
@@ -443,23 +430,22 @@ window.QUIZ_SUBJECTS["CO1007"] = {
     },
     {
       "section": "2.1 Predicate Logic & Quantifiers",
-      "q": "Cho miền xác định D = {1, 2, 3}. Mệnh đề ∀x P(x) và ∃x P(x) lần lượt tương đương với các biểu thức mệnh đề nào?",
+      "q": "Cho miền xác định D = {1, 2, 3}. Mệnh đề ∀x P(x) và ∃x P(x) lần lượt tương đương với:",
       "options": [
-        "∀x P(x) ≡ P(1) ∧ P(2) ∧ P(3).",
-        "∀x P(x) ≡ P(1) ∨ P(2) ∨ P(3).",
-        "∃x P(x) ≡ P(1) ∨ P(2) ∨ P(3).",
-        "∃x P(x) ≡ P(1) ∧ P(2) ∧ P(3)."
+        "∀x P(x) ≡ P(1) ∧ P(2) ∧ P(3)  và  ∃x P(x) ≡ P(1) ∨ P(2) ∨ P(3).",
+        "∀x P(x) ≡ P(1) ∨ P(2) ∨ P(3)  và  ∃x P(x) ≡ P(1) ∧ P(2) ∧ P(3).",
+        "Cả hai đều tương đương với P(1) ∧ P(2) ∧ P(3).",
+        "Cả hai đều tương đương với P(1) ∨ P(2) ∨ P(3)."
       ],
       "key": [
-        0,
-        2
+        0
       ],
       "source": "ds2predicate.pdf · Chương 2. Logic vị từ · trang PDF 7–8",
       "why": "Trên miền hữu hạn, lượng từ ∀ tương ứng phép hội (AND) tất cả phần tử, còn lượng từ ∃ tương ứng phép tuyển (OR) tất cả phần tử."
     },
     {
       "section": "2.1 Predicate Logic & Quantifiers",
-      "q": "Mệnh đề nào sau đây diễn đạt đúng câu 'Có duy nhất một x thỏa mãn P(x)' (ký hiệu ∃!x P(x))?",
+      "q": "Mệnh đề nào sau đây KHÔNG diễn đạt đúng câu 'Có duy nhất một x thỏa mãn P(x)' (ký hiệu ∃!x P(x))?",
       "options": [
         "∃x (P(x) ∧ ∀y (P(y) → y = x)).",
         "∃x ∀y (P(y) ↔ y = x).",
@@ -467,25 +453,22 @@ window.QUIZ_SUBJECTS["CO1007"] = {
         "∃x P(x) ∧ ∀x ∀y ((P(x) ∧ P(y)) → x = y)."
       ],
       "key": [
-        0,
-        1,
-        3
+        2
       ],
       "source": "ds2predicate.pdf · Chương 2. Logic vị từ · trang PDF 7, 15",
       "why": "Cả ba công thức A, B, D đều khẳng định hai ý: tồn tại ít nhất một x thỏa P(x), và mọi phần tử thỏa P đều phải bằng x. Công thức C luôn đúng nếu lấy y = x nên sai."
     },
     {
       "section": "2.1 Predicate Logic & Quantifiers",
-      "q": "Gọi C(x) là 'x có máy tính' và F(x, y) là 'x và y là bạn bè' trên miền tất cả sinh viên. Biểu thức nào dịch đúng câu: 'Mọi sinh viên hoặc có máy tính, hoặc có một người bạn có máy tính'?",
+      "q": "Gọi C(x) là 'x có máy tính' và F(x, y) là 'x và y là bạn bè' trên miền tất cả sinh viên. Biểu thức chuẩn nhất dịch câu 'Mọi sinh viên hoặc có máy tính, hoặc có một người bạn có máy tính' là:",
       "options": [
         "∀x (C(x) ∨ ∃y (C(y) ∧ F(x, y))).",
         "∀x (C(x) ∧ ∃y (C(y) → F(x, y))).",
         "∃x (C(x) ∨ ∀y (C(y) ∧ F(x, y))).",
-        "∀x ∃y (C(x) ∨ (C(y) ∧ F(x, y)))."
+        "∀x ∀y (C(x) ∨ (C(y) ∧ F(x, y)))."
       ],
       "key": [
-        0,
-        3
+        0
       ],
       "source": "ds2predicate.pdf · Chương 2. Logic vị từ · Dịch câu sang lượng từ lồng nhau",
       "why": "Với mỗi sinh viên x: hoặc C(x) đúng, hoặc tồn tại sinh viên y sao cho y có máy tính C(y) và x là bạn của y F(x, y). Do x không xuất hiện tự do ngoài C(x), đẩy ∃y ra ngoài vẫn tương đương logic trên miền khác rỗng."
@@ -567,16 +550,15 @@ window.QUIZ_SUBJECTS["CO1007"] = {
     },
     {
       "section": "2.2 Rules of Inference & Fallacies",
-      "q": "Những cặp tiền đề và kết luận nào sau đây là quy tắc suy diễn hợp lệ (valid rules of inference)?",
+      "q": "Cặp tiền đề và kết luận nào sau đây là quy tắc suy diễn HỢP LỆ (valid rule of inference)?",
       "options": [
         "Tiền đề: p → q và ¬q; Kết luận: ¬p (Modus Tollens).",
         "Tiền đề: p → q và q; Kết luận: p.",
-        "Tiền đề: p ∨ q và ¬p; Kết luận: q (Disjunctive Syllogism).",
+        "Tiền đề: p ∨ q và p; Kết luận: ¬q.",
         "Tiền đề: p → q và ¬p; Kết luận: ¬q."
       ],
       "key": [
-        0,
-        2
+        0
       ],
       "source": "ds2predicate.pdf · Chương 2. Logic vị từ · trang PDF 19–23",
       "why": "Modus Tollens và Disjunctive Syllogism là các quy tắc suy diễn hợp lệ. Hai trường hợp còn lại là ngụy biện khẳng định kết luận (affirming the conclusion) và ngụy biện phủ định giả thiết (denying the hypothesis)."
@@ -613,7 +595,7 @@ window.QUIZ_SUBJECTS["CO1007"] = {
     },
     {
       "section": "2.2 Rules of Inference & Fallacies",
-      "q": "Khi sử dụng các quy tắc suy diễn cho mệnh đề có lượng từ, những phát biểu nào sau đây ĐÚNG?",
+      "q": "Khi sử dụng các quy tắc suy diễn cho mệnh đề có lượng từ, phát biểu nào sau đây SAI?",
       "options": [
         "Universal Instantiation (UI): từ ∀x P(x) suy ra P(c) với một phần tử c bất kỳ thuộc miền.",
         "Existential Instantiation (EI): từ ∃x P(x) suy ra P(c) với một phần tử c nào đó tồn tại (phải dùng tên mới chưa ràng buộc).",
@@ -621,9 +603,7 @@ window.QUIZ_SUBJECTS["CO1007"] = {
         "Existential Generalization (EG): từ P(c) đúng với một phần tử c cụ thể suy ra ∀x P(x)."
       ],
       "key": [
-        0,
-        1,
-        2
+        3
       ],
       "source": "ds2predicate.pdf · Chương 2. Logic vị từ · trang PDF 24–26",
       "why": "UI, EI và UG được phát biểu chính xác. Riêng EG chỉ cho phép suy ra ∃x P(x) từ P(c), không thể suy ra ∀x P(x)."
@@ -705,16 +685,15 @@ window.QUIZ_SUBJECTS["CO1007"] = {
     },
     {
       "section": "2.1 Bài tập nâng cao · Lượng từ lồng nhau trên tập số nguyên",
-      "q": "Xét miền giá trị là tập hợp tất cả các số nguyên ℤ. Chọn TẤT CẢ các mệnh đề ĐÚNG trong các phát biểu sau:",
+      "q": "Xét miền giá trị là tập hợp tất cả các số nguyên ℤ. Mệnh đề nào sau đây ĐÚNG?",
       "options": [
         "∀x ∃y (x + y² = 0)",
         "∃x ∀y (x · y = x)",
-        "∀x ∃y (x² < y)",
+        "∃x ∀y (x² > y)",
         "∀x ∀y ((x < y) → ∃z (x < z ∧ z < y))"
       ],
       "key": [
-        1,
-        2
+        1
       ],
       "source": "CO1007 · Bài tập nâng cao · Chương 2",
       "why": "• (A) Sai: chọn x = 1 ∈ ℤ, phương trình 1 + y² = 0 ⇔ y² = −1 vô nghiệm trên ℤ.\n• (B) Đúng: chọn x = 0 ∈ ℤ, khi đó với mọi y ∈ ℤ ta luôn có 0 · y = 0.\n• (C) Đúng: với mọi x ∈ ℤ, chỉ cần chọn y = x² + 1 ∈ ℤ thì x² < y luôn đúng.\n• (D) Sai: tập ℤ không có tính trù mật; phản ví dụ x = 1, y = 2 thì x < y nhưng không tồn tại số nguyên z nào thỏa 1 < z < 2.",
@@ -786,7 +765,7 @@ window.QUIZ_SUBJECTS["CO1007"] = {
     },
     {
       "section": "3.1 Methods of Proof",
-      "q": "Trong thuật ngữ toán học, những cặp ghép nào sau đây ĐÚNG?",
+      "q": "Trong thuật ngữ toán học, cặp ghép nào sau đây SAI?",
       "options": [
         "Tiên đề (Axiom) — phát biểu được thừa nhận là đúng không cần chứng minh.",
         "Bổ đề (Lemma) — định lý nhỏ dùng làm bước trung gian để chứng minh định lý lớn hơn.",
@@ -794,9 +773,7 @@ window.QUIZ_SUBJECTS["CO1007"] = {
         "Giả thuyết (Conjecture) — phát biểu đã được chứng minh chặt chẽ là đúng."
       ],
       "key": [
-        0,
-        1,
-        2
+        3
       ],
       "source": "ds3proof.pdf · Chương 3. Phương pháp chứng minh · trang PDF 5–6",
       "why": "Axiom, Lemma và Corollary đều khớp định nghĩa. Conjecture (giả thuyết) là phát biểu được tin là đúng nhưng CHƯA có chứng minh."
@@ -833,7 +810,7 @@ window.QUIZ_SUBJECTS["CO1007"] = {
     },
     {
       "section": "3.1 Methods of Proof",
-      "q": "Những nhận định nào sau đây ĐÚNG về chứng minh bằng phản chứng (Proof by Contradiction)?",
+      "q": "Những nhận định nào sau đây ĐÚNG về chứng minh bằng phản chứng (Proof by Contradiction) — khẳng định nào sau đây SAI?",
       "options": [
         "Để chứng minh mệnh đề p, ta giả sử ¬p đúng và dẫn đến một mâu thuẫn r ∧ ¬r.",
         "Để chứng minh p → q bằng phản chứng, ta giả sử p ∧ ¬q đúng và dẫn đến mâu thuẫn.",
@@ -841,9 +818,7 @@ window.QUIZ_SUBJECTS["CO1007"] = {
         "Chứng minh phản chứng chỉ áp dụng được cho mệnh đề chứa lượng từ tồn tại."
       ],
       "key": [
-        0,
-        1,
-        2
+        3
       ],
       "source": "ds3proof.pdf · Chương 3. Phương pháp chứng minh · trang PDF 11–12",
       "why": "Phản chứng giả sử phủ định điều cần chứng minh để rút ra mâu thuẫn; phủ định của p → q là p ∧ ¬q. Chứng minh √2 vô tỉ giả sử √2 = a/b tối giản và suy ra cả a, b đều chẵn."
@@ -865,23 +840,22 @@ window.QUIZ_SUBJECTS["CO1007"] = {
     },
     {
       "section": "3.1 Methods of Proof",
-      "q": "Xét hai loại chứng minh đặc biệt cho p → q: Chứng minh rỗng (vacuous proof) và chứng minh tầm thường (trivial proof). Cặp ghép nào đúng?",
+      "q": "Với mệnh đề kéo theo p → q, định nghĩa đúng của chứng minh rỗng (vacuous proof) và chứng minh tầm thường (trivial proof) là:",
       "options": [
-        "Vacuous proof: chứng minh giả thiết p luôn sai.",
-        "Trivial proof: chứng minh kết luận q luôn đúng.",
-        "Vacuous proof: chứng minh kết luận q luôn đúng.",
-        "Trivial proof: chứng minh p và q cùng sai."
+        "Vacuous proof: chứng minh giả thiết p luôn sai; Trivial proof: chứng minh kết luận q luôn đúng.",
+        "Vacuous proof: chứng minh kết luận q luôn đúng; Trivial proof: chứng minh giả thiết p luôn sai.",
+        "Cả hai đều chứng minh p và q cùng sai.",
+        "Vacuous proof: chứng minh p đúng; Trivial proof: chứng minh q sai."
       ],
       "key": [
-        0,
-        1
+        0
       ],
       "source": "ds3proof.pdf · Chương 3. Phương pháp chứng minh · trang PDF 8–9",
       "why": "Nếu p sai thì p → q luôn đúng (vacuous proof). Nếu q đúng thì p → q luôn đúng bất kể p (trivial proof)."
     },
     {
       "section": "3.1 Methods of Proof",
-      "q": "Những nhận định nào sau đây ĐÚNG về chứng minh tồn tại (Existence Proof) cho mệnh đề ∃x P(x)?",
+      "q": "Những nhận định nào sau đây ĐÚNG về chứng minh tồn tại (Existence Proof) cho mệnh đề ∃x P(x) — khẳng định nào sau đây SAI?",
       "options": [
         "Chứng minh tồn tại kiến thiết (constructive): chỉ ra trực tiếp một phần tử cụ thể a thỏa mãn P(a).",
         "Chứng minh tồn tại không kiến thiết (nonconstructive): chứng minh sự tồn tại của a mà không cần chỉ rõ a là phần tử nào (thường dùng phản chứng hoặc chia trường hợp).",
@@ -889,9 +863,7 @@ window.QUIZ_SUBJECTS["CO1007"] = {
         "Mọi chứng minh tồn tại đều bắt buộc phải tìm ra giá trị cụ thể của phần tử đó."
       ],
       "key": [
-        0,
-        1,
-        2
+        3
       ],
       "source": "ds3proof.pdf · Chương 3. Phương pháp chứng minh · Existence & Uniqueness Proofs",
       "why": "Chứng minh tồn tại có hai dạng kiến thiết và không kiến thiết (ví dụ kinh điển chứng minh tồn tại hai số vô tỉ x, y sao cho xʸ hữu tỉ bằng cách xét √2^√2). Chứng minh duy nhất luôn gồm 2 bước: tồn tại + duy nhất."
@@ -973,16 +945,15 @@ window.QUIZ_SUBJECTS["CO1007"] = {
     },
     {
       "section": "3.2 Mathematical Induction",
-      "q": "Nguyên lý quy nạp toán học thông thường (Weak Induction) chứng minh ∀n ≥ n₀, P(n) gồm hai bước nào?",
+      "q": "Nguyên lý quy nạp toán học thông thường (Weak Induction) để chứng minh ∀n ≥ n₀, P(n) gồm hai bước nào?",
       "options": [
-        "Bước cơ sở (Basis step): kiểm tra P(n₀) đúng.",
-        "Bước quy nạp (Inductive step): chứng minh ∀k ≥ n₀, (P(k) → P(k + 1)).",
-        "Bước cơ sở: kiểm tra P(n) đúng với mọi n ≤ n₀.",
-        "Bước quy nạp: chứng minh ∀k ≥ n₀, (P(k + 1) → P(k))."
+        "Bước cơ sở: kiểm tra P(n₀) đúng; Bước quy nạp: chứng minh ∀k ≥ n₀, (P(k) → P(k + 1)).",
+        "Bước cơ sở: kiểm tra P(n) đúng với mọi n ≤ n₀; Bước quy nạp: chứng minh P(k + 1) → P(k).",
+        "Bước cơ sở: kiểm tra P(n₀) đúng; Bước quy nạp: chứng minh ∀k ≥ n₀, (P(k + 1) → P(k)).",
+        "Chỉ cần kiểm tra P(k) → P(k + 1) với mọi k ≥ n₀ mà không cần bước cơ sở."
       ],
       "key": [
-        0,
-        1
+        0
       ],
       "source": "ds3proof.pdf · Chương 3. Phương pháp chứng minh · trang PDF 13–14",
       "why": "Quy nạp yếu kiểm tra mệnh đề đúng tại điểm khởi đầu n₀ và chứng minh tính kế thừa P(k) → P(k + 1) với mọi k ≥ n₀."
@@ -1004,7 +975,7 @@ window.QUIZ_SUBJECTS["CO1007"] = {
     },
     {
       "section": "3.2 Mathematical Induction",
-      "q": "Khi nào quy nạp mạnh (Strong Induction) thường thuận tiện hơn quy nạp yếu?",
+      "q": "Phát biểu nào sau đây SAI về quy nạp mạnh (Strong Induction)?",
       "options": [
         "Khi chứng minh P(k + 1) cần dùng giả thiết quy nạp cho nhiều giá trị nhỏ hơn k + 1, không chỉ riêng P(k).",
         "Khi chứng minh mọi số nguyên n ≥ 2 đều viết được thành tích các số nguyên tố.",
@@ -1012,9 +983,7 @@ window.QUIZ_SUBJECTS["CO1007"] = {
         "Khi không thể kiểm tra bước cơ sở P(n₀)."
       ],
       "key": [
-        0,
-        1,
-        2
+        3
       ],
       "source": "ds3proof.pdf · Chương 3. Phương pháp chứng minh · trang PDF 13–21",
       "why": "Quy nạp mạnh giả sử P(n₀) ∧ P(n₀ + 1) ∧ ... ∧ P(k) đúng để suy ra P(k + 1), rất hữu ích cho phân tích thừa số nguyên tố và truy hồi nhiều bước. Tuy nhiên bước cơ sở vẫn luôn bắt buộc."
@@ -1041,11 +1010,10 @@ window.QUIZ_SUBJECTS["CO1007"] = {
         "b = 2a − 1.",
         "b = 2a + 1.",
         "a + b luôn là số chẵn.",
-        "b − a = a − 1."
+        "b = a + 1."
       ],
       "key": [
-        0,
-        3
+        0
       ],
       "source": "ds3proof.pdf · Chương 3. Phương pháp chứng minh · trang PDF 21",
       "why": "Với (1, 1): b = 1 = 2(1) − 1. Nếu b = 2a − 1 thì b + 2 = 2a + 1 = 2(a + 1) − 1. Chú ý b = 2a − 1 tương đương b − a = a − 1. Còn với (2, 3) thì a + b = 5 lẻ."
@@ -1099,17 +1067,14 @@ window.QUIZ_SUBJECTS["CO1007"] = {
     },
     {
       "section": "4.1 Sets & Cardinality",
-      "q": "Cho tập A = {∅, {∅}}. Những khẳng định nào sau đây ĐÚNG?",
+      "q": "Cho tập A = {∅, {∅}}. Khẳng định nào sau đây ĐÚNG?",
       "options": [
-        "∅ ∈ A.",
-        "∅ ⊆ A.",
-        "{∅} ∈ A.",
-        "{∅} ⊆ A."
+        "∅ ∈ A và ∅ ⊆ A.",
+        "{∅} ∈ A nhưng {∅} ⊈ A.",
+        "∅ ∈ A nhưng ∅ ⊈ A.",
+        "Tất cả 4 quan hệ ∅ ∈ A, ∅ ⊆ A, {∅} ∈ A và {∅} ⊆ A đều đúng."
       ],
       "key": [
-        0,
-        1,
-        2,
         3
       ],
       "source": "ds4sets.pdf · Chương 4. Tập hợp · trang PDF 8–10",
@@ -1147,7 +1112,7 @@ window.QUIZ_SUBJECTS["CO1007"] = {
     },
     {
       "section": "4.1 Sets & Cardinality",
-      "q": "Cho hai tập hữu hạn A và B với |A| = 3 và |B| = 4. Những phát biểu nào sau đây ĐÚNG về tích Descartes (Cartesian product)?",
+      "q": "Cho hai tập hữu hạn A và B với |A| = 3 và |B| = 4. Những phát biểu nào sau đây ĐÚNG về tích Descartes (Cartesian product) — khẳng định nào sau đây SAI?",
       "options": [
         "|A × B| = 12.",
         "A × B = B × A với mọi tập A, B khác rỗng.",
@@ -1155,16 +1120,14 @@ window.QUIZ_SUBJECTS["CO1007"] = {
         "|A × B × A| = 36."
       ],
       "key": [
-        0,
-        2,
-        3
+        1
       ],
       "source": "ds4sets.pdf · Chương 4. Tập hợp · trang PDF 13–15",
       "why": "|A × B| = |A|·|B| = 12, |A × B × A| = 3·4·3 = 36, và tích Descartes với tập rỗng luôn là ∅. Khi A ≠ B khác rỗng thì A × B ≠ B × A vì cặp (a, b) có thứ tự."
     },
     {
       "section": "4.1 Sets & Cardinality",
-      "q": "Tập hợp nào sau đây có lực lượng bằng 2?",
+      "q": "Tập hợp nào sau đây KHÔNG có lực lượng bằng 2?",
       "options": [
         "{1, 2, 2, 1}.",
         "{{1, 2}}.",
@@ -1172,9 +1135,7 @@ window.QUIZ_SUBJECTS["CO1007"] = {
         "{1, {1, 2}}."
       ],
       "key": [
-        0,
-        2,
-        3
+        1
       ],
       "source": "ds4sets.pdf · Chương 4. Tập hợp · trang PDF 4–10",
       "why": "Tập hợp không tính phần tử lặp nên {1, 2, 2, 1} = {1, 2} có 2 phần tử. {∅, {∅}} và {1, {1, 2}} đều có 2 phần tử. Riêng {{1, 2}} chỉ có 1 phần tử là tập {1, 2}."
@@ -1255,6 +1216,21 @@ window.QUIZ_SUBJECTS["CO1007"] = {
       "source": "BTL CO1007 HK261 (Thuật toán A*) · Task 5 VLSI PCB Routing"
     },
     {
+      "section": "4.1 Sets & Cardinality",
+      "q": "Gọi a, b, c lần lượt là số phần tử của ba tập A, B, C (với a = 2b và b > c ≥ 0). Biết số tập con của B nhiều hơn số tập con của C là 15, hỏi số tập con của A nhiều hơn số tập con của B là bao nhiêu?",
+      "options": [
+        "230",
+        "240",
+        "250",
+        "260"
+      ],
+      "key": [
+        1
+      ],
+      "why": "Ta có 2^b − 2^c = 2^c(2^(b−c) − 1) = 15. Vì 15 là số lẻ nên 2^c = 1 ⇒ c = 0 và 2^b = 16 ⇒ b = 4. Do đó a = 2b = 8, suy ra 2^a − 2^b = 256 − 16 = 240.",
+      "source": "Đề thi Cuối kỳ CO1007 HK202 / HK211 (Mã đề 2024)"
+    },
+    {
       "section": "4.2 Set Operations & Identities",
       "q": "Cho tập vũ trụ U = {1, 2, 3, 4, 5}, A = {1, 2, 3}, B = {2, 3, 4}. Hiệu đối xứng A ⊕ B (hoặc (A − B) ∪ (B − A)) bằng tập nào?",
       "options": [
@@ -1271,7 +1247,7 @@ window.QUIZ_SUBJECTS["CO1007"] = {
     },
     {
       "section": "4.2 Set Operations & Identities",
-      "q": "Những đẳng thức tập hợp nào sau đây luôn ĐÚNG với mọi tập A, B, C?",
+      "q": "Những đẳng thức tập hợp nào sau đây luôn ĐÚNG với mọi tập A, B, C — khẳng định nào sau đây SAI?",
       "options": [
         "¬(A ∪ B) = ¬A ∩ ¬B (Luật De Morgan).",
         "A ∩ (B ∪ C) = (A ∩ B) ∪ (A ∩ C) (Luật phân phối).",
@@ -1279,9 +1255,7 @@ window.QUIZ_SUBJECTS["CO1007"] = {
         "A ∪ (A ∩ B) = A (Luật hấp thụ)."
       ],
       "key": [
-        0,
-        1,
-        3
+        2
       ],
       "source": "ds4sets.pdf · Chương 4. Tập hợp · trang PDF 21–22",
       "why": "De Morgan, phân phối và hấp thụ đều đúng. Riêng A − (B ∪ C) = A ∩ ¬(B ∪ C) = A ∩ ¬B ∩ ¬C = (A − B) ∩ (A − C), không phải phép hợp."
@@ -1303,7 +1277,7 @@ window.QUIZ_SUBJECTS["CO1007"] = {
     },
     {
       "section": "4.2 Set Operations & Identities",
-      "q": "Những phương pháp nào sau đây hợp lệ để chứng minh một đẳng thức tập hợp X = Y?",
+      "q": "Cách làm nào sau đây KHÔNG hợp lệ để chứng minh một đẳng thức tập hợp X = Y?",
       "options": [
         "Chứng minh bao hàm hai chiều: X ⊆ Y và Y ⊆ X.",
         "Dùng bảng thành viên (membership table) kiểm tra mọi tổ hợp thuộc/không thuộc.",
@@ -1311,30 +1285,25 @@ window.QUIZ_SUBJECTS["CO1007"] = {
         "Kiểm tra đẳng thức đúng với một ví dụ cụ thể của A, B, C."
       ],
       "key": [
-        0,
-        1,
-        2
+        3
       ],
       "source": "ds4sets.pdf · Chương 4. Tập hợp · trang PDF 23–27",
       "why": "Chứng minh hai chiều, bảng thành viên và biến đổi đẳng thức là 3 phương pháp chuẩn trên slide. Kiểm tra một ví dụ cụ thể không chứng minh được cho mọi tập."
     },
     {
       "section": "4.2 Set Operations & Identities",
-      "q": "Nếu A ⊆ B thì những khẳng định nào sau đây LUÔN ĐÚNG?",
+      "q": "Nếu A ⊆ B thì khẳng định nào sau đây SAI?",
       "options": [
         "A ∪ B = B.",
         "A ∩ B = A.",
-        "B̄ ⊆ Ā (phần bù của B là tập con của phần bù A).",
-        "A − B = ∅."
+        "B̄ ⊆ Ā.",
+        "B − A = ∅."
       ],
       "key": [
-        0,
-        1,
-        2,
         3
       ],
       "source": "ds4sets.pdf · Chương 4. Tập hợp · trang PDF 16–22",
-      "why": "Khi mọi phần tử của A đều thuộc B: hợp ra B, giao ra A, hiệu A − B rỗng, và nếu x ∉ B thì chắc chắn x ∉ A nên B̄ ⊆ Ā."
+      "why": "Khi A ⊆ B thì A − B = ∅ (không phải B − A = ∅, trừ khi A = B). Ba đẳng thức A ∪ B = B, A ∩ B = A và B̄ ⊆ Ā đều luôn đúng."
     },
     {
       "section": "4.2 Set Operations & Identities",
@@ -1368,16 +1337,15 @@ window.QUIZ_SUBJECTS["CO1007"] = {
     },
     {
       "section": "4.2 Set Operations & Identities",
-      "q": "Cho tập vũ trụ U = {1, 2, 3, 4, 5, 6, 7, 8}. Tập A có chuỗi bit 10110010 và tập B có chuỗi bit 01101010. Chuỗi bit biểu diễn A ∪ B và A ∩ B lần lượt là gì?",
+      "q": "Cho tập A có chuỗi bit 10110010 và tập B có chuỗi bit 01101010. Chuỗi bit biểu diễn A ∪ B và A ∩ B lần lượt là:",
       "options": [
-        "A ∪ B: 11111010 (phép OR từng bit).",
-        "A ∩ B: 00100010 (phép AND từng bit).",
-        "A ∪ B: 11011000.",
-        "A ∩ B: 11111010."
+        "A ∪ B: 11111010  và  A ∩ B: 00100010.",
+        "A ∪ B: 00100010  và  A ∩ B: 11111010.",
+        "A ∪ B: 11011000  và  A ∩ B: 00100010.",
+        "A ∪ B: 11111010  và  A ∩ B: 11011000."
       ],
       "key": [
-        0,
-        1
+        0
       ],
       "source": "ds4sets.pdf · Chương 4. Tập hợp · Biểu diễn tập hợp bằng chuỗi bit",
       "why": "Khi biểu diễn tập con bằng chuỗi bit: phép hợp (∪) ứng với bitwise OR, phép giao (∩) ứng với bitwise AND, và phần bù ứng với bitwise NOT."
@@ -1445,16 +1413,15 @@ window.QUIZ_SUBJECTS["CO1007"] = {
     },
     {
       "section": "4.2 Bài tập nâng cao · Đẳng thức tập hợp, Tích Descartes & Tập lũy thừa",
-      "q": "Với mọi tập hợp A, B, C bất kỳ, chọn TẤT CẢ các đẳng thức tập hợp LUÔN ĐÚNG:",
+      "q": "Với mọi tập hợp A, B, C bất kỳ, đẳng thức tập hợp nào sau đây LUÔN ĐÚNG?",
       "options": [
-        "A × (B \\ C) = (A × B) \\ (A × C)",
         "P(A ∩ B) = P(A) ∩ P(B)",
         "P(A ∪ B) = P(A) ∪ P(B)",
-        "(A \\ B) \\ C = A \\ (B \\ C)"
+        "(A \\ B) \\ C = A \\ (B \\ C)",
+        "A × (B ∪ C) = (A ∪ B) × (A ∪ C)"
       ],
       "key": [
-        0,
-        1
+        0
       ],
       "source": "CO1007 · Bài tập nâng cao · Chương 4",
       "why": "• (A) Đúng: (x, y) ∈ A × (B \\ C) ⇔ x ∈ A ∧ y ∈ B ∧ y ∉ C ⇔ (x, y) ∈ A × B ∧ (x, y) ∉ A × C.\n• (B) Đúng: X ∈ P(A ∩ B) ⇔ X ⊆ A ∩ B ⇔ (X ⊆ A ∧ X ⊆ B) ⇔ X ∈ P(A) ∩ P(B).\n• (C) Sai: chọn A = {1}, B = {2} thì {1, 2} ∈ P(A ∪ B) nhưng {1, 2} ∉ P(A) ∪ P(B).\n• (D) Sai: phép hiệu không có tính kết hợp; chọn A = {1}, B = ∅, C = {1} thì (A \\ B) \\ C = ∅ còn A \\ (B \\ C) = {1}.",
@@ -1478,7 +1445,7 @@ window.QUIZ_SUBJECTS["CO1007"] = {
     },
     {
       "section": "5.1 Functions, Injectivity, Surjectivity & Bijection",
-      "q": "Xét hàm f: ℤ → ℤ. Những hàm nào sau đây là đơn ánh (one-to-one / injective)?",
+      "q": "Xét hàm f: ℤ → ℤ. Hàm nào sau đây KHÔNG phải là đơn ánh (one-to-one / injective)?",
       "options": [
         "f(x) = x + 3.",
         "f(x) = x².",
@@ -1486,25 +1453,22 @@ window.QUIZ_SUBJECTS["CO1007"] = {
         "f(x) = x³."
       ],
       "key": [
-        0,
-        2,
-        3
+        1
       ],
       "source": "ds5function.pdf · Chương 5. Hàm số · trang PDF 10–13",
       "why": "x + 3, 2x + 1 và x³ đều tăng ngặt trên ℤ nên là đơn ánh. Riêng f(x) = x² có f(1) = f(−1) = 1 nên không đơn ánh."
     },
     {
       "section": "5.1 Functions, Injectivity, Surjectivity & Bijection",
-      "q": "Xét hàm f: ℤ → ℤ định nghĩa bởi f(x) = 2x + 1. Hàm f có những tính chất nào?",
+      "q": "Xét hàm f: ℤ → ℤ định nghĩa bởi f(x) = 2x + 1. Khẳng định nào sau đây ĐÚNG?",
       "options": [
-        "Đơn ánh (one-to-one).",
-        "Toàn ánh (onto).",
-        "Song ánh (bijection).",
-        "Không phải toàn ánh vì các số chẵn không có nghịch ảnh nguyên."
+        "f là đơn ánh nhưng KHÔNG phải toàn ánh (các số chẵn không có nghịch ảnh nguyên).",
+        "f là toàn ánh nhưng không phải đơn ánh.",
+        "f là song ánh trên ℤ.",
+        "f không phải đơn ánh và cũng không phải toàn ánh."
       ],
       "key": [
-        0,
-        3
+        0
       ],
       "source": "ds5function.pdf · Chương 5. Hàm số · trang PDF 10–13",
       "why": "2x₁ + 1 = 2x₂ + 1 ⇒ x₁ = x₂ nên đơn ánh. Nhưng không có x ∈ ℤ sao cho 2x + 1 = 2, nên không toàn ánh (và do đó không song ánh)."
@@ -1526,55 +1490,52 @@ window.QUIZ_SUBJECTS["CO1007"] = {
     },
     {
       "section": "5.1 Functions, Injectivity, Surjectivity & Bijection",
-      "q": "Cho f(x) = 2x + 3 và g(x) = 3x + 2 trên ℝ. Biểu thức của hàm hợp (f ∘ g)(x) và (g ∘ f)(x) lần lượt là gì?",
+      "q": "Cho f(x) = 2x + 3 và g(x) = 3x + 2 trên ℝ. Biểu thức của (f ∘ g)(x) và (g ∘ f)(x) lần lượt là:",
       "options": [
-        "(f ∘ g)(x) = 6x + 7.",
-        "(g ∘ f)(x) = 6x + 11.",
-        "(f ∘ g)(x) = 6x + 11.",
-        "(g ∘ f)(x) = 6x + 7."
+        "(f ∘ g)(x) = 6x + 7  và  (g ∘ f)(x) = 6x + 11.",
+        "(f ∘ g)(x) = 6x + 11  và  (g ∘ f)(x) = 6x + 7.",
+        "(f ∘ g)(x) = 6x + 5  và  (g ∘ f)(x) = 6x + 5.",
+        "(f ∘ g)(x) = 5x + 5  và  (g ∘ f)(x) = 6x + 11."
       ],
       "key": [
-        0,
-        1
+        0
       ],
       "source": "ds5function.pdf · Chương 5. Hàm số · trang PDF 17–18",
       "why": "(f ∘ g)(x) = f(g(x)) = 2(3x + 2) + 3 = 6x + 7; còn (g ∘ f)(x) = g(f(x)) = 3(2x + 3) + 2 = 6x + 11. Phép hợp hàm nói chung không giao hoán."
     },
     {
       "section": "5.1 Functions, Injectivity, Surjectivity & Bijection",
-      "q": "Tính giá trị của ⌊−2.3⌋ và ⌈−2.3⌉ (hàm sàn floor và hàm trần ceiling).",
+      "q": "Giá trị của ⌊−2.3⌋ và ⌈−2.3⌉ lần lượt là:",
       "options": [
-        "⌊−2.3⌋ = −3.",
-        "⌊−2.3⌋ = −2.",
-        "⌈−2.3⌉ = −2.",
-        "⌈−2.3⌉ = −3."
+        "−3 và −2.",
+        "−2 và −3.",
+        "−2 và −2.",
+        "−3 và −3."
       ],
       "key": [
-        0,
-        2
+        0
       ],
       "source": "ds5function.pdf · Chương 5. Hàm số · trang PDF 20",
       "why": "⌊x⌋ là số nguyên lớn nhất ≤ x nên ⌊−2.3⌋ = −3. ⌈x⌉ là số nguyên nhỏ nhất ≥ x nên ⌈−2.3⌉ = −2."
     },
     {
       "section": "5.1 Functions, Injectivity, Surjectivity & Bijection",
-      "q": "Với hai tập hữu hạn A và B thỏa |A| = 3, |B| = 4, có bao nhiêu hàm khác nhau từ A vào B và bao nhiêu hàm đơn ánh từ A vào B?",
+      "q": "Với hai tập hữu hạn A, B thỏa |A| = 3 và |B| = 4, số hàm từ A vào B và số hàm ĐƠN ÁNH từ A vào B lần lượt là:",
       "options": [
-        "Có 4³ = 64 hàm từ A vào B.",
-        "Có 3⁴ = 81 hàm từ A vào B.",
-        "Có 4 × 3 × 2 = 24 hàm đơn ánh từ A vào B.",
-        "Có 4! = 24 hàm song ánh từ A vào B."
+        "64 và 24.",
+        "81 và 24.",
+        "64 và 12.",
+        "24 và 64."
       ],
       "key": [
-        0,
-        2
+        0
       ],
       "source": "ds5function.pdf · Chương 5. Hàm số · trang PDF 5–12",
       "why": "Mỗi phần tử trong 3 phần tử của A có 4 cách chọn ảnh ⇒ 4³ = 64 hàm. Để đơn ánh, 3 ảnh phải phân biệt ⇒ P(4, 3) = 4·3·2 = 24. Không có song ánh vì |A| ≠ |B|."
     },
     {
       "section": "5.1 Functions, Injectivity, Surjectivity & Bijection",
-      "q": "Cho f: A → B và g: B → C. Những khẳng định nào sau đây luôn ĐÚNG về hàm hợp g ∘ f?",
+      "q": "Cho f: A → B và g: B → C. Những khẳng định nào sau đây luôn ĐÚNG về hàm hợp g ∘ f — khẳng định nào sau đây SAI?",
       "options": [
         "Nếu f và g đều đơn ánh thì g ∘ f đơn ánh.",
         "Nếu f và g đều toàn ánh thì g ∘ f toàn ánh.",
@@ -1582,16 +1543,14 @@ window.QUIZ_SUBJECTS["CO1007"] = {
         "Nếu g ∘ f toàn ánh thì f phải toàn ánh."
       ],
       "key": [
-        0,
-        1,
-        2
+        3
       ],
       "source": "ds5function.pdf · Chương 5. Hàm số · trang PDF 17–18",
       "why": "Hợp hai đơn ánh là đơn ánh; hợp hai toàn ánh là toàn ánh; g ∘ f đơn ánh kéo theo f đơn ánh. Tuy nhiên g ∘ f toàn ánh chỉ kéo theo g toàn ánh, không nhất thiết f toàn ánh."
     },
     {
       "section": "5.1 Functions, Injectivity, Surjectivity & Bijection",
-      "q": "Hai tập hợp A và B có cùng lực lượng (|A| = |B|) khi và chỉ khi tồn tại một song ánh từ A lên B. Những tập hợp nào sau đây là tập ĐẾM ĐƯỢC (countable)?",
+      "q": "Hai tập hợp A và B có cùng lực lượng (|A| = |B|) khi và chỉ khi tồn tại một song ánh từ A lên B. Tập hợp nào sau đây KHÔNG đếm được (uncountable) (countable)?",
       "options": [
         "Tập số nguyên ℤ.",
         "Tập số hữu tỉ dương ℚ⁺.",
@@ -1599,9 +1558,7 @@ window.QUIZ_SUBJECTS["CO1007"] = {
         "Mọi tập hữu hạn."
       ],
       "key": [
-        0,
-        1,
-        3
+        2
       ],
       "source": "ds5function.pdf · Chương 5. Hàm số · Lực lượng tập hợp & Tính đếm được",
       "why": "Tập hữu hạn, ℤ và ℚ⁺ đều đếm được (có song ánh với ℕ). Tập ℝ và khoảng (0, 1) là không đếm được (chứng minh bằng phương pháp đường chéo Cantor)."
@@ -1697,17 +1654,31 @@ window.QUIZ_SUBJECTS["CO1007"] = {
       "source": "BTL CO1007 HK261 (Thuật toán A*) · Task 5 VLSI PCB Routing"
     },
     {
+      "section": "5.1 Functions, Injectivity, Surjectivity & Bijection",
+      "q": "Cho hai tập hữu hạn A và B có số phần tử lần lượt là |A| = n và |B| = m. Có tất cả bao nhiêu hàm số f : A → B?",
+      "options": [
+        "m! × n!",
+        "mⁿ",
+        "nᵐ",
+        "m! / n"
+      ],
+      "key": [
+        1
+      ],
+      "why": "Mỗi phần tử trong n phần tử của A có độc lập m cách chọn giá trị ảnh trong B. Theo quy tắc nhân có m × m × ... × m = mⁿ hàm.",
+      "source": "Đề thi Cuối kỳ CO1007 HK202 / HK211 (Mã đề 2024)"
+    },
+    {
       "section": "5.2 Sequences, Summations & Recursion",
       "q": "Tổng hình học ∑_{k=0}^{n} rᵏ (với r ≠ 1) bằng biểu thức nào sau đây?",
       "options": [
         "(rⁿ⁺¹ − 1) / (r − 1).",
         "(rⁿ − 1) / (r − 1).",
-        "n·rⁿ.",
-        "(1 − rⁿ⁺¹) / (1 − r)."
+        "n · rⁿ.",
+        "(rⁿ⁺¹ + 1) / (r − 1)."
       ],
       "key": [
-        0,
-        3
+        0
       ],
       "source": "ds5function.pdf · Chương 5. Hàm số · trang PDF 21–29",
       "why": "Hai biểu thức (rⁿ⁺¹ − 1)/(r − 1) và (1 − rⁿ⁺¹)/(1 − r) hoàn toàn bằng nhau (nhân cả tử và mẫu với −1)."
@@ -1744,7 +1715,7 @@ window.QUIZ_SUBJECTS["CO1007"] = {
     },
     {
       "section": "5.2 Sequences, Summations & Recursion",
-      "q": "Xét thuật toán tính số Fibonacci thứ n (F₀ = 0, F₁ = 1, Fₙ = Fₙ₋₁ + Fₙ₋₂). Nhận xét nào ĐÚNG khi so sánh cách đệ quy trực tiếp và cách lặp (iterative)?",
+      "q": "Xét thuật toán tính số Fibonacci thứ n (F₀ = 0, F₁ = 1, Fₙ = Fₙ₋₁ + Fₙ₋₂). Nhận xét nào sau đây SAI khi so sánh cách đệ quy trực tiếp và cách lặp (iterative)?",
       "options": [
         "Đệ quy trực tiếp tính lặp lại cùng một bài toán con nhiều lần, nên số phép cộng tăng theo hàm mũ.",
         "Cách lặp chỉ cần lưu hai giá trị liền trước, thực hiện O(n) phép cộng.",
@@ -1752,9 +1723,7 @@ window.QUIZ_SUBJECTS["CO1007"] = {
         "Giá trị F₆ = 8."
       ],
       "key": [
-        0,
-        1,
-        3
+        2
       ],
       "source": "ds5function.pdf · Chương 5. Hàm số · trang PDF 31–32",
       "why": "Dãy Fibonacci: F₀=0, F₁=1, F₂=1, F₃=2, F₄=3, F₅=5, F₆=8. Đệ quy ngây thơ tốn thời gian hàm mũ vì gọi lặp lại, trong khi vòng lặp chỉ tốn O(n)."
@@ -1885,16 +1854,15 @@ window.QUIZ_SUBJECTS["CO1007"] = {
     },
     {
       "section": "5.3 Bài tập nâng cao · Tính chất của ánh xạ hợp g ∘ f",
-      "q": "Cho hai ánh xạ f: A → B và g: B → C, xét ánh xạ hợp g ∘ f: A → C. Chọn TẤT CẢ các khẳng định LUÔN ĐÚNG:",
+      "q": "Cho hai ánh xạ f: A → B và g: B → C, xét ánh xạ hợp g ∘ f: A → C. Khẳng định nào sau đây LUÔN ĐÚNG?",
       "options": [
         "Nếu g ∘ f là đơn ánh (injective) thì f phải là đơn ánh.",
-        "Nếu g ∘ f là toàn ánh (surjective) thì g phải là toàn ánh.",
+        "Nếu g ∘ f là toàn ánh (surjective) thì f phải là toàn ánh.",
         "Nếu g ∘ f là đơn ánh thì g phải là đơn ánh.",
         "Nếu g ∘ f là song ánh (bijective) thì cả f và g đều phải là song ánh."
       ],
       "key": [
-        0,
-        1
+        0
       ],
       "source": "CO1007 · Bài tập nâng cao · Chương 5",
       "why": "• (A) Đúng: giả sử f(x₁) = f(x₂) ⇒ g(f(x₁)) = g(f(x₂)). Vì g ∘ f đơn ánh nên x₁ = x₂. Vậy f đơn ánh.\n• (B) Đúng: với mọi z ∈ C, vì g ∘ f toàn ánh nên tồn tại x ∈ A sao cho g(f(x)) = z. Đặt y = f(x) ∈ B thì g(y) = z. Vậy g toàn ánh.\n• (C) Sai & (D) Sai: phản ví dụ A = {1}, B = {1, 2}, C = {1} với f(1) = 1 và g(1) = g(2) = 1. Khi đó g ∘ f là song ánh (vừa đơn ánh vừa toàn ánh), nhưng f không toàn ánh và g không đơn ánh!",
@@ -1917,7 +1885,7 @@ window.QUIZ_SUBJECTS["CO1007"] = {
     },
     {
       "section": "6.1 Properties & Representation of Relations",
-      "q": "Trên tập A = {1, 2, 3}, xét quan hệ R = {(1, 1), (2, 2), (3, 3), (1, 2), (2, 1)}. Những tính chất nào R thỏa mãn?",
+      "q": "Trên tập A = {1, 2, 3}, xét quan hệ R = {(1, 1), (2, 2), (3, 3), (1, 2), (2, 1)}. Tính chất nào sau đây R KHÔNG thỏa mãn?",
       "options": [
         "Phản xạ (Reflexive).",
         "Đối xứng (Symmetric).",
@@ -1925,9 +1893,7 @@ window.QUIZ_SUBJECTS["CO1007"] = {
         "Bắc cầu (Transitive)."
       ],
       "key": [
-        0,
-        1,
-        3
+        2
       ],
       "source": "ds6relation.pdf · Chương 6. Quan hệ · trang PDF 10–13",
       "why": "R chứa đủ (1,1),(2,2),(3,3) nên phản xạ; có (1,2) và (2,1) nên đối xứng và KHÔNG phản đối xứng; mọi cặp nối tiếp (1,2),(2,1) đều dẫn về (1,1),(2,2) ∈ R nên bắc cầu."
@@ -1949,7 +1915,7 @@ window.QUIZ_SUBJECTS["CO1007"] = {
     },
     {
       "section": "6.1 Properties & Representation of Relations",
-      "q": "Khi biểu diễn quan hệ R trên tập hữu hạn A bằng ma trận 0-1 M_R, những dấu hiệu nhận biết nào sau đây ĐÚNG?",
+      "q": "Khi biểu diễn quan hệ R trên tập hữu hạn A bằng ma trận 0-1 M_R, dấu hiệu nhận biết nào sau đây SAI?",
       "options": [
         "R phản xạ ⇔ mọi phần tử trên đường chéo chính của M_R đều bằng 1.",
         "R đối xứng ⇔ M_R = (M_R)ᵀ (ma trận đối xứng qua đường chéo chính).",
@@ -1957,9 +1923,7 @@ window.QUIZ_SUBJECTS["CO1007"] = {
         "R bắc cầu ⇔ mọi phần tử ngoài đường chéo chính đều bằng 0."
       ],
       "key": [
-        0,
-        1,
-        2
+        3
       ],
       "source": "ds6relation.pdf · Chương 6. Quan hệ · trang PDF 17–18",
       "why": "Ba dấu hiệu đầu tiên cho phản xạ, đối xứng và phản đối xứng đều chính xác. Tính bắc cầu ứng với điều kiện M_R^{[2]} ≤ M_R (tích Boolean), không phải mọi phần tử ngoài đường chéo bằng 0."
@@ -2026,7 +1990,7 @@ window.QUIZ_SUBJECTS["CO1007"] = {
     },
     {
       "section": "6.2 Closures of Relations",
-      "q": "Cho tập A = {1, 2, 3} và quan hệ R = {(1, 2), (2, 3)}. Bao đóng phản xạ, bao đóng đối xứng và bao đóng bắc cầu của R lần lượt cần bổ sung những cặp nào?",
+      "q": "Cho tập A = {1, 2, 3} và quan hệ R = {(1, 2), (2, 3)}. Bao đóng phản xạ, bao đóng đối xứng và bao đóng bắc cầu của R — khẳng định nào sau đây SAI?",
       "options": [
         "Bao đóng phản xạ thêm: (1, 1), (2, 2), (3, 3).",
         "Bao đóng đối xứng thêm: (2, 1), (3, 2).",
@@ -2034,9 +1998,7 @@ window.QUIZ_SUBJECTS["CO1007"] = {
         "Bao đóng bắc cầu thêm: (1, 3) và (3, 1)."
       ],
       "key": [
-        0,
-        1,
-        2
+        3
       ],
       "source": "ds6relation.pdf · Chương 6. Quan hệ · trang PDF 20–26",
       "why": "Bao đóng phản xạ = R ∪ Δ; bao đóng đối xứng = R ∪ R⁻¹; bao đóng bắc cầu = R ∪ R² ∪ R³ = {(1,2), (2,3), (1,3)} (không có đường từ 3 về 1)."
@@ -2058,7 +2020,7 @@ window.QUIZ_SUBJECTS["CO1007"] = {
     },
     {
       "section": "6.3 Equivalence & Partial Order Relations",
-      "q": "Một quan hệ R trên tập A được gọi là quan hệ tương đương (equivalence relation) khi và chỉ khi nó thỏa mãn đồng thời các tính chất nào?",
+      "q": "Một quan hệ R trên tập A được gọi là quan hệ tương đương (equivalence relation) KHÔNG đòi hỏi tính chất nào sau đây?",
       "options": [
         "Phản xạ (Reflexive).",
         "Đối xứng (Symmetric).",
@@ -2066,9 +2028,7 @@ window.QUIZ_SUBJECTS["CO1007"] = {
         "Bắc cầu (Transitive)."
       ],
       "key": [
-        0,
-        1,
-        3
+        2
       ],
       "source": "ds6relation.pdf · Chương 6. Quan hệ · trang PDF 27–28",
       "why": "Quan hệ tương đương cần Phản xạ + Đối xứng + Bắc cầu. (Nếu thay Đối xứng bằng Phản đối xứng thì được Quan hệ thứ tự bộ phận - Partial Order)."
@@ -2090,7 +2050,7 @@ window.QUIZ_SUBJECTS["CO1007"] = {
     },
     {
       "section": "6.3 Equivalence & Partial Order Relations",
-      "q": "Quan hệ nào sau đây trên tập tương ứng là quan hệ thứ tự bộ phận (partial order)?",
+      "q": "Quan hệ nào sau đây trên tập tương ứng KHÔNG phải là quan hệ thứ tự bộ phận (partial order)?",
       "options": [
         "Quan hệ chia hết '|' trên tập số nguyên dương ℤ⁺.",
         "Quan hệ tập con '⊆' trên tập lũy thừa P(S).",
@@ -2098,16 +2058,14 @@ window.QUIZ_SUBJECTS["CO1007"] = {
         "Quan hệ '≤' trên tập số thực ℝ."
       ],
       "key": [
-        0,
-        1,
-        3
+        2
       ],
       "source": "ds6relation.pdf · Chương 6. Quan hệ · trang PDF 35–37",
       "why": "Quan hệ thứ tự bộ phận đòi hỏi phản xạ, phản đối xứng và bắc cầu. Quan hệ '<' không phản xạ (a < a sai) nên không phải thứ tự bộ phận."
     },
     {
       "section": "6.3 Equivalence & Partial Order Relations",
-      "q": "Xét tập thứ tự bộ phận (poset) ({2, 3, 4, 6, 8, 12}, |) với quan hệ chia hết. Những phát biểu nào sau đây ĐÚNG?",
+      "q": "Xét tập thứ tự bộ phận (poset) ({2, 3, 4, 6, 8, 12}, |) với quan hệ chia hết. phát biểu nào sau đây SAI?",
       "options": [
         "Các phần tử tối tiểu (minimal elements) là 2 và 3.",
         "Các phần tử tối đại (maximal elements) là 8 và 12.",
@@ -2115,32 +2073,29 @@ window.QUIZ_SUBJECTS["CO1007"] = {
         "Tập này không có phần tử lớn nhất (greatest element)."
       ],
       "key": [
-        0,
-        1,
-        3
+        2
       ],
       "source": "ds6relation.pdf · Chương 6. Quan hệ · trang PDF 38–39",
       "why": "Không có phần tử nào trong tập chia hết 2 hay 3 (ngoài chính nó) ⇒ minimal là 2, 3 ⇒ không có least element vì 2 không chia hết 3. Tương tự 8 và 12 là maximal nên không có greatest element."
     },
     {
       "section": "6.3 Equivalence & Partial Order Relations",
-      "q": "Trong tập thứ tự bộ phận ({2, 3, 4, 6, 12, 24, 36}, |), xét tập con S = {4, 6}. Cận trên nhỏ nhất (least upper bound - lub) và cận dưới lớn nhất (greatest lower bound - glb) của S lần lượt là gì?",
+      "q": "Trong tập thứ tự bộ phận ({2, 3, 4, 6, 12, 24, 36}, |), cận trên nhỏ nhất lub({4, 6}) và cận dưới lớn nhất glb({4, 6}) lần lượt là:",
       "options": [
-        "lub({4, 6}) = 12.",
-        "glb({4, 6}) = 2.",
-        "lub({4, 6}) = 24.",
-        "glb({4, 6}) = 3."
+        "12 và 2.",
+        "24 và 2.",
+        "12 và 3.",
+        "24 và 3."
       ],
       "key": [
-        0,
-        1
+        0
       ],
       "source": "ds6relation.pdf · Chương 6. Quan hệ · trang PDF 40",
       "why": "Với quan hệ chia hết: các cận trên của {4, 6} là {12, 24, 36}, nhỏ nhất là 12 = BCNN(4, 6). Cận dưới duy nhất trong tập là 2 = ƯCLN(4, 6)."
     },
     {
       "section": "6.3 Equivalence & Partial Order Relations",
-      "q": "Khi vẽ Biểu đồ Hasse (Hasse diagram) cho một tập thứ tự bộ phận hữu hạn (S, ≼), ta loại bỏ những cạnh nào khỏi đồ thị có hướng của quan hệ?",
+      "q": "Khi vẽ Biểu đồ Hasse (Hasse diagram) cho một tập thứ tự bộ phận hữu hạn (S, ≼), thao tác nào sau đây là SAI?",
       "options": [
         "Loại bỏ tất cả các khuyên phản xạ (a, a).",
         "Loại bỏ tất cả các cạnh suy ra được nhờ tính bắc cầu (nếu a ≺ b và b ≺ c thì bỏ cạnh (a, c)).",
@@ -2148,9 +2103,7 @@ window.QUIZ_SUBJECTS["CO1007"] = {
         "Loại bỏ tất cả các phần tử tối đại và tối tiểu."
       ],
       "key": [
-        0,
-        1,
-        2
+        3
       ],
       "source": "ds6relation.pdf · Chương 6. Quan hệ · Biểu đồ Hasse",
       "why": "Biểu đồ Hasse giản lược tối đa đồ thị poset bằng cách bỏ khuyên phản xạ, bỏ cạnh bắc cầu thừa và đặt cạnh hướng lên trên (không cần mũi tên)."
@@ -2159,14 +2112,13 @@ window.QUIZ_SUBJECTS["CO1007"] = {
       "section": "6.3 Equivalence & Partial Order Relations",
       "q": "Khi nào một tập thứ tự bộ phận (S, ≼) được gọi là tập thứ tự TOÀN PHẦN (totally ordered set / chain)?",
       "options": [
-        "Khi mọi cặp phần tử a, b ∈ S đều so sánh được với nhau (tức a ≼ b hoặc b ≼ a).",
+        "Khi mọi cặp phần tử a, b ∈ S đều so sánh được với nhau (a ≼ b hoặc b ≼ a).",
         "Khi tập S có đúng một phần tử tối đại.",
-        "Ví dụ: (ℤ, ≤) là thứ tự toàn phần, còn (ℤ⁺, |) với quan hệ chia hết KHÔNG phải thứ tự toàn phần.",
-        "Khi quan hệ có tính đối xứng."
+        "Khi tập S có số phần tử là số hữu hạn.",
+        "Khi quan hệ ≼ có tính đối xứng."
       ],
       "key": [
-        0,
-        2
+        0
       ],
       "source": "ds6relation.pdf · Chương 6. Quan hệ · Thứ tự toàn phần (Total Order)",
       "why": "Thứ tự toàn phần yêu cầu mọi cặp đều so sánh được. Trong (ℤ⁺, |), 2 và 3 không chia hết cho nhau nên không phải thứ tự toàn phần."
@@ -2234,7 +2186,7 @@ window.QUIZ_SUBJECTS["CO1007"] = {
     },
     {
       "section": "6.2 Bài tập nâng cao · Poset, Biểu đồ Hasse & Dàn (Lattice)",
-      "q": "Xét tập sắp thứ tự bộ phận (S, |) với S = {2, 3, 4, 6, 8, 12, 24} và quan hệ chia hết \"|\". Chọn TẤT CẢ các khẳng định ĐÚNG về poset này:",
+      "q": "Xét tập sắp thứ tự bộ phận (S, |) với S = {2, 3, 4, 6, 8, 12, 24} và quan hệ chia hết \"|\". Khẳng định nào sau đây KHÔNG ĐÚNG (SAI)?",
       "options": [
         "Các phần tử tối tiểu (minimal elements) của S là 2 và 3.",
         "S có phần tử lớn nhất (greatest element) là 24.",
@@ -2242,9 +2194,7 @@ window.QUIZ_SUBJECTS["CO1007"] = {
         "(S, |) là một dàn (lattice)."
       ],
       "key": [
-        0,
-        1,
-        2
+        3
       ],
       "source": "CO1007 · Bài tập nâng cao · Chương 6",
       "why": "• (A) Đúng: không có phần tử nào khác trong S chia hết cho 2 (ngoài 2) hay chia hết cho 3 (ngoài 3), nên 2 và 3 là các phần tử tối tiểu (và S không có phần tử nhỏ nhất).\n• (B) Đúng: mọi phần tử trong S đều là ước của 24, nên 24 là phần tử lớn nhất.\n• (C) Đúng: trong quan hệ chia hết, lub(a, b) = BCNN(a, b) và glb(a, b) = ƯCLN(a, b) nếu chúng thuộc S. Ta có BCNN(4, 6) = 12 ∈ S và ƯCLN(8, 12) = 4 ∈ S.\n• (D) Sai: một dàn đòi hỏi MỌI cặp phần tử đều có lub và glb trong S. Tuy nhiên cặp (2, 3) không có cận dưới nào trong S vì ƯCLN(2, 3) = 1 ∉ S.",
@@ -2313,7 +2263,7 @@ window.QUIZ_SUBJECTS["CO1007"] = {
     },
     {
       "section": "7.1 Basic Counting & Inclusion-Exclusion",
-      "q": "Theo Nguyên lý chuồng bồ câu (Pigeonhole Principle) và dạng tổng quát, những khẳng định nào sau đây ĐÚNG?",
+      "q": "Theo Nguyên lý chuồng bồ câu (Pigeonhole Principle) và dạng tổng quát, khẳng định nào sau đây SAI?",
       "options": [
         "Trong 13 người bất kỳ luôn có ít nhất 2 người sinh cùng tháng.",
         "Xếp N vật vào k hộp thì luôn có ít nhất một hộp chứa tối thiểu ⌈N/k⌉ vật.",
@@ -2321,9 +2271,7 @@ window.QUIZ_SUBJECTS["CO1007"] = {
         "Trong 366 người bất kỳ luôn có ít nhất 2 người có cùng ngày sinh (kể cả năm nhuận 366 ngày)."
       ],
       "key": [
-        0,
-        1,
-        2
+        3
       ],
       "source": "ds7counting.pdf · Chương 7. Đếm · trang PDF 14–16",
       "why": "⌈13/12⌉ = 2; dạng tổng quát là ⌈N/k⌉; muốn ⌈N/12⌉ ≥ 3 cần N ≥ 12·2 + 1 = 25. Với năm nhuận có 366 ngày thì 366 người vẫn có thể có ngày sinh đôi một khác nhau (cần 367 người)."
@@ -2419,8 +2367,128 @@ window.QUIZ_SUBJECTS["CO1007"] = {
       "source": "CO1007 Note · Quy tắc đếm cơ bản"
     },
     {
+      "section": "7.1 Basic Counting & Inclusion-Exclusion",
+      "q": "Cho 5 ký tự a, b, c, d, e. Có bao nhiêu chuỗi độ dài 3 ký tự nếu chỉ cho phép lặp lại KHÔNG liên tục (tức hai ký tự kề nhau phải khác nhau)?",
+      "options": [
+        "60",
+        "80",
+        "100",
+        "120"
+      ],
+      "key": [
+        1
+      ],
+      "why": "Ký tự thứ nhất có 5 cách chọn; ký tự thứ hai khác ký tự thứ nhất nên có 4 cách; ký tự thứ ba chỉ cần khác ký tự thứ hai nên có 4 cách ⇒ 5 × 4 × 4 = 80 chuỗi.",
+      "source": "Đề thi Cuối kỳ CO1007 HK201 (Mã đề 2011)"
+    },
+    {
+      "section": "7.1 Basic Counting & Inclusion-Exclusion",
+      "q": "Trong một nhóm 90 người được khảo sát, có 47 người chơi bắn súng, 42 người đi bộ và 17 người tham gia cả hai hoạt động. Có bao nhiêu người KHÔNG tham gia hoạt động nào?",
+      "options": [
+        "6",
+        "18",
+        "72",
+        "73"
+      ],
+      "key": [
+        1
+      ],
+      "why": "Theo nguyên lý bao hàm – loại trừ: số người tham gia ít nhất một hoạt động là 47 + 42 − 17 = 72. Số người không tham gia gì là 90 − 72 = 18.",
+      "source": "Đề thi Cuối kỳ CO1007 HK201 (Mã đề 2011)"
+    },
+    {
+      "section": "7.1 Basic Counting & Inclusion-Exclusion",
+      "q": "Có bao nhiêu cách tách một tập hợp gồm 10 phần tử thành hai tập con thực sự, khác rỗng, rời nhau nếu thứ tự giữa hai tập con không quan trọng?",
+      "options": [
+        "421",
+        "462",
+        "511",
+        "1024"
+      ],
+      "key": [
+        2
+      ],
+      "why": "Chọn tập con thứ nhất khác ∅ và khác toàn bộ tập có 2¹⁰ − 2 = 1022 cách; vì không phân biệt thứ tự cặp {A, B} và {B, A}, ta chia 2 được 1022 / 2 = 511 cách.",
+      "source": "Đề thi Cuối kỳ CO1007 HK201 (Mã đề 2011)"
+    },
+    {
+      "section": "7.1 Basic Counting & Inclusion-Exclusion",
+      "q": "Hai tuyển thủ quần vợt thi đấu tối đa 3 hiệp, ai thắng ít nhất 2 hiệp sẽ vô địch (không có hòa). Có tất cả bao nhiêu kịch bản thắng–thua có thể xảy ra?",
+      "options": [
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "key": [
+        2
+      ],
+      "why": "Các kịch bản gồm: thắng sau 2 hiệp (AA, BB: 2 kịch bản) và thắng sau 3 hiệp (ABA, BAA, BAB, ABB: 4 kịch bản). Tổng cộng 2 + 4 = 6 kịch bản.",
+      "source": "Đề thi Cuối kỳ CO1007 HK201 (Mã đề 2011)"
+    },
+    {
+      "section": "7.1 Basic Counting & Inclusion-Exclusion",
+      "q": "Một lớp C++ có 2 hàm khởi tạo (constructor), 2 phiên bản nạp chồng của hàm A(), 2 phiên bản của B(), và 3 phiên bản của C(). Có bao nhiêu cách hiện thực chuỗi lệnh: tạo đối tượng x, sau đó gọi lần lượt x.A(), x.C(), x.B()?",
+      "options": [
+        "7",
+        "24",
+        "16",
+        "12"
+      ],
+      "key": [
+        1
+      ],
+      "why": "Theo quy tắc nhân cho 4 bước độc lập: 2 (constructor) × 2 (A) × 3 (C) × 2 (B) = 24 cách.",
+      "source": "Đề thi Cuối kỳ CO1007 HK201 (Mã đề 2011)"
+    },
+    {
+      "section": "7.1 Basic Counting & Inclusion-Exclusion",
+      "q": "Một đoạn trình tự DNA gồm các nucleotide thuộc 4 loại {A, C, G, T}. Có bao nhiêu đoạn trình tự DNA khác nhau có chiều dài n?",
+      "options": [
+        "4ⁿ",
+        "n!",
+        "n(n + 1)/2",
+        "4 × n"
+      ],
+      "key": [
+        0
+      ],
+      "why": "Mỗi vị trí trong n vị trí có độc lập 4 lựa chọn, nên theo quy tắc nhân có 4ⁿ trình tự khác nhau.",
+      "source": "Đề thi Cuối kỳ CO1007 HK201 (Mã đề 2011)"
+    },
+    {
+      "section": "7.1 Basic Counting & Inclusion-Exclusion",
+      "q": "Một chuỗi đối xứng (palindrome) đọc xuôi và đọc ngược giống nhau. Có bao nhiêu chuỗi bit độ dài 11 là chuỗi đối xứng?",
+      "options": [
+        "16",
+        "128",
+        "32",
+        "64"
+      ],
+      "key": [
+        3
+      ],
+      "why": "Chuỗi đối xứng độ dài 11 được xác định hoàn toàn bởi 6 bit đầu tiên (5 bit cuối đối xứng với 5 bit đầu, bit thứ 6 ở chính giữa tùy ý). Do đó có 2⁶ = 64 chuỗi.",
+      "source": "Đề thi Cuối kỳ CO1007 HK213 (Mã đề 2881)"
+    },
+    {
+      "section": "7.1 Basic Counting & Inclusion-Exclusion",
+      "q": "Có bao nhiêu số nguyên dương không vượt quá 2022 chia hết cho 4 hoặc cho 6?",
+      "options": [
+        "432",
+        "674",
+        "525",
+        "981"
+      ],
+      "key": [
+        1
+      ],
+      "why": "BCNN(4, 6) = 12. Theo bao hàm – loại trừ: ⌊2022/4⌋ + ⌊2022/6⌋ − ⌊2022/12⌋ = 505 + 337 − 168 = 674 số.",
+      "source": "Đề thi Cuối kỳ CO1007 HK213 (Mã đề 2881)"
+    },
+    {
       "section": "7.2 Permutations & Combinations",
-      "q": "Những đẳng thức tổ hợp nào sau đây luôn ĐÚNG (với 0 ≤ r ≤ n)?",
+      "q": "Những đẳng thức tổ hợp nào sau đây luôn ĐÚNG (với 0 ≤ r ≤ n) — khẳng định nào sau đây SAI?",
       "options": [
         "P(n, r) = n! / (n − r)!.",
         "C(n, r) = C(n, n − r).",
@@ -2428,9 +2496,7 @@ window.QUIZ_SUBJECTS["CO1007"] = {
         "P(n, r) = C(n, r) / r!."
       ],
       "key": [
-        0,
-        1,
-        2
+        3
       ],
       "source": "ds7counting.pdf · Chương 7. Đếm · trang PDF 17–20",
       "why": "Ba công thức đầu đều chuẩn xác (chỉnh hợp, tính đối xứng tổ hợp và đẳng thức Pascal). Đáp án D sai vì đúng phải là P(n, r) = C(n, r) · r!."
@@ -2471,12 +2537,11 @@ window.QUIZ_SUBJECTS["CO1007"] = {
       "options": [
         "C(10, 3) = 120.",
         "C(12, 2) = 66.",
-        "C(12, 10) = 66.",
+        "C(11, 2) = 55.",
         "C(9, 2) = 36."
       ],
       "key": [
-        1,
-        2
+        1
       ],
       "source": "ds7counting.pdf · Chương 7. Đếm · trang PDF 25–26",
       "why": "Đây là tổ hợp lặp chọn r = 10 vật từ n = 3 loại: C(n + r − 1, r) = C(3 + 10 − 1, 10) = C(12, 10) = C(12, 2) = 66."
@@ -2513,16 +2578,15 @@ window.QUIZ_SUBJECTS["CO1007"] = {
     },
     {
       "section": "7.2 Permutations & Combinations",
-      "q": "Một cửa hàng bán 4 loại bánh khác nhau. Muốn mua 6 chiếc bánh (có thể chọn trùng loại, không quan tâm thứ tự), số cách chọn là bao nhiêu?",
+      "q": "Một cửa hàng bán 4 loại bánh khác nhau. Muốn mua 6 chiếc bánh (được chọn trùng loại, không kể thứ tự), số cách chọn là:",
       "options": [
         "4⁶ = 4096.",
         "C(4 + 6 − 1, 6) = C(9, 6) = 84.",
         "P(6, 4) = 360.",
-        "C(9, 3) = 84."
+        "C(10, 6) = 210."
       ],
       "key": [
-        1,
-        3
+        1
       ],
       "source": "ds7counting.pdf · Chương 7. Đếm · trang PDF 25–26",
       "why": "Tổ hợp lặp chọn r = 6 phần tử từ n = 4 loại cho C(n + r − 1, r) = C(9, 6) = C(9, 3) = 84 cách."
@@ -2618,6 +2682,21 @@ window.QUIZ_SUBJECTS["CO1007"] = {
       "source": "CO1007 Note · Tổ hợp có lặp"
     },
     {
+      "section": "7.2 Permutations & Combinations",
+      "q": "Có bao nhiêu cách phân chia 32 chiếc bảng giống nhau cho 4 trường học sao cho mỗi trường nhận ít nhất 1 chiếc?",
+      "options": [
+        "3146",
+        "1456",
+        "4495",
+        "2389"
+      ],
+      "key": [
+        2
+      ],
+      "why": "Số nghiệm nguyên dương của x₁ + x₂ + x₃ + x₄ = 32 là C(32 − 1, 4 − 1) = C(31, 3) = (31 × 30 × 29) / 6 = 4495.",
+      "source": "Đề thi Cuối kỳ CO1007 HK213 (Mã đề 2881)"
+    },
+    {
       "section": "7.1 Bài tập nâng cao · Chia kẹo Euler có cận dưới & cận trên (Bù trừ)",
       "q": "Tìm số nghiệm nguyên của phương trình x₁ + x₂ + x₃ = 15 thỏa mãn các ràng buộc 1 ≤ x₁ ≤ 5, 2 ≤ x₂ ≤ 6 và 0 ≤ x₃ ≤ 7:",
       "options": [
@@ -2682,8 +2761,24 @@ window.QUIZ_SUBJECTS["CO1007"] = {
       "level": "advanced"
     },
     {
+      "section": "7.2 Permutations & Combinations",
+      "q": "Từ các chữ cái của từ 'NOCOPYP' (gồm 7 chữ cái: hai chữ O, hai chữ P và các chữ N, C, Y), có thể lập được bao nhiêu chuỗi khác nhau có độ dài ít nhất 6 ký tự?",
+      "options": [
+        "2520",
+        "3060",
+        "1024",
+        "3688"
+      ],
+      "key": [
+        0
+      ],
+      "why": "Độ dài 7: 7!/(2!2!) = 1260. Độ dài 6 (bỏ 1 chữ): nếu bỏ N/C/Y (3 loại) có 3 × 6!/(2!2!) = 540; nếu bỏ O/P (2 loại) có 2 × 6!/2! = 720. Tổng = 1260 + 540 + 720 = 2520.",
+      "source": "Đề thi Cuối kỳ CO1007 HK213 (Mã đề 2881)",
+      "level": "advanced"
+    },
+    {
       "section": "7.3 Bài tập nâng cao · Hoán vị không điểm cố định (Derangement)",
-      "q": "Có 5 sinh viên nộp 5 bài kiểm tra khác nhau; giảng viên phát ngẫu nhiên lại cho mỗi sinh viên đúng 1 bài. Chọn TẤT CẢ các khẳng định ĐÚNG:",
+      "q": "Có 5 sinh viên nộp 5 bài kiểm tra khác nhau; giảng viên phát ngẫu nhiên lại cho mỗi sinh viên đúng 1 bài. Khẳng định nào sau đây KHÔNG ĐÚNG (SAI)?",
       "options": [
         "Số cách phát để KHÔNG có sinh viên nào nhận đúng bài của mình là 44.",
         "Số cách phát để có ĐÚNG 1 sinh viên nhận đúng bài của mình là 45.",
@@ -2691,9 +2786,7 @@ window.QUIZ_SUBJECTS["CO1007"] = {
         "Xác suất để không có sinh viên nào nhận đúng bài của mình là 1/3."
       ],
       "key": [
-        0,
-        1,
-        2
+        3
       ],
       "source": "CO1007 · Bài tập nâng cao · Chương 7",
       "why": "Tổng số cách phát là 5! = 120.\n• (A) Đúng: D₅ = 5! · (1 − 1/1! + 1/2! − 1/3! + 1/4! − 1/5!) = 120 − 120 + 60 − 20 + 5 − 1 = 44.\n• (B) Đúng: chọn 1 sinh viên nhận đúng bài có C(5, 1) = 5 cách; 4 sinh viên còn lại không ai nhận đúng bài có D₄ = 9 cách ⇒ 5 × 9 = 45 cách.\n• (C) Đúng: số cách có ít nhất 2 người nhận đúng bài = 120 − 44 − 45 = 31 cách.\n• (D) Sai: xác suất là 44/120 = 11/30 ≈ 36,67% ≠ 1/3.",
@@ -2701,7 +2794,7 @@ window.QUIZ_SUBJECTS["CO1007"] = {
     },
     {
       "section": "8.1 Axioms, Rules & Conditional Probability",
-      "q": "Theo hệ tiên đề Kolmogorov cho xác suất trên không gian mẫu S, những phát biểu nào sau đây luôn ĐÚNG?",
+      "q": "Theo hệ tiên đề Kolmogorov cho xác suất trên không gian mẫu S, phát biểu nào sau đây SAI?",
       "options": [
         "0 ≤ P(E) ≤ 1 với mọi biến cố E ⊆ S.",
         "P(S) = 1 và P(∅) = 0.",
@@ -2709,16 +2802,14 @@ window.QUIZ_SUBJECTS["CO1007"] = {
         "Với mọi biến cố A và B bất kỳ, luôn có P(A ∩ B) = P(A) · P(B)."
       ],
       "key": [
-        0,
-        1,
-        2
+        3
       ],
       "source": "ds8 probability.pdf · Chương 8. Xác suất rời rạc · trang PDF 18–22",
       "why": "Ba phát biểu đầu là nội dung và hệ quả trực tiếp của tiên đề Kolmogorov. Đáp án D chỉ đúng khi A và B độc lập (independent)."
     },
     {
       "section": "8.1 Axioms, Rules & Conditional Probability",
-      "q": "Cho hai biến cố A và B có P(A) = 0.5, P(B) = 0.4 và P(A ∩ B) = 0.2. Những khẳng định nào sau đây ĐÚNG?",
+      "q": "Cho hai biến cố A và B có P(A) = 0.5, P(B) = 0.4 và P(A ∩ B) = 0.2. khẳng định nào sau đây SAI?",
       "options": [
         "P(A ∪ B) = 0.7.",
         "A và B là hai biến cố độc lập.",
@@ -2726,9 +2817,7 @@ window.QUIZ_SUBJECTS["CO1007"] = {
         "A và B là hai biến cố xung khắc."
       ],
       "key": [
-        0,
-        1,
-        2
+        3
       ],
       "source": "ds8 probability.pdf · Chương 8. Xác suất rời rạc · trang PDF 24–29",
       "why": "P(A ∪ B) = 0.5 + 0.4 − 0.2 = 0.7. Vì P(A ∩ B) = 0.2 = 0.5 × 0.4 = P(A)P(B) nên A, B độc lập và P(A | B) = 0.2 / 0.4 = 0.5. Chúng không xung khắc vì P(A ∩ B) ≠ 0."
@@ -2739,12 +2828,11 @@ window.QUIZ_SUBJECTS["CO1007"] = {
       "options": [
         "Nếu A và B xung khắc thì chúng KHÔNG thể độc lập.",
         "Nếu A và B xung khắc thì chúng chắc chắn độc lập.",
-        "Nếu A và B độc lập thì P(A ∩ B) = P(A)·P(B) > 0, nên chúng không thể xung khắc.",
+        "Nếu A và B độc lập thì P(A ∩ B) = 0.",
         "Xung khắc và độc lập là hai khái niệm hoàn toàn đồng nghĩa."
       ],
       "key": [
-        0,
-        2
+        0
       ],
       "source": "ds8 probability.pdf · Chương 8. Xác suất rời rạc · trang PDF 26–28",
       "why": "Nếu xung khắc thì P(A ∩ B) = 0, trong khi nếu độc lập với P(A), P(B) > 0 thì P(A ∩ B) = P(A)P(B) > 0. Do đó hai tính chất này không thể đồng thời xảy ra khi xác suất dương."
@@ -2768,14 +2856,13 @@ window.QUIZ_SUBJECTS["CO1007"] = {
       "section": "8.1 Axioms, Rules & Conditional Probability",
       "q": "Theo Định lý Bayes, với P(F) > 0, công thức tính xác suất hậu nghiệm P(E | F) nào sau đây ĐÚNG?",
       "options": [
-        "P(E | F) = [P(F | E) · P(E)] / P(F).",
         "P(E | F) = [P(F | E) · P(E)] / [P(F | E)·P(E) + P(F | Ē)·P(Ē)].",
+        "P(E | F) = [P(F | E) · P(F)] / P(E).",
         "P(E | F) = [P(E | F) · P(F)] / P(E).",
         "P(E | F) = P(F | E) · P(F)."
       ],
       "key": [
-        0,
-        1
+        0
       ],
       "source": "ds8 probability.pdf · Chương 8. Xác suất rời rạc · trang PDF 32–33",
       "why": "Theo định lý Bayes và công thức xác suất toàn phần: P(E | F) = P(F | E)P(E) / P(F), với P(F) = P(F | E)P(E) + P(F | Ē)P(Ē)."
@@ -3066,6 +3153,81 @@ window.QUIZ_SUBJECTS["CO1007"] = {
       "source": "BTL CO1007 HK261 (Thuật toán A*) · Task 3 Probabilistic Pathfinding"
     },
     {
+      "section": "8.1 Axioms, Rules & Conditional Probability",
+      "q": "Tung một đồng xu cân đối 3 lần. Gọi A: lần đầu ra Hình; B: lần hai ra Chữ; E: có đúng 1 lần ra Hình. Cặp sự kiện nào sau đây độc lập với nhau?",
+      "options": [
+        "{A, B}",
+        "{A, E}",
+        "{B, E}",
+        "Không có cặp nào độc lập"
+      ],
+      "key": [
+        0
+      ],
+      "why": "P(A)=1/2, P(B)=1/2, P(E)=3/8. Ta có P(A∩B) = 2/8 = 1/4 = P(A)P(B) (độc lập). Còn P(A∩E) = 1/8 ≠ 3/16 và P(B∩E) = 2/8 ≠ 3/16.",
+      "source": "Đề thi Cuối kỳ CO1007 HK201 (Mã đề 2011)"
+    },
+    {
+      "section": "8.1 Axioms, Rules & Conditional Probability",
+      "q": "Trong một khu dân cư, 30% người hút thuốc. Tỉ lệ bị đau họng ở người hút thuốc là 60%, ở người không hút thuốc là 30%. Khám ngẫu nhiên 1 người thấy bị đau họng; xác suất người này hút thuốc là:",
+      "options": [
+        "36.2%",
+        "46.2%",
+        "56.2%",
+        "60.0%"
+      ],
+      "key": [
+        1
+      ],
+      "why": "Theo định lý Bayes: P(Hút | Đau) = (0.30 × 0.60) / (0.30 × 0.60 + 0.70 × 0.30) = 0.18 / 0.39 = 6/13 ≈ 46.2%.",
+      "source": "Đề thi Cuối kỳ CO1007 HK202 / HK211 (Mã đề 2024)"
+    },
+    {
+      "section": "8.1 Axioms, Rules & Conditional Probability",
+      "q": "Một người phóng phi tiêu có xác suất trúng điểm 10 là 0.2 mỗi lượt (các lượt độc lập). Cần phóng ít nhất bao nhiêu lượt để xác suất đạt ÍT NHẤT một điểm 10 lớn hơn hoặc bằng 0.98?",
+      "options": [
+        "18",
+        "20",
+        "22",
+        "24"
+      ],
+      "key": [
+        0
+      ],
+      "why": "Ta cần 1 − (0.8)ⁿ ≥ 0.98 ⇔ (0.8)ⁿ ≤ 0.02 ⇔ n ≥ ln(0.02)/ln(0.8) ≈ 17.53 ⇒ tối thiểu n = 18 lượt.",
+      "source": "Đề thi Cuối kỳ CO1007 HK191 (Mã đề 1914)"
+    },
+    {
+      "section": "8.1 Axioms, Rules & Conditional Probability",
+      "q": "Giả sử 8% vận động viên đua xe đạp dùng steroid. Xét nghiệm cho kết quả dương tính với 96% người dùng và 9% người không dùng. Biết một vận động viên có kết quả dương tính, xác suất người đó thực sự dùng steroid gần nhất với:",
+      "options": [
+        "0.15",
+        "0.96",
+        "0.48",
+        "0.56"
+      ],
+      "key": [
+        2
+      ],
+      "why": "P(Steroid | +) = (0.08 × 0.96) / (0.08 × 0.96 + 0.92 × 0.09) = 0.0768 / 0.1596 ≈ 0.481 (≈ 0.48).",
+      "source": "Đề thi Cuối kỳ CO1007 HK213 (Mã đề 2881)"
+    },
+    {
+      "section": "8.1 Axioms, Rules & Conditional Probability",
+      "q": "Minh nuôi 3 con mèo (độc lập, xác suất mỗi con là mèo cái bằng 0.42). Biết trong 3 con có ít nhất 1 con mèo cái, xác suất để cả 3 con đều là mèo cái xấp xỉ:",
+      "options": [
+        "0.074",
+        "0.092",
+        "0.125",
+        "0.500"
+      ],
+      "key": [
+        1
+      ],
+      "why": "P(cả 3 cái | ≥ 1 cái) = 0.42³ / (1 − 0.58³) = 0.074088 / 0.804888 ≈ 0.092.",
+      "source": "Đề thi Cuối kỳ CO1007 HK213 (Mã đề 2881)"
+    },
+    {
       "section": "8.2 Random Variables, Expectation & Models",
       "q": "Cho biến ngẫu nhiên rời rạc X nhận các giá trị 0, 1, 2 với phân bố P(X=0) = 0.2, P(X=1) = 0.5, P(X=2) = 0.3. Kỳ vọng E[X] bằng bao nhiêu?",
       "options": [
@@ -3082,7 +3244,7 @@ window.QUIZ_SUBJECTS["CO1007"] = {
     },
     {
       "section": "8.2 Random Variables, Expectation & Models",
-      "q": "Những tính chất nào sau đây ĐÚNG về Kỳ vọng (Expected Value) và Phương sai (Variance)?",
+      "q": "Những tính chất nào sau đây ĐÚNG về Kỳ vọng (Expected Value) và Phương sai (Variance) — khẳng định nào sau đây SAI?",
       "options": [
         "Tính tuyến tính của kỳ vọng: E[X + Y] = E[X] + E[Y] luôn đúng với mọi X, Y (không cần độc lập).",
         "Var(X) = E[X²] − (E[X])².",
@@ -3090,9 +3252,7 @@ window.QUIZ_SUBJECTS["CO1007"] = {
         "Var(aX + b) = a·Var(X) + b với mọi hằng số a, b."
       ],
       "key": [
-        0,
-        1,
-        2
+        3
       ],
       "source": "ds8 probability.pdf · Chương 8. Xác suất rời rạc · trang PDF 42–47",
       "why": "Ba tính chất đầu đều đúng. Riêng phương sai có tính chất Var(aX + b) = a²·Var(X) (cộng hằng số b không đổi độ phân tán, còn nhân a làm phương sai nhân a²)."
@@ -3114,7 +3274,7 @@ window.QUIZ_SUBJECTS["CO1007"] = {
     },
     {
       "section": "8.2 Random Variables, Expectation & Models",
-      "q": "Trong mô hình phân bố hình học Geom(p) (số phép thử Bernoulli độc lập cho đến khi đạt thành công đầu tiên, với xác suất thành công mỗi lần là p và thất bại là q = 1 − p), những công thức nào ĐÚNG?",
+      "q": "Trong mô hình phân bố hình học Geom(p) (số phép thử Bernoulli độc lập cho đến khi đạt thành công đầu tiên, với xác suất thành công mỗi lần là p và thất bại là q = 1 − p), công thức nào sau đây SAI?",
       "options": [
         "P(X = k) = q^(k−1) · p (với k = 1, 2, 3, ...).",
         "E[X] = 1 / p.",
@@ -3122,16 +3282,14 @@ window.QUIZ_SUBJECTS["CO1007"] = {
         "Nếu p = 0.2 thì số phép thử kỳ vọng để thành công lần đầu là 5."
       ],
       "key": [
-        0,
-        1,
-        3
+        2
       ],
       "source": "ds8 probability.pdf · Chương 8. Xác suất rời rạc · trang PDF 48–50",
       "why": "Để thành công lần đầu ở phép thử thứ k cần k − 1 lần thất bại trước đó rồi 1 lần thành công: P(X = k) = q^(k−1)p. Kỳ vọng E[X] = 1/p, nên với p = 0.2 thì E[X] = 5."
     },
     {
       "section": "8.2 Random Variables, Expectation & Models",
-      "q": "Trong mô hình nhị thức Binom(n, p) (số lần thành công X trong n phép thử Bernoulli độc lập, xác suất thành công p, thất bại q = 1 − p), những công thức nào ĐÚNG?",
+      "q": "Trong mô hình nhị thức Binom(n, p) (số lần thành công X trong n phép thử Bernoulli độc lập, xác suất thành công p, thất bại q = 1 − p), công thức nào sau đây SAI?",
       "options": [
         "P(X = k) = C(n, k) · pᵏ · q^(n−k).",
         "E[X] = n · p.",
@@ -3139,9 +3297,7 @@ window.QUIZ_SUBJECTS["CO1007"] = {
         "P(X = k) = pᵏ · q^(n−k)."
       ],
       "key": [
-        0,
-        1,
-        2
+        3
       ],
       "source": "ds8 probability.pdf · Chương 8. Xác suất rời rạc · trang PDF 51–52",
       "why": "Phân bố nhị thức có PMF C(n, k)pᵏq^(n−k), kỳ vọng np và phương sai npq. Thiếu hệ số C(n, k) là chỉ tính 1 thứ tự cụ thể."
@@ -3163,16 +3319,15 @@ window.QUIZ_SUBJECTS["CO1007"] = {
     },
     {
       "section": "8.2 Random Variables, Expectation & Models",
-      "q": "Trong một phép thử Bernoulli với xác suất thành công p (0 < p < 1), gọi X = 1 nếu thành công và X = 0 nếu thất bại. Kỳ vọng E[X] và phương sai Var(X) lần lượt là gì?",
+      "q": "Trong một phép thử Bernoulli với xác suất thành công p (0 < p < 1), gọi X = 1 nếu thành công và X = 0 nếu thất bại. Kỳ vọng E[X] và phương sai Var(X) lần lượt là:",
       "options": [
-        "E[X] = p.",
-        "Var(X) = p(1 − p).",
-        "Var(X) = p².",
-        "E[X] = 1 / p."
+        "E[X] = p  và  Var(X) = p(1 − p).",
+        "E[X] = 1/p  và  Var(X) = p(1 − p).",
+        "E[X] = p  và  Var(X) = p².",
+        "E[X] = p(1 − p)  và  Var(X) = p."
       ],
       "key": [
-        0,
-        1
+        0
       ],
       "source": "ds8 probability.pdf · Chương 8. Xác suất rời rạc · Phép thử Bernoulli",
       "why": "E[X] = 1·p + 0·(1−p) = p; E[X²] = 1²·p + 0 = p ⇒ Var(X) = E[X²] − (E[X])² = p − p² = p(1 − p)."
@@ -3403,6 +3558,66 @@ window.QUIZ_SUBJECTS["CO1007"] = {
       "source": "BTL CO1007 HK261 (Thuật toán A*) · Task 3 Probabilistic Pathfinding"
     },
     {
+      "section": "8.2 Random Variables, Expectation & Models",
+      "q": "Một cuộc xổ số phát hành 10.000 vé gồm 200 giải 5.000đ, 20 giải 25.000đ và 5 giải 100.000đ. Giá trị kỳ vọng (mức giá công bằng) của mỗi vé là bao nhiêu?",
+      "options": [
+        "0.5 đồng",
+        "50 đồng",
+        "100 đồng",
+        "200 đồng"
+      ],
+      "key": [
+        3
+      ],
+      "why": "Tổng giá trị giải thưởng = 200×5.000 + 20×25.000 + 5×100.000 = 2.000.000đ. Kỳ vọng trên mỗi vé = 2.000.000 / 10.000 = 200 đồng.",
+      "source": "Đề thi Cuối kỳ CO1007 HK201 (Mã đề 2011)"
+    },
+    {
+      "section": "8.2 Random Variables, Expectation & Models",
+      "q": "Một bình có 3 bi đỏ và 7 bi xanh. Chọn ngẫu nhiên 4 bi CÓ HOÀN LẠI. Gọi X là số bi đỏ được chọn. Giá trị P(X = 3) bằng:",
+      "options": [
+        "0.0089",
+        "0.0189",
+        "0.0756",
+        "0.2401"
+      ],
+      "key": [
+        2
+      ],
+      "why": "Do chọn có hoàn lại, X ~ Bin(4, 0.3). Vậy P(X = 3) = C(4, 3) · (0.3)³ · (0.7)¹ = 4 × 0.027 × 0.7 = 0.0756.",
+      "source": "Đề thi Cuối kỳ CO1007 HK201 (Mã đề 2011)"
+    },
+    {
+      "section": "8.2 Random Variables, Expectation & Models",
+      "q": "Người chơi trả x USD để gieo một con xúc xắc chuẩn 3 lần: ra đúng 3 mặt 6 nhận 6 USD, đúng 2 mặt 6 nhận 4 USD, đúng 1 mặt 6 nhận 2 USD, còn lại không nhận gì. Tính x để trò chơi công bằng.",
+      "options": [
+        "x ≈ 0.8",
+        "x ≈ 1.0",
+        "x ≈ 1.2",
+        "x ≈ 1.4"
+      ],
+      "key": [
+        1
+      ],
+      "why": "Tiền thưởng nhận lại luôn bằng 2 lần số mặt 6 xuất hiện (2Y với Y ~ Bin(3, 1/6)). Do đó x = E[2Y] = 2 × 3 × (1/6) = 1.0 USD.",
+      "source": "Đề thi Cuối kỳ CO1007 HK202 / HK211 (Mã đề 2024)"
+    },
+    {
+      "section": "8.2 Random Variables, Expectation & Models",
+      "q": "Gieo một con xúc xắc cân đối cho đến khi xuất hiện mặt 3. Xác suất để mặt 3 xuất hiện lần đầu đúng ở lần gieo thứ 6 xấp xỉ:",
+      "options": [
+        "0.067",
+        "0.042",
+        "0.141",
+        "0.0125"
+      ],
+      "key": [
+        0
+      ],
+      "why": "Phân phối hình học Geom(1/6): P(X = 6) = (5/6)⁵ · (1/6) = 3125 / 46656 ≈ 0.067.",
+      "source": "Đề thi Cuối kỳ CO1007 HK213 (Mã đề 2881)"
+    },
+    {
       "section": "8.1 Axioms, Rules & Conditional Probability",
       "q": "Chọn ngẫu nhiên x, y, z độc lập và đồng đều từ tập {0, 1, ..., p − 1} (với p là số nguyên tố lẻ). Xác suất để x + y + z ≡ 1 (mod p) là:",
       "options": [
@@ -3432,6 +3647,22 @@ window.QUIZ_SUBJECTS["CO1007"] = {
       ],
       "why": "Có n/2 bình chẵn (2, 4, ..., n) được chọn đồng khả năng. Do đó P(w | E) = [2/n] · ∑_{k=1}^{n/2} [2k / (n + 1)] = [4 / (n(n + 1))] · [(n/2)(n/2 + 1) / 2] = (n + 2) / [2(n + 1)].",
       "source": "BK-LMS HK242 · Quiz 4 Counting - Probability",
+      "level": "advanced"
+    },
+    {
+      "section": "8.1 Axioms, Rules & Conditional Probability",
+      "q": "Một túi có 4 quả táo Fuji và 6 quả táo Gala. Hai người A và B luân phiên lấy từng quả không hoàn lại (A lấy trước) và dừng khi có người lấy được táo Fuji. Xác suất A là người lấy được quả Fuji đầu tiên xấp xỉ:",
+      "options": [
+        "0.57",
+        "0.25",
+        "0.41",
+        "0.62"
+      ],
+      "key": [
+        3
+      ],
+      "why": "A thắng ở lượt 1, 3, 5 hoặc 7: P = 4/10 + (6·5·4)/(10·9·8) + (6·5·4·3·4)/(10·9·8·7·6) + (6·5·4·3·2·1·4)/(10·9·8·7·6·5·4) = 0.4 + 1/6 + 1/21 + 1/210 = 130/210 = 13/21 ≈ 0.619 (≈ 0.62).",
+      "source": "Đề thi Cuối kỳ CO1007 HK213 (Mã đề 2881)",
       "level": "advanced"
     },
     {
@@ -3531,8 +3762,24 @@ window.QUIZ_SUBJECTS["CO1007"] = {
       "level": "advanced"
     },
     {
+      "section": "8.2 Random Variables, Expectation & Models",
+      "q": "Một hộp có 7 quả bóng đánh số từ 1 đến 7. Lấy ngẫu nhiên 2 quả không hoàn lại và gọi X là hiệu dương giữa hai số ghi trên hai quả bóng. Kỳ vọng E[X] xấp xỉ:",
+      "options": [
+        "2.97",
+        "2.67",
+        "2.37",
+        "2.47"
+      ],
+      "key": [
+        1
+      ],
+      "why": "Với n quả bóng đánh số 1..n, tổng |i − j| trên C(n, 2) cặp cho E[X] = (n + 1)/3. Với n = 7: E[X] = 8/3 ≈ 2.67.",
+      "source": "Đề thi Cuối kỳ CO1007 HK213 (Mã đề 2881)",
+      "level": "advanced"
+    },
+    {
       "section": "8.3 Bài tập nâng cao · Độc lập từng đôi vs Độc lập toàn phần",
-      "q": "Tung đồng thời 2 đồng xu cân đối (không gian mẫu {SS, SN, NS, NN}). Xét 3 biến cố:\n• A: đồng xu thứ nhất ra Ngửa ({NS, NN})\n• B: đồng xu thứ hai ra Ngửa ({SN, NN})\n• C: hai đồng xu ra cùng mặt ({SS, NN})\nChọn TẤT CẢ các khẳng định ĐÚNG:",
+      "q": "Tung đồng thời 2 đồng xu cân đối (không gian mẫu {SS, SN, NS, NN}). Xét 3 biến cố:\n• A: đồng xu thứ nhất ra Ngửa ({NS, NN})\n• B: đồng xu thứ hai ra Ngửa ({SN, NN})\n• C: hai đồng xu ra cùng mặt ({SS, NN})\nKhẳng định nào sau đây KHÔNG ĐÚNG (SAI)?",
       "options": [
         "P(A ∩ B) = P(A)·P(B), P(A ∩ C) = P(A)·P(C) và P(B ∩ C) = P(B)·P(C).",
         "Ba biến cố A, B, C độc lập từng đôi (pairwise independent).",
@@ -3540,9 +3787,7 @@ window.QUIZ_SUBJECTS["CO1007"] = {
         "P(A ∩ B ∩ C) = 1/4."
       ],
       "key": [
-        0,
-        1,
-        3
+        2
       ],
       "source": "CO1007 · Bài tập nâng cao · Chương 8",
       "why": "Ta có P(A) = P(B) = P(C) = 2/4 = 1/2.\n• Giao từng đôi: A ∩ B = A ∩ C = B ∩ C = {NN} có xác suất 1/4 = (1/2)·(1/2). Do đó (A) và (B) Đúng: A, B, C độc lập từng đôi.\n• Giao cả ba: A ∩ B ∩ C = {NN}, nên P(A ∩ B ∩ C) = 1/4 ⇒ (D) Đúng.\n• Tuy nhiên P(A)·P(B)·P(C) = (1/2)³ = 1/8 ≠ 1/4 = P(A ∩ B ∩ C). Vậy A, B, C KHÔNG độc lập toàn phần ⇒ (C) Sai.",
@@ -3550,7 +3795,7 @@ window.QUIZ_SUBJECTS["CO1007"] = {
     },
     {
       "section": "9.1 Graph Terminology & Handshaking Theorem",
-      "q": "Theo Định lý bắt tay (Handshaking Theorem) cho đồ thị vô hướng G = (V, E), những phát biểu nào sau đây luôn ĐÚNG?",
+      "q": "Theo Định lý bắt tay (Handshaking Theorem) cho đồ thị vô hướng G = (V, E), phát biểu nào sau đây SAI?",
       "options": [
         "Tổng bậc của tất cả các đỉnh bằng 2|E|.",
         "Số đỉnh có bậc lẻ luôn là một số chẵn.",
@@ -3558,9 +3803,7 @@ window.QUIZ_SUBJECTS["CO1007"] = {
         "Trong mọi đồ thị vô hướng, số đỉnh có bậc chẵn luôn là số chẵn."
       ],
       "key": [
-        0,
-        1,
-        2
+        3
       ],
       "source": "ds9graphintro.pdf · Chương 9. Nhập môn Đồ thị · trang PDF 10–13",
       "why": "∑ deg(v) = 2|E| luôn chẵn ⇒ số đỉnh bậc lẻ phải chẵn, và mỗi khuyên đóng góp 2 vào bậc. Số đỉnh bậc chẵn có thể lẻ (ví dụ K₃ có 3 đỉnh đều bậc 2)."
@@ -3582,23 +3825,22 @@ window.QUIZ_SUBJECTS["CO1007"] = {
     },
     {
       "section": "9.1 Graph Terminology & Handshaking Theorem",
-      "q": "Trong đồ thị có hướng G = (V, E), gọi deg⁻(v) là bán bậc vào và deg⁺(v) là bán bậc ra của đỉnh v. Khẳng định nào sau đây ĐÚNG?",
+      "q": "Trong đồ thị có hướng G = (V, E), gọi deg⁻(v) là bán bậc vào và deg⁺(v) là bán bậc ra của đỉnh v. Khẳng định nào sau đây luôn ĐÚNG?",
       "options": [
         "∑ deg⁻(v) = ∑ deg⁺(v) = |E|.",
         "∑ deg⁻(v) = ∑ deg⁺(v) = 2|E|.",
-        "∑ (deg⁻(v) + deg⁺(v)) = 2|E|.",
+        "∑ (deg⁻(v) + deg⁺(v)) = |E|.",
         "Mọi đỉnh luôn có deg⁻(v) = deg⁺(v)."
       ],
       "key": [
-        0,
-        2
+        0
       ],
       "source": "ds9graphintro.pdf · Chương 9. Nhập môn Đồ thị · trang PDF 14–15",
       "why": "Mỗi cung có hướng (u, v) đóng góp 1 vào deg⁺(u) và 1 vào deg⁻(v), nên tổng bán bậc vào = tổng bán bậc ra = |E|, và tổng cả hai bằng 2|E|."
     },
     {
       "section": "9.1 Graph Terminology & Handshaking Theorem",
-      "q": "Những cặp đồ thị đặc biệt và số đỉnh, số cạnh tương ứng nào sau đây ĐÚNG?",
+      "q": "Cặp đồ thị đặc biệt và số đỉnh, số cạnh tương ứng nào sau đây SAI?",
       "options": [
         "Đồ thị đầy đủ Kₙ: n đỉnh, n(n − 1)/2 cạnh.",
         "Đồ thị bánh xe Wₙ (n ≥ 3): n + 1 đỉnh, 2n cạnh.",
@@ -3606,16 +3848,14 @@ window.QUIZ_SUBJECTS["CO1007"] = {
         "Đồ thị đầy đủ hai phía K_{m,n}: m + n đỉnh, m + n cạnh."
       ],
       "key": [
-        0,
-        1,
-        2
+        3
       ],
       "source": "ds9graphintro.pdf · Chương 9. Nhập môn Đồ thị · trang PDF 16–20, 35",
       "why": "Kₙ có C(n,2) cạnh; Wₙ thêm 1 tâm nối n đỉnh của Cₙ nên có n+1 đỉnh và 2n cạnh; Qₙ có 2ⁿ đỉnh bậc n nên có n·2ⁿ⁻¹ cạnh. Riêng K_{m,n} có m·n cạnh (không phải m+n)."
     },
     {
       "section": "9.1 Graph Terminology & Handshaking Theorem",
-      "q": "Những phát biểu nào sau đây ĐÚNG về đồ thị hai phía (Bipartite Graph)?",
+      "q": "Những phát biểu nào sau đây ĐÚNG về đồ thị hai phía (Bipartite Graph) — khẳng định nào sau đây SAI?",
       "options": [
         "Một đơn đồ thị là hai phía khi và chỉ khi có thể tô màu các đỉnh bằng tối đa 2 màu sao cho hai đỉnh kề nhau khác màu.",
         "Một đơn đồ thị là hai phía khi và chỉ khi nó không chứa chu trình độ dài lẻ.",
@@ -3623,16 +3863,14 @@ window.QUIZ_SUBJECTS["CO1007"] = {
         "Đồ thị đầy đủ K₃ là đồ thị hai phía."
       ],
       "key": [
-        0,
-        1,
-        2
+        3
       ],
       "source": "ds9graphintro.pdf · Chương 9. Nhập môn Đồ thị · trang PDF 34–36",
       "why": "Đồ thị hai phía tương đương 2-tô màu được và không chứa chu trình lẻ. C₆ (chẵn) là hai phía; C₅ và K₃ (= C₃) đều là chu trình lẻ nên không phải hai phía."
     },
     {
       "section": "9.1 Graph Terminology & Handshaking Theorem",
-      "q": "Đồ thị nào sau đây là đồ thị đều (r-regular, tức mọi đỉnh có cùng bậc r)?",
+      "q": "Đồ thị nào sau đây KHÔNG phải là đồ thị đều (r-regular, tức mọi đỉnh có cùng bậc r)?",
       "options": [
         "Đồ thị đầy đủ Kₙ (đều bậc n − 1).",
         "Đồ thị chu trình Cₙ với n ≥ 3 (đều bậc 2).",
@@ -3640,9 +3878,7 @@ window.QUIZ_SUBJECTS["CO1007"] = {
         "Đồ thị bánh xe W₅."
       ],
       "key": [
-        0,
-        1,
-        2
+        3
       ],
       "source": "ds9graphintro.pdf · Chương 9. Nhập môn Đồ thị · trang PDF 16–20",
       "why": "Kₙ, Cₙ và Qₙ đều là đồ thị đều. Với bánh xe Wₙ: đỉnh tâm bậc n còn các đỉnh vành bậc 3, nên Wₙ chỉ đều khi n = 3 (W₃ = K₄), không đều khi n = 5."
@@ -3738,24 +3974,113 @@ window.QUIZ_SUBJECTS["CO1007"] = {
       "source": "CO1007 Cheat Sheet · Mục 2.1 Quy tắc bậc & Khuyên (Loop)"
     },
     {
+      "section": "9.1 Graph Terminology & Handshaking Theorem",
+      "q": "Một đơn đồ thị vô hướng có n ≥ 2 đỉnh. Phát biểu nào sau đây LUÔN ĐÚNG?",
+      "options": [
+        "Bậc của mọi đỉnh luôn nhỏ hơn n − 2.",
+        "Luôn tồn tại một đỉnh có bậc bằng 1.",
+        "Không thể chứa đỉnh cô lập.",
+        "Luôn tồn tại ít nhất hai đỉnh có cùng bậc."
+      ],
+      "key": [
+        3
+      ],
+      "why": "Bậc các đỉnh thuộc {0, 1, ..., n − 1}, nhưng không thể đồng thời tồn tại đỉnh bậc 0 và đỉnh bậc n − 1. Do đó chỉ có tối đa n − 1 giá trị bậc cho n đỉnh; theo nguyên lý Dirichlet luôn có ít nhất 2 đỉnh cùng bậc.",
+      "source": "Đề thi Cuối kỳ CO1007 HK201 (Mã đề 2011)"
+    },
+    {
+      "section": "9.1 Graph Terminology & Handshaking Theorem",
+      "q": "Một đơn đồ thị vô hướng liên thông có 10 cạnh, trong đó có 5 đỉnh bậc 3 và các đỉnh còn lại có bậc không vượt quá 4. Đồ thị này có TỐI ĐA bao nhiêu đỉnh?",
+      "options": [
+        "10",
+        "20",
+        "6",
+        "8"
+      ],
+      "key": [
+        0
+      ],
+      "why": "Tổng bậc 2|E| = 20. Năm đỉnh bậc 3 chiếm 15 bậc, còn lại 5 bậc cho các đỉnh khác. Do đồ thị liên thông nên mỗi đỉnh còn lại có bậc ≥ 1 ⇒ có tối đa 5 đỉnh bậc 1 ⇒ tổng tối đa 5 + 5 = 10 đỉnh.",
+      "source": "Đề thi Cuối kỳ CO1007 HK201 / HK213"
+    },
+    {
+      "section": "9.1 Graph Terminology & Handshaking Theorem",
+      "q": "Một đồ thị vô hướng liên thông có 27 cạnh, 6 đỉnh bậc 2, 3 đỉnh bậc 4 và tất cả các đỉnh còn lại đều có bậc 3. Đồ thị có tổng cộng bao nhiêu đỉnh?",
+      "options": [
+        "18",
+        "19",
+        "20",
+        "21"
+      ],
+      "key": [
+        1
+      ],
+      "why": "Theo định lý bắt tay: 6(2) + 3(4) + 3k = 2(27) = 54 ⇒ 24 + 3k = 54 ⇒ k = 10 đỉnh bậc 3. Tổng số đỉnh = 6 + 3 + 10 = 19.",
+      "source": "Đề thi Cuối kỳ CO1007 HK202 / HK211 (Mã đề 2024)"
+    },
+    {
+      "section": "9.1 Graph Terminology & Handshaking Theorem",
+      "q": "Đồ thị siêu lập phương Q₇ có bao nhiêu đỉnh và bao nhiêu cạnh?",
+      "options": [
+        "128 đỉnh và 256 cạnh",
+        "64 đỉnh và 448 cạnh",
+        "256 đỉnh và 324 cạnh",
+        "128 đỉnh và 448 cạnh"
+      ],
+      "key": [
+        3
+      ],
+      "why": "Qₙ có 2ⁿ đỉnh và n · 2ⁿ⁻¹ cạnh. Với n = 7: số đỉnh = 2⁷ = 128 và số cạnh = 7 × 2⁶ = 7 × 64 = 448.",
+      "source": "Đề thi Cuối kỳ CO1007 HK172 (Mã đề 1712)"
+    },
+    {
+      "section": "9.1 Graph Terminology & Handshaking Theorem",
+      "q": "Cho đồ thị đều bậc 9 (9-regular graph) có 14 đỉnh. Đồ thị này có bao nhiêu cạnh?",
+      "options": [
+        "63",
+        "53",
+        "58",
+        "126"
+      ],
+      "key": [
+        0
+      ],
+      "why": "Theo định lý bắt tay: 2|E| = 14 × 9 = 126 ⇒ |E| = 63 cạnh.",
+      "source": "Đề thi Cuối kỳ CO1007 HK213 (Mã đề 2881)"
+    },
+    {
+      "section": "9.1 Graph Terminology & Handshaking Theorem",
+      "q": "Xét đơn đồ thị vô hướng G gồm n đỉnh mà không có hai đỉnh nào có bậc bằng nhau. Nhận xét nào sau đây ĐÚNG?",
+      "options": [
+        "Chỉ tồn tại G khi n = 1.",
+        "Không tồn tại với mọi n ≥ 1.",
+        "Tồn tại với mọi n chẵn.",
+        "Tồn tại với mọi n lẻ."
+      ],
+      "key": [
+        0
+      ],
+      "why": "Với mọi n ≥ 2, theo nguyên lý Dirichlet luôn tồn tại ít nhất hai đỉnh cùng bậc. Chỉ riêng n = 1 (1 đỉnh cô lập bậc 0) là thỏa mãn điều kiện không có hai đỉnh nào cùng bậc.",
+      "source": "Đề thi Cuối kỳ CO1007 HK201 (Mã đề 2011)"
+    },
+    {
       "section": "9.2 Planar Graphs, Representations & Isomorphism",
       "q": "Cho một đơn đồ thị phẳng liên thông G có v đỉnh, e cạnh và chia mặt phẳng thành r miền (regions). Công thức Euler phát biểu mối liên hệ nào?",
       "options": [
-        "r = e − v + 2.",
         "v − e + r = 2.",
+        "v + e − r = 2.",
         "r = v − e + 2.",
         "v + e + r = 2."
       ],
       "key": [
-        0,
-        1
+        0
       ],
       "source": "ds9graphintro.pdf · Chương 9. Nhập môn Đồ thị · trang PDF 40–42",
       "why": "Công thức Euler cho đồ thị phẳng liên thông là v − e + r = 2, tương đương r = e − v + 2."
     },
     {
       "section": "9.2 Planar Graphs, Representations & Isomorphism",
-      "q": "Những hệ quả nào sau đây của Công thức Euler dùng để chứng minh một đơn đồ thị liên thông KHÔNG phẳng (v ≥ 3)?",
+      "q": "Phát biểu nào sau đây SAI về đồ thị phẳng và Công thức Euler (v ≥ 3)?",
       "options": [
         "Nếu G phẳng thì e ≤ 3v − 6.",
         "Nếu G phẳng và không có chu trình độ dài 3 (tam giác) thì e ≤ 2v − 4.",
@@ -3763,32 +4088,29 @@ window.QUIZ_SUBJECTS["CO1007"] = {
         "Nếu e ≤ 3v − 6 thì G chắc chắn là đồ thị phẳng."
       ],
       "key": [
-        0,
-        1,
-        2
+        3
       ],
       "source": "ds9graphintro.pdf · Chương 9. Nhập môn Đồ thị · trang PDF 43–47",
       "why": "Ba phát biểu đầu là điều kiện CẦN của đồ thị phẳng. Phát biểu D sai vì e ≤ 3v − 6 không phải điều kiện đủ (ví dụ K_{3,3} có v=6, e=9 ≤ 12 nhưng không phẳng)."
     },
     {
       "section": "9.2 Planar Graphs, Representations & Isomorphism",
-      "q": "Theo Định lý Kuratowski, một đồ thị KHÔNG phẳng khi và chỉ khi nó chứa một đồ thị con đồng phôi (homeomorphic — thu được bằng các phép chia sơ cấp cạnh) với đồ thị nào?",
+      "q": "Theo Định lý Kuratowski, một đồ thị KHÔNG phẳng khi và chỉ khi nó chứa một đồ thị con đồng phôi (homeomorphic) với một trong hai đồ thị nào?",
       "options": [
-        "K₅.",
-        "K_{3,3}.",
-        "K₄.",
-        "Q₃."
+        "K₅ hoặc K_{3,3}.",
+        "K₄ hoặc K_{2,3}.",
+        "K₅ hoặc Q₃.",
+        "K_{3,3} hoặc W₅."
       ],
       "key": [
-        0,
-        1
+        0
       ],
       "source": "ds9graphintro.pdf · Chương 9. Nhập môn Đồ thị · trang PDF 48–52",
       "why": "Định lý Kuratowski khẳng định hai đồ thị không phẳng cơ bản là K₅ và K_{3,3}. Cả K₄ và Q₃ đều là đồ thị phẳng."
     },
     {
       "section": "9.2 Planar Graphs, Representations & Isomorphism",
-      "q": "So sánh Ma trận kề (Adjacency Matrix) và Ma trận liên thuộc (Incidence Matrix) của một đơn đồ thị vô hướng có n đỉnh và m cạnh. Khẳng định nào ĐÚNG?",
+      "q": "So sánh Ma trận kề (Adjacency Matrix) và Ma trận liên thuộc (Incidence Matrix) của một đơn đồ thị vô hướng có n đỉnh và m cạnh. Khẳng định nào sau đây SAI?",
       "options": [
         "Ma trận kề có kích thước n × n và đối xứng qua đường chéo chính.",
         "Ma trận liên thuộc có kích thước n × m, và tổng mỗi cột đúng bằng 2.",
@@ -3796,16 +4118,14 @@ window.QUIZ_SUBJECTS["CO1007"] = {
         "Ma trận kề luôn có kích thước m × m."
       ],
       "key": [
-        0,
-        1,
-        2
+        3
       ],
       "source": "ds9graphintro.pdf · Chương 9. Nhập môn Đồ thị · trang PDF 55–59",
       "why": "Ma trận kề có cỡ n × n (đối xứng với đồ thị vô hướng, tổng hàng = bậc). Ma trận liên thuộc cỡ n × m, mỗi cạnh nối đúng 2 đỉnh nên tổng mỗi cột bằng 2."
     },
     {
       "section": "9.2 Planar Graphs, Representations & Isomorphism",
-      "q": "Những bất biến đồ thị (graph invariants) nào bắt buộc phải giống nhau nếu hai đơn đồ thị G₁ và G₂ đẳng cấu (isomorphic)?",
+      "q": "Yếu tố nào sau đây KHÔNG phải là bất biến bắt buộc giống nhau khi hai đơn đồ thị G₁ và G₂ đẳng cấu?",
       "options": [
         "Số đỉnh và số cạnh.",
         "Dãy bậc của các đỉnh (degree sequence).",
@@ -3813,9 +4133,7 @@ window.QUIZ_SUBJECTS["CO1007"] = {
         "Thứ tự gán nhãn tên các đỉnh (a, b, c...)."
       ],
       "key": [
-        0,
-        1,
-        2
+        3
       ],
       "source": "ds9graphintro.pdf · Chương 9. Nhập môn Đồ thị · trang PDF 60–68",
       "why": "Đẳng cấu bảo toàn cấu trúc (số đỉnh, số cạnh, dãy bậc, số chu trình mọi độ dài, tính liên thông...), không phụ thuộc cách đặt tên nhãn đỉnh."
@@ -3852,16 +4170,15 @@ window.QUIZ_SUBJECTS["CO1007"] = {
     },
     {
       "section": "9.1 Bài tập nâng cao · Thuật toán Havel-Hakimi kiểm tra dãy bậc",
-      "q": "Xét 4 dãy số nguyên không âm (6 đỉnh) dưới đây. Dùng định lý bắt tay và thuật toán Havel-Hakimi, chọn TẤT CẢ các dãy LÀ dãy bậc của một đồ thị đơn (simple graph):",
+      "q": "Dùng định lý bắt tay và thuật toán Havel–Hakimi, dãy nào sau đây LÀ dãy bậc của một đơn đồ thị (6 đỉnh)?",
       "options": [
         "(5, 4, 3, 2, 1, 1)",
         "(4, 4, 3, 3, 2, 2)",
-        "(5, 5, 3, 3, 2, 2)",
+        "(5, 5, 5, 1, 1, 1)",
         "(5, 4, 3, 3, 2, 2)"
       ],
       "key": [
-        1,
-        2
+        1
       ],
       "source": "CO1007 · Bài tập nâng cao · Chương 9",
       "why": "• (A) (5, 4, 3, 2, 1, 1): bỏ 5, trừ 1 vào 5 số còn lại → (3, 2, 1, 0, 0). Bỏ 3, trừ 1 vào 3 số kế → (1, 0, −1, 0) xuất hiện số âm ⇒ KHÔNG là dãy bậc.\n• (B) (4, 4, 3, 3, 2, 2): bỏ 4 → (3, 2, 2, 1, 2) sắp xếp (3, 2, 2, 2, 1) → bỏ 3 → (1, 1, 1, 1) → bỏ 1 → (0, 1, 1) → (0, 0) ⇒ LÀ dãy bậc.\n• (C) (5, 5, 3, 3, 2, 2): bỏ 5 → (4, 2, 2, 1, 1) → bỏ 4 → (1, 1, 0, 0) → bỏ 1 → (0, 0, 0) ⇒ LÀ dãy bậc.\n• (D) (5, 4, 3, 3, 2, 2): tổng bậc = 19 (lẻ), vi phạm định lý bắt tay (Σ deg = 2e chẵn) ⇒ KHÔNG là dãy bậc.",
@@ -3969,18 +4286,17 @@ window.QUIZ_SUBJECTS["CO1007"] = {
         "κ(G) ≤ λ(G) ≤ δ(G).",
         "δ(G) ≤ λ(G) ≤ κ(G).",
         "λ(G) ≤ κ(G) ≤ δ(G).",
-        "Nếu G có đỉnh khớp (cut vertex) thì κ(G) = 1."
+        "κ(G) ≤ δ(G) ≤ λ(G)."
       ],
       "key": [
-        0,
-        3
+        0
       ],
       "source": "ds10connectivity.pdf · Chương 10. Liên thông & Đường đi · trang PDF 30–46",
       "why": "Định lý Whitney: κ(G) ≤ λ(G) ≤ δ(G). Khi G liên thông và có đỉnh khớp (bỏ 1 đỉnh làm mất liên thông) thì κ(G) = 1."
     },
     {
       "section": "10.1 Connectivity, Euler & Hamilton",
-      "q": "Xét đồ thị có hướng G. Cặp phân biệt nào sau đây ĐÚNG giữa liên thông mạnh (strongly connected) và liên thông yếu (weakly connected)?",
+      "q": "Xét đồ thị có hướng G. Phát biểu nào sau đây SAI giữa liên thông mạnh (strongly connected) và liên thông yếu (weakly connected)?",
       "options": [
         "Liên thông mạnh: với mọi cặp đỉnh a, b đều có đường đi có hướng từ a đến b và từ b đến a.",
         "Liên thông yếu: đồ thị vô hướng nền (bỏ hướng các cung) là liên thông.",
@@ -3988,16 +4304,14 @@ window.QUIZ_SUBJECTS["CO1007"] = {
         "Mọi đồ thị liên thông yếu đều liên thông mạnh."
       ],
       "key": [
-        0,
-        1,
-        2
+        3
       ],
       "source": "ds10connectivity.pdf · Chương 10. Liên thông & Đường đi · trang PDF 48–52",
       "why": "Liên thông mạnh đòi hỏi đi được hai chiều giữa mọi cặp đỉnh nên chắc chắn kéo theo liên thông yếu; chiều ngược lại không đúng (ví dụ 1 cung đơn a → b liên thông yếu nhưng không mạnh)."
     },
     {
       "section": "10.1 Connectivity, Euler & Hamilton",
-      "q": "Xét một đa đồ thị vô hướng liên thông G (có ít nhất 2 đỉnh). Điều kiện cần và đủ để tồn tại chu trình Euler và đường đi Euler (không phải chu trình) là gì?",
+      "q": "Xét đa đồ thị vô hướng liên thông G (≥ 2 đỉnh). Phát biểu nào sau đây SAI về đường đi và chu trình Euler?",
       "options": [
         "Có chu trình Euler ⇔ mọi đỉnh của G đều có bậc chẵn.",
         "Có đường đi Euler (nhưng không có chu trình Euler) ⇔ G có đúng 2 đỉnh bậc lẻ.",
@@ -4005,32 +4319,29 @@ window.QUIZ_SUBJECTS["CO1007"] = {
         "Bài toán 7 cây cầu Königsberg không có đường đi Euler vì có 4 đỉnh bậc lẻ."
       ],
       "key": [
-        0,
-        1,
-        3
+        2
       ],
       "source": "ds10connectivity.pdf · Chương 10. Liên thông & Đường đi · trang PDF 57–75",
       "why": "Định lý Euler: chu trình Euler ⇔ 0 đỉnh bậc lẻ; đường đi Euler mở ⇔ đúng 2 đỉnh bậc lẻ. Bài toán 7 cây cầu Königsberg có 4 đỉnh bậc lẻ (3, 3, 3, 5) nên không có cả đường đi lẫn chu trình Euler."
     },
     {
       "section": "10.1 Connectivity, Euler & Hamilton",
-      "q": "Những thuật toán nào sau đây được dùng để tìm chu trình/đường đi Euler trong đồ thị?",
+      "q": "Cặp thuật toán nào sau đây đều dùng để tìm chu trình/đường đi Euler trong đồ thị?",
       "options": [
-        "Thuật toán Fleury (tránh đi qua cầu trừ khi không còn lựa chọn nào khác).",
-        "Thuật toán Hierholzer (nối các chu trình con lại thành chu trình Euler).",
-        "Thuật toán Kruskal.",
-        "Thuật toán Dijkstra."
+        "Thuật toán Fleury và thuật toán Hierholzer.",
+        "Thuật toán Kruskal và thuật toán Prim.",
+        "Thuật toán Dijkstra và thuật toán Bellman-Ford.",
+        "Thuật toán Fleury và thuật toán Floyd-Warshall."
       ],
       "key": [
-        0,
-        1
+        0
       ],
       "source": "ds10connectivity.pdf · Chương 10. Liên thông & Đường đi · trang PDF 76–77",
       "why": "Fleury và Hierholzer là hai thuật toán kinh điển tìm chu trình/đường đi Euler được trình bày trong slide. Kruskal tìm cây khung nhỏ nhất, còn Dijkstra tìm đường đi ngắn nhất."
     },
     {
       "section": "10.1 Connectivity, Euler & Hamilton",
-      "q": "Những nhận định nào sau đây ĐÚNG về Chu trình Hamilton (Hamilton Circuit)?",
+      "q": "Những nhận định nào sau đây ĐÚNG về Chu trình Hamilton (Hamilton Circuit) — khẳng định nào sau đây SAI?",
       "options": [
         "Chu trình Hamilton đi qua mỗi ĐỈNH của đồ thị đúng một lần (trừ đỉnh xuất phát trùng đỉnh kết thúc).",
         "Hiện chưa có tiêu chuẩn điều kiện cần và đủ đơn giản (dạng bậc đỉnh như Euler) để kiểm tra sự tồn tại chu trình Hamilton.",
@@ -4038,41 +4349,37 @@ window.QUIZ_SUBJECTS["CO1007"] = {
         "Đồ thị có đỉnh bậc 1 vẫn có thể có chu trình Hamilton."
       ],
       "key": [
-        0,
-        1,
-        2
+        3
       ],
       "source": "ds10connectivity.pdf · Chương 10. Liên thông & Đường đi · trang PDF 80–95, 131–137",
       "why": "Chu trình Hamilton thăm mỗi đỉnh đúng 1 lần nên mọi đỉnh phải có ít nhất 2 cạnh tham gia chu trình (không thể có đỉnh bậc 1). Kₙ (n ≥ 3) luôn có chu trình Hamilton."
     },
     {
       "section": "10.1 Connectivity, Euler & Hamilton",
-      "q": "Mã Gray n-bit (n-bit Gray code) có liên hệ trực tiếp với khái niệm đồ thị nào sau đây?",
+      "q": "Mã Gray n-bit (n-bit Gray code) tương ứng trực tiếp với khái niệm đồ thị nào sau đây?",
       "options": [
         "Chu trình Hamilton trên đồ thị siêu lập phương Qₙ.",
         "Chu trình Euler trên đồ thị đầy đủ Kₙ.",
         "Cây khung nhỏ nhất của Qₙ.",
-        "Hai mã liên tiếp trong mã Gray chỉ khác nhau đúng 1 bit."
+        "Đường đi ngắn nhất giữa hai đỉnh đối diện trong Qₙ."
       ],
       "key": [
-        0,
-        3
+        0
       ],
       "source": "ds10connectivity.pdf · Chương 10. Liên thông & Đường đi · trang PDF 160–172",
       "why": "Trong Qₙ, hai chuỗi bit kề nhau khi và chỉ khi khác nhau đúng 1 bit. Do đó liệt kê tất cả 2ⁿ chuỗi sao cho hai chuỗi kế tiếp khác đúng 1 bit chính là chu trình Hamilton trên Qₙ."
     },
     {
       "section": "10.1 Connectivity, Euler & Hamilton",
-      "q": "Theo Định lý Dirac và Định lý Ore, những điều kiện ĐỦ nào sau đây đảm bảo một đơn đồ thị G có n ≥ 3 đỉnh CHẮC CHẮN có chu trình Hamilton?",
+      "q": "Theo Định lý Dirac và Định lý Ore cho đơn đồ thị G có n ≥ 3 đỉnh, điều kiện ĐỦ nào sau đây đảm bảo G có chu trình Hamilton?",
       "options": [
-        "Định lý Dirac: mọi đỉnh v của G đều thỏa deg(v) ≥ n / 2.",
-        "Định lý Ore: với mọi cặp đỉnh KHÔNG kề nhau u, v đều thỏa deg(u) + deg(v) ≥ n.",
-        "Nếu G vi phạm điều kiện Dirac (có đỉnh bậc < n/2) thì G chắc chắn KHÔNG có chu trình Hamilton.",
-        "Mọi đỉnh của G đều có bậc chẵn."
+        "Định lý Dirac: deg(v) ≥ n/2 với mọi đỉnh v; Định lý Ore: deg(u) + deg(v) ≥ n với mọi cặp đỉnh không kề u, v.",
+        "Định lý Dirac: deg(v) ≥ n/3 với mọi đỉnh v; Định lý Ore: deg(u) + deg(v) ≥ n/2.",
+        "Mọi đỉnh của G đều có bậc chẵn.",
+        "Nếu G vi phạm điều kiện Dirac thì G chắc chắn không có chu trình Hamilton."
       ],
       "key": [
-        0,
-        1
+        0
       ],
       "source": "ds10connectivity.pdf · Chương 10. Liên thông & Đường đi · Định lý Dirac & Ore",
       "why": "Dirac (deg(v) ≥ n/2) và Ore (deg(u) + deg(v) ≥ n với mọi u, v không kề) là các điều kiện ĐỦ, không phải điều kiện cần (ví dụ C₆ có mọi đỉnh bậc 2 < 3 nhưng vẫn có chu trình Hamilton)."
@@ -4153,8 +4460,53 @@ window.QUIZ_SUBJECTS["CO1007"] = {
       "source": "BK-LMS HK242 · Quiz 5 Graph & Tree"
     },
     {
+      "section": "10.1 Connectivity, Euler & Hamilton",
+      "q": "Phát biểu nào sau đây đúng nhất về đầu mút của một cạnh cắt (bridge / cut-edge) trong đồ thị vô hướng?",
+      "options": [
+        "Mọi đầu mút của cạnh cắt đều là đỉnh cắt.",
+        "Mỗi đầu mút của cạnh cắt là đỉnh cắt (nếu bậc ≥ 2) hoặc là đỉnh treo (nếu bậc = 1).",
+        "Đầu mút của cạnh cắt không bao giờ là đỉnh cắt.",
+        "Cạnh cắt luôn nối hai đỉnh treo với nhau."
+      ],
+      "key": [
+        1
+      ],
+      "why": "Nếu đầu mút u của cầu e = uv có bậc ≥ 2 thì xóa u sẽ tách v khỏi các đỉnh kề khác của u nên u là đỉnh cắt; nếu deg(u) = 1 thì u là đỉnh treo (pendant).",
+      "source": "Đề thi Cuối kỳ CO1007 HK201 (Mã đề 2011)"
+    },
+    {
+      "section": "10.1 Connectivity, Euler & Hamilton",
+      "q": "Trong đồ thị phân đôi đầy đủ K_{m, 2b} (với m, b > 1), độ dài (số cạnh) của đường đi ngắn nhất giữa hai đỉnh phân biệt bất kỳ thỏa mãn:",
+      "options": [
+        "Không quá 2b.",
+        "Bằng min(m, 2b).",
+        "Không quá 2.",
+        "Luôn bằng m."
+      ],
+      "key": [
+        2
+      ],
+      "why": "Nếu hai đỉnh nằm ở hai phía khác nhau thì có cạnh nối trực tiếp (độ dài 1); nếu cùng một phía thì chúng đều kề với mọi đỉnh phía bên kia nên có đường đi độ dài 2.",
+      "source": "Đề thi Cuối kỳ CO1007 HK213 (Mã đề 2881)"
+    },
+    {
+      "section": "10.1 Connectivity, Euler & Hamilton",
+      "q": "Quy tắc cốt lõi khi chọn cạnh tiếp theo trong thuật toán Fleury (tìm chu trình/đường đi Euler) là gì?",
+      "options": [
+        "Không bao giờ đi qua cạnh là cầu của đồ thị ban đầu.",
+        "Chỉ đi qua một cạnh là cầu trong phần đồ thị CÒN LẠI (chưa đi qua) khi không còn lựa chọn nào khác.",
+        "Chỉ đi qua cầu của đồ thị ban đầu khi không còn lựa chọn nào khác.",
+        "Luôn ưu tiên đi qua cầu trước để giảm số đỉnh bậc lẻ."
+      ],
+      "key": [
+        1
+      ],
+      "why": "Thuật toán Fleury tránh đốt cầu trên phần đồ thị chưa duyệt để không làm cô lập các cạnh chưa đi qua, chỉ đi qua cầu khi đó là cạnh duy nhất còn lại từ đỉnh hiện tại.",
+      "source": "Đề thi Cuối kỳ CO1007 HK213 (Mã đề 2881)"
+    },
+    {
       "section": "10.2 Shortest Paths & Graph Coloring",
-      "q": "Xét thuật toán Dijkstra tìm đường đi ngắn nhất từ một đỉnh nguồn. Những khẳng định nào sau đây ĐÚNG?",
+      "q": "Xét thuật toán Dijkstra tìm đường đi ngắn nhất từ một đỉnh nguồn. khẳng định nào sau đây SAI?",
       "options": [
         "Áp dụng được cho cả đồ thị vô hướng và đồ thị có hướng có trọng số cạnh KHÔNG ÂM.",
         "Có thể cho kết quả SAI nếu đồ thị có cạnh mang trọng số âm.",
@@ -4162,16 +4514,14 @@ window.QUIZ_SUBJECTS["CO1007"] = {
         "Hoạt động theo chiến lược tham lam: mỗi bước cố định đỉnh chưa thăm có nhãn khoảng cách nhỏ nhất."
       ],
       "key": [
-        0,
-        1,
-        3
+        2
       ],
       "source": "ds10connectivity.pdf · Chương 10. Liên thông & Đường đi · trang PDF 178–260",
       "why": "Dijkstra đúng với đồ thị vô hướng lẫn có hướng khi mọi trọng số ≥ 0, dùng chiến lược tham lam chọn đỉnh nhãn nhỏ nhất. Nếu có cạnh âm, đỉnh đã cố định nhãn có thể bị sai (ví dụ slide p.260)."
     },
     {
       "section": "10.2 Shortest Paths & Graph Coloring",
-      "q": "Những khẳng định nào sau đây ĐÚNG về thuật toán Bellman-Ford?",
+      "q": "Những khẳng định nào sau đây ĐÚNG về thuật toán Bellman-Ford — khẳng định nào sau đây SAI?",
       "options": [
         "Xử lý được đồ thị có cạnh mang trọng số âm.",
         "Thực hiện tối đa |V| − 1 vòng lặp nới lỏng (relaxation) tất cả các cạnh.",
@@ -4179,16 +4529,14 @@ window.QUIZ_SUBJECTS["CO1007"] = {
         "Tính khoảng cách ngắn nhất giữa mọi cặp đỉnh trong một lần chạy duy nhất."
       ],
       "key": [
-        0,
-        1,
-        2
+        3
       ],
       "source": "ds10connectivity.pdf · Chương 10. Liên thông & Đường đi · trang PDF 261–284",
       "why": "Bellman-Ford là thuật toán single-source (từ 1 nguồn), chịu được trọng số âm, chạy |V| − 1 vòng lặp và vòng thứ |V| dùng phát hiện chu trình âm đi tới được từ nguồn. All-pairs thuộc về Floyd-Warshall."
     },
     {
       "section": "10.2 Shortest Paths & Graph Coloring",
-      "q": "Thuật toán Floyd-Warshall giải bài toán nào và có độ phức tạp thời gian là bao nhiêu?",
+      "q": "Phát biểu nào sau đây SAI về thuật toán Floyd–Warshall?",
       "options": [
         "Đường đi ngắn nhất giữa MỌI cặp đỉnh (all-pairs shortest paths).",
         "Độ phức tạp thời gian là O(|V|³).",
@@ -4196,16 +4544,14 @@ window.QUIZ_SUBJECTS["CO1007"] = {
         "Độ phức tạp thời gian là O(|E| log |V|)."
       ],
       "key": [
-        0,
-        1,
-        2
+        3
       ],
       "source": "ds10connectivity.pdf · Chương 10. Liên thông & Đường đi · trang PDF 288–306",
       "why": "Floyd-Warshall dùng 3 vòng lặp lồng nhau (k, i, j từ 1 đến |V|) để cập nhật path[i, j] = min(path[i, j], path[i, k] + path[k, j]), độ phức tạp O(|V|³), xử lý được cạnh âm không có chu trình âm."
     },
     {
       "section": "10.2 Shortest Paths & Graph Coloring",
-      "q": "Những giá trị sắc số (chromatic number χ(G)) nào sau đây ĐÚNG?",
+      "q": "Giá trị sắc số (chromatic number χ(G)) nào sau đây SAI?",
       "options": [
         "χ(Kₙ) = n.",
         "χ(K_{m,n}) = 2 (với m, n ≥ 1).",
@@ -4213,9 +4559,7 @@ window.QUIZ_SUBJECTS["CO1007"] = {
         "χ(W₅) = 3."
       ],
       "key": [
-        0,
-        1,
-        2
+        3
       ],
       "source": "ds10connectivity.pdf · Chương 10. Liên thông & Đường đi · trang PDF 339–341",
       "why": "Kₙ cần n màu; K_{m,n} là đồ thị hai phía có cạnh nên cần 2 màu; Cₙ cần 2 màu nếu n chẵn và 3 màu nếu n lẻ. Bánh xe W₅ gồm C₅ (3 màu) + đỉnh tâm kề tất cả nên cần 3 + 1 = 4 màu."
@@ -4226,19 +4570,18 @@ window.QUIZ_SUBJECTS["CO1007"] = {
       "options": [
         "Sắc số của mọi đồ thị phẳng không vượt quá 4 (χ(G) ≤ 4).",
         "Sắc số của mọi đồ thị liên thông bất kỳ không vượt quá 4.",
-        "Mọi bản đồ phẳng đều có thể tô bằng tối đa 4 màu sao cho hai vùng chung biên giới khác màu nhau.",
+        "Mọi đồ thị phẳng đều có sắc số đúng bằng 4.",
         "Mọi đồ thị đều có thể tô màu bằng 4 màu nếu có ít hơn 10 đỉnh."
       ],
       "key": [
-        0,
-        2
+        0
       ],
       "source": "ds10connectivity.pdf · Chương 10. Liên thông & Đường đi · trang PDF 337–345",
       "why": "Định lý Bốn màu (Appel & Haken, 1976) chỉ áp dụng cho đồ thị phẳng / bản đồ phẳng: χ(G) ≤ 4. Đồ thị không phẳng như K₅ cần 5 màu dù chỉ có 5 đỉnh."
     },
     {
       "section": "10.2 Shortest Paths & Graph Coloring",
-      "q": "Xét bài toán Người du lịch (Traveling Salesman Problem - TSP) và bài toán Lập lịch thi bằng tô màu đồ thị (Graph Coloring). Những phát biểu nào ĐÚNG?",
+      "q": "Xét bài toán Người du lịch (Traveling Salesman Problem - TSP) và bài toán Lập lịch thi bằng tô màu đồ thị (Graph Coloring). phát biểu nào sau đây SAI?",
       "options": [
         "TSP yêu cầu tìm chu trình Hamilton có tổng trọng số NHỎ NHẤT trong đồ thị đầy đủ có trọng số.",
         "Khi mô hình hóa lập lịch thi bằng đồ thị: mỗi môn thi là 1 đỉnh, có cạnh nối hai môn nếu có sinh viên thi chung cả hai môn, và số ca thi tối thiểu bằng sắc số χ(G).",
@@ -4246,9 +4589,7 @@ window.QUIZ_SUBJECTS["CO1007"] = {
         "Một đơn đồ thị đầy đủ Kₙ (n ≥ 3) có (n − 1)!/2 chu trình Hamilton phân biệt (không kể hướng và điểm xuất phát)."
       ],
       "key": [
-        0,
-        1,
-        3
+        2
       ],
       "source": "ds10connectivity.pdf · Chương 10. Liên thông & Đường đi · TSP & Ứng dụng Tô màu đồ thị",
       "why": "TSP tìm chu trình Hamilton ngắn nhất; trên Kₙ có (n−1)!/2 chu trình vô hướng phân biệt. Trong lập lịch thi, hai môn có cạnh nối (trùng sinh viên) phải khác màu (khác ca thi), nên số ca tối thiểu là χ(G)."
@@ -4404,6 +4745,21 @@ window.QUIZ_SUBJECTS["CO1007"] = {
       "source": "BTL CO1007 HK261 (Thuật toán A*) · Task 5 VLSI PCB Routing"
     },
     {
+      "section": "10.2 Shortest Paths & Graph Coloring",
+      "q": "Xét hai phát biểu về thuật toán Bellman–Ford: (1) Nếu đồ thị có chu trình âm bất kỳ, thuật toán luôn phát hiện được; (2) Thuật toán phát hiện được chu trình âm nếu chu trình đó ĐI TỚI ĐƯỢC từ đỉnh nguồn. Khẳng định nào ĐÚNG?",
+      "options": [
+        "Chỉ (1) đúng",
+        "Chỉ (2) đúng",
+        "Cả (1) và (2) đều đúng",
+        "Cả (1) và (2) đều sai"
+      ],
+      "key": [
+        1
+      ],
+      "why": "Bellman–Ford khởi tạo khoảng cách bằng ∞ ở các đỉnh không tới được từ nguồn, nên không thể nới lỏng (relax) các cạnh thuộc một thành phần không liên thông tới nguồn. Do đó chỉ phát hiện được chu trình âm đi tới được từ đỉnh nguồn.",
+      "source": "Đề thi Cuối kỳ CO1007 HK202 / HK211 (Mã đề 2024)"
+    },
+    {
       "section": "10.1 Bài tập nâng cao · Thuật toán Dijkstra tìm đường đi ngắn nhất",
       "q": "Cho đồ thị vô hướng có trọng số dương gồm 6 đỉnh {A, B, C, D, E, F} và các cạnh (đỉnh, đỉnh, trọng số):\n(A,B,4), (A,C,2), (B,C,1), (B,D,5), (C,D,8), (C,E,10), (D,E,2), (D,F,6), (E,F,3).\nÁp dụng thuật toán Dijkstra từ đỉnh nguồn A, độ dài đường đi ngắn nhất từ A đến F và đường đi tương ứng là gì?",
       "options": [
@@ -4549,7 +4905,7 @@ window.QUIZ_SUBJECTS["CO1007"] = {
     },
     {
       "section": "11.1 Trees, Rooted Trees & Properties",
-      "q": "Những phát biểu nào sau đây là đặc trưng TƯƠNG ĐƯƠNG với việc đồ thị vô hướng G (có n đỉnh) là một CÂY (Tree)?",
+      "q": "Phát biểu nào sau đây KHÔNG đủ để kết luận đồ thị vô hướng G (có n đỉnh) là một CÂY (Tree)?",
       "options": [
         "G liên thông và không có chu trình đơn.",
         "Giữa mọi cặp đỉnh phân biệt trong G tồn tại duy nhất một đường đi đơn.",
@@ -4557,9 +4913,7 @@ window.QUIZ_SUBJECTS["CO1007"] = {
         "G có đúng n − 1 cạnh (không cần giả thiết liên thông hay không chu trình)."
       ],
       "key": [
-        0,
-        1,
-        2
+        3
       ],
       "source": "ds11tree.pdf · Chương 11. Cây · trang PDF 5–11, 31",
       "why": "Ba phát biểu đầu đều tương đương định nghĩa cây. Phát biểu D sai vì một đồ thị không liên thông vẫn có thể có n − 1 cạnh (ví dụ K₃ hợp với 1 đỉnh cô lập có 4 đỉnh và 3 cạnh)."
@@ -4581,16 +4935,15 @@ window.QUIZ_SUBJECTS["CO1007"] = {
     },
     {
       "section": "11.1 Trees, Rooted Trees & Properties",
-      "q": "Cho một cây m-phân đầy đủ (full m-ary tree, mỗi đỉnh trong có đúng m con) với m = 3 và có i = 10 đỉnh trong (internal vertices). Số tổng đỉnh n và số lá ℓ của cây là bao nhiêu?",
+      "q": "Cho cây tam phân đầy đủ (full 3-ary tree) có i = 10 đỉnh trong (internal vertices). Tổng số đỉnh n và số lá ℓ của cây lần lượt là:",
       "options": [
-        "n = 31 đỉnh.",
-        "ℓ = 21 lá.",
-        "n = 30 đỉnh.",
-        "ℓ = 20 lá."
+        "n = 31 đỉnh và ℓ = 21 lá.",
+        "n = 30 đỉnh và ℓ = 20 lá.",
+        "n = 31 đỉnh và ℓ = 20 lá.",
+        "n = 30 đỉnh và ℓ = 21 lá."
       ],
       "key": [
-        0,
-        1
+        0
       ],
       "source": "ds11tree.pdf · Chương 11. Cây · trang PDF 31–34",
       "why": "Trong cây m-phân đầy đủ: n = m·i + 1 = 3×10 + 1 = 31 đỉnh, và số lá ℓ = (m − 1)·i + 1 = 2×10 + 1 = 21 lá (kiểm tra: 10 + 21 = 31)."
@@ -4612,21 +4965,18 @@ window.QUIZ_SUBJECTS["CO1007"] = {
     },
     {
       "section": "11.1 Trees, Rooted Trees & Properties",
-      "q": "Xét cây m-phân có chiều cao h và ℓ lá. Những khẳng định nào sau đây ĐÚNG?",
+      "q": "Xét cây m-phân có chiều cao h và ℓ lá. Khẳng định nào sau đây SAI?",
       "options": [
         "ℓ ≤ mʰ.",
         "h ≥ ⌈log_m(ℓ)⌉.",
-        "Cây m-phân chiều cao h gọi là cân đối (balanced) nếu tất cả các lá đều ở mức h hoặc h − 1.",
-        "Nếu cây m-phân đầy đủ và cân đối thì h = ⌈log_m(ℓ)⌉."
+        "Cây m-phân chiều cao h gọi là cân đối nếu mọi lá ở mức h hoặc h − 1.",
+        "Cây m-phân đầy đủ chiều cao h luôn có đúng mʰ lá."
       ],
       "key": [
-        0,
-        1,
-        2,
         3
       ],
       "source": "ds11tree.pdf · Chương 11. Cây · trang PDF 35–39",
-      "why": "Cả 4 mệnh đề đều là các định lý chuẩn về chiều cao, số lá và định nghĩa cây m-phân cân đối trên slide."
+      "why": "Cây m-phân đầy đủ chiều cao h có TỐI ĐA mʰ lá (chỉ đạt mʰ khi mọi lá đều ở cùng mức h). Ba khẳng định còn lại đều đúng."
     },
     {
       "section": "11.1 Trees, Rooted Trees & Properties",
@@ -4645,7 +4995,7 @@ window.QUIZ_SUBJECTS["CO1007"] = {
     },
     {
       "section": "11.1 Trees, Rooted Trees & Properties",
-      "q": "Trong một cây có gốc (rooted tree), xét đỉnh v không phải là gốc. Những định nghĩa nào sau đây ĐÚNG?",
+      "q": "Trong một cây có gốc (rooted tree), xét đỉnh v không phải là gốc. định nghĩa nào sau đây SAI?",
       "options": [
         "Mức (level) của đỉnh v bằng độ dài đường đi duy nhất từ gốc đến v (gốc ở mức 0).",
         "Chiều cao (height) của cây là mức lớn nhất trong tất cả các đỉnh của cây.",
@@ -4653,9 +5003,7 @@ window.QUIZ_SUBJECTS["CO1007"] = {
         "Mỗi đỉnh không phải gốc có thể có nhiều hơn một đỉnh cha (parent)."
       ],
       "key": [
-        0,
-        1,
-        2
+        3
       ],
       "source": "ds11tree.pdf · Chương 11. Cây · Cây có gốc & Thuật ngữ",
       "why": "Trong cây có gốc, đường đi từ gốc tới mỗi đỉnh là duy nhất nên mỗi đỉnh khác gốc có DUY NHẤT một đỉnh cha. Gốc ở mức 0, chiều cao là mức lớn nhất, và lá là đỉnh không có con."
@@ -4721,8 +5069,53 @@ window.QUIZ_SUBJECTS["CO1007"] = {
       "source": "CO1007 Cheat Sheet · Mục 3.4 Cây m-phân"
     },
     {
+      "section": "11.1 Trees, Rooted Trees & Properties",
+      "q": "Với số tự nhiên a > 1, xét đồ thị đầy đủ K_{2a+3}. Cần xóa bỏ bao nhiêu cạnh khỏi K_{2a+3} để thu được một cây khung (spanning tree)?",
+      "options": [
+        "2a² + 3a − 1",
+        "4a² + 3a + 1",
+        "2a² + 3a + 1",
+        "2a² + 2a + 1"
+      ],
+      "key": [
+        2
+      ],
+      "why": "K_n có n(n−1)/2 cạnh và cây khung có n − 1 cạnh, nên cần xóa (n−1)(n−2)/2 cạnh. Thay n = 2a + 3: (2a + 2)(2a + 1)/2 = (a + 1)(2a + 1) = 2a² + 3a + 1.",
+      "source": "Đề thi Cuối kỳ CO1007 HK201 (Mã đề 2011)"
+    },
+    {
+      "section": "11.1 Trees, Rooted Trees & Properties",
+      "q": "Một cây T có 6 đỉnh bậc 1, 3 đỉnh bậc 2, 2 đỉnh bậc 3 và các đỉnh còn lại đều có bậc 4. Cây T có bao nhiêu cạnh?",
+      "options": [
+        "10",
+        "11",
+        "13",
+        "19"
+      ],
+      "key": [
+        1
+      ],
+      "why": "Áp dụng ∑(2 − d(v)) = 2: 6(1) + 3(0) + 2(−1) + k(−2) = 2 ⇒ 4 − 2k = 2 ⇒ k = 1 đỉnh bậc 4. Tổng số đỉnh n = 6 + 3 + 2 + 1 = 12 ⇒ số cạnh = n − 1 = 11.",
+      "source": "Đề thi Cuối kỳ CO1007 HK213 (Mã đề 2881)"
+    },
+    {
+      "section": "11.1 Trees, Rooted Trees & Properties",
+      "q": "Một cây n-phân đầy đủ (full n-ary tree) có L = 41 lá và ℓ = 10 nút trong (internal vertices). Giá trị của n bằng:",
+      "options": [
+        "3",
+        "6",
+        "4",
+        "5"
+      ],
+      "key": [
+        3
+      ],
+      "why": "Theo công thức cây n-phân đầy đủ: L = (n − 1)ℓ + 1 ⇒ 41 = 10(n − 1) + 1 ⇒ n − 1 = 4 ⇒ n = 5.",
+      "source": "Đề thi Cuối kỳ CO1007 HK213 (Mã đề 2881)"
+    },
+    {
       "section": "11.2 Traversals, BST, Decision Trees & MST",
-      "q": "Duyệt một cây nhị phân theo thứ tự Trước (Preorder), Giữa (Inorder) và Sau (Postorder) tương ứng với các thứ tự thăm nút nào?",
+      "q": "Phát biểu nào sau đây SAI về thứ tự duyệt cây nhị phân (Preorder, Inorder, Postorder)?",
       "options": [
         "Preorder: Gốc → Trái → Phải (tương ứng ký pháp tiền tố / Prefix).",
         "Inorder: Trái → Gốc → Phải (tương ứng ký pháp trung tố / Infix).",
@@ -4730,9 +5123,7 @@ window.QUIZ_SUBJECTS["CO1007"] = {
         "Postorder: Gốc → Phải → Trái."
       ],
       "key": [
-        0,
-        1,
-        2
+        3
       ],
       "source": "ds11tree.pdf · Chương 11. Cây · trang PDF 43–83",
       "why": "Preorder (N-L-R) sinh dạng tiền tố (Polish), Inorder (L-N-R) sinh dạng trung tố, Postorder (L-R-N) sinh dạng hậu tố (Reverse Polish)."
@@ -4769,7 +5160,7 @@ window.QUIZ_SUBJECTS["CO1007"] = {
     },
     {
       "section": "11.2 Traversals, BST, Decision Trees & MST",
-      "q": "Những nhận định nào sau đây ĐÚNG về Cây tìm kiếm nhị phân (Binary Search Tree - BST)?",
+      "q": "Những nhận định nào sau đây ĐÚNG về Cây tìm kiếm nhị phân (Binary Search Tree - BST) — khẳng định nào sau đây SAI?",
       "options": [
         "Mọi khóa ở cây con trái của nút v đều nhỏ hơn khóa của v, và mọi khóa ở cây con phải đều lớn hơn khóa của v.",
         "Duyệt Inorder một BST luôn cho ra dãy khóa theo thứ tự TĂNG DẦN.",
@@ -4777,16 +5168,14 @@ window.QUIZ_SUBJECTS["CO1007"] = {
         "Chèn dãy khóa {5, 3, 7, 2, 4} vào BST rỗng tạo ra cây có gốc là 5 và con phải của 3 là 4."
       ],
       "key": [
-        0,
-        1,
-        3
+        2
       ],
       "source": "ds11tree.pdf · Chương 11. Cây · trang PDF 91–101",
       "why": "Tính chất BST đảm bảo trái < gốc < phải, nên duyệt Inorder (Trái-Gốc-Phải) luôn cho dãy tăng dần. Khi chèn 5,3,7,2,4: 5 làm gốc, 3 trái 5, 7 phải 5, 2 trái 3, 4 phải 3."
     },
     {
       "section": "11.2 Traversals, BST, Decision Trees & MST",
-      "q": "Dùng Cây quyết định (Decision Tree) để phân tích thuật toán sắp xếp dựa trên so sánh n phần tử phân biệt, ta suy ra điều gì?",
+      "q": "Dùng Cây quyết định (Decision Tree) để phân tích thuật toán sắp xếp dựa trên so sánh n phần tử phân biệt, khẳng định nào sau đây SAI?",
       "options": [
         "Cây quyết định nhị phân phải có ít nhất n! lá (mỗi lá ứng với một hoán vị kết quả).",
         "Số phép so sánh trong trường hợp xấu nhất ít nhất là ⌈log₂(n!)⌉ = Ω(n log n).",
@@ -4794,16 +5183,14 @@ window.QUIZ_SUBJECTS["CO1007"] = {
         "Với n = 3 phần tử (3! = 6 hoán vị), cần ít nhất ⌈log₂(6)⌉ = 3 phép so sánh trong trường hợp xấu nhất."
       ],
       "key": [
-        0,
-        1,
-        3
+        2
       ],
       "source": "ds11tree.pdf · Chương 11. Cây · trang PDF 102–114",
       "why": "Số lá ℓ ≥ n! và chiều cao h ≥ ⌈log₂(ℓ)⌉ ≥ ⌈log₂(n!)⌉ = Ω(n log n), nên không tồn tại thuật toán sắp xếp dựa trên so sánh nào đạt O(n) trong trường hợp xấu nhất."
     },
     {
       "section": "11.2 Traversals, BST, Decision Trees & MST",
-      "q": "So sánh thuật toán Prim và thuật toán Kruskal tìm Cây khung nhỏ nhất (Minimum Spanning Tree - MST) của đồ thị vô hướng liên thông có trọng số G (n đỉnh). Những phát biểu nào ĐÚNG?",
+      "q": "So sánh thuật toán Prim và thuật toán Kruskal tìm Cây khung nhỏ nhất (Minimum Spanning Tree - MST) của đồ thị vô hướng liên thông có trọng số G (n đỉnh). phát biểu nào sau đây SAI?",
       "options": [
         "Cả hai đều dừng khi đã chọn đủ đúng n − 1 cạnh và không tạo chu trình.",
         "Prim mở rộng một cây liên thông duy nhất bằng cách mỗi bước thêm cạnh nhẹ nhất kề với cây hiện tại (không tạo chu trình).",
@@ -4811,16 +5198,14 @@ window.QUIZ_SUBJECTS["CO1007"] = {
         "Cây khung nhỏ nhất của mọi đồ thị liên thông luôn là DUY NHẤT ngay cả khi có nhiều cạnh bằng trọng số."
       ],
       "key": [
-        0,
-        1,
-        2
+        3
       ],
       "source": "ds11tree.pdf · Chương 11. Cây · trang PDF 163–183",
       "why": "Prim (Nearest-Neighbor) nuôi 1 cây duy nhất; Kruskal (Lightest-Edge) chọn cạnh nhỏ nhất toàn cục không tạo chu trình; cả hai đều chọn n − 1 cạnh. MST chỉ chắc chắn duy nhất khi mọi trọng số cạnh đôi một khác nhau."
     },
     {
       "section": "11.2 Traversals, BST, Decision Trees & MST",
-      "q": "Khi xây dựng Cây khung (Spanning Tree) của một đơn đồ thị vô hướng liên thông G (có n đỉnh, m cạnh) bằng thuật toán DFS (Depth-First Search) và BFS (Breadth-First Search), những khẳng định nào sau đây ĐÚNG?",
+      "q": "Khi xây dựng Cây khung (Spanning Tree) của một đơn đồ thị vô hướng liên thông G (có n đỉnh, m cạnh) bằng thuật toán DFS (Depth-First Search) và BFS (Breadth-First Search), khẳng định nào sau đây SAI?",
       "options": [
         "Mọi cây khung của G đều chứa tất cả n đỉnh và có đúng n − 1 cạnh (cần bỏ đi m − n + 1 cạnh khỏi G).",
         "BFS duyệt theo từng mức (dùng hàng đợi Queue) và cho đường đi ít cạnh nhất từ đỉnh gốc đến mọi đỉnh khác.",
@@ -4828,16 +5213,14 @@ window.QUIZ_SUBJECTS["CO1007"] = {
         "Một đồ thị không liên thông vẫn luôn có cây khung."
       ],
       "key": [
-        0,
-        1,
-        2
+        3
       ],
       "source": "ds11tree.pdf · Chương 11. Cây · Cây khung, DFS & BFS",
       "why": "Đơn đồ thị có cây khung khi và chỉ khi nó liên thông. Cây khung luôn có n đỉnh và n − 1 cạnh. BFS mở rộng theo chiều rộng (Queue) còn DFS đi sâu và quay lui (Stack/đệ quy)."
     },
     {
       "section": "11.2 Traversals, BST, Decision Trees & MST",
-      "q": "Để biểu diễn biểu thức số học ((x + y) ↑ 2) + ((x − 4) / 3) bằng cây nhị phân có thứ tự, phát biểu nào ĐÚNG?",
+      "q": "Để biểu diễn biểu thức số học ((x + y) ↑ 2) + ((x − 4) / 3) bằng cây nhị phân có thứ tự, phát biểu nào sau đây SAI?",
       "options": [
         "Các toán hạng (biến x, y và hằng số 2, 4, 3) nằm ở các đỉnh lá (leaves).",
         "Các toán tử (+, −, /, ↑) nằm ở các đỉnh trong (internal vertices), với toán tử thực hiện sau cùng (+) làm gốc.",
@@ -4845,9 +5228,7 @@ window.QUIZ_SUBJECTS["CO1007"] = {
         "Các toán tử nằm ở đỉnh lá, còn các toán hạng nằm ở đỉnh trong."
       ],
       "key": [
-        0,
-        1,
-        2
+        3
       ],
       "source": "ds11tree.pdf · Chương 11. Cây · Cây biểu thức (Expression Trees)",
       "why": "Trong cây biểu thức: đỉnh trong là toán tử, đỉnh lá là toán hạng; gốc là phép toán thực hiện cuối cùng. Duyệt Preorder/Inorder/Postorder lần lượt cho ký pháp tiền tố, trung tố và hậu tố."
@@ -4943,6 +5324,66 @@ window.QUIZ_SUBJECTS["CO1007"] = {
       "source": "CO1007 Cheat Sheet · Mục 3.1 & 3.3 BST & Duyệt cây"
     },
     {
+      "section": "11.2 Traversals, BST, Decision Trees & MST",
+      "q": "Cho cây nhị phân có thứ tự duyệt tiền tự (pre-order) là {1, 2, 4, 8, 9, 5, 3, 6, 7} và trung tự (in-order) là {8, 4, 9, 2, 5, 1, 6, 3, 7}. Thứ tự duyệt hậu tự (post-order) là:",
+      "options": [
+        "{8, 4, 2, 9, 1, 5, 6, 3, 7}",
+        "{8, 9, 4, 5, 2, 6, 7, 3, 1}",
+        "{8, 4, 9, 1, 2, 5, 6, 3, 7}",
+        "{7, 4, 9, 2, 1, 5, 6, 3, 8}"
+      ],
+      "key": [
+        1
+      ],
+      "why": "Gốc 1. Nhánh trái gốc 2 (trái: gốc 4 có con 8, 9 → 8,9,4; phải: 5) ⇒ post trái: 8,9,4,5,2. Nhánh phải gốc 3 (con 6, 7) ⇒ post phải: 6,7,3. Ghép lại: {8, 9, 4, 5, 2, 6, 7, 3, 1}.",
+      "source": "Đề thi Cuối kỳ CO1007 HK202 / HK211 (Mã đề 2024)"
+    },
+    {
+      "section": "11.2 Traversals, BST, Decision Trees & MST",
+      "q": "Một cây nhị phân có kết quả duyệt trung tự (in-order) là DBEAFCG và tiền tự (pre-order) là ABDECFG. Kết quả duyệt hậu tự (post-order) của cây là:",
+      "options": [
+        "DEBFGCA",
+        "DEFGBCA",
+        "EDBFGCA",
+        "EDBGFCA"
+      ],
+      "key": [
+        0
+      ],
+      "why": "Gốc A; cây trái (in: DBE, pre: BDE) có gốc B, trái D, phải E ⇒ post trái: DEB. Cây phải (in: FCG, pre: CFG) có gốc C, trái F, phải G ⇒ post phải: FGC. Ghép lại: DEBFGCA.",
+      "source": "Đề thi Cuối kỳ CO1007 HK213 (Mã đề 2881)"
+    },
+    {
+      "section": "11.2 Traversals, BST, Decision Trees & MST",
+      "q": "Tính giá trị của biểu thức tiền tố (prefix) sau (với ↑ là phép lũy thừa):  + + 3 + 2 ↑ 3 − 5 2 3",
+      "options": [
+        "121",
+        "46",
+        "35",
+        "12"
+      ],
+      "key": [
+        2
+      ],
+      "why": "Tính từ phải sang trái: (− 5 2) = 3; (↑ 3 3) = 3³ = 27; (+ 2 27) = 29; (+ 3 29) = 32; (+ 32 3) = 35.",
+      "source": "Đề thi Cuối kỳ CO1007 HK213 (Mã đề 2881)"
+    },
+    {
+      "section": "11.2 Traversals, BST, Decision Trees & MST",
+      "q": "Độ phức tạp thời gian của thuật toán Kruskal tìm cây khung nhỏ nhất (với E cạnh, V đỉnh) là:",
+      "options": [
+        "Cả O(E log E) và O(E log V) đều đúng (tương đương trên đơn đồ thị liên thông).",
+        "O(V + E).",
+        "O(V³).",
+        "O(2^V)."
+      ],
+      "key": [
+        0
+      ],
+      "why": "Bước sắp xếp E cạnh tốn O(E log E). Vì E ≤ V² nên log E ≤ 2 log V ⇒ O(E log E) = O(E log V).",
+      "source": "Đề thi Cuối kỳ CO1007 HK191 (Mã đề 1914)"
+    },
+    {
       "section": "11.1 Bài tập nâng cao · Cây khung nhỏ nhất (Thuật toán Kruskal)",
       "q": "Cho đồ thị liên thông có trọng số gồm 6 đỉnh {A, B, C, D, E, F} và 10 cạnh:\n(E,F,1), (B,C,2), (A,C,3), (A,B,4), (C,D,5), (B,E,6), (C,E,7), (A,D,8), (D,F,9), (C,F,10).\nTổng trọng số của cây khung nhỏ nhất (MST) tìm được bằng thuật toán Kruskal là bao nhiêu?",
       "options": [
@@ -4988,6 +5429,22 @@ window.QUIZ_SUBJECTS["CO1007"] = {
       ],
       "why": "Ta có n(m − 1) + 1 = 100(2) + 1 = 201. Vì 3⁴ = 81 < 201 ≤ 243 = 3⁵ nên ⌈log₃(201)⌉ = 5. Do đó h ≥ 5 − 1 = 4.",
       "source": "CO1007 Cheat Sheet · Mục 3.4 Hiệu đính công thức chiều cao cây m-phân",
+      "level": "advanced"
+    },
+    {
+      "section": "11.1 Trees, Rooted Trees & Properties",
+      "q": "Cho cây T = (V, E) với d(v) là bậc đỉnh v. Xét hai phát biểu: (1) Nếu T có một đỉnh bậc m ≥ 2 thì T có ít nhất m lá (đỉnh bậc 1); (2) ∑_{v ∈ V} (2 − d(v)) = 2. Khẳng định nào ĐÚNG?",
+      "options": [
+        "Cả (1) và (2) đều sai",
+        "Cả (1) và (2) đều đúng",
+        "Chỉ (1) đúng",
+        "Chỉ (2) đúng"
+      ],
+      "key": [
+        1
+      ],
+      "why": "Cây n đỉnh có n − 1 cạnh ⇒ ∑(2 − d(v)) = 2n − 2(n − 1) = 2 nên (2) đúng. Từ (2): số lá L = 2 + ∑_{d(v)≥3} (d(v) − 2) ≥ 2 + (m − 2) = m, nên (1) cũng đúng!",
+      "source": "Đề thi Cuối kỳ CO1007 HK202 / HK211 (Mã đề 2024)",
       "level": "advanced"
     },
     {
