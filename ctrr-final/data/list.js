@@ -348,5 +348,90 @@ window.EXAM_LIST=[
    "3.2": 0,
    "3.3": 0
   }
+ },
+ {
+  "id": "theory-counting",
+  "title": "Lý thuyết – Phép đếm",
+  "info": "Quy tắc đếm, chuồng bồ câu, hoán vị, tổ hợp, nhị thức · 35 phút",
+  "src": "theory",
+  "n": 26,
+  "mcq": 26,
+  "mins": 35,
+  "rm": [],
+  "lo": {
+   "1.2": 23,
+   "2.3": 0,
+   "3.1": 3,
+   "3.2": 0,
+   "3.3": 0
+  }
+ },
+ {
+  "id": "theory-probability",
+  "title": "Lý thuyết – Xác suất",
+  "info": "Xác suất có điều kiện, độc lập, Bayes, kỳ vọng, phương sai, nhị thức, hình học · 50 phút",
+  "src": "theory",
+  "n": 37,
+  "mcq": 37,
+  "mins": 50,
+  "rm": [],
+  "lo": {
+   "1.2": 32,
+   "2.3": 0,
+   "3.1": 0,
+   "3.2": 0,
+   "3.3": 5
+  }
+ },
+ {
+  "id": "theory-graphs",
+  "title": "Lý thuyết – Đồ thị",
+  "info": "Khái niệm, bậc, đồ thị đặc biệt, hai phía, ma trận, đẳng cấu, đồ thị phẳng · 50 phút",
+  "src": "theory",
+  "n": 40,
+  "mcq": 40,
+  "mins": 50,
+  "rm": [],
+  "lo": {
+   "1.2": 40,
+   "2.3": 0,
+   "3.1": 0,
+   "3.2": 0,
+   "3.3": 0
+  }
+ },
+ {
+  "id": "theory-connectivity",
+  "title": "Lý thuyết – Liên thông, đường đi, tô màu",
+  "info": "Liên thông, Euler, Hamilton, Dijkstra, Bellman–Ford, Floyd–Warshall, sắc số · 65 phút",
+  "src": "theory",
+  "n": 49,
+  "mcq": 49,
+  "mins": 65,
+  "rm": [],
+  "lo": {
+   "1.2": 40,
+   "2.3": 1,
+   "3.1": 0,
+   "3.2": 8,
+   "3.3": 0
+  }
+ },
+ {
+  "id": "theory-trees",
+  "title": "Lý thuyết – Cây",
+  "info": "Tính chất cây, cây m-phân, duyệt cây, BST, cây khung, Prim, Kruskal · 60 phút",
+  "src": "theory",
+  "n": 45,
+  "mcq": 45,
+  "mins": 60,
+  "rm": [],
+  "lo": {
+   "1.2": 35,
+   "2.3": 0,
+   "3.1": 3,
+   "3.2": 7,
+   "3.3": 0
+  }
  }
 ];
