@@ -83,7 +83,7 @@ details>summary{cursor:pointer;font-weight:600;color:#5a3f73}
 <header><div class="bar"><a class="brand" href="#/">CO1007 <span>·</span> Đề thi cuối kỳ</a><a class="back" href="../">← Quiz Arcade</a></div></header>
 <main id="app"><noscript>Trang cần bật JavaScript để hiển thị đề thi.</noscript></main>
 <script src="katex/katex.min.js"></script>
-<script src="data/list.js?v=7"></script>
+<script src="data/list.js?v=8"></script>
 <script>
 (function(){
 const app=document.getElementById('app'),LIST=window.EXAM_LIST,KEY='ctrr-final:';
@@ -94,10 +94,12 @@ const rows=L=>`<ul class="list panel">${L.map(e=>{const s=load(e.id),t=s?Object.
 const M222=[9,2,11,12,16,17,18,19,20,6,10,23,4,1,25,8,3,15,14,13,24,7,22,5,21];
 // Các câu đã thêm phương án E: xóa lựa chọn cũ để làm lại
 const NEWE={'hk141-1512':[16],'mau-1516':[17],'hk202-2024':[18],'hk211-online':[4],'hk213-2881':[14,21,29],'hk231-3111':[1,3,5,14],'hk232-3111':[2,17,19]};
+const NEW5={'mau-1516':[16,22],'hk162-1712':[12],'hk181-1914':[3],'hk202-2024':[19],'hk222-2221':[1],'hk231-3111':[5,10,11],'hk232-3111':[6,11,25]};
 // Trạng thái: a = lựa chọn theo số câu − 1, w = câu sai đã lưu, i = vị trí đang làm, ord = thứ tự đã trộn (nếu có)
 const load=id=>{try{let s=JSON.parse(localStorage.getItem(KEY+id));if(!(s&&s.a))return null;
   if(!(s.v>=3)){let a=s.a;if(id==='hk222-2221'&&s.v!==2){a={};M222.forEach((o,i)=>{if(s.a[o-1]!=null)a[i]=s.a[o-1]})}s={v:3,a,w:null,i:0,ord:null}}
   if(s.v<4){for(const n of NEWE[id]||[]){delete s.a[n-1];if(s.w)delete s.w[n]}s.v=4}
+  if(s.v<5){for(const n of NEW5[id]||[]){delete s.a[n-1];if(s.w)delete s.w[n]}s.v=5}
   for(const n of LIST.find(e=>e.id===id).rm){delete s.a[n-1]}
   for(const i in s.a)if(!/^[A-H]$/.test(s.a[i]))delete s.a[i];
   return s}catch(e){return null}};
@@ -110,15 +112,15 @@ function home(){
   app.innerHTML=`<h1>Đề thi cuối kỳ Cấu trúc rời rạc</h1><p class="lead">${sum(T)} câu lý thuyết và ${X.length} đề thi (${sum(X)} câu), chỉ gồm nội dung thi cuối kỳ theo đề cương học phần CO1007. Mỗi câu có đáp án, giải thích và chuẩn đầu ra (L.O.).</p>
   <details class="los"><summary>Các chuẩn đầu ra thuộc cuối kỳ</summary><div class="tw"><table class="lot"><tr><th>Mã</th><th>Nội dung</th><th>Số câu</th></tr>${Object.keys(LO).map(k=>`<tr><td>L.O.${k}</td><td>${LO[k]}</td><td>${LIST.reduce((s,e)=>s+e.lo[k],0)}</td></tr>`).join('')}</table></div><p>L.O.1.1, L.O.2.1, L.O.2.2 chỉ kiểm tra giữa kỳ nên đã lược bỏ, cùng với các chương tập hợp, hàm số và quan hệ.</p></details>
   <h2 class="sec">Lý thuyết</h2><p class="lead">Định nghĩa, điều kiện áp dụng và các chỗ dễ nhầm của từng chương. Mỗi phần có bảng tóm tắt ở đầu.</p>${rows(T)}
-  <h2 class="sec">Đề trong file CTRR_Final.pdf</h2><p class="lead">${F.length} đề, ${sum(F)} câu, xếp theo thứ tự trong file. Số câu và thứ tự phương án giữ đúng như đề.</p>${rows(F)}
-  <h2 class="sec">Các đề khác</h2><p class="legend"><span class="tag">Đáp án gốc</span> đề có kèm đáp án chính thức. <span class="tag self">Tự giải</span> đề gốc không có đáp án, lời giải do người soạn trang thực hiện.</p>${rows(R)}`;
+  <h2 class="sec">Đề trong file CTRR_Final.pdf</h2><p class="lead">${F.length} đề, ${sum(F)} câu, xếp theo thứ tự trong file. Số câu và thứ tự phương án giữ đúng như đề. Đáp án được chấm theo câu chữ của đề; câu nào khác với bảng đáp án kèm đề thì có ghi ở ô Lưu ý. Câu nào cả bốn phương án đều sai thì có thêm phương án E.</p>${rows(F)}
+  <h2 class="sec">Các đề khác</h2><p class="legend"><span class="tag">Đáp án gốc</span> file đề có kèm bảng đáp án. <span class="tag self">Tự giải</span> đề gốc không có đáp án, lời giải do người soạn trang thực hiện.</p>${rows(R)}`;
   scrollTo(0,0)}
 function open(id){
   const m=LIST.find(e=>e.id===id);if(!m)return home();
-  const go=()=>{ex=EXAMS[id];Q={};ex.q.forEach(q=>Q[q.n]=q);st=load(id)||{v:4,a:{},w:{},i:0,ord:null};if(!st.w){st.w={};ex.q.forEach(q=>{const a=st.a[q.n-1];if(a!=null&&!right(q,a))st.w[q.n]=1});st.i=Math.max(0,ex.q.findIndex(q=>st.a[q.n-1]==null))}mode='practice';run=null;view();scrollTo(0,0)};
+  const go=()=>{ex=EXAMS[id];Q={};ex.q.forEach(q=>Q[q.n]=q);st=load(id)||{v:5,a:{},w:{},i:0,ord:null};if(!st.w){st.w={};ex.q.forEach(q=>{const a=st.a[q.n-1];if(a!=null&&!right(q,a))st.w[q.n]=1});st.i=Math.max(0,ex.q.findIndex(q=>st.a[q.n-1]==null))}mode='practice';run=null;view();scrollTo(0,0)};
   if(window.EXAMS&&EXAMS[id])return go();
   app.innerHTML='<p style="margin:40px 0">Đang tải đề…</p>';
-  const s=document.createElement('script');s.src='data/'+id+'.js?v=7';s.onload=()=>{if(location.hash==='#/'+id)go()};s.onerror=()=>{app.innerHTML='<p style="margin:40px 0">Không tải được đề. Kiểm tra kết nối mạng rồi tải lại trang.</p>'};document.head.append(s)}
+  const s=document.createElement('script');s.src='data/'+id+'.js?v=8';s.onload=()=>{if(location.hash==='#/'+id)go()};s.onerror=()=>{app.innerHTML='<p style="margin:40px 0">Không tải được đề. Kiểm tra kết nối mạng rồi tải lại trang.</p>'};document.head.append(s)}
 // Danh sách đang làm: cả đề, hoặc các câu sai đang làm lại (run)
 const items=()=>mode==='retry'?run.list:st.ord||ex.q.map(q=>q.n);
 const pos=()=>mode==='retry'?run.i:st.i;
