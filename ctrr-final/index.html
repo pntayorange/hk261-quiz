@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Đề thi cuối kỳ CO1007 – Cấu trúc rời rạc</title>
+<meta name="description" content="18 đề thi cuối kỳ Cấu trúc rời rạc (CO1007) bằng tiếng Việt, có hình, đáp án và giải thích.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Noto+Serif:wght@700;900&family=Roboto+Mono:wght@500;700&subset=vietnamese&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="katex/katex.min.css">
+<style>
+:root{--ink:#302742;--line:#362d40;--paper:#fffcf3;--lilac:#c6b2e0;--rust:#b4532f;--ok:#e4f0d6;--okl:#5b764c;--bad:#fce2d7;--badl:#a35b4e;--mono:"Roboto Mono",Consolas,monospace;--serif:"Noto Serif","Times New Roman",serif}
+*{box-sizing:border-box}main{overflow-x:clip}
+html{scroll-padding-top:74px}
+body{margin:0;color:var(--ink);background:#f8f4e9 radial-gradient(#cec3ae .8px,transparent .8px) 0 0/8px 8px;font:16px/1.6 "Be Vietnam Pro","Segoe UI",Arial,sans-serif}
+header{background:var(--ink);color:#fff5df;border-bottom:4px solid #a794be}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:14px;min-height:56px;flex-wrap:wrap;padding-top:6px;padding-bottom:6px}
+.bar,main{max-width:1180px;margin:auto;padding-left:max(16px,4%);padding-right:max(16px,4%)}
+.bar a{color:inherit;text-decoration:none}.brand{font:900 21px var(--serif)}.brand span{color:#faad7f}
+.back{font:700 13px var(--mono);border:1px solid #bdaacc;padding:4px 10px;color:#f6ddac!important}
+h1{font:900 clamp(28px,4.4vw,48px)/1.2 var(--serif);letter-spacing:-1px;margin:32px 0 8px;text-wrap:balance}
+.lead{color:#5b5261;margin:0 0 22px;max-width:70ch}
+.panel{border:2px solid var(--line);box-shadow:5px 5px var(--line);background:var(--paper)}
+button{font:inherit;color:inherit;cursor:pointer}
+button:focus-visible,a:focus-visible,summary:focus-visible,input:focus-visible+.letter{outline:3px solid #6843aa;outline-offset:2px}
+.list{list-style:none;padding:0;margin:0 0 50px}
+.list a{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 18px;align-items:center;padding:15px 18px;color:inherit;text-decoration:none;border-bottom:1.5px solid #cbbfcf}
+.list li:last-child a{border-bottom:0}.list a:hover{background:#f0e7f7}
+.list b{font-size:17px}.list small{display:block;color:#5b5063;font-size:14px}
+.prog{font:700 13px var(--mono);text-align:right;white-space:nowrap}
+.tag{display:inline-block;border:1px solid var(--line);font:700 12px/1.6 var(--mono);padding:0 7px;background:var(--ok);vertical-align:2px;margin-left:6px}.tag.self{background:#ffd9b8}
+.legend{font-size:14px;color:#5b5063;margin:0 0 14px}.legend .tag{margin-left:0}
+.act{background:#ffbe8c;border:2px solid var(--line);box-shadow:3px 3px var(--line);font-weight:700;padding:8px 16px}.act:hover{background:#ffcda6}
+.mini{border:1.5px solid var(--line);background:var(--paper);font-size:14px;font-weight:600;padding:5px 11px}.mini:hover{background:#f0e7f7}.mini[aria-pressed=true]{background:var(--ink);color:#fff5df}
+.tools{position:sticky;top:0;z-index:5;display:flex;gap:8px 12px;align-items:center;flex-wrap:wrap;padding:9px 14px;margin:18px 0 24px;background:var(--lilac)}
+.tools .sp{margin-left:auto;font:700 15px var(--mono);font-variant-numeric:tabular-nums}
+.layout{display:grid;grid-template-columns:minmax(0,1fr) 250px;gap:28px;align-items:start;margin-bottom:60px}
+.side{position:sticky;top:78px;padding:14px;max-height:calc(100vh - 96px);overflow:auto}
+.side h2{font-size:15px;margin:0 0 10px}
+.grid{display:grid;grid-template-columns:repeat(6,1fr);gap:5px}
+.grid a{display:grid;place-items:center;height:32px;border:1px solid #80718a;font:700 13px var(--mono);text-decoration:none;color:inherit;background:#fffdf8}
+.grid a.done{background:#dccdeb}.grid a.ok{background:#b9d6a0}.grid a.bad{background:#f3b9a4}
+.ctx{padding:16px 20px;margin:0 0 20px;background:#efe6f6;border:2px dashed #86778c}
+.q{padding:18px clamp(14px,2.6vw,26px) 20px;margin:0 0 24px;scroll-margin-top:78px}
+.q>h2{font:700 14px var(--mono);color:#6f537d;margin:0 0 6px;display:flex;justify-content:space-between;gap:10px}
+.txt{font-size:17px}p{margin:6px 0}ul{margin:6px 0;padding-left:24px}
+.opts{border:0;padding:0;margin:14px 0 0;min-width:0}
+.opt{display:flex;gap:12px;align-items:flex-start;border:1.5px solid #86778c;background:#fffdf8;padding:9px 12px;margin:8px 0;cursor:pointer;position:relative}
+.opt>div{min-width:0;flex:1;overflow-wrap:anywhere;padding-top:1px}.opt>div p{margin:0}
+.opt:hover{background:#f6f0fa}.opt input{position:absolute;opacity:0}
+.letter{display:grid;place-items:center;border:1px solid #80718a;min-width:28px;height:28px;font:700 15px var(--mono);background:#eee7f2}
+.opt.sel{background:#ece1f6;border-color:#64467c}.opt.sel .letter{background:#564063;color:#fff}
+.opt.ok{background:var(--ok);border-color:var(--okl);outline:1.5px solid var(--okl)}.opt.bad{background:var(--bad);border-color:var(--badl)}
+.opt.lock{cursor:default}
+.sol{margin-top:16px;padding:12px 16px;background:#f2ecf2;border:1.5px solid #867098}
+.sol h3{font-size:15px;margin:10px 0 2px}.sol h3:first-child{margin-top:0}
+.verdict{font-weight:700}.verdict.y{color:#33502a}.verdict.n{color:#8a3a2e}
+.note{background:#fff0d6;border:1.5px solid #b98134;padding:8px 13px;margin-top:12px}
+.row{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px;align-items:center}
+img{max-width:100%;height:auto;background:#fff;display:inline-block;vertical-align:middle}
+.fig{margin:12px 0}.fig img{border:1px solid #cbbfcf}
+.tw{overflow-x:auto;margin:10px 0}table{border-collapse:collapse;background:#fffdf8;font-size:15px}td,th{border:1px solid #a79bab;padding:4px 10px;text-align:center;white-space:nowrap}th{background:#eee7f2}
+.adj td,.adj th{padding:2px 9px;font-family:var(--mono)}
+pre{overflow-x:auto;background:#2b2338;color:#fff5df;padding:12px 14px;font:14px/1.5 var(--mono)}code{font:.92em var(--mono);background:#eee7f2;padding:0 4px}
+.m,.md{position:relative}.m{white-space:nowrap}.md{display:block;overflow-x:auto;overflow-y:hidden;padding:4px 0}.katex{font-size:1.08em}
+.m.long{white-space:normal}.m.scroll{display:inline-block;max-width:100%;overflow-x:auto;overflow-y:hidden;vertical-align:middle}
+details>summary{cursor:pointer;font-weight:600;color:#5a3f73}
+.result{padding:18px 22px;margin:0 0 24px}.result strong{font:900 36px var(--serif);color:#654c7b;display:block}
+.hide{display:none!important}
+@media(max-width:860px){.layout{grid-template-columns:minmax(0,1fr)}.side{position:static;order:-1;max-height:none}.grid{grid-template-columns:repeat(auto-fill,minmax(38px,1fr))}.tools{flex-wrap:nowrap;overflow-x:auto;margin-left:0;margin-right:0}.tools>*{flex:none}.tools .sp{order:-1;margin:0;font-size:13px}.list a{grid-template-columns:1fr}.prog{text-align:left}}
+@media print{header,.tools,.side,.row{display:none}.layout{display:block}.panel{box-shadow:none}.q{break-inside:avoid}}
+</style>
+</head>
+<body>
+<header><div class="bar"><a class="brand" href="#/">CO1007 <span>·</span> Đề thi cuối kỳ</a><a class="back" href="../">← Quiz Arcade</a></div></header>
+<main id="app"><noscript>Trang cần bật JavaScript để hiển thị đề thi.</noscript></main>
+<script src="katex/katex.min.js"></script>
+<script src="data/list.js"></script>
+<script>
+(function(){
+const app=document.getElementById('app'),LIST=window.EXAM_LIST,KEY='ctrr-final:';
+let ex,st,timer,only=false;
+const load=id=>{try{return JSON.parse(localStorage.getItem(KEY+id))}catch(e){return null}};
+const save=()=>{try{localStorage.setItem(KEY+ex.id,JSON.stringify(st))}catch(e){}};
+const fresh=mode=>({mode,a:{},r:{},done:false,end:mode==='exam'?Date.now()+ex.mins*60000:0});
+const tex=root=>root.querySelectorAll('.m,.md').forEach(e=>{if(e.dataset.k)return;const t=e.textContent;e.dataset.k=1;try{katex.render(t,e,{displayMode:e.className==='md',throwOnError:false,strict:'ignore'})}catch(_){}if(t.length>14)e.classList.add('long');if(innerWidth<900)for(const b of e.querySelectorAll('.base'))if(b.getBoundingClientRect().width>((e.closest('p,.opt>div,li,td,.txt')||{}).clientWidth||999)){e.classList.add('scroll');break}});
+const right=(q,a)=>q.k?q.k.includes(a):a==='1';
+function tally(E,S){let ok=0,bad=0;E.q.forEach((q,i)=>{const a=S.a[i];if(a==null)return;if(q.k&&S.mode!=='exam'&&!S.r[i]&&!S.done)return;right(q,a)?ok++:bad++});return{ok,bad}}
+function home(){
+  clearInterval(timer);document.title='Đề thi cuối kỳ CO1007 – Cấu trúc rời rạc';
+  const n=LIST.reduce((s,e)=>s+e.n,0);
+  app.innerHTML=`<h1>Đề thi cuối kỳ Cấu trúc rời rạc</h1><p class="lead">${LIST.length} đề, ${n} câu hỏi bằng tiếng Việt. Mỗi câu có đáp án và giải thích. Chọn đề để luyện tập từng câu hoặc thi thử tính giờ.</p>
+  <p class="legend"><span class="tag">Đáp án gốc</span> đề có kèm đáp án chính thức. <span class="tag self">Tự giải</span> đề gốc không có đáp án, lời giải do người soạn trang thực hiện.</p>
+  <ul class="list panel">${LIST.map(e=>{const s=load(e.id),k=s?Object.keys(s.a).length:0;return`<li><a href="#/${e.id}"><span><b>${e.title}</b><span class="tag ${e.src==='self'?'self':''}">${e.src==='self'?'Tự giải':'Đáp án gốc'}</span><small>${e.info}</small></span><span class="prog">${e.n} câu${e.mcq<e.n?(e.mcq?`, ${e.n-e.mcq} tự luận`:' tự luận'):''}${k?`<br>Đã làm ${k}/${e.n}`:''}</span></a></li>`}).join('')}</ul>`;
+  scrollTo(0,0)}
+function open(id){
+  const m=LIST.find(e=>e.id===id);if(!m)return home();
+  const go=()=>{ex=EXAMS[id];const s=load(id);st=s&&s.a&&s.r?s:fresh('practice');only=false;view();scrollTo(0,0)};
+  if(window.EXAMS&&EXAMS[id])return go();
+  app.innerHTML='<p style="margin:40px 0">Đang tải đề…</p>';
+  const s=document.createElement('script');s.src='data/'+id+'.js';s.onload=()=>{if(location.hash==='#/'+id)go()};s.onerror=()=>{app.innerHTML='<p style="margin:40px 0">Không tải được đề. Kiểm tra kết nối mạng rồi tải lại trang.</p>'};document.head.append(s)}
+function view(){
+  clearInterval(timer);document.title=ex.title+' – CO1007';let last=null;
+  app.innerHTML=`<h1>${ex.title}</h1><p class="lead">${ex.info} · ${ex.n} câu <span class="tag ${ex.src==='self'?'self':''}">${ex.src==='self'?'Tự giải':'Đáp án gốc'}</span></p>
+  <div class="tools panel"><button class="mini" data-do="practice">Luyện tập</button><button class="mini" data-do="exam">Thi thử ${ex.mins} phút</button><button class="mini" data-do="all">Hiện mọi đáp án</button><button class="mini" data-do="wrong">Chỉ câu sai</button><button class="mini" data-do="reset">Làm lại</button><span class="sp" id="sp"></span></div>
+  <div id="res"></div><div class="layout"><div id="qs">${ex.q.map((q,i)=>{let c='';
+    if(q.c){c=q.c!==last?`<section class="ctx" data-c="${i}">${ex.ctx[q.c]}</section>`:'';}
+    const again=q.c&&q.c===last?`<details><summary>Xem lại dữ kiện chung</summary>${ex.ctx[q.c]}</details>`:'';last=q.c||null;
+    return c+`<article class="q panel" id="q${i+1}" data-i="${i}"><h2><span>Câu ${i+1}</span>${q.k?'':'<span>Tự luận</span>'}</h2><div class="txt">${q.t}</div>${again}${q.k?`<fieldset class="opts"><legend class="hide">Phương án câu ${i+1}</legend>${q.o.map((o,j)=>{const L='ABCDEFGH'[j];return`<label class="opt" data-l="${L}"><input type="radio" name="r${i}" value="${L}"><span class="letter">${L}</span><div>${o}</div></label>`}).join('')}</fieldset>`:''}<div class="foot"></div></article>`}).join('')}</div>
+  <aside class="side panel"><h2>Danh sách câu</h2><div class="grid">${ex.q.map((q,i)=>`<a href="#q${i+1}" data-g="${i}">${i+1}</a>`).join('')}</div><div class="row"><button class="act" data-do="submit">Nộp bài</button></div></aside></div>`;
+  tex(app);ex.q.forEach((q,i)=>paint(i));status();
+  if(st.mode==='exam'&&!st.done){timer=setInterval(tick,1000);tick()}}
+function paint(i){
+  const q=ex.q[i],el=document.getElementById('q'+(i+1)),a=st.a[i],show=st.done||st.r[i];
+  el.querySelectorAll('.opt').forEach(o=>{const L=o.dataset.l,inp=o.firstElementChild;inp.checked=a===L;inp.disabled=!!show;o.className='opt'+(show?' lock'+(q.k.includes(L)?' ok':a===L?' bad':''):a===L?' sel':'')});
+  const f=el.querySelector('.foot');let h='';
+  if(show){
+    if(q.k){const ks=q.k.split('').join(', '),all=q.k.length===q.o.length;h+=`<p class="verdict ${a!=null&&right(q,a)?'y':'n'}">${a==null?'Chưa trả lời.':right(q,a)?'Đúng.':'Sai.'} ${all?'Mọi lựa chọn đều được tính điểm.':'Đáp án: '+ks}</p>`}
+    if(q.a)h+='<h3>Đáp án</h3>'+q.a;
+    h='<div class="sol">'+h+'<h3>Giải thích</h3>'+q.e+(q.w?'<div class="note"><b>Lưu ý.</b> '+q.w+'</div>':'')+'</div>';
+    if(!q.k)h+=`<div class="row">Tự chấm: <button class="mini" data-s="1" aria-pressed="${a==='1'}">Tôi làm đúng</button><button class="mini" data-s="0" aria-pressed="${a==='0'}">Tôi làm sai</button></div>`;
+  }else if(st.mode==='practice')h=`<div class="row"><button class="mini" data-show="1">Xem đáp án</button></div>`;
+  f.innerHTML=h;tex(f);
+  const g=app.querySelector(`[data-g="${i}"]`);g.className=a==null?'':show?(right(q,a)?'ok':'bad'):'done'}
+function status(){
+  const t=tally(ex,st),n=Object.keys(st.a).length;
+  if(!(st.mode==='exam'&&!st.done))document.getElementById('sp').textContent=st.done||st.mode==='practice'?`Đúng ${t.ok} · Sai ${t.bad} · Còn ${ex.n-t.ok-t.bad}`:'';
+  const b=s=>app.querySelector(`[data-do="${s}"]`);
+  b('practice').setAttribute('aria-pressed',st.mode==='practice');b('exam').setAttribute('aria-pressed',st.mode==='exam');b('wrong').setAttribute('aria-pressed',only);
+  const ex1=st.mode==='exam'&&!st.done;b('all').classList.toggle('hide',ex1||st.done);b('wrong').classList.toggle('hide',ex1);b('submit').classList.toggle('hide',!ex1);
+  document.getElementById('res').innerHTML=st.done&&st.mode==='exam'?`<div class="result panel"><strong>${(10*t.ok/ex.n).toFixed(2).replace('.',',')} / 10</strong>Đúng ${t.ok} trên ${ex.n} câu, đã trả lời ${n} câu.${ex.mcq<ex.n?' Câu tự luận cần bạn tự chấm bên dưới để cộng vào điểm.':''}</div>`:'';
+  ex.q.forEach((q,i)=>{const a=st.a[i],w=a!=null&&(st.done||st.r[i])&&!right(q,a);document.getElementById('q'+(i+1)).classList.toggle('hide',only&&!w);});
+  app.querySelectorAll('[data-c]').forEach(c=>c.classList.toggle('hide',only&&!ex.q.some((q,i)=>q.c===ex.q[c.dataset.c].c&&!document.getElementById('q'+(i+1)).classList.contains('hide'))));}
+function tick(){const s=Math.max(0,Math.round((st.end-Date.now())/1000));const e=document.getElementById('sp');if(e)e.textContent='Còn '+Math.floor(s/60)+':'+String(s%60).padStart(2,'0');if(!s)submit()}
+function submit(){clearInterval(timer);st.done=true;save();view();scrollTo(0,0)}
+app.addEventListener('change',e=>{if(!e.target.matches('.opt input'))return;const i=+e.target.closest('.q').dataset.i;if(st.done||st.r[i])return;st.a[i]=e.target.value;if(st.mode==='practice')st.r[i]=1;save();paint(i);status()});
+app.addEventListener('click',e=>{
+  const g=e.target.closest('[data-g]');if(g){e.preventDefault();const t=document.getElementById('q'+(+g.dataset.g+1));if(t.classList.contains('hide')){only=false;status()}t.scrollIntoView();return}
+  const b=e.target.closest('button');if(!b)return;const q=b.closest('.q'),d=b.dataset;
+  if(d.show){const i=+q.dataset.i;st.r[i]=1;save();paint(i);status()}
+  else if(d.s){const i=+q.dataset.i;st.a[i]=d.s;save();paint(i);status()}
+  else if(d.do){const has=Object.keys(st.a).length;
+    if(d.do==='submit'){const k=ex.q.filter((q,i)=>q.k&&st.a[i]==null).length;if(!k||confirm(`Còn ${k} câu chưa trả lời. Nộp bài?`))submit()}
+    else if(d.do==='all'){ex.q.forEach((q,i)=>st.r[i]=1);save();ex.q.forEach((q,i)=>paint(i));status()}
+    else if(d.do==='wrong'){only=!only;status()}
+    else{const m=d.do==='reset'?st.mode:d.do;if(d.do===st.mode&&!st.done)return;if(!has||confirm('Bài làm hiện tại của đề này sẽ bị xóa. Tiếp tục?')){st=fresh(m);only=false;save();view();scrollTo(0,0)}}}
+});
+const route=()=>{const h=location.hash;if(/^#\/?$/.test(h)||!h)home();else if(h.startsWith('#/'))open(h.slice(2))};
+addEventListener('hashchange',route);route();
+})();
+</script>
+</body>
+</html>
