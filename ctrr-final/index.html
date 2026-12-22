@@ -78,35 +78,41 @@ details>summary{cursor:pointer;font-weight:600;color:#5a3f73}
 <header><div class="bar"><a class="brand" href="#/">CO1007 <span>·</span> Đề thi cuối kỳ</a><a class="back" href="../">← Quiz Arcade</a></div></header>
 <main id="app"><noscript>Trang cần bật JavaScript để hiển thị đề thi.</noscript></main>
 <script src="katex/katex.min.js"></script>
-<script src="data/list.js?v=3"></script>
+<script src="data/list.js?v=4"></script>
 <script>
 (function(){
 const app=document.getElementById('app'),LIST=window.EXAM_LIST,KEY='ctrr-final:';
 let ex,st,timer,only=false,Q={};
 const LO={'1.2':'Ghi nhớ được khái niệm cơ bản về tập hợp, ánh xạ, đồ thị, phép đếm, xác suất trong cấu trúc rời rạc','2.3':'Mô hình hóa bài toán bằng cách sử dụng các cấu trúc tổ hợp - rời rạc (tập hợp, ánh xạ, đồ thị, xác suất ...)','3.1':'Thực hiện được các tính toán trên các bài toán cơ bản đã được mô hình hóa thành các cấu trúc rời rạc','3.2':'Thực hiện được giải thuật tối ưu cho các bài toán cơ bản trong lý thuyết đồ thị','3.3':'Tính toán xác suất của các sự kiện, xác suất có điều kiện, kỳ vọng, áp dụng các mô hình nhị thức'};
 const tag=e=>e.src==='theory'?'':`<span class="tag ${e.src==='self'?'self':''}">${e.src==='self'?'Tự giải':'Đáp án gốc'}</span>`;
-const rows=L=>`<ul class="list panel">${L.map(e=>{const s=load(e.id),t=s?Object.keys(s.a).length:0;let w=0;if(s&&t)w=s.w||0;return`<li><a href="#/${e.id}"><span><b>${e.title}</b>${tag(e)}<small>${e.info}</small></span><span class="prog">${e.n} câu${e.mcq<e.n?(e.mcq?`, ${e.n-e.mcq} tự luận`:' tự luận'):''}${t?`<br>Đã làm ${t}/${e.n}${w?`, sai ${w}`:''}`:''}</span></a></li>`}).join('')}</ul>`;
+const rows=L=>`<ul class="list panel">${L.map(e=>{const s=load(e.id),t=s?Object.keys(s.a).length:0;let w=0;if(s&&t)w=s.w||0;return`<li><a href="#/${e.id}"><span><b>${e.title}</b>${tag(e)}<small>${e.info}</small></span><span class="prog">${e.n} câu${t?`<br>Đã làm ${t}/${e.n}${w?`, sai ${w}`:''}`:''}</span></a></li>`}).join('')}</ul>`;
 const each=f=>ex.q.forEach(q=>f(q,q.n-1));
-const load=id=>{try{const s=JSON.parse(localStorage.getItem(KEY+id));if(s&&s.a&&s.r)for(const n of LIST.find(e=>e.id===id).rm){delete s.a[n-1];delete s.r[n-1]}return s}catch(e){return null}};
+const M222=[9,2,11,12,16,17,18,19,20,6,10,23,4,1,25,8,3,15,14,13,24,7,22,5,21];
+const load=id=>{try{const s=JSON.parse(localStorage.getItem(KEY+id));if(!(s&&s.a&&s.r))return s;
+  if(id==='hk222-2221'&&s.v!==2){const a={},r={};M222.forEach((o,i)=>{if(s.a[o-1]!=null)a[i]=s.a[o-1];if(s.r[o-1])r[i]=1});s.a=a;s.r=r;s.v=2}
+  for(const n of LIST.find(e=>e.id===id).rm){delete s.a[n-1];delete s.r[n-1]}
+  for(const i in s.a)if(!/^[A-H]$/.test(s.a[i])){delete s.a[i];delete s.r[i]}
+  return s}catch(e){return null}};
 const save=()=>{st.w=st.mode==='exam'&&!st.done?0:tally(ex,st).bad;try{localStorage.setItem(KEY+ex.id,JSON.stringify(st))}catch(e){}};
-const fresh=mode=>({mode,a:{},r:{},done:false,end:mode==='exam'?Date.now()+ex.mins*60000:0});
+const fresh=mode=>({v:2,mode,a:{},r:{},done:false,end:mode==='exam'?Date.now()+ex.mins*60000:0});
 const tex=root=>root.querySelectorAll('.m,.md').forEach(e=>{if(e.dataset.k)return;const t=e.textContent;e.dataset.k=1;try{katex.render(t,e,{displayMode:e.className==='md',throwOnError:false,strict:'ignore'})}catch(_){}if(t.length>14)e.classList.add('long');if(innerWidth<900)for(const b of e.querySelectorAll('.base'))if(b.getBoundingClientRect().width>((e.closest('p,.opt>div,li,td,.txt')||{}).clientWidth||999)){e.classList.add('scroll');break}});
-const right=(q,a)=>q.k?q.k.includes(a):a==='1';
-function tally(E,S){let ok=0,bad=0;E.q.forEach(q=>{const i=q.n-1,a=S.a[i];if(a==null)return;if(q.k&&S.mode!=='exam'&&!S.r[i]&&!S.done)return;right(q,a)?ok++:bad++});return{ok,bad}}
+const right=(q,a)=>q.k.includes(a);
+function tally(E,S){let ok=0,bad=0;E.q.forEach(q=>{const i=q.n-1,a=S.a[i];if(a==null)return;if(S.mode!=='exam'&&!S.r[i]&&!S.done)return;right(q,a)?ok++:bad++});return{ok,bad}}
 function home(){
   clearInterval(timer);document.title='Đề thi cuối kỳ CO1007 – Cấu trúc rời rạc';
-  const T=LIST.filter(e=>e.src==='theory'),X=LIST.filter(e=>e.src!=='theory'),sum=L=>L.reduce((s,e)=>s+e.n,0);
+  const T=LIST.filter(e=>e.src==='theory'),X=LIST.filter(e=>e.src!=='theory'),F=X.filter(e=>e.f).sort((a,b)=>a.f-b.f),R=X.filter(e=>!e.f),sum=L=>L.reduce((s,e)=>s+e.n,0);
   app.innerHTML=`<h1>Đề thi cuối kỳ Cấu trúc rời rạc</h1><p class="lead">${sum(T)} câu lý thuyết và ${X.length} đề thi (${sum(X)} câu), chỉ gồm nội dung thi cuối kỳ theo đề cương học phần CO1007. Mỗi câu có đáp án, giải thích và chuẩn đầu ra (L.O.).</p>
   <details class="los"><summary>Các chuẩn đầu ra thuộc cuối kỳ</summary><div class="tw"><table class="lot"><tr><th>Mã</th><th>Nội dung</th><th>Số câu</th></tr>${Object.keys(LO).map(k=>`<tr><td>L.O.${k}</td><td>${LO[k]}</td><td>${LIST.reduce((s,e)=>s+e.lo[k],0)}</td></tr>`).join('')}</table></div><p>L.O.1.1, L.O.2.1, L.O.2.2 chỉ kiểm tra giữa kỳ nên đã lược bỏ, cùng với các chương tập hợp, hàm số và quan hệ.</p></details>
   <h2 class="sec">Lý thuyết</h2><p class="lead">Định nghĩa, điều kiện áp dụng và các chỗ dễ nhầm của từng chương. Mỗi phần có bảng tóm tắt ở đầu.</p>${rows(T)}
-  <h2 class="sec">Đề thi</h2><p class="legend"><span class="tag">Đáp án gốc</span> đề có kèm đáp án chính thức. <span class="tag self">Tự giải</span> đề gốc không có đáp án, lời giải do người soạn trang thực hiện.</p>${rows(X)}`;
+  <h2 class="sec">Đề trong file CTRR_Final.pdf</h2><p class="lead">${F.length} đề, ${sum(F)} câu, xếp theo thứ tự trong file. Số câu và thứ tự phương án giữ đúng như đề.</p>${rows(F)}
+  <h2 class="sec">Các đề khác</h2><p class="legend"><span class="tag">Đáp án gốc</span> đề có kèm đáp án chính thức. <span class="tag self">Tự giải</span> đề gốc không có đáp án, lời giải do người soạn trang thực hiện.</p>${rows(R)}`;
   scrollTo(0,0)}
 function open(id){
   const m=LIST.find(e=>e.id===id);if(!m)return home();
   const go=()=>{ex=EXAMS[id];Q={};each((q,i)=>Q[i]=q);const s=load(id);st=s&&s.a&&s.r?s:fresh('practice');only=false;view();scrollTo(0,0)};
   if(window.EXAMS&&EXAMS[id])return go();
   app.innerHTML='<p style="margin:40px 0">Đang tải đề…</p>';
-  const s=document.createElement('script');s.src='data/'+id+'.js?v=3';s.onload=()=>{if(location.hash==='#/'+id)go()};s.onerror=()=>{app.innerHTML='<p style="margin:40px 0">Không tải được đề. Kiểm tra kết nối mạng rồi tải lại trang.</p>'};document.head.append(s)}
+  const s=document.createElement('script');s.src='data/'+id+'.js?v=4';s.onload=()=>{if(location.hash==='#/'+id)go()};s.onerror=()=>{app.innerHTML='<p style="margin:40px 0">Không tải được đề. Kiểm tra kết nối mạng rồi tải lại trang.</p>'};document.head.append(s)}
 function view(){
   clearInterval(timer);document.title=ex.title+' – CO1007';let last=null;
   app.innerHTML=`<h1>${ex.title}</h1><p class="lead">${ex.info} · ${ex.n} câu ${tag(ex)}</p>${ex.rm.length?`<p class="legend">Đã lược ${ex.rm.length} câu chỉ thuộc phạm vi giữa kỳ (câu ${ex.rm.join(', ')}). Số thứ tự giữ như đề gốc.</p>`:''}
@@ -114,7 +120,7 @@ function view(){
   <div id="res"></div>${ex.ctx.SUM&&!(st.mode==='exam'&&!st.done)?`<details class="sum panel" open><summary>Cần nhớ trước khi làm</summary>${ex.ctx.SUM}</details>`:''}<div class="layout"><div id="qs">${ex.q.map(q=>{const i=q.n-1;let c='';
     if(q.c){c=q.c!==last?`<section class="ctx" data-c="${i}">${ex.ctx[q.c]}</section>`:'';}
     const again=q.c&&q.c===last?`<details><summary>Xem lại dữ kiện chung</summary>${ex.ctx[q.c]}</details>`:'';last=q.c||null;
-    return c+`<article class="q panel" id="q${i+1}" data-i="${i}"><h2><span>Câu ${i+1}</span>${q.s?`<span>${q.s}</span>`:q.k?'':'<span>Tự luận</span>'}</h2><p class="lo"><b>L.O.${q.l}</b> ${LO[q.l]}${q.x?'<em>Dạng này không có trong mục 6 của đề cương HK251, nên xem là phần đọc thêm.</em>':''}</p><div class="txt">${q.t}</div>${again}${q.k?`<fieldset class="opts"><legend class="hide">Phương án câu ${i+1}</legend>${q.o.map((o,j)=>{const L='ABCDEFGH'[j];return`<label class="opt" data-l="${L}"><input type="radio" name="r${i}" value="${L}"><span class="letter">${L}</span><div>${o}</div></label>`}).join('')}</fieldset>`:''}<div class="foot"></div></article>`}).join('')}</div>
+    return c+`<article class="q panel" id="q${i+1}" data-i="${i}"><h2><span>Câu ${i+1}</span>${q.s?`<span>${q.s}</span>`:''}</h2><p class="lo"><b>L.O.${q.l}</b> ${LO[q.l]}${q.x?'<em>Dạng này không có trong mục 6 của đề cương HK251, nên xem là phần đọc thêm.</em>':''}${q.y?'<em>Dãy số chỉ thuộc phần giữa kỳ trong đề cương HK251. Câu này được giữ lại vì có trong đề thi cuối kỳ thật.</em>':''}${q.m?'<em>Đề gốc hỏi dạng tự luận, không có phương án. Các phương án dưới đây do trang soạn thêm.</em>':''}</p><div class="txt">${q.t}</div>${again}${`<fieldset class="opts"><legend class="hide">Phương án câu ${i+1}</legend>${q.o.map((o,j)=>{const L='ABCDEFGH'[j];return`<label class="opt" data-l="${L}"><input type="radio" name="r${i}" value="${L}"><span class="letter">${L}</span><div>${o}</div></label>`}).join('')}</fieldset>`}<div class="foot"></div></article>`}).join('')}</div>
   <aside class="side panel"><h2>Danh sách câu</h2><div class="grid">${ex.q.map(q=>{const i=q.n-1;return`<a href="#q${i+1}" data-g="${i}">${i+1}</a>`}).join('')}</div><div class="row"><button class="act" data-do="submit">Nộp bài</button></div></aside></div>`;
   tex(app);each((q,i)=>paint(i));status();
   if(st.mode==='exam'&&!st.done){timer=setInterval(tick,1000);tick()}}
@@ -123,10 +129,9 @@ function paint(i){
   el.querySelectorAll('.opt').forEach(o=>{const L=o.dataset.l,inp=o.firstElementChild;inp.checked=a===L;inp.disabled=!!show;o.className='opt'+(show?' lock'+(q.k.includes(L)?' ok':a===L?' bad':''):a===L?' sel':'')});
   const f=el.querySelector('.foot');let h='';
   if(show){
-    if(q.k){const ks=q.k.split('').join(', '),all=q.k.length===q.o.length;h+=`<p class="verdict ${a!=null&&right(q,a)?'y':'n'}">${a==null?'Chưa trả lời.':right(q,a)?'Đúng.':'Sai.'} ${all?'Mọi lựa chọn đều được tính điểm.':'Đáp án: '+ks}</p>`}
-    if(q.a)h+='<h3>Đáp án</h3>'+q.a;
+    {const ks=q.k.split('').join(', '),all=q.k.length===q.o.length;h+=`<p class="verdict ${a!=null&&right(q,a)?'y':'n'}">${a==null?'Chưa trả lời.':right(q,a)?'Đúng.':'Sai.'} ${all?'Mọi lựa chọn đều được tính điểm.':'Đáp án: '+ks}</p>`}
+    if(q.a)h+='<h3>Lời giải đầy đủ</h3>'+q.a;
     h='<div class="sol">'+h+'<h3>Giải thích</h3>'+q.e+(q.w?'<div class="note"><b>Lưu ý.</b> '+q.w+'</div>':'')+'</div>';
-    if(!q.k)h+=`<div class="row">Tự chấm: <button class="mini" data-s="1" aria-pressed="${a==='1'}">Tôi làm đúng</button><button class="mini" data-s="0" aria-pressed="${a==='0'}">Tôi làm sai</button></div>`;
   }else if(st.mode==='practice')h=`<div class="row"><button class="mini" data-show="1">Xem đáp án</button></div>`;
   f.innerHTML=h;tex(f);
   const g=app.querySelector(`[data-g="${i}"]`);g.className=a==null?'':show?(right(q,a)?'ok':'bad'):'done'}
@@ -136,7 +141,7 @@ function status(){
   const b=s=>app.querySelector(`[data-do="${s}"]`);
   b('practice').setAttribute('aria-pressed',st.mode==='practice');b('exam').setAttribute('aria-pressed',st.mode==='exam');b('wrong').setAttribute('aria-pressed',only);
   const ex1=st.mode==='exam'&&!st.done;b('all').classList.toggle('hide',ex1||st.done);b('wrong').classList.toggle('hide',ex1);b('submit').classList.toggle('hide',!ex1);
-  document.getElementById('res').innerHTML=st.done&&st.mode==='exam'?`<div class="result panel"><strong>${(10*t.ok/ex.n).toFixed(2).replace('.',',')} / 10</strong>Đúng ${t.ok} trên ${ex.n} câu, đã trả lời ${n} câu.${ex.mcq<ex.n?' Câu tự luận cần bạn tự chấm bên dưới để cộng vào điểm.':''}</div>`:'';
+  document.getElementById('res').innerHTML=st.done&&st.mode==='exam'?`<div class="result panel"><strong>${(10*t.ok/ex.n).toFixed(2).replace('.',',')} / 10</strong>Đúng ${t.ok} trên ${ex.n} câu, đã trả lời ${n} câu.</div>`:'';
   each((q,i)=>{const a=st.a[i],w=a!=null&&(st.done||st.r[i])&&!right(q,a);document.getElementById('q'+(i+1)).classList.toggle('hide',only&&!w);});
   app.querySelectorAll('[data-c]').forEach(c=>c.classList.toggle('hide',only&&!ex.q.some(q=>q.c===Q[c.dataset.c].c&&!document.getElementById('q'+q.n).classList.contains('hide'))));}
 function tick(){const s=Math.max(0,Math.round((st.end-Date.now())/1000));const e=document.getElementById('sp');if(e)e.textContent='Còn '+Math.floor(s/60)+':'+String(s%60).padStart(2,'0');if(!s)submit()}
@@ -146,9 +151,8 @@ app.addEventListener('click',e=>{
   const g=e.target.closest('[data-g]');if(g){e.preventDefault();const t=document.getElementById('q'+(+g.dataset.g+1));if(t.classList.contains('hide')){only=false;status()}t.scrollIntoView();return}
   const b=e.target.closest('button');if(!b)return;const q=b.closest('.q'),d=b.dataset;
   if(d.show){const i=+q.dataset.i;st.r[i]=1;save();paint(i);status()}
-  else if(d.s){const i=+q.dataset.i;st.a[i]=d.s;save();paint(i);status()}
   else if(d.do){const has=Object.keys(st.a).length;
-    if(d.do==='submit'){const k=ex.q.filter(q=>q.k&&st.a[q.n-1]==null).length;if(!k||confirm(`Còn ${k} câu chưa trả lời. Nộp bài?`))submit()}
+    if(d.do==='submit'){const k=ex.q.filter(q=>st.a[q.n-1]==null).length;if(!k||confirm(`Còn ${k} câu chưa trả lời. Nộp bài?`))submit()}
     else if(d.do==='all'){each((q,i)=>st.r[i]=1);save();each((q,i)=>paint(i));status()}
     else if(d.do==='wrong'){only=!only;status()}
     else{const m=d.do==='reset'?st.mode:d.do;if(d.do===st.mode&&!st.done)return;if(!has||confirm('Bài làm hiện tại của đề này sẽ bị xóa. Tiếp tục?')){st=fresh(m);only=false;save();view();scrollTo(0,0)}}}

@@ -5,8 +5,9 @@ window.EXAM_LIST=[
   "info": "Mã đề 1512 · 90 phút",
   "src": "key",
   "n": 29,
-  "mcq": 16,
+  "mcq": 29,
   "mins": 90,
+  "own": 13,
   "rm": [],
   "lo": {
    "1.2": 4,
@@ -22,8 +23,9 @@ window.EXAM_LIST=[
   "info": "Mã đề 1516 · 90 phút",
   "src": "key",
   "n": 27,
-  "mcq": 17,
+  "mcq": 27,
   "mins": 90,
+  "own": 10,
   "rm": [],
   "lo": {
    "1.2": 1,
@@ -39,8 +41,9 @@ window.EXAM_LIST=[
   "info": "Đề kiểm tra học kỳ 1 · 90 phút",
   "src": "key",
   "n": 28,
-  "mcq": 25,
+  "mcq": 28,
   "mins": 90,
+  "own": 3,
   "rm": [],
   "lo": {
    "1.2": 1,
@@ -58,6 +61,7 @@ window.EXAM_LIST=[
   "n": 20,
   "mcq": 20,
   "mins": 90,
+  "own": 0,
   "rm": [],
   "lo": {
    "1.2": 2,
@@ -75,6 +79,7 @@ window.EXAM_LIST=[
   "n": 30,
   "mcq": 30,
   "mins": 90,
+  "own": 0,
   "rm": [],
   "lo": {
    "1.2": 3,
@@ -92,6 +97,7 @@ window.EXAM_LIST=[
   "n": 38,
   "mcq": 38,
   "mins": 80,
+  "own": 0,
   "rm": [],
   "lo": {
    "1.2": 4,
@@ -109,6 +115,8 @@ window.EXAM_LIST=[
   "n": 25,
   "mcq": 25,
   "mins": 90,
+  "own": 0,
+  "f": 7,
   "rm": [],
   "lo": {
    "1.2": 5,
@@ -124,8 +132,9 @@ window.EXAM_LIST=[
   "info": "Thi ngày 09/08/2021 · 60 phút",
   "src": "self",
   "n": 10,
-  "mcq": 0,
+  "mcq": 10,
   "mins": 40,
+  "own": 10,
   "rm": [
    1,
    2,
@@ -147,8 +156,9 @@ window.EXAM_LIST=[
   "info": "Thi ngày 31/07/2021 · 45 phút",
   "src": "self",
   "n": 4,
-  "mcq": 0,
+  "mcq": 4,
   "mins": 45,
+  "own": 4,
   "rm": [],
   "lo": {
    "1.2": 0,
@@ -164,8 +174,9 @@ window.EXAM_LIST=[
   "info": "Đề ôn ngày 09/08/2021 · 60 phút",
   "src": "self",
   "n": 12,
-  "mcq": 0,
+  "mcq": 12,
   "mins": 30,
+  "own": 12,
   "rm": [
    1,
    2,
@@ -194,8 +205,9 @@ window.EXAM_LIST=[
   "info": "Thi ngày 20/12/2021 · 60 phút · cũng được dùng làm bài ôn tập HK212",
   "src": "self",
   "n": 28,
-  "mcq": 25,
+  "mcq": 28,
   "mins": 60,
+  "own": 3,
   "rm": [],
   "lo": {
    "1.2": 8,
@@ -213,6 +225,8 @@ window.EXAM_LIST=[
   "n": 30,
   "mcq": 30,
   "mins": 80,
+  "own": 0,
+  "f": 6,
   "rm": [],
   "lo": {
    "1.2": 5,
@@ -227,16 +241,16 @@ window.EXAM_LIST=[
   "title": "HK221 (2022–2023) – Mã đề 2215",
   "info": "Thi ngày 21/12/2022 · 90 phút",
   "src": "self",
-  "n": 24,
-  "mcq": 24,
+  "n": 25,
+  "mcq": 25,
   "mins": 90,
-  "rm": [
-   6
-  ],
+  "own": 0,
+  "f": 5,
+  "rm": [],
   "lo": {
    "1.2": 4,
    "2.3": 3,
-   "3.1": 8,
+   "3.1": 9,
    "3.2": 5,
    "3.3": 4
   }
@@ -249,6 +263,8 @@ window.EXAM_LIST=[
   "n": 30,
   "mcq": 30,
   "mins": 60,
+  "own": 0,
+  "f": 4,
   "rm": [],
   "lo": {
    "1.2": 4,
@@ -266,6 +282,8 @@ window.EXAM_LIST=[
   "n": 25,
   "mcq": 25,
   "mins": 80,
+  "own": 0,
+  "f": 3,
   "rm": [],
   "lo": {
    "1.2": 0,
@@ -283,6 +301,8 @@ window.EXAM_LIST=[
   "n": 20,
   "mcq": 20,
   "mins": 70,
+  "own": 0,
+  "f": 2,
   "rm": [],
   "lo": {
    "1.2": 2,
@@ -300,6 +320,8 @@ window.EXAM_LIST=[
   "n": 25,
   "mcq": 25,
   "mins": 90,
+  "own": 0,
+  "f": 1,
   "rm": [],
   "lo": {
    "1.2": 5,
@@ -317,6 +339,7 @@ window.EXAM_LIST=[
   "n": 3,
   "mcq": 3,
   "mins": 10,
+  "own": 0,
   "rm": [
    1,
    2,
@@ -357,6 +380,7 @@ window.EXAM_LIST=[
   "n": 26,
   "mcq": 26,
   "mins": 35,
+  "own": 0,
   "rm": [],
   "lo": {
    "1.2": 23,
@@ -374,6 +398,7 @@ window.EXAM_LIST=[
   "n": 37,
   "mcq": 37,
   "mins": 50,
+  "own": 0,
   "rm": [],
   "lo": {
    "1.2": 32,
@@ -391,6 +416,7 @@ window.EXAM_LIST=[
   "n": 40,
   "mcq": 40,
   "mins": 50,
+  "own": 0,
   "rm": [],
   "lo": {
    "1.2": 40,
@@ -408,6 +434,7 @@ window.EXAM_LIST=[
   "n": 49,
   "mcq": 49,
   "mins": 65,
+  "own": 0,
   "rm": [],
   "lo": {
    "1.2": 40,
@@ -425,6 +452,7 @@ window.EXAM_LIST=[
   "n": 45,
   "mcq": 45,
   "mins": 60,
+  "own": 0,
   "rm": [],
   "lo": {
    "1.2": 35,
