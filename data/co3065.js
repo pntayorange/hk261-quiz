@@ -53,7 +53,7 @@ window.QUIZ_SUBJECTS["CO3065"] = {
     },
     {
       "section": "1.1 Khái niệm & Thuộc tính tin cậy",
-      "q": "Năm thuộc tính chính (principal dependability properties) của một hệ thống tin cậy bao gồm những thuộc tính nào? (Chọn nhiều đáp án)",
+      "q": "Nhóm thuộc tính nào sau đây KHÔNG thuộc năm thuộc tính chính (principal dependability properties) của một hệ thống tin cậy?",
       "options": [
         "Khả năng phục hồi (Resilience)",
         "Tính khả chuyển (Portability) và Hiệu năng CPU (CPU Throughput)",
@@ -61,9 +61,7 @@ window.QUIZ_SUBJECTS["CO3065"] = {
         "Tính sẵn sàng (Availability) và Độ tin cậy/chắc chắn (Reliability)"
       ],
       "key": [
-        0,
-        2,
-        3
+        1
       ],
       "source": "Ch10 Dependable systems.pptx (Slide 8-9)",
       "why": "5 thuộc tính chính của Dependability gồm: Availability, Reliability, Safety, Security và Resilience. Portability và CPU Throughput không thuộc 5 thuộc tính chính này.",
@@ -87,7 +85,7 @@ window.QUIZ_SUBJECTS["CO3065"] = {
     },
     {
       "section": "1.1 Khái niệm & Thuộc tính tin cậy",
-      "q": "Những thuộc tính nào sau đây thuộc nhóm 'thuộc tính tin cậy khác' (Other dependability properties) ngoài 5 thuộc tính chính? (Chọn nhiều đáp án)",
+      "q": "Thuộc tính nào sau đây KHÔNG thuộc nhóm 'thuộc tính tin cậy khác' (Other dependability properties) ngoài 5 thuộc tính chính?",
       "options": [
         "Khả năng bảo trì (Maintainability)",
         "Khả năng nén dữ liệu (Data compression)",
@@ -95,29 +93,26 @@ window.QUIZ_SUBJECTS["CO3065"] = {
         "Khả năng dung thứ lỗi đầu vào (Error tolerance)"
       ],
       "key": [
-        0,
-        2,
-        3
+        1
       ],
       "source": "Ch10 Dependable systems.pptx (Slide 10)",
-      "why": "Slide 10 liệt kê 3 thuộc tính tin cậy bổ sung: Repairability (mức độ có thể sửa khi lỗi), Maintainability (thích nghi yêu cầu mới) và Error tolerance (tránh/chịu lỗi nhập liệu của người dùng).",
+      "why": "Slide 10 liệt kê 3 thuộc tính tin cậy bổ sung: Repairability (mức độ có thể sửa khi lỗi), Maintainability (thích nghi yêu cầu mới) và Error tolerance (tránh/chịu lỗi nhập liệu của người dùng). Data compression không thuộc nhóm này.",
       "bloom": 1
     },
     {
       "section": "1.1 Khái niệm & Thuộc tính tin cậy",
-      "q": "Vì sao chi phí đạt được độ tin cậy (dependability costs) thường tăng theo hàm mũ khi mức yêu cầu tin cậy tăng lên? (Chọn nhiều đáp án)",
+      "q": "Vì sao chi phí đạt được độ tin cậy (dependability costs) thường tăng theo hàm mũ khi mức yêu cầu tin cậy tăng lên?",
       "options": [
-        "Phải tăng cường kiểm thử và thẩm định (validation) để thuyết phục khách hàng và cơ quan quản lý",
-        "Phải sử dụng các kỹ thuật phát triển và phần cứng đắt đỏ hơn để đạt mức tin cậy cao",
+        "Phải sử dụng kỹ thuật phát triển/phần cứng đắt đỏ hơn đồng thời tăng mạnh khối lượng kiểm thử và thẩm định (validation) để thuyết phục khách hàng và cơ quan quản lý",
+        "Vì mọi hệ thống tin cậy đều phải duy trì tốc độ xử lý cao gấp nhiều lần so với hệ thống thông thường",
         "Vì chi phí bản quyền hệ điều hành thương mại tăng gấp đôi mỗi năm",
         "Vì mọi hệ thống tin cậy đều bắt buộc viết lại hoàn toàn bằng hợp ngữ (Assembly)"
       ],
       "key": [
-        0,
-        1
+        0
       ],
       "source": "Ch10 Dependable systems.pptx (Slide 14-16)",
-      "why": "Slide 14 chỉ ra đúng 2 lý do khiến chi phí tăng theo hàm mũ: (1) kỹ thuật phát triển và phần cứng đắt hơn, và (2) khối lượng kiểm thử/thẩm định tăng mạnh để chứng minh với khách hàng và cơ quan quản lý.",
+      "why": "Slide 14 chỉ ra 2 lý do chính khiến chi phí tăng theo hàm mũ: (1) phải dùng kỹ thuật phát triển và phần cứng đắt đỏ hơn, và (2) khối lượng kiểm thử/thẩm định tăng mạnh để chứng minh với khách hàng và cơ quan quản lý.",
       "bloom": 2
     },
     {
@@ -154,7 +149,7 @@ window.QUIZ_SUBJECTS["CO3065"] = {
     },
     {
       "section": "1.2 Hệ thống kỹ thuật – xã hội (STS)",
-      "q": "Những loại hệ thống nào thường là hệ thống chịu sự quản lý/chứng nhận bắt buộc (regulated systems) trước khi đưa vào vận hành? (Chọn nhiều đáp án)",
+      "q": "Loại hệ thống nào sau đây KHÔNG thuộc nhóm hệ thống chịu sự quản lý/chứng nhận bắt buộc (regulated systems) trước khi đưa vào vận hành?",
       "options": [
         "Thiết bị y tế (Medical devices)",
         "Hệ thống kiểm soát không lưu (Air traffic control systems)",
@@ -162,12 +157,10 @@ window.QUIZ_SUBJECTS["CO3065"] = {
         "Hệ thống điện hạt nhân (Nuclear systems)"
       ],
       "key": [
-        0,
-        1,
-        3
+        2
       ],
       "source": "Ch10 Dependable systems.pptx (Slide 24)",
-      "why": "Slide 24 liệt kê các hệ thống chịu sự phê duyệt của cơ quan quản lý bên ngoài gồm: hệ thống hạt nhân, kiểm soát không lưu và thiết bị y tế; các hệ thống này phải lập hồ sơ an toàn/tin cậy (safety & dependability case).",
+      "why": "Slide 24 liệt kê các hệ thống chịu sự phê duyệt của cơ quan quản lý bên ngoài gồm: hệ thống hạt nhân, kiểm soát không lưu và thiết bị y tế (phải lập hồ sơ an toàn/tin cậy). Ứng dụng ghi chú cá nhân ngoại tuyến không thuộc nhóm này.",
       "bloom": 1
     },
     {
@@ -188,7 +181,7 @@ window.QUIZ_SUBJECTS["CO3065"] = {
     },
     {
       "section": "1.3 Dự phòng và Đa dạng (Redundancy & Diversity)",
-      "q": "Ví dụ nào sau đây minh họa đúng cho tính Đa dạng (Diversity) nhằm phòng tránh lỗi chung (common-mode failure)? (Chọn nhiều đáp án)",
+      "q": "Ví dụ nào sau đây KHÔNG minh họa cho tính Đa dạng (Diversity) nhằm phòng tránh lỗi chung (common-mode failure)?",
       "options": [
         "Kết hợp nhiều hoạt động V&V khác nhau như kiểm thử, thanh tra mã nguồn (inspection) và phân tích tĩnh để kiểm tra chéo",
         "Sao chép cùng một bản thực thi phần mềm giống hệt nhau lên hai máy chủ có cấu hình phần cứng và OS giống hệt nhau",
@@ -196,12 +189,10 @@ window.QUIZ_SUBJECTS["CO3065"] = {
         "Triển khai các máy chủ khác nhau chạy trên các hệ điều hành khác nhau (ví dụ Windows và Linux) để tăng khả năng chống tấn công"
       ],
       "key": [
-        0,
-        2,
-        3
+        1
       ],
       "source": "Ch10 Dependable systems.pptx (Slide 27-29)",
-      "why": "Đa dạng OS, đa dạng ngôn ngữ lập trình và đa dạng quy trình V&V đều là Diversity. Sao chép bản thực thi giống hệt nhau lên máy chủ có cấu hình và OS giống hệt nhau chỉ là Redundancy đồng nhất, vẫn dễ gặp common-mode failure.",
+      "why": "Đa dạng OS, đa dạng ngôn ngữ lập trình và đa dạng quy trình V&V đều là Diversity. Sao chép bản thực thi giống hệt nhau lên hai máy chủ có cấu hình và OS giống hệt nhau chỉ là dự phòng đồng nhất (Redundancy), không có tính đa dạng nên vẫn dễ gặp common-mode failure.",
       "bloom": 2
     },
     {
@@ -270,7 +261,7 @@ window.QUIZ_SUBJECTS["CO3065"] = {
     },
     {
       "section": "1.5 Phương pháp hình thức (Formal Methods)",
-      "q": "Những lý do nào khiến Phương pháp hình thức (Formal Methods) có tác động còn hạn chế trong phát triển phần mềm thực tế? (Chọn nhiều đáp án)",
+      "q": "Phát biểu nào sau đây KHÔNG phải là lý do khiến Phương pháp hình thức (Formal Methods) có tác động còn hạn chế trong phát triển phần mềm thực tế?",
       "options": [
         "Phương pháp hình thức không thể phát hiện bất kỳ lỗi thiếu sót hay mâu thuẫn nào trong đặc tả",
         "Dễ thấy chi phí phát triển đặc tả hình thức nhưng khó định lượng lợi ích, khiến nhà quản lý ngần ngại đầu tư",
@@ -278,12 +269,10 @@ window.QUIZ_SUBJECTS["CO3065"] = {
         "Khó mở rộng (scale up) cho các hệ thống lớn và không thực sự tương thích với phát triển Agile"
       ],
       "key": [
-        1,
-        2,
-        3
+        0
       ],
       "source": "Ch10 Dependable systems.pptx (Slide 44-45)",
-      "why": "Slide 45 liệt kê các rào cản của Formal Methods gồm: chủ sở hữu bài toán khó hiểu, khó định lượng lợi ích so với chi phí, kỹ sư ít quen thuộc, khó mở rộng và ít tương thích Agile. Phát hiện mâu thuẫn/thiếu sót trong đặc tả thực tế chính là lợi ích nổi bật của Formal Methods (Slide 43-44).",
+      "why": "Phát hiện mâu thuẫn và thiếu sót trong đặc tả thực tế chính là lợi ích nổi bật của Formal Methods (Slide 43-44), không phải hạn chế. Ba phương án còn lại đều là các rào cản được liệt kê ở Slide 45.",
       "bloom": 2
     },
     {
@@ -356,7 +345,7 @@ window.QUIZ_SUBJECTS["CO3065"] = {
     },
     {
       "section": "1.5 Bài tập nâng cao · Hệ thống kỹ thuật-xã hội & Phân tầng rủi ro",
-      "q": "Xét một hệ thống điều phối không lưu (Air Traffic Control) dưới góc nhìn Hệ thống kỹ thuật-xã hội (Socio-technical System). Những nhận định nào sau đây là ĐÚNG? (Chọn nhiều đáp án đúng)",
+      "q": "Xét một hệ thống điều phối không lưu (Air Traffic Control) dưới góc nhìn Hệ thống kỹ thuật-xã hội (Socio-technical System). Nhận định nào sau đây là SAI?",
       "options": [
         "Lỗi tổ chức (organizational faults) như áp lực lịch bay hoặc đào tạo kém có thể khuếch đại sai sót phần mềm thành thảm họa hệ thống.",
         "Tăng độ tin cậy phần mềm bằng cách chạy nhiều bản sao y hệt của cùng một mã nguồn trên cùng một nền tảng luôn loại bỏ hoàn toàn lỗi chung (common-mode failure).",
@@ -364,12 +353,10 @@ window.QUIZ_SUBJECTS["CO3065"] = {
         "Hệ thống kỹ thuật-xã hội thường không hoàn toàn tất định (non-deterministic) do hành vi con người và môi trường vận hành liên tục thay đổi."
       ],
       "key": [
-        0,
-        2,
-        3
+        1
       ],
       "source": "CO3065 · Bài tập nâng cao · Chương 1",
-      "why": "Đáp án đúng là 0, 2 và 3. Trong hệ thống kỹ thuật-xã hội, yếu tố con người và tổ chức ảnh hưởng trực tiếp đến vận hành (0), độ tin cậy/an toàn là emergent properties của toàn hệ thống (2), và hành vi con người khiến hệ thống mang tính bất định (3). Phát biểu (1) sai vì nhân bản cùng một mã nguồn không loại bỏ lỗi thiết kế/lập trình dùng chung (common-mode software bugs).",
+      "why": "Nhận định sai là phương án chọn: nhân bản cùng một mã nguồn trên cùng nền tảng không loại bỏ được lỗi thiết kế/lập trình dùng chung (common-mode software bugs). Ba nhận định còn lại đều đúng về vai trò lỗi tổ chức, tính chất trồi (emergent properties) và tính không hoàn toàn tất định của hệ thống kỹ thuật-xã hội.",
       "level": "advanced",
       "bloom": 4
     },
@@ -391,7 +378,7 @@ window.QUIZ_SUBJECTS["CO3065"] = {
     },
     {
       "section": "2.1 Lỗi, Sai sót và Hỏng hóc (Faults, Errors, Failures)",
-      "q": "Vì sao một khiếm khuyết (system fault) trong mã nguồn KHÔNG nhất thiết lúc nào cũng dẫn đến hỏng hóc hệ thống (system failure)? (Chọn nhiều đáp án)",
+      "q": "Phát biểu nào sau đây KHÔNG phải là lý do giải thích vì sao một khiếm khuyết (system fault) trong mã nguồn không nhất thiết lúc nào cũng dẫn đến hỏng hóc hệ thống (system failure)?",
       "options": [
         "Đoạn mã chứa fault có thể không bao giờ được thực thi trong quá trình vận hành",
         "Hệ thống có sẵn cơ chế phát hiện và phục hồi lỗi (error detection and recovery) hoặc cơ chế bảo vệ ngăn lỗi biến thành failure",
@@ -399,12 +386,10 @@ window.QUIZ_SUBJECTS["CO3065"] = {
         "Trạng thái lỗi (erroneous state) có thể chỉ thoáng qua và được ghi đè/sửa trước khi gây ra lỗi nghiêm trọng"
       ],
       "key": [
-        0,
-        1,
-        3
+        2
       ],
       "source": "Ch11 Reliability Engineering.pptx (Slide 5)",
-      "why": "Slide 5 giải thích rõ 2 lớp: fault không chắc thành error (mã không chạy hoặc trạng thái tạm thời được sửa), và error không chắc thành failure (có cơ chế phát hiện/phục hồi hoặc bảo vệ).",
+      "why": "Trình biên dịch của ngôn ngữ bậc cao không thể tự động sửa toàn bộ lỗi logic của lập trình viên. Ba lý do còn lại đều đúng theo Slide 5: đoạn mã lỗi có thể không bao giờ chạy, trạng thái lỗi thoáng qua có thể bị ghi đè/sửa, hoặc hệ thống có cơ chế phát hiện/phục hồi và bảo vệ ngăn error thành failure.",
       "bloom": 2
     },
     {
@@ -457,7 +442,7 @@ window.QUIZ_SUBJECTS["CO3065"] = {
     },
     {
       "section": "2.2 Cảm nhận độ tin cậy & Độ đo (Metrics)",
-      "q": "Ghép đúng các độ đo độ tin cậy (ROCOF, MTTF, Availability) với loại hệ thống phù hợp nhất: (Chọn nhiều đáp án)",
+      "q": "Phát biểu nào sau đây là SAI khi nói về các độ đo độ tin cậy (ROCOF, MTTF, Availability)?",
       "options": [
         "Availability bỏ qua hoàn toàn thời gian sửa chữa (MTTR) sau khi hệ thống gặp sự cố",
         "ROCOF phù hợp cho hệ thống xử lý lượng lớn yêu cầu tương tự trong thời gian ngắn như xử lý thẻ tín dụng, đặt vé máy bay",
@@ -465,12 +450,10 @@ window.QUIZ_SUBJECTS["CO3065"] = {
         "Availability (có tính đến thời gian sửa chữa và khởi động lại) phù hợp cho hệ thống chạy liên tục 24/7 như tổng đài viễn thông, tín hiệu đường sắt"
       ],
       "key": [
-        1,
-        2,
-        3
+        0
       ],
       "source": "Ch11 Reliability Engineering.pptx (Slide 21-22) & Note.txt",
-      "why": "Slide 21-22 nêu chính xác: ROCOF cho hệ thống xử lý nhiều yêu cầu ngắn; MTTF = 1/ROCOF cho giao dịch dài (CAD); Availability tính cả thời gian sửa/khởi động lại (MTTR), phù hợp cho hệ thống chạy liên tục.",
+      "why": "Phát biểu sai là Availability bỏ qua MTTR: thực tế Availability có tính đến thời gian sửa chữa và khởi động lại (MTTR), phù hợp cho hệ thống chạy liên tục 24/7. Ba phát biểu còn lại về ROCOF, MTTF và Availability đều chính xác theo Slide 21-22.",
       "bloom": 2
     },
     {
@@ -539,7 +522,7 @@ window.QUIZ_SUBJECTS["CO3065"] = {
     },
     {
       "section": "2.3 Yêu cầu độ tin cậy & Kiến trúc chịu lỗi",
-      "q": "Đặc điểm nào sau đây đúng với Hệ thống bảo vệ (Protection systems)? (Chọn nhiều đáp án)",
+      "q": "Đặc điểm nào sau đây là SAI khi nói về Hệ thống bảo vệ (Protection systems)?",
       "options": [
         "Luôn dùng chung một bộ vi xử lý và cùng mã nguồn với hệ thống điều khiển chính để tiết kiệm bộ nhớ",
         "Nên sử dụng công nghệ đa dạng (khác với phần mềm điều khiển chính) và hướng tới POFOD rất thấp",
@@ -547,12 +530,10 @@ window.QUIZ_SUBJECTS["CO3065"] = {
         "Giám sát độc lập hệ thống được điều khiển và môi trường, có thể thực hiện hành động khẩn cấp (như ngắt hệ thống) để tránh thảm họa"
       ],
       "key": [
-        1,
-        2,
-        3
+        0
       ],
       "source": "Ch11 Reliability Engineering.pptx (Slide 36-38)",
-      "why": "Slide 36-38 nêu rõ Protection system giám sát độc lập, dự phòng chức năng giám sát, dùng công nghệ đa dạng, đơn giản hơn hệ thống điều khiển chính và mục tiêu là POFOD thấp.",
+      "why": "Theo Slide 36-38, hệ thống bảo vệ phải giám sát độc lập, sử dụng công nghệ đa dạng (khác với hệ thống điều khiển chính), đơn giản hơn và hướng tới POFOD rất thấp — không dùng chung vi xử lý và mã nguồn với hệ thống điều khiển chính.",
       "bloom": 2
     },
     {
@@ -573,7 +554,7 @@ window.QUIZ_SUBJECTS["CO3065"] = {
     },
     {
       "section": "2.4 Lập trình vì độ tin cậy (Dependable Programming)",
-      "q": "Theo 8 nguyên tắc lập trình tin cậy (Dependable programming guidelines), những thực hành nào sau đây được khuyến nghị? (Chọn nhiều đáp án)",
+      "q": "Theo 8 nguyên tắc lập trình tin cậy (Dependable programming guidelines), thực hành nào sau đây KHÔNG được khuyến nghị (cần tránh)?",
       "options": [
         "Tăng cường sử dụng lệnh goto, con trỏ không kiểm soát và cấp phát bộ nhớ động không giới hạn để tối ưu hiệu năng",
         "Kiểm tra giới hạn mảng (array bounds), đặt tên cho các hằng số phản ánh giá trị thực tế và hỗ trợ khởi động lại (restart)",
@@ -581,12 +562,10 @@ window.QUIZ_SUBJECTS["CO3065"] = {
         "Cung cấp bộ xử lý cho mọi ngoại lệ (exception handlers) và đặt timeout khi gọi thành phần bên ngoài"
       ],
       "key": [
-        1,
-        2,
-        3
+        0
       ],
       "source": "Ch11 Reliability Engineering.pptx (Slide 55-69)",
-      "why": "Slide 55 liệt kê 8 nguyên tắc lập trình tin cậy (giới hạn tầm nhìn dữ liệu, kiểm tra đầu vào, xử lý ngoại lệ, tránh cấu trúc dễ lỗi, hỗ trợ restart, kiểm tra biên mảng, đặt timeout, đặt tên hằng số). Lệnh goto, con trỏ không kiểm soát và cấp phát bộ nhớ động không giới hạn là các cấu trúc dễ gây lỗi (error-prone constructs) cần tránh tối đa (Slide 62-65).",
+      "why": "Lệnh goto, con trỏ không kiểm soát và cấp phát bộ nhớ động không giới hạn là các cấu trúc dễ gây lỗi (error-prone constructs) cần tránh tối đa (Slide 62-65). Ba phương án còn lại đều nằm trong 8 nguyên tắc lập trình tin cậy được khuyến nghị (Slide 55).",
       "bloom": 1
     },
     {
@@ -707,7 +686,7 @@ window.QUIZ_SUBJECTS["CO3065"] = {
     },
     {
       "section": "2.5 Bài tập nâng cao · Tránh lỗi, Phát hiện lỗi và Chịu lỗi",
-      "q": "Trong kỹ nghệ độ tin cậy, việc kết hợp 3 tuyến phòng thủ: Tránh lỗi (Fault Avoidance), Phát hiện & loại bỏ lỗi (Fault Detection & Removal) và Chịu lỗi (Fault Tolerance) là bắt buộc với hệ thống trọng yếu. Những khẳng định nào sau đây là ĐÚNG? (Chọn nhiều đáp án đúng)",
+      "q": "Trong kỹ nghệ độ tin cậy, việc kết hợp 3 tuyến phòng thủ: Tránh lỗi (Fault Avoidance), Phát hiện & loại bỏ lỗi (Fault Detection & Removal) và Chịu lỗi (Fault Tolerance) là bắt buộc với hệ thống trọng yếu. Khẳng định nào sau đây là SAI?",
       "options": [
         "Sử dụng ngôn ngữ có kiểu dữ liệu mạnh, loại bỏ con trỏ không an toàn (như Rust/Ada) và kiểm chứng hình thức thuộc nhóm Tránh lỗi (Fault Avoidance).",
         "Kiểm thử tĩnh (Static Analysis), duyệt mã (Code Review) và kiểm thử đơn vị thuộc nhóm Phát hiện & loại bỏ lỗi trước khi phát hành.",
@@ -715,12 +694,10 @@ window.QUIZ_SUBJECTS["CO3065"] = {
         "Nếu đã áp dụng Fault Tolerance bằng dự phòng phần cứng thì không cần thực hiện Fault Avoidance và Fault Detection nữa vì lỗi phần mềm sẽ tự động được che giấu."
       ],
       "key": [
-        0,
-        1,
-        2
+        3
       ],
       "source": "CO3065 · Bài tập nâng cao · Chương 2",
-      "why": "Các phát biểu 0, 1 và 2 phân loại chính xác 3 chiến lược: (0) Fault Avoidance ngăn lỗi xuất hiện ngay từ khâu thiết kế/lập trình; (1) Fault Detection & Removal tìm và sửa lỗi trước khi đưa vào vận hành; (2) Fault Tolerance giúp hệ thống tiếp tục cung cấp dịch vụ dù vẫn còn lỗi tiềm ẩn lúc chạy. Phát biểu (3) sai vì dự phòng phần cứng đơn thuần không che giấu được lỗi logic phần mềm giống nhau trên mọi bản sao.",
+      "why": "Phát biểu sai là phương án chọn: dự phòng phần cứng đơn thuần không che giấu được lỗi logic phần mềm giống nhau trên mọi bản sao, nên vẫn bắt buộc kết hợp Fault Avoidance và Fault Detection. Ba phát biểu còn lại phân loại chính xác 3 chiến lược tránh lỗi, phát hiện lỗi và chịu lỗi.",
       "level": "advanced",
       "bloom": 4
     },
@@ -838,19 +815,18 @@ window.QUIZ_SUBJECTS["CO3065"] = {
     },
     {
       "section": "3.2 Yêu cầu an toàn & Phân tích mối nguy",
-      "q": "Trong bảng phân loại rủi ro của hệ thống bơm tiêm insulin (Insulin pump), những mối nguy nào được xếp vào mức 'Intolerable' (không thể chấp nhận)? (Chọn nhiều đáp án)",
+      "q": "Trong bảng phân loại rủi ro của hệ thống bơm tiêm insulin (Insulin pump), cặp mối nguy nào sau đây đều được xếp vào mức 'Intolerable' (không thể chấp nhận)?",
       "options": [
-        "Tính toán quá liều insulin (Insulin overdose computation)",
-        "Hết pin / mất nguồn (Power failure)",
-        "Lắp đặt máy sai cách (Machine incorrectly fitted)",
-        "Phản ứng dị ứng nhẹ (Allergic reaction)"
+        "Tính toán quá liều insulin (Insulin overdose computation) và Lắp đặt máy sai cách (Machine incorrectly fitted)",
+        "Hết pin / mất nguồn (Power failure) và Phản ứng dị ứng nhẹ (Allergic reaction)",
+        "Hết pin / mất nguồn (Power failure) và Tính toán quá liều insulin (Insulin overdose computation)",
+        "Phản ứng dị ứng nhẹ (Allergic reaction) và Lắp đặt máy sai cách (Machine incorrectly fitted)"
       ],
       "key": [
-        0,
-        2
+        0
       ],
       "source": "Ch12 Safety engineering.pptx (Slide 21)",
-      "why": "Theo bảng Slide 21: Insulin overdose computation (Medium prob, High severity → Intolerable) và Machine incorrectly fitted (High prob, High severity → Intolerable). Power failure và Allergic reaction được xếp loại Acceptable.",
+      "why": "Theo bảng Slide 21, chỉ có cặp 'Tính toán quá liều insulin' (Medium prob, High severity) và 'Lắp đặt máy sai cách' (High prob, High severity) đều thuộc mức Intolerable. 'Hết pin / mất nguồn' và 'Phản ứng dị ứng nhẹ' được xếp loại Acceptable.",
       "bloom": 1
     },
     {
@@ -871,7 +847,7 @@ window.QUIZ_SUBJECTS["CO3065"] = {
     },
     {
       "section": "3.2 Yêu cầu an toàn & Phân tích mối nguy",
-      "q": "Ba chiến lược đạt được an toàn / giảm thiểu rủi ro (Safety achievement / Risk reduction strategies) bao gồm những gì? (Chọn nhiều đáp án)",
+      "q": "Phương án nào sau đây KHÔNG thuộc ba chiến lược đạt được an toàn / giảm thiểu rủi ro (Safety achievement / Risk reduction strategies)?",
       "options": [
         "Tăng tốc độ thực thi (Performance boosting): loại bỏ mọi bước kiểm tra đầu vào để giảm độ trễ",
         "Phát hiện và loại bỏ mối nguy (Hazard detection and removal): phát hiện và xử lý trước khi thành tai nạn",
@@ -879,17 +855,15 @@ window.QUIZ_SUBJECTS["CO3065"] = {
         "Hạn chế thiệt hại (Damage limitation): tích hợp cơ chế bảo vệ giảm thiểu tổn thất nếu tai nạn xảy ra"
       ],
       "key": [
-        1,
-        2,
-        3
+        0
       ],
       "source": "Ch12 Safety engineering.pptx (Slide 10, 26-27)",
-      "why": "Slide 10 và 26 liệt kê đúng 3 chiến lược: Hazard avoidance, Hazard detection and removal, và Damage limitation; hệ thống thực tế thường kết hợp cả ba.",
+      "why": "Slide 10 và 26 liệt kê đúng 3 chiến lược giảm thiểu rủi ro: Hazard avoidance, Hazard detection and removal, và Damage limitation. Việc loại bỏ bước kiểm tra đầu vào để tăng tốc độ không phải chiến lược an toàn mà còn làm tăng nguy cơ tai nạn.",
       "bloom": 1
     },
     {
       "section": "3.2 Yêu cầu an toàn & Phân tích mối nguy",
-      "q": "Trong hệ thống bơm tiêm insulin, người dùng có thể tự thay kim/nguồn insulin và chỉnh liều tối đa đơn lẻ hoặc liều tối đa theo ngày. Các yêu cầu an toàn dạng 'shall not' hoặc bảo vệ nào sau đây giúp phòng tránh tai nạn do lỗi người dùng hoặc lỗi thuật toán? (Chọn nhiều đáp án)",
+      "q": "Trong hệ thống bơm tiêm insulin, yêu cầu/hành vi nào sau đây VI PHẠM nguyên tắc an toàn (KHÔNG giúp phòng tránh tai nạn do lỗi người dùng hoặc lỗi thuật toán)?",
       "options": [
         "Cho phép người dùng nhập giá trị liều tối đa bất kỳ không cần kiểm tra biên hay xác nhận lại",
         "Hệ thống không được phép tiêm một liều đơn vượt quá ngưỡng tối đa an toàn đã quy định (SR1)",
@@ -897,12 +871,10 @@ window.QUIZ_SUBJECTS["CO3065"] = {
         "Khi phát hiện bất thường phần cứng/phần mềm, hệ thống phải phát chuông báo động và tạm ngưng bơm insulin cho đến khi người dùng đặt lại (SR5, SR6)"
       ],
       "key": [
-        1,
-        2,
-        3
+        0
       ],
       "source": "Ch12 Safety engineering.pptx (Slide 28-29) & FINAL-251 Q4",
-      "why": "Slide 29 đưa ra các yêu cầu an toàn SR1–SR6 cho bơm insulin (giới hạn liều đơn, giới hạn liều tích lũy ngày, tự chẩn đoán định kỳ, xử lý ngoại lệ, báo động và tạm ngưng bơm khi có bất thường).",
+      "why": "Cho phép nhập giá trị liều tối đa bất kỳ mà không kiểm tra biên hay xác nhận lại sẽ dẫn đến nguy cơ tiêm quá liều gây tử vong. Ba phương án còn lại tương ứng với các yêu cầu an toàn SR1, SR2, SR5 và SR6 trong Slide 29.",
       "bloom": 3
     },
     {
@@ -923,7 +895,7 @@ window.QUIZ_SUBJECTS["CO3065"] = {
     },
     {
       "section": "3.3 Quy trình kỹ nghệ an toàn & Phân tích tĩnh",
-      "q": "Phân tích tĩnh tự động (Automated static analysis) có thể phát hiện những nhóm lỗi nào sau đây mà không cần thực thi chương trình? (Chọn nhiều đáp án)",
+      "q": "Nhóm lỗi nào sau đây KHÔNG thể được phát hiện bởi Phân tích tĩnh tự động (Automated static analysis)?",
       "options": [
         "Lỗi điều khiển (Control faults): mã không thể tới được (unreachable code), nhảy vô điều kiện vào vòng lặp",
         "Lỗi dữ liệu (Data faults): biến dùng trước khi khởi tạo, biến khai báo không dùng, khả năng vượt biên mảng",
@@ -931,29 +903,26 @@ window.QUIZ_SUBJECTS["CO3065"] = {
         "Lỗi yêu cầu nghiệp vụ sai ý định khách hàng không được ghi trong đặc tả"
       ],
       "key": [
-        0,
-        1,
-        2
+        3
       ],
       "source": "Ch12 Safety engineering.pptx (Slide 37-39)",
-      "why": "Bảng Slide 38 liệt kê 5 nhóm lỗi phân tích tĩnh phát hiện được: Data, Control, Input/output, Interface, Storage management. Phân tích tĩnh là công cụ bổ trợ (không thay thế) cho inspection và không thể tự biết yêu cầu nghiệp vụ bị viết sai ý khách hàng.",
+      "why": "Bảng Slide 38 liệt kê 5 nhóm lỗi phân tích tĩnh phát hiện được: Data, Control, Input/output, Interface, Storage management. Phân tích tĩnh không thể tự biết yêu cầu nghiệp vụ bị viết sai ý định khách hàng nếu điều đó không nằm trong mã nguồn/đặc tả.",
       "bloom": 2
     },
     {
       "section": "3.3 Quy trình kỹ nghệ an toàn & Phân tích tĩnh",
-      "q": "Tại sao phương pháp hình thức (Formal methods) dù rất mạnh nhưng vẫn KHÔNG thể đảm bảo tuyệt đối 100% tính an toàn của hệ thống? (Chọn nhiều đáp án)",
+      "q": "Tại sao phương pháp hình thức (Formal methods) dù rất mạnh nhưng vẫn KHÔNG thể đảm bảo tuyệt đối 100% tính an toàn của hệ thống?",
       "options": [
         "Vì không có công cụ nào hỗ trợ kiểm tra mô hình tự động",
-        "Chứng minh hình thức (program proofs) thường lớn và phức tạp nên bản thân chứng minh cũng có thể chứa lỗi",
-        "Bản thân đặc tả hình thức có thể không phản ánh đúng nhu cầu thực tế của người dùng vì người dùng hiếm khi đọc hiểu ký pháp toán học",
-        "Phương pháp hình thức không thể kiểm tra được tính nhất quán toán học của đặc tả"
+        "Vì đặc tả hình thức có thể không phản ánh đúng nhu cầu thực tế của người dùng và bản thân chứng minh hình thức (program proofs) quá lớn/phức tạp nên cũng có thể chứa lỗi",
+        "Vì phương pháp hình thức chỉ áp dụng được cho phần cứng cơ khí, không áp dụng được cho phần mềm",
+        "Vì phương pháp hình thức không thể kiểm tra được tính nhất quán toán học của đặc tả"
       ],
       "key": [
-        1,
-        2
+        1
       ],
       "source": "Ch12 Safety engineering.pptx (Slide 34)",
-      "why": "Slide 34 nêu chính xác 2 lý do khiến Formal methods không thể đảm bảo tuyệt đối an toàn: (1) đặc tả có thể không đúng yêu cầu thực, và (2) bản thân chứng minh có thể có lỗi.",
+      "why": "Slide 34 nêu chính xác 2 lý do khiến Formal methods không thể đảm bảo tuyệt đối an toàn: (1) đặc tả hình thức có thể không phản ánh đúng yêu cầu thực của người dùng, và (2) bản thân chứng minh hình thức có thể chứa lỗi.",
       "bloom": 2
     },
     {
@@ -1041,7 +1010,7 @@ window.QUIZ_SUBJECTS["CO3065"] = {
     },
     {
       "section": "3.4 Bài tập nâng cao · Hồ sơ an toàn (Safety Case) & Ký pháp GSN",
-      "q": "Khi xây dựng Hồ sơ an toàn (Safety Case) bằng ký pháp cấu trúc mục tiêu GSN (Goal Structuring Notation) cho phần mềm điều khiển bay yêu cầu xác suất lỗi nguy hiểm < 10⁻⁹/giờ bay, những phát biểu nào sau đây là ĐÚNG? (Chọn nhiều đáp án đúng)",
+      "q": "Khi xây dựng Hồ sơ an toàn (Safety Case) bằng ký pháp cấu trúc mục tiêu GSN (Goal Structuring Notation) cho phần mềm điều khiển bay yêu cầu xác suất lỗi nguy hiểm < 10⁻⁹/giờ bay, phát biểu nào sau đây là SAI?",
       "options": [
         "Trong GSN, Goal (hình chữ nhật) diễn đạt tuyên bố an toàn cần chứng minh, Strategy (hình bình hành) giải thích cách phân rã lập luận, và Solution (hình tròn) liên kết tới bằng chứng cụ thể (Evidence).",
         "Không thể chỉ dựa vào kiểm thử thống kê hộp đen (black-box testing) làm bằng chứng duy nhất cho mức 10⁻⁹/giờ vì sẽ cần hàng trăm nghìn năm kiểm thử liên tục.",
@@ -1049,18 +1018,16 @@ window.QUIZ_SUBJECTS["CO3065"] = {
         "Trong GSN, chỉ cần liệt kê thật nhiều file log kiểm thử mà không cần giải thích ngữ cảnh (Context) hay giả định (Assumption) vì bằng chứng tự nó đã đủ thuyết phục."
       ],
       "key": [
-        0,
-        1,
-        2
+        3
       ],
       "source": "CO3065 · Bài tập nâng cao · Chương 3",
-      "why": "Phát biểu 0, 1 và 2 đều đúng: GSN chuẩn hóa cấu trúc lập luận bằng Goal, Strategy, Context, Assumption, Justification và Solution/Evidence (0). Theo Littlewood & Strigini, chứng minh mức 10⁻⁹/giờ thuần túy bằng kiểm thử là bất khả thi về mặt thời gian (1), nên Safety Case phải kết hợp đa dạng bằng chứng kỹ nghệ và quy trình (2). Phát biểu (3) sai vì thiếu Context/Assumption sẽ làm lập luận an toàn trở nên vô nghĩa khi môi trường vận hành thay đổi.",
+      "why": "Phát biểu sai là phương án chọn: trong GSN, thiếu Context và Assumption sẽ làm lập luận an toàn trở nên vô nghĩa khi môi trường vận hành thay đổi; chỉ liệt kê file log là không đủ. Ba phát biểu còn lại về ký pháp GSN, giới hạn của kiểm thử thống kê hộp đen cho mức 10⁻⁹/giờ và sự kết hợp đa dạng bằng chứng đều đúng.",
       "level": "advanced",
       "bloom": 4
     },
     {
       "section": "3.5 Bài tập nâng cao · Tránh nguy hại, Phát hiện & Giảm nhẹ thiệt hại",
-      "q": "Xét các cơ chế kỹ nghệ an toàn trong hệ thống y tế và hàng không. Những phân loại nào sau đây ghép ĐÚNG cơ chế với chiến lược kiểm soát nguy hại (Hazard Control)? (Chọn nhiều đáp án đúng)",
+      "q": "Xét các cơ chế kỹ nghệ an toàn trong hệ thống y tế và hàng không. Phát biểu nào sau đây là SAI?",
       "options": [
         "Thiết kế khóa liên động phần cứng (hardware interlock) ngăn máy xạ trị phát tia khi cửa phòng chưa đóng thuộc chiến lược Tránh nguy hại (Hazard Avoidance).",
         "Bộ đếm watchdog timer giám sát chu kỳ phản hồi của phần mềm điều khiển và kích hoạt khởi động lại an toàn thuộc chiến lược Phát hiện và loại bỏ nguy hại (Hazard Detection & Removal).",
@@ -1068,12 +1035,10 @@ window.QUIZ_SUBJECTS["CO3065"] = {
         "Mọi cơ chế an toàn trong hệ thống nhúng đều nên cài đặt hoàn toàn bằng phần mềm thay vì phần cứng để dễ cập nhật từ xa qua mạng."
       ],
       "key": [
-        0,
-        1,
-        2
+        3
       ],
       "source": "CO3065 · Bài tập nâng cao · Chương 3",
-      "why": "Phát biểu 0, 1 và 2 đúng: (0) Khóa liên động ngăn điều kiện nguy hại xảy ra ngay từ đầu (Hazard Avoidance); (1) Watchdog phát hiện phần mềm treo/lệch chuẩn trước khi gây tai nạn (Hazard Detection & Removal); (2) Xả áp/phanh khẩn cấp hạn chế hậu quả khi sự cố đã phát sinh (Damage Limitation). Phát biểu (3) sai vì nguyên tắc an toàn ưu tiên khóa cơ khí/phần cứng đơn giản, độc lập và dễ kiểm chứng hơn so với phần mềm phức tạp kết nối mạng.",
+      "why": "Phát biểu sai là phương án chọn: nguyên tắc an toàn ưu tiên khóa cơ khí/phần cứng đơn giản, độc lập và dễ kiểm chứng hơn so với phần mềm phức tạp kết nối mạng. Ba phát biểu còn lại ghép chính xác khóa liên động (Hazard Avoidance), watchdog timer (Hazard Detection & Removal) và xả áp/phanh khẩn cấp (Damage Limitation).",
       "level": "advanced",
       "bloom": 4
     },
@@ -1127,7 +1092,7 @@ window.QUIZ_SUBJECTS["CO3065"] = {
     },
     {
       "section": "4.1 Khái niệm, Chiều & Cấp độ bảo mật",
-      "q": "Trong thuật ngữ bảo mật (Security terminology), hãy chọn cặp định nghĩa ĐÚNG: (Chọn nhiều đáp án)",
+      "q": "Trong thuật ngữ bảo mật (Security terminology), cặp định nghĩa nào sau đây là SAI?",
       "options": [
         "Control (Biện pháp kiểm soát): biện pháp bảo vệ giúp làm giảm lỗ hổng của hệ thống (ví dụ mã hóa, kiểm tra mật khẩu mạnh)",
         "Attack (Tấn công): hành động khai thác lỗ hổng của hệ thống, thường từ bên ngoài và có chủ đích gây hại",
@@ -1135,12 +1100,10 @@ window.QUIZ_SUBJECTS["CO3065"] = {
         "Exposure (Phơi nhiễm/Tổn thất): tài sản có giá trị cần được bảo vệ của hệ thống"
       ],
       "key": [
-        0,
-        1,
-        2
+        3
       ],
       "source": "Ch13 Security engineering.pptx (Slide 13-14)",
-      "why": "Slide 13 định nghĩa: Asset mới là tài sản có giá trị cần bảo vệ; còn Exposure là tổn thất hoặc thiệt hại có thể xảy ra (mất dữ liệu, thiệt hại tài chính, uy tín, công sức phục hồi).",
+      "why": "Theo Slide 13, Asset mới là tài sản có giá trị cần được bảo vệ; còn Exposure là tổn thất hoặc thiệt hại có thể xảy ra (mất dữ liệu, thiệt hại tài chính, uy tín, công sức phục hồi). Ba định nghĩa còn lại về Control, Attack và Vulnerability đều chính xác.",
       "bloom": 1
     },
     {
@@ -1193,7 +1156,7 @@ window.QUIZ_SUBJECTS["CO3065"] = {
     },
     {
       "section": "4.3 Yêu cầu bảo mật & Misuse Cases",
-      "q": "Tại sao kỹ nghệ bảo mật (Security) thường được coi là bài toán KHÓ HƠN kỹ nghệ an toàn (Safety)? (Chọn nhiều đáp án)",
+      "q": "Phát biểu nào sau đây KHÔNG phải là lý do khiến kỹ nghệ bảo mật (Security) thường được coi là bài toán khó hơn kỹ nghệ an toàn (Safety)?",
       "options": [
         "Ngắt hệ thống (shutting down) có thể tránh tai nạn an toàn, nhưng làm sập/ngắt hệ thống lại có thể chính là mục tiêu của kẻ tấn công (như DoS)",
         "Vì bảo mật không có bất kỳ hướng dẫn thiết kế hay phương pháp kiểm thử nào",
@@ -1201,12 +1164,10 @@ window.QUIZ_SUBJECTS["CO3065"] = {
         "Sự cố an toàn là ngẫu nhiên, còn trong bảo mật có kẻ tấn công thông minh, chủ động dò tìm lỗ hổng theo thời gian và hiểu biết điểm yếu hệ thống"
       ],
       "key": [
-        0,
-        2,
-        3
+        1
       ],
       "source": "Ch13 Security engineering.pptx (Slide 30) & FINAL-251 Q3",
-      "why": "Slide 30 nêu chính xác 4 điểm khác biệt khiến Security thách thức hơn Safety: môi trường thù địch, kẻ tấn công che giấu nguyên nhân, ngắt hệ thống có thể là mục tiêu tấn công, và đối thủ thông minh biết dò tìm phòng thủ theo thời gian.",
+      "why": "Kỹ nghệ bảo mật vẫn có các hướng dẫn thiết kế (như 10 nguyên tắc của Sommerville) và các phương pháp kiểm thử (SAST, DAST, penetration testing). Ba phương án còn lại đều là lý do thực sự được nêu ở Slide 30 (ngắt hệ thống có thể là mục tiêu DoS, kẻ tấn công che giấu dấu vết, và đối thủ thông minh chủ động dò tìm lỗ hổng).",
       "bloom": 4
     },
     {
@@ -1291,7 +1252,7 @@ window.QUIZ_SUBJECTS["CO3065"] = {
     },
     {
       "section": "4.4 Thiết kế hệ thống bảo mật",
-      "q": "Những nguyên tắc nào sau đây thuộc 10 hướng dẫn thiết kế hệ thống bảo mật của Sommerville? (Chọn nhiều đáp án)",
+      "q": "Phát biểu nào sau đây KHÔNG thuộc 10 hướng dẫn thiết kế hệ thống bảo mật của Sommerville?",
       "options": [
         "Đặc tả định dạng mọi đầu vào (Specify the format of all system inputs) và thiết kế cho khả năng phục hồi (Design for recoverability)",
         "Cân bằng giữa bảo mật và tính dễ sử dụng (Balance security and usability) và ghi nhật ký hành động người dùng (Log user actions)",
@@ -1299,12 +1260,10 @@ window.QUIZ_SUBJECTS["CO3065"] = {
         "Ẩn toàn bộ chính sách bảo mật khỏi nhân viên trong tổ chức để không ai biết quy định"
       ],
       "key": [
-        0,
-        1,
-        2
+        3
       ],
       "source": "Ch13 Security engineering.pptx (Slide 60-63)",
-      "why": "Tránh điểm lỗi đơn lẻ, phân khoang tài sản, cân bằng bảo mật–khả dụng, ghi log, đặc tả định dạng đầu vào và thiết kế cho khả năng phục hồi đều thuộc 10 nguyên tắc thiết kế bảo mật (Slide 60). Nguyên tắc 1 yêu cầu dựa trên chính sách bảo mật tường minh và phổ biến cho tổ chức chứ không che giấu.",
+      "why": "Nguyên tắc đầu tiên yêu cầu xây dựng dựa trên chính sách bảo mật tường minh và phổ biến cho tổ chức, không phải che giấu khỏi nhân viên. Ba phương án còn lại đều nằm trong 10 hướng dẫn thiết kế hệ thống bảo mật của Sommerville (Slide 60).",
       "bloom": 1
     },
     {
@@ -1325,7 +1284,7 @@ window.QUIZ_SUBJECTS["CO3065"] = {
     },
     {
       "section": "4.5 Kiểm thử & Đảm bảo bảo mật",
-      "q": "Khi thẩm định một hệ thống bảo vệ bằng mật khẩu (password protection system) theo danh sách kiểm tra bảo mật (security checklist) và các phương pháp validation, những bước nào sau đây là hợp lý? (Chọn nhiều đáp án)",
+      "q": "Khi thẩm định một hệ thống bảo vệ bằng mật khẩu (password protection system) theo danh sách kiểm tra bảo mật (security checklist) và các phương pháp validation, cách làm nào sau đây là KHÔNG hợp lý (chưa đủ)?",
       "options": [
         "Dùng công cụ kiểm tra mật khẩu (password checker) để xác minh hệ thống từ chối mật khẩu yếu/từ điển và yêu cầu kết hợp chữ, số, ký tự đặc biệt",
         "Chỉ kiểm tra xem người dùng có thể đăng nhập thành công với một mật khẩu đúng duy nhất là đủ",
@@ -1333,12 +1292,10 @@ window.QUIZ_SUBJECTS["CO3065"] = {
         "Kiểm tra bằng phân tích tĩnh/kiểm thử đầu vào xem biểu mẫu đăng nhập có chống được lỗ hổng đầu vào (như SQL injection, tràn bộ đệm) và mật khẩu có được lưu trữ/truyền an toàn (mã hóa/băm) hay không"
       ],
       "key": [
-        0,
-        2,
-        3
+        1
       ],
       "source": "Ch13 Security engineering.pptx (Slide 68-70) & FINAL-251 Q5",
-      "why": "Slide 68-70 nhấn mạnh thẩm định bảo mật cần kết hợp kiểm thử kinh nghiệm/checklist (độ mạnh mật khẩu, hết phiên tự động, kiểm tra đầu vào), công cụ kiểm tra và penetration testing.",
+      "why": "Chỉ kiểm tra đăng nhập thành công với một mật khẩu đúng là kiểm thử chức năng cơ bản, hoàn toàn không đủ để thẩm định bảo mật. Slide 68-70 nhấn mạnh cần kết hợp công cụ kiểm tra độ mạnh mật khẩu, penetration testing (brute-force, giới hạn nhập sai, hết phiên) và phân tích tĩnh/kiểm thử đầu vào.",
       "bloom": 3
     },
     {
@@ -1411,7 +1368,7 @@ window.QUIZ_SUBJECTS["CO3065"] = {
     },
     {
       "section": "4.5 Bài tập nâng cao · Đảm bảo bảo mật (Security Assurance): SAST vs DAST/Pentest",
-      "q": "Khi thiết kế quy trình Đảm bảo bảo mật (Security Assurance) cho phần mềm lõi tài chính, nhóm kỹ nghệ kết hợp Phân tích tĩnh (SAST), Kiểm thử xâm nhập động (Penetration Testing / DAST) và Xác thực/Ghi log bảo mật. Những nhận định nào sau đây là ĐÚNG? (Chọn nhiều đáp án đúng)",
+      "q": "Khi thiết kế quy trình Đảm bảo bảo mật (Security Assurance) cho phần mềm lõi tài chính, nhóm kỹ nghệ kết hợp Phân tích tĩnh (SAST), Kiểm thử xâm nhập động (Penetration Testing / DAST) và Xác thực/Ghi log bảo mật. Nhận định nào sau đây là SAI?",
       "options": [
         "SAST phân tích mã nguồn mà không cần chạy chương trình, giúp phát hiện sớm lỗi lập trình (như SQLi, buffer overflow, hardcoded secrets) ngay trong pipeline CI nhưng có thể sinh cảnh báo giả (false positives).",
         "Penetration Testing / DAST kiểm thử hệ thống đang chạy dưới góc nhìn kẻ tấn công, mạnh về phát hiện lỗi cấu hình môi trường, lỗi logic phân quyền và chuỗi khai thác thực tế.",
@@ -1419,12 +1376,10 @@ window.QUIZ_SUBJECTS["CO3065"] = {
         "Chỉ cần chạy công cụ SAST đạt 0 cảnh báo là đủ chứng minh hệ thống không còn bất kỳ lỗ hổng bảo mật nào khi triển khai thực tế."
       ],
       "key": [
-        0,
-        1,
-        2
+        3
       ],
       "source": "CO3065 · Bài tập nâng cao · Chương 4",
-      "why": "Phát biểu 0, 1 và 2 đều đúng: SAST và DAST/Pentest bổ trợ nhau (white-box phát hiện sớm lỗi mã nguồn vs black-box/runtime phát hiện lỗi cấu hình và nghiệp vụ); lưu mật khẩu bắt buộc dùng KDF chậm có salt (Argon2id/bcrypt/scrypt) chống brute-force GPU và rainbow table. Phát biểu (3) sai vì SAST không thể phát hiện hết lỗi logic nghiệp vụ, cấu hình hạ tầng hay lỗi thiết kế kiến trúc.",
+      "why": "Nhận định sai là phương án chọn: SAST đạt 0 cảnh báo không đủ chứng minh hệ thống không còn lỗ hổng, vì SAST không thể phát hiện hết lỗi logic nghiệp vụ, cấu hình hạ tầng hay lỗi thiết kế kiến trúc. Ba nhận định còn lại về SAST, DAST/Pentest và băm mật khẩu chậm có salt (Argon2id/bcrypt) đều đúng.",
       "level": "advanced",
       "bloom": 4
     },
@@ -1494,7 +1449,7 @@ window.QUIZ_SUBJECTS["CO3065"] = {
     },
     {
       "section": "5.2 An ninh mạng (Cybersecurity) & Lập kế hoạch phục hồi",
-      "q": "Những yếu tố nào sau đây thường góp phần dẫn đến thất bại về an ninh mạng (cybersecurity failure) trong tổ chức? (Chọn nhiều đáp án)",
+      "q": "Yếu tố nào sau đây KHÔNG phải là nguyên nhân dẫn đến thất bại về an ninh mạng (cybersecurity failure) trong tổ chức?",
       "options": [
         "Sự bất cẩn của con người và sự đánh đổi không hợp lý giữa tính dễ sử dụng với bảo mật",
         "Sự thiếu nhận thức của tổ chức về mức độ nghiêm trọng của vấn đề",
@@ -1502,12 +1457,10 @@ window.QUIZ_SUBJECTS["CO3065"] = {
         "Việc áp dụng xác thực đa bước và mã hóa dữ liệu truyền"
       ],
       "key": [
-        0,
-        1,
-        2
+        3
       ],
       "source": "Ch14 Resilience engineering.pptx (Slide 10)",
-      "why": "Slide 10 liệt kê đúng 4 nguyên nhân: organizational ignorance, poor design & lax application of security procedures, human carelessness, và inappropriate trade-offs between usability and security.",
+      "why": "Áp dụng xác thực đa bước và mã hóa dữ liệu truyền là biện pháp tăng cường bảo mật, không phải nguyên nhân gây thất bại. Ba phương án còn lại đều nằm trong 4 nguyên nhân gây thất bại an ninh mạng ở Slide 10.",
       "bloom": 1
     },
     {
@@ -1560,7 +1513,7 @@ window.QUIZ_SUBJECTS["CO3065"] = {
     },
     {
       "section": "5.3 Phục hồi kỹ thuật – xã hội & Mô hình Swiss Cheese",
-      "q": "Dựa trên Mô hình Swiss Cheese, những biện pháp nào giúp tăng khả năng phục hồi (system resilience)? (Chọn nhiều đáp án)",
+      "q": "Dựa trên Mô hình Swiss Cheese, biện pháp nào sau đây KHÔNG giúp tăng khả năng phục hồi (system resilience)?",
       "options": [
         "Tăng số lượng lớp phòng thủ (defensive layers) để giảm xác suất các lỗ hổng xếp thẳng hàng",
         "Dùng nhiều lớp phòng thủ hoàn toàn giống hệt nhau về công nghệ để dễ đồng bộ",
@@ -1568,17 +1521,15 @@ window.QUIZ_SUBJECTS["CO3065"] = {
         "Giảm thiểu các điều kiện tiềm ẩn (latent conditions) để thu nhỏ số lượng và kích thước lỗ hổng, đồng thời giảm xác suất biến cố kích hoạt từ bên ngoài"
       ],
       "key": [
-        0,
-        2,
-        3
+        1
       ],
       "source": "Ch14 Resilience engineering.pptx (Slide 22)",
-      "why": "Slide 22 nêu đúng 4 cách tăng resilience: giảm xác suất sự kiện bên ngoài, tăng số lớp phòng thủ, đa dạng hóa loại hàng rào và giảm thiểu điều kiện tiềm ẩn (latent conditions).",
+      "why": "Dùng nhiều lớp phòng thủ hoàn toàn giống hệt nhau về công nghệ sẽ khiến các lỗ hổng nằm ở cùng vị trí (dễ bị xuyên thủng đồng thời bởi cùng một lỗi/tấn công). Slide 22 nhấn mạnh cần tăng số lớp phòng thủ, đa dạng hóa hàng rào và giảm điều kiện tiềm ẩn (latent conditions).",
       "bloom": 2
     },
     {
       "section": "5.3 Phục hồi kỹ thuật – xã hội & Mô hình Swiss Cheese",
-      "q": "Một bệnh viện đề xuất chính sách truy cứu trách nhiệm hình sự đối với mọi bác sĩ/y tá nếu hành động của họ dẫn đến thương tích cho bệnh nhân. Theo góc nhìn Kỹ nghệ phục hồi kỹ thuật – xã hội, vì sao đây là ý tưởng TỒI làm suy giảm khả năng phục hồi của tổ chức? (Chọn nhiều đáp án)",
+      "q": "Một bệnh viện đề xuất chính sách truy cứu trách nhiệm hình sự đối với mọi bác sĩ/y tá nếu hành động của họ dẫn đến thương tích cho bệnh nhân. Theo góc nhìn Kỹ nghệ phục hồi kỹ thuật – xã hội, lý do nào sau đây là SAI khi giải thích vì sao chính sách này làm suy giảm khả năng phục hồi của tổ chức?",
       "options": [
         "Vì nhân viên y tế không bao giờ mắc sai sót vận hành trong thực tế",
         "Tạo văn hóa sợ hãi và đổ lỗi, khiến nhân viên y tế che giấu sai sót/sự cố suýt xảy ra (near-misses) thay vì báo cáo để tổ chức rút kinh nghiệm và vá lỗ hổng",
@@ -1586,12 +1537,10 @@ window.QUIZ_SUBJECTS["CO3065"] = {
         "Phủ nhận bản chất hệ thống của tai nạn (lỗi con người thường do điều kiện tiềm ẩn, quy trình cứng nhắc hay thiếu hàng rào hỗ trợ gây ra, không chỉ do ác ý cá nhân)"
       ],
       "key": [
-        1,
-        2,
-        3
+        0
       ],
       "source": "Ch14 Resilience engineering.pptx (Slide 17, 21, 42) & FINAL-251 Q6",
-      "why": "Câu 6 đề thi FINAL-251 kiểm tra trực tiếp tư duy sociotechnical resilience: con người chắc chắn có thể mắc lỗi; chính sách trừng phạt hình sự triệt tiêu việc báo cáo sự cố, không giải quyết latent conditions và làm nhân viên ngại ứng biến linh hoạt khi khẩn cấp.",
+      "why": "Con người chắc chắn có thể mắc sai sót trong vận hành thực tế, nên phát biểu 'không bao giờ mắc sai sót' là sai. Ba lý do còn lại đều đúng theo góc nhìn sociotechnical resilience (FINAL-251 Q6): chính sách hình sự tạo văn hóa sợ hãi/che giấu near-misses, làm giảm sự chủ động khi khẩn cấp và phủ nhận bản chất hệ thống của tai nạn.",
       "bloom": 5
     },
     {
@@ -1644,7 +1593,7 @@ window.QUIZ_SUBJECTS["CO3065"] = {
     },
     {
       "section": "5.4 Thiết kế hệ thống phục hồi & Phân tích khả năng sống sót",
-      "q": "Trong bảng chiến lược Nhận diện (Recognition) và Kháng cự (Resistance) cho Mentcare, biện pháp nào giúp NHẬN DIỆN sớm sự cố 'máy chủ không khả dụng' và 'CSDL bệnh nhân bị hỏng/sửa đổi'? (Chọn nhiều đáp án)",
+      "q": "Trong bảng chiến lược Nhận diện (Recognition) và Kháng cự (Resistance) cho Mentcare, biện pháp nào sau đây KHÔNG giúp nhận diện sớm sự cố 'máy chủ không khả dụng' hoặc 'CSDL bệnh nhân bị hỏng/sửa đổi'?",
       "options": [
         "Hệ thống cho phép người dùng báo cáo thông tin sai lệch và tin nhắn cảnh báo từ quản trị viên",
         "Mã kiểm tra toàn vẹn mật mã ở mức bản ghi (record-level cryptographic checksums) và tự động kiểm tra tính toàn vẹn CSDL định kỳ",
@@ -1652,17 +1601,15 @@ window.QUIZ_SUBJECTS["CO3065"] = {
         "Bộ định thời giám sát (watchdog timer) trên máy client báo hết giờ nếu máy chủ không phản hồi"
       ],
       "key": [
-        0,
-        1,
-        3
+        2
       ],
       "source": "Ch14 Resilience engineering.pptx (Slide 35)",
-      "why": "Slide 35 liệt kê rõ: Server unavailability được nhận diện bằng watchdog timer và SMS từ quản trị viên; DB corruption được nhận diện bằng cryptographic checksums, auto-checking định kỳ và cơ chế người dùng báo cáo.",
+      "why": "Tắt ghi nhật ký giao dịch không giúp nhận diện sự cố mà còn làm mất khả năng phát hiện và phục hồi dữ liệu. Ba phương án còn lại đều là biện pháp nhận diện được liệt kê ở Slide 35 (watchdog timer, cryptographic checksums & kiểm tra toàn vẹn định kỳ, báo cáo người dùng và cảnh báo quản trị viên).",
       "bloom": 3
     },
     {
       "section": "5.4 Thiết kế hệ thống phục hồi & Phân tích khả năng sống sót",
-      "q": "Để cải thiện khả năng phục hồi của kiến trúc Mentcare, hệ thống cho phép tải bản tóm tắt hồ sơ bệnh nhân về máy client của bác sĩ đầu buổi khám. Những biện pháp nào được áp dụng để GIẢM THIỂU rủi ro lộ lọt tính bí mật (confidentiality) do lưu nhiều bản sao trên laptop? (Chọn nhiều đáp án)",
+      "q": "Để cải thiện khả năng phục hồi của kiến trúc Mentcare, hệ thống cho phép tải bản tóm tắt hồ sơ bệnh nhân về máy client của bác sĩ đầu buổi khám. Biện pháp nào sau đây KHÔNG được áp dụng (vì làm tăng rủi ro lộ lọt tính bí mật)?",
       "options": [
         "Chỉ tải bản tóm tắt hồ sơ của những bệnh nhân có lịch khám trong ngày đó",
         "Xóa an toàn (securely delete) dữ liệu đã tải về ngay khi kết thúc buổi khám",
@@ -1670,17 +1617,15 @@ window.QUIZ_SUBJECTS["CO3065"] = {
         "Tải toàn bộ CSDL của mọi bệnh nhân trong bệnh viện về mọi laptop để tiện tra cứu"
       ],
       "key": [
-        0,
-        1,
-        2
+        3
       ],
       "source": "Ch14 Resilience engineering.pptx (Slide 39-40)",
-      "why": "Slide 40 nêu đúng 4 biện pháp giảm rủi ro bí mật: chỉ tải hồ sơ bệnh nhân có lịch khám ngày hôm đó, mã hóa đĩa client, xóa an toàn sau buổi khám, và mã hóa giao dịch mạng.",
+      "why": "Tải toàn bộ CSDL của mọi bệnh nhân về mọi laptop sẽ làm tăng nghiêm trọng rủi ro lộ lọt thông tin bí mật. Slide 40 quy định chỉ tải bản tóm tắt hồ sơ bệnh nhân có lịch khám trong ngày, mã hóa ổ đĩa/giao dịch mạng và xóa an toàn ngay khi kết thúc buổi khám.",
       "bloom": 3
     },
     {
       "section": "5.4 Thiết kế hệ thống phục hồi & Phân tích khả năng sống sót",
-      "q": "Khi thiết kế lại kiến trúc một hệ thống web/doanh nghiệp để tăng tính phục hồi (resilience) và tính sẵn sàng cao (HA) (như dùng Cloudflare/Cache-WAF, Load Balancer, cụm đa node, backup server và transaction log), những thành phần nào sau đây giúp loại bỏ điểm lỗi đơn lẻ và tăng khả năng phục hồi? (Chọn nhiều đáp án)",
+      "q": "Khi thiết kế lại kiến trúc một hệ thống web/doanh nghiệp để tăng tính phục hồi (resilience) và tính sẵn sàng cao (HA), cách thiết kế nào sau đây ĐI NGƯỢC LẠI mục tiêu loại bỏ điểm lỗi đơn lẻ (SPOF)?",
       "options": [
         "Gộp cả máy chủ ứng dụng, cơ sở dữ liệu chính và bản sao lưu duy nhất vào chung một máy chủ vật lý",
         "Thiết lập cơ chế kiểm tra toàn vẹn nền (background integrity checking) và diễn tập kiểm thử sự cố (tắt node, tắt leader, khôi phục từ backup)",
@@ -1688,12 +1633,10 @@ window.QUIZ_SUBJECTS["CO3065"] = {
         "Sử dụng Reverse Proxy / Load Balancer (HAProxy, Nginx, Cloudflare WAF/Cache) phân tải qua cụm nhiều node (cluster ≥ 3 node) để tự động failover khi một node lỗi"
       ],
       "key": [
-        1,
-        2,
-        3
+        0
       ],
       "source": "Ch14 Resilience engineering.pptx (Slide 37-38), Note.txt, FINAL-251 Q9 & BTL 242",
-      "why": "Kiến trúc phục hồi kết hợp nhiều lớp bảo vệ (WAF/Cache), cụm đa node + Load Balancer tránh SPOF, backup server + replayable transaction log để phục hồi nhanh, và diễn tập failover/recovery.",
+      "why": "Gộp máy chủ ứng dụng, CSDL chính và bản sao lưu duy nhất vào chung một máy chủ vật lý tạo ra điểm lỗi đơn lẻ (SPOF) nghiêm trọng. Ba phương án còn lại đều giúp loại bỏ SPOF và nâng cao khả năng phục hồi.",
       "bloom": 6
     },
     {
@@ -1749,7 +1692,7 @@ window.QUIZ_SUBJECTS["CO3065"] = {
     },
     {
       "section": "5.4 Bài tập nâng cao · Kiến trúc Sinh tồn (Survivability Architecture)",
-      "q": "Khi phân tích và thiết kế khả năng sinh tồn (Survivability) cho một hệ thống cơ sở hạ tầng trọng yếu (như mạng lưới cấp cứu y tế hoặc điều độ điện), những nguyên tắc kiến trúc nào sau đây là ĐÚNG? (Chọn nhiều đáp án đúng)",
+      "q": "Khi phân tích và thiết kế khả năng sinh tồn (Survivability) cho một hệ thống cơ sở hạ tầng trọng yếu (như mạng lưới cấp cứu y tế hoặc điều độ điện), nguyên tắc kiến trúc nào sau đây là SAI?",
       "options": [
         "Phải xác định rõ tập Dịch vụ thiết yếu (Essential Services) cần ưu tiên duy trì bằng mọi giá ngay cả khi các dịch vụ thứ yếu phải tạm ngưng.",
         "Tránh kiến trúc đơn nhất đồng nhất (monoculture) bằng đa dạng hóa công nghệ hoặc phân vùng cô lập lỗi (fault isolation zones) để một lỗ hổng đơn lẻ không đánh sập toàn hệ thống.",
@@ -1757,18 +1700,16 @@ window.QUIZ_SUBJECTS["CO3065"] = {
         "Ưu tiên giữ toàn bộ 100% tính năng phụ (như báo cáo thống kê, gợi ý AI) chạy ở mức tối đa trong lúc đang bị tấn công DDoS để người dùng không nhận ra sự cố."
       ],
       "key": [
-        0,
-        1,
-        2
+        3
       ],
       "source": "CO3065 · Bài tập nâng cao · Chương 5",
-      "why": "Phát biểu 0, 1 và 2 là các trụ cột của Survivability Engineering (Ellison/Sommerville): tập trung bảo vệ Essential Services (0), cô lập lỗi/đa dạng hóa tránh điểm lỗi chung (1), và suy giảm có kiểm soát kèm diễn tập thực tế (2). Phát biểu (3) sai vì cố giữ các tính năng phụ khi đang bị tấn công sẽ làm cạn kiệt tài nguyên của dịch vụ thiết yếu.",
+      "why": "Nguyên tắc sai là phương án chọn: cố giữ 100% tính năng phụ ở mức tối đa khi đang bị tấn công DDoS sẽ làm cạn kiệt tài nguyên của các dịch vụ thiết yếu (Essential Services). Ba phương án còn lại là các trụ cột chuẩn của Survivability Engineering.",
       "level": "advanced",
       "bloom": 4
     },
     {
       "section": "5.5 Bài tập nâng cao · Thực hành kỹ nghệ phục hồi trong hệ thống phân tán",
-      "q": "Nhóm kỹ sư SRE áp dụng Chaos Engineering (tiêm lỗi mạng/độ trễ có kiểm soát) vào môi trường staging/production của hệ thống thanh toán phân tán và phát hiện nhiều vấn đề tiềm ẩn. Những thực hành nào sau đây là ĐÚNG để tăng khả năng phục hồi? (Chọn nhiều đáp án đúng)",
+      "q": "Nhóm kỹ sư SRE áp dụng Chaos Engineering (tiêm lỗi mạng/độ trễ có kiểm soát) vào môi trường staging/production của hệ thống thanh toán phân tán. Thực hành nào sau đây là SAI?",
       "options": [
         "Khi cài đặt cơ chế thử lại (Retry), luôn kết hợp Exponential Backoff kèm Jitter (độ trễ ngẫu nhiên) để tránh bão thử lại (retry storm / thundering herd) làm sập hệ thống đang hồi phục.",
         "Các API thanh toán hỗ trợ retry bắt buộc phải thiết kế tính lũy đẳng (Idempotency) thông qua Idempotency Key để tránh trừ tiền khách hàng hai lần khi mạng chập chờn.",
@@ -1776,18 +1717,16 @@ window.QUIZ_SUBJECTS["CO3065"] = {
         "Chỉ nên thực hiện thử nghiệm Chaos Engineering trên máy lập trình viên, tuyệt đối không bao giờ thiết lập kịch bản đo lường trạng thái ổn định (steady-state hypothesis) hay giới hạn bán kính ảnh hưởng (blast radius)."
       ],
       "key": [
-        0,
-        1,
-        2
+        3
       ],
       "source": "CO3065 · Bài tập nâng cao · Chương 5",
-      "why": "Phát biểu 0, 1 và 2 là các thực hành chuẩn mực trong hệ thống phân tán chịu lỗi: Exponential Backoff + Jitter chống retry storm (0); Idempotency đảm bảo an toàn dữ liệu tài chính khi retry (1); Deadline propagation/timeout alignment ngăn công việc thừa ở tầng dưới (2). Phát biểu (3) sai vì Chaos Engineering chuẩn mực luôn định nghĩa steady-state hypothesis và kiểm soát chặt blast radius.",
+      "why": "Thực hành sai là phương án chọn: Chaos Engineering chuẩn mực luôn định nghĩa kịch bản đo lường trạng thái ổn định (steady-state hypothesis) và kiểm soát chặt bán kính ảnh hưởng (blast radius), chứ không chỉ chạy trên máy lập trình viên mà bỏ qua các rào chắn này. Ba thực hành còn lại về Exponential Backoff + Jitter, Idempotency và deadline propagation đều đúng.",
       "level": "advanced",
       "bloom": 5
     },
     {
       "section": "6.1 Nguyên lý Agile & Tuyên ngôn Agile",
-      "q": "Tuyên ngôn Agile (Agile Manifesto) đề cao bốn cặp giá trị nào sau đây? (Chọn nhiều đáp án)",
+      "q": "Phát biểu nào sau đây KHÔNG thuộc bốn cặp giá trị của Tuyên ngôn Agile (Agile Manifesto)?",
       "options": [
         "Quy trình nghiêm ngặt và tài liệu đặc tả cố định hơn phần mềm chạy được",
         "Cộng tác với khách hàng (Customer collaboration) hơn đàm phán hợp đồng, và Phản hồi với thay đổi (Responding to change) hơn bám sát kế hoạch",
@@ -1795,12 +1734,10 @@ window.QUIZ_SUBJECTS["CO3065"] = {
         "Cá nhân và sự tương tác (Individuals and interactions) hơn quy trình và công cụ"
       ],
       "key": [
-        1,
-        2,
-        3
+        0
       ],
       "source": "Ch3. Agile SW Dev.pptx (Slide 9)",
-      "why": "Slide 9 trích nguyên văn 4 cặp giá trị của Agile Manifesto (đề cao vế trái hơn vế phải, dù vẫn ghi nhận giá trị của vế phải).",
+      "why": "Tuyên ngôn Agile (Slide 9) đề cao 'Phần mềm chạy được hơn tài liệu đầy đủ chi tiết' và 'Cá nhân & sự tương tác hơn quy trình & công cụ', ngược lại với phương án chọn. Ba phương án còn lại trích đúng 4 cặp giá trị của Agile Manifesto.",
       "bloom": 1
     },
     {
@@ -1837,7 +1774,7 @@ window.QUIZ_SUBJECTS["CO3065"] = {
     },
     {
       "section": "6.2 Kỹ thuật phát triển Agile (XP)",
-      "q": "Trong Lập trình cực đoan (Extreme Programming – XP), phát biểu nào sau đây mô tả đúng về các thực hành cốt lõi của XP? (Chọn nhiều đáp án)",
+      "q": "Trong Lập trình cực đoan (Extreme Programming – XP), phát biểu nào sau đây là SAI khi mô tả về các thực hành cốt lõi của XP?",
       "options": [
         "Phát hành nhỏ và thường xuyên (small releases), xây dựng phiên bản mới nhiều lần mỗi ngày, mọi bài kiểm thử phải vượt qua mới chấp nhận bản build",
         "Tái cấu trúc mã liên tục (Refactoring) để giữ mã đơn giản, dễ hiểu và dễ thay đổi thay vì cố thiết kế trước cho mọi thay đổi tương lai",
@@ -1845,12 +1782,10 @@ window.QUIZ_SUBJECTS["CO3065"] = {
         "Cấm khách hàng tiếp xúc với nhóm phát triển trong suốt thời gian lập trình"
       ],
       "key": [
-        0,
-        1,
-        2
+        3
       ],
       "source": "Ch3. Agile SW Dev.pptx (Slide 13-17)",
-      "why": "Slide 13-17 mô tả 10 thực hành XP, trong đó bao gồm small releases, refactoring, pair programming, collective ownership, sustainable pace, CI, TDD và on-site customer (khách hàng làm việc trực tiếp cùng nhóm).",
+      "why": "XP đề cao thực hành 'On-site customer' (khách hàng làm việc trực tiếp cùng nhóm phát triển), hoàn toàn trái ngược với việc cấm khách hàng tiếp xúc. Ba phương án còn lại mô tả đúng các thực hành cốt lõi của XP (Slide 13-17).",
       "bloom": 2
     },
     {
@@ -1871,7 +1806,7 @@ window.QUIZ_SUBJECTS["CO3065"] = {
     },
     {
       "section": "6.2 Kỹ thuật phát triển Agile (XP)",
-      "q": "Những khó khăn thực tế nào thường gặp khi áp dụng Phát triển hướng kiểm thử (Test-first development / TDD)? (Chọn nhiều đáp án)",
+      "q": "Phát biểu nào sau đây KHÔNG phải là khó khăn thực tế khi áp dụng Phát triển hướng kiểm thử (Test-first development / TDD)?",
       "options": [
         "Không thể chạy lại các bài kiểm thử cũ một cách tự động bằng framework như JUnit",
         "Lập trình viên thường thích viết mã hơn viết kiểm thử nên dễ làm tắt, bỏ sót các trường hợp ngoại lệ",
@@ -1879,17 +1814,15 @@ window.QUIZ_SUBJECTS["CO3065"] = {
         "Khó đánh giá mức độ đầy đủ (completeness) của bộ kiểm thử dù số lượng ca kiểm thử có vẻ nhiều"
       ],
       "key": [
-        1,
-        2,
-        3
+        0
       ],
       "source": "Ch3. Agile SW Dev.pptx (Slide 26-30)",
-      "why": "Slide 30 liệt kê 3 vấn đề của test-first development: lập trình viên làm tắt bỏ sót ngoại lệ, khó viết tăng dần cho UI phức tạp và khó đánh giá độ phủ đầy đủ. Ngược lại, TDD tận dụng test automation (như JUnit) để chạy lại mọi kiểm thử cũ một cách tự động.",
+      "why": "TDD tận dụng mạnh mẽ tự động hóa kiểm thử (như JUnit) để chạy lại toàn bộ các bài kiểm thử cũ một cách tự động. Ba phương án còn lại đúng là 3 khó khăn của test-first development được nêu ở Slide 30.",
       "bloom": 2
     },
     {
       "section": "6.2 Kỹ thuật phát triển Agile (XP)",
-      "q": "Lợi ích nổi bật của Lập trình cặp (Pair programming) trong nhóm Agile là gì? (Chọn nhiều đáp án)",
+      "q": "Phát biểu nào sau đây KHÔNG phải là lợi ích thực tế của Lập trình cặp (Pair programming) trong nhóm Agile?",
       "options": [
         "Đóng vai trò như một quy trình duyệt mã không chính thức (informal review) vì mỗi dòng mã đều có hơn 1 người xem xét",
         "Khuyến khích tái cấu trúc mã (refactoring) vì cả nhóm cùng hưởng lợi từ mã nguồn sạch hơn",
@@ -1897,12 +1830,10 @@ window.QUIZ_SUBJECTS["CO3065"] = {
         "Luôn cắt giảm một nửa số giờ công lập trình cho mọi loại bài toán mà không cần giao tiếp"
       ],
       "key": [
-        0,
-        1,
-        2
+        3
       ],
       "source": "Ch3. Agile SW Dev.pptx (Slide 31-32)",
-      "why": "Slide 31-32 nêu rõ các lợi ích của Pair programming: informal review, common ownership, knowledge sharing giảm rủi ro nhân sự rời nhóm, và khuyến khích refactoring.",
+      "why": "Pair programming đòi hỏi hai người giao tiếp chặt chẽ và không cắt giảm một nửa số giờ công cho mọi bài toán. Slide 31-32 nêu rõ lợi ích thực tế của nó là informal review, khuyến khích refactoring, sở hữu mã tập thể và lan tỏa tri thức.",
       "bloom": 2
     },
     {
@@ -1971,7 +1902,7 @@ window.QUIZ_SUBJECTS["CO3065"] = {
     },
     {
       "section": "6.3 Quản trị dự án Agile & Scrum",
-      "q": "Trong một chu kỳ Sprint (thường kéo dài 2–4 tuần), các hoạt động chính diễn ra như thế nào? (Chọn nhiều đáp án)",
+      "q": "Trong một chu kỳ Sprint của Scrum (thường kéo dài 2–4 tuần), phát biểu nào sau đây là SAI?",
       "options": [
         "Cuối Sprint, kết quả hoàn thành được rà soát và trình bày cho các bên liên quan (Sprint Review) trước khi bắt đầu Sprint kế tiếp",
         "Nhóm phát triển tự tổ chức (self-organizing) để phát triển, đồng thời họp Daily Scrum ngắn mỗi ngày để chia sẻ tiến độ, vướng mắc và kế hoạch ngày tiếp theo",
@@ -1979,12 +1910,10 @@ window.QUIZ_SUBJECTS["CO3065"] = {
         "Trong lúc Sprint đang chạy, bất kỳ phòng ban nào bên ngoài cũng có thể tùy ý thay đổi trực tiếp yêu cầu với từng lập trình viên mà không qua ScrumMaster/PO"
       ],
       "key": [
-        0,
-        1,
-        2
+        3
       ],
       "source": "Ch3. Agile SW Dev.pptx (Slide 39-41) & Note.txt",
-      "why": "Slide 39-41 mô tả chu kỳ Sprint: chọn backlog → nhóm tự tổ chức phát triển (được ScrumMaster bảo vệ khỏi xao nhãng bên ngoài) + Daily Scrum → đánh giá cuối Sprint (Review).",
+      "why": "Trong khi Sprint đang chạy, nhóm phát triển được ScrumMaster bảo vệ khỏi các can thiệp và xao nhãng trực tiếp từ bên ngoài; thay đổi yêu cầu phải đi qua Product Owner và Product Backlog. Ba phát biểu còn lại mô tả đúng chu kỳ Sprint (Slide 39-41).",
       "bloom": 2
     },
     {
@@ -2005,7 +1934,7 @@ window.QUIZ_SUBJECTS["CO3065"] = {
     },
     {
       "section": "6.4 Mở rộng Agile (Scaling) & Thực tiễn hiện đại",
-      "q": "Những vấn đề thực tiễn nào khiến việc áp dụng Agile gặp khó khăn trong các tổ chức lớn và hệ thống tồn tại lâu dài? (Chọn nhiều đáp án)",
+      "q": "Phát biểu nào sau đây KHÔNG phải là vấn đề thực tiễn khiến việc áp dụng Agile gặp khó khăn trong các tổ chức lớn và hệ thống tồn tại lâu dài?",
       "options": [
         "Thiếu tài liệu sản phẩm và khó duy trì liên tục đội ngũ phát triển gốc gây khó khăn cho công tác bảo trì hệ thống vòng đời dài",
         "Hệ thống lớn thường là 'brownfield systems' (tích hợp nhiều hệ thống cũ), chịu ràng buộc quy định bên ngoài, có nhiều bên liên quan và nhóm phân tán nhiều múi giờ",
@@ -2013,12 +1942,10 @@ window.QUIZ_SUBJECTS["CO3065"] = {
         "Tính không chính thức của Agile mâu thuẫn với hợp đồng pháp lý truyền thống vốn yêu cầu đặc tả cố định đầu ra (thay vì trả tiền theo thời gian phát triển)"
       ],
       "key": [
-        0,
-        1,
-        3
+        2
       ],
       "source": "Ch3. Agile SW Dev.pptx (Slide 47-50, 58-59)",
-      "why": "Slide 47-50 và 58-59 phân tích đầy đủ 3 nhóm khó khăn: hợp đồng pháp lý (contractual issues), bảo trì thiếu tài liệu/đổi nhân sự, và đặc thù hệ thống lớn (brownfield, quy định, nhiều stakeholder, nhóm phân tán).",
+      "why": "Agile rất phù hợp và được áp dụng rộng rãi cho các ứng dụng web và di động. Ba phương án còn lại đều là các thách thức thực tiễn đối với tổ chức lớn/hệ thống vòng đời dài được phân tích ở Slide 47-50 và 58-59.",
       "bloom": 2
     },
     {
@@ -2123,7 +2050,7 @@ window.QUIZ_SUBJECTS["CO3065"] = {
     },
     {
       "section": "6.5 Bài tập nâng cao · CI/CD, TDD, Pair Programming & Quản trị AI-Assisted SDLC",
-      "q": "Khi mở rộng Agile kết hợp các thực hành kỹ nghệ hiện đại (CI/CD, TDD, Pair Programming) và công cụ lập trình hỗ trợ bởi AI (AI-Assisted SDLC) trong dự án phần mềm yêu cầu độ tin cậy cao, những nhận định nào sau đây là ĐÚNG? (Chọn nhiều đáp án đúng)",
+      "q": "Khi mở rộng Agile kết hợp các thực hành kỹ nghệ hiện đại (CI/CD, TDD, Pair Programming) và công cụ lập trình hỗ trợ bởi AI (AI-Assisted SDLC) trong dự án phần mềm yêu cầu độ tin cậy cao, nhận định nào sau đây là SAI?",
       "options": [
         "TDD (Test-Driven Development) và CI/CD giúp rút ngắn vòng phản hồi lỗi, ngăn lỗi hồi quy (regression) và duy trì khả năng phát hành liên tục ở tốc độ cao.",
         "Pair Programming làm giảm một phần sản lượng dòng mã thô ngắn hạn nhưng giúp cải thiện chất lượng thiết kế, giảm tỷ lệ lỗi lọt ra sản phẩm và lan tỏa tri thức hệ thống (giảm rủi ro 'bus factor').",
@@ -2131,12 +2058,10 @@ window.QUIZ_SUBJECTS["CO3065"] = {
         "Khi đã sử dụng trợ lý lập trình AI có độ chính xác cao, nhóm Agile có thể loại bỏ hoàn toàn bước duyệt mã (Code Review) và kiểm thử tự động để tăng gấp đôi Velocity."
       ],
       "key": [
-        0,
-        1,
-        2
+        3
       ],
       "source": "CO3065 · Bài tập nâng cao · Chương 6",
-      "why": "Phát biểu 0, 1 và 2 phản ánh đúng bản chất kỹ nghệ phần mềm hiện đại: CI/CD + TDD bảo vệ chất lượng ở tốc độ cao (0); Pair Programming đánh đổi nỗ lực ngắn hạn để giảm lỗi và tăng chia sẻ tri thức (1); mã do AI sinh ra mang tính xác suất nên bắt buộc phải có hàng rào kiểm chứng tất định và trách nhiệm giải trình của kỹ sư (2). Phát biểu (3) cực kỳ nguy hiểm đối với hệ thống tin cậy.",
+      "why": "Nhận định sai là phương án chọn: loại bỏ duyệt mã (Code Review) và kiểm thử tự động khi dùng AI là cực kỳ nguy hiểm với hệ thống tin cậy vì mã do AI sinh ra mang tính xác suất và có thể chứa lỗi tinh vi hoặc lỗ hổng bảo mật. Ba nhận định còn lại đều đúng.",
       "level": "advanced",
       "bloom": 5
     },
@@ -2222,7 +2147,7 @@ window.QUIZ_SUBJECTS["CO3065"] = {
     },
     {
       "section": "1.2 Hệ thống kỹ thuật – xã hội (STS)",
-      "q": "Phát biểu nào đúng về quản lý an toàn và chứng nhận? (Chọn nhiều đáp án)",
+      "q": "Phát biểu nào sau đây là SAI về quản lý an toàn và chứng nhận?",
       "options": [
         "Việc tuân thủ quy định áp dụng cho toàn hệ thống kỹ thuật – xã hội, không riêng phần mềm",
         "Để được chứng nhận, công ty phải lập hồ sơ an toàn chi tiết",
@@ -2230,12 +2155,10 @@ window.QUIZ_SUBJECTS["CO3065"] = {
         "Làm tài liệu để được chứng nhận có thể tốn kém ngang việc phát triển hệ thống"
       ],
       "key": [
-        0,
-        1,
-        3
+        2
       ],
       "source": "Ch10 Dependable systems.pdf (Slide 25)",
-      "why": "Cả ba ý đúng nằm ở slide 25. Cơ quan quản lý cần bằng chứng rằng quy định đã được tuân thủ, nên mã nguồn đã kiểm thử là chưa đủ.",
+      "why": "Cơ quan quản lý cần hồ sơ an toàn chi tiết chứng minh toàn bộ hệ thống kỹ thuật – xã hội tuân thủ quy định, nên chỉ nộp mã nguồn đã kiểm thử là chưa đủ. Ba phát biểu còn lại đều đúng theo Slide 25.",
       "bloom": 2
     },
     {
@@ -2352,7 +2275,7 @@ window.QUIZ_SUBJECTS["CO3065"] = {
     },
     {
       "section": "1.5 Phương pháp hình thức (Formal Methods)",
-      "q": "Lợi ích nào của đặc tả hình thức được nêu trong slide? (Chọn nhiều đáp án)",
+      "q": "Phương án nào sau đây KHÔNG phải là lợi ích của đặc tả hình thức được nêu trong slide?",
       "options": [
         "Có thể giảm chi phí kiểm thử nếu chương trình được kiểm chứng với đặc tả",
         "Có thể phân tích tự động để tìm chỗ thiếu và mâu thuẫn",
@@ -2360,17 +2283,15 @@ window.QUIZ_SUBJECTS["CO3065"] = {
         "Giúp khách hàng không chuyên đọc hiểu yêu cầu dễ dàng hơn"
       ],
       "key": [
-        0,
-        1,
-        2
+        3
       ],
       "source": "Ch10 Dependable systems.pdf (Slide 44)",
-      "why": "Cả ba lợi ích nằm ở slide 44. Phương án sai ngược với slide 45: chủ bài toán thường không hiểu đặc tả hình thức, nên không đánh giá được nó có đúng yêu cầu của mình không.",
+      "why": "Trái với phương án chọn, Slide 45 nêu rõ chủ bài toán/khách hàng thường không hiểu đặc tả hình thức nên khó đánh giá nó có đúng yêu cầu của mình hay không. Ba phương án còn lại là các lợi ích được nêu ở Slide 44.",
       "bloom": 2
     },
     {
       "section": "1.1 Khái niệm & Thuộc tính tin cậy",
-      "q": "Vì sao độ tin cậy của hệ thống lại quan trọng? (Chọn nhiều đáp án)",
+      "q": "Phát biểu nào sau đây là SAI khi giải thích vì sao độ tin cậy của hệ thống lại quan trọng?",
       "options": [
         "Hệ thống đáng tin cậy luôn rẻ hơn hệ thống thông thường",
         "Hỏng hóc có thể ảnh hưởng đến rất nhiều người",
@@ -2378,12 +2299,10 @@ window.QUIZ_SUBJECTS["CO3065"] = {
         "Mất thông tin có thể gây chi phí phục hồi rất cao"
       ],
       "key": [
-        1,
-        2,
-        3
+        0
       ],
       "source": "Ch10 Dependable systems.pdf (Slide 4)",
-      "why": "Slide 4 còn nêu chi phí hỏng hóc có thể rất cao nếu gây thiệt hại kinh tế hoặc vật chất. Ngược lại với phương án sai, hệ thống càng đáng tin cậy thì chi phí phát triển càng cao (slide 14).",
+      "why": "Ngược lại với phương án chọn, hệ thống càng đáng tin cậy thì chi phí phát triển và kiểm thử càng cao (Slide 14). Ba phương án còn lại đều là lý do giải thích tầm quan trọng của độ tin cậy theo Slide 4.",
       "bloom": 2
     },
     {
@@ -2452,7 +2371,7 @@ window.QUIZ_SUBJECTS["CO3065"] = {
     },
     {
       "section": "1.5 Phương pháp hình thức (Formal Methods)",
-      "q": "Hoạt động nào thuộc phương pháp hình thức? (Chọn nhiều đáp án)",
+      "q": "Hoạt động nào sau đây KHÔNG thuộc phương pháp hình thức (Formal Methods)?",
       "options": [
         "Đặc tả hình thức",
         "Phát triển bằng biến đổi (transformational development)",
@@ -2460,12 +2379,10 @@ window.QUIZ_SUBJECTS["CO3065"] = {
         "Kiểm chứng chương trình"
       ],
       "key": [
-        0,
-        1,
-        3
+        2
       ],
       "source": "Ch10 Dependable systems.pdf (Slide 40)",
-      "why": "Slide 40 nêu: đặc tả hình thức, phân tích và chứng minh đặc tả, phát triển bằng biến đổi, kiểm chứng chương trình. Tất cả dựa trên biểu diễn và phân tích toán học.",
+      "why": "Slide 40 nêu các hoạt động thuộc phương pháp hình thức gồm: đặc tả hình thức, phân tích và chứng minh đặc tả, phát triển bằng biến đổi và kiểm chứng chương trình (đều dựa trên biểu diễn và phân tích toán học). Kiểm thử chấp nhận với người dùng không phải hoạt động của phương pháp hình thức.",
       "bloom": 1
     },
     {
@@ -2614,7 +2531,7 @@ window.QUIZ_SUBJECTS["CO3065"] = {
     },
     {
       "section": "2.3 Yêu cầu độ tin cậy & Kiến trúc chịu lỗi",
-      "q": "Khi đặc tả yêu cầu độ tin cậy, cách làm nào được khuyến nghị? (Chọn nhiều đáp án)",
+      "q": "Khi đặc tả yêu cầu độ tin cậy, cách làm nào sau đây KHÔNG được khuyến nghị?",
       "options": [
         "Cân nhắc xem có thật sự cần độ tin cậy cao hay có cơ chế khác thay thế",
         "Đặt mức khác nhau cho từng loại hỏng hóc, hỏng hóc tốn kém thì xác suất phải thấp hơn",
@@ -2622,12 +2539,10 @@ window.QUIZ_SUBJECTS["CO3065"] = {
         "Đặt một mức cao nhất chung cho mọi dịch vụ để đặc tả đơn giản"
       ],
       "key": [
-        0,
-        1,
-        2
+        3
       ],
       "source": "Ch11 Reliability Engineering.pdf (Slide 26)",
-      "why": "Slide 26 nêu cả ba hướng dẫn đúng. Đặt mức cao nhất cho tất cả làm chi phí tăng rất mạnh mà không mang lại lợi ích tương xứng.",
+      "why": "Slide 26 khuyến nghị cân nhắc cơ chế thay thế và đặt mức độ tin cậy khác nhau cho từng loại hỏng hóc, từng loại dịch vụ. Đặt một mức cao nhất chung cho mọi dịch vụ làm chi phí tăng rất mạnh mà không mang lại lợi ích tương xứng.",
       "bloom": 2
     },
     {
@@ -2792,7 +2707,7 @@ window.QUIZ_SUBJECTS["CO3065"] = {
     },
     {
       "section": "2.4 Lập trình vì độ tin cậy (Dependable Programming)",
-      "q": "Ghép đúng cấu trúc dễ gây lỗi với vấn đề của nó. (Chọn nhiều đáp án)",
+      "q": "Cặp ghép nào giữa cấu trúc dễ gây lỗi và vấn đề của nó dưới đây là SAI?",
       "options": [
         "Số thực dấu phẩy động: thiếu chính xác, dẫn đến so sánh sai",
         "Kế thừa: làm bộ nhớ động bị rò rỉ khi chương trình chạy",
@@ -2800,12 +2715,10 @@ window.QUIZ_SUBJECTS["CO3065"] = {
         "Song song: lỗi thời điểm khó thấy do tương tác ngoài dự kiến"
       ],
       "key": [
-        0,
-        2,
-        3
+        1
       ],
       "source": "Ch11 Reliability Engineering.pdf (Slide 63, 64, 65)",
-      "why": "Vấn đề của kế thừa là mã không nằm tại một chỗ, nên khó hiểu và dễ có hành vi bất ngờ khi thay đổi (slide 64), không phải rò rỉ bộ nhớ.",
+      "why": "Vấn đề của kế thừa là mã nguồn phân tán không nằm tại một chỗ nên khó hiểu và dễ gây hành vi bất ngờ khi thay đổi (slide 64), không phải làm rò rỉ bộ nhớ động. Ba cặp ghép còn lại (số thực dấu phẩy động, đệ quy, song song) đều đúng.",
       "bloom": 2
     },
     {
@@ -2970,7 +2883,7 @@ window.QUIZ_SUBJECTS["CO3065"] = {
     },
     {
       "section": "2.3 Yêu cầu độ tin cậy & Kiến trúc chịu lỗi",
-      "q": "Lợi ích nào của việc đặc tả độ tin cậy bằng con số được nêu trong slide? (Chọn nhiều đáp án)",
+      "q": "Phát biểu nào sau đây KHÔNG phải là lợi ích của việc đặc tả độ tin cậy bằng con số được nêu trong slide?",
       "options": [
         "Cho biết khi nào có thể dừng kiểm thử",
         "Là bằng chứng khi cần cơ quan quản lý phê duyệt",
@@ -2978,12 +2891,10 @@ window.QUIZ_SUBJECTS["CO3065"] = {
         "Bảo đảm chương trình không còn lỗi lập trình nào"
       ],
       "key": [
-        0,
-        1,
-        2
+        3
       ],
       "source": "Ch11 Reliability Engineering.pdf (Slide 25)",
-      "why": "Slide 25 còn nêu lợi ích thứ tư: là phương tiện đánh giá các chiến lược thiết kế khác nhau. Đặc tả con số không tự loại bỏ lỗi.",
+      "why": "Slide 25 nêu 4 lợi ích của đặc tả độ tin cậy bằng con số: làm rõ nhu cầu các bên liên quan, đánh giá các chiến lược thiết kế, xác định khi nào có thể dừng kiểm thử, và làm bằng chứng cho cơ quan quản lý. Đặc tả bằng con số không tự loại bỏ hay bảo đảm chương trình không còn lỗi lập trình.",
       "bloom": 2
     },
     {
@@ -3388,7 +3299,7 @@ window.QUIZ_SUBJECTS["CO3065"] = {
     },
     {
       "section": "3.1 Khái niệm An toàn & Hệ thống an toàn tối quan trọng",
-      "q": "Hệ thống nào là ví dụ hệ thống an toàn tối quan trọng trong slide? (Chọn nhiều đáp án)",
+      "q": "Hệ thống nào sau đây KHÔNG phải là ví dụ về hệ thống an toàn tối quan trọng (safety-critical system) trong slide?",
       "options": [
         "Điều khiển phanh và động cơ ô tô",
         "Đặt vé xem phim trực tuyến",
@@ -3396,17 +3307,15 @@ window.QUIZ_SUBJECTS["CO3065"] = {
         "Điều khiển và giám sát trên máy bay"
       ],
       "key": [
-        0,
-        2,
-        3
+        1
       ],
       "source": "Ch12 Safety engineering.pdf (Slide 7)",
-      "why": "Slide 7: hệ thống mà hoạt động phải luôn an toàn, không bao giờ gây hại cho người hoặc môi trường.",
+      "why": "Slide 7 định nghĩa hệ thống an toàn tối quan trọng là hệ thống phải luôn vận hành an toàn, không gây hại cho người hoặc môi trường (như điều khiển phanh/động cơ ô tô, quy trình sản xuất hóa chất, điều khiển máy bay). Hệ thống đặt vé xem phim trực tuyến không thuộc nhóm này.",
       "bloom": 1
     },
     {
       "section": "3.2 Yêu cầu an toàn & Phân tích mối nguy",
-      "q": "Đặc điểm nào đúng với yêu cầu an toàn? (Chọn nhiều đáp án)",
+      "q": "Đặc điểm nào sau đây KHÔNG đúng với yêu cầu an toàn (safety requirements)?",
       "options": [
         "Có thể nêu tính năng bảo vệ trước hỏng hóc và tấn công từ bên ngoài",
         "Chỉ được nêu về tốc độ và giao diện của hệ thống",
@@ -3414,12 +3323,10 @@ window.QUIZ_SUBJECTS["CO3065"] = {
         "Có thể là yêu cầu \"không được\", nêu tình huống không bao giờ được xảy ra"
       ],
       "key": [
-        0,
-        2,
-        3
+        1
       ],
       "source": "Ch12 Safety engineering.pdf (Slide 14)",
-      "why": "Slide 14: mục tiêu là xác định yêu cầu bảo vệ để hỏng hóc không gây thương vong hay hại môi trường.",
+      "why": "Slide 14: mục tiêu của yêu cầu an toàn là xác định các yêu cầu bảo vệ (dạng \"không được\", kiểm tra/phục hồi, chống hỏng hóc và tấn công bên ngoài) để hỏng hóc không gây thương vong hay hại môi trường, chứ không phải chỉ nêu về tốc độ và giao diện.",
       "bloom": 2
     },
     {
@@ -3600,7 +3507,7 @@ window.QUIZ_SUBJECTS["CO3065"] = {
     },
     {
       "section": "4.2 Bảo mật trong tổ chức & Quản trị rủi ro",
-      "q": "Chính sách bảo mật của tổ chức nên có đặc điểm nào? (Chọn nhiều đáp án)",
+      "q": "Đặc điểm nào sau đây KHÔNG nên có ở chính sách bảo mật (security policy) của tổ chức?",
       "options": [
         "Là tài liệu kỹ thuật dài, mô tả chi tiết cấu hình từng máy chủ",
         "Nêu tài sản cần bảo vệ và mức bảo vệ tương ứng",
@@ -3608,12 +3515,10 @@ window.QUIZ_SUBJECTS["CO3065"] = {
         "Nêu chiến lược truy cập thông tin chung cho toàn tổ chức"
       ],
       "key": [
-        1,
-        2,
-        3
+        0
       ],
       "source": "Ch13 Security engineering.pdf (Slide 22, 24)",
-      "why": "Slide 22: mục đích của chính sách là để mọi người trong tổ chức hiểu về bảo mật, nên không nên dài và quá kỹ thuật. Chính sách còn nêu các thủ tục và công nghệ hiện có cần duy trì.",
+      "why": "Slide 22: mục đích của chính sách bảo mật là để mọi người trong tổ chức hiểu về bảo mật, nên cần ngắn gọn, không quá kỹ thuật; nó nêu tài sản cần bảo vệ, trách nhiệm các bên và chiến lược truy cập chung, không mô tả chi tiết cấu hình từng máy chủ.",
       "bloom": 2
     },
     {
@@ -3858,19 +3763,18 @@ window.QUIZ_SUBJECTS["CO3065"] = {
     },
     {
       "section": "4.5 Kiểm thử & Đảm bảo bảo mật",
-      "q": "Vì sao kiểm thử bảo mật khó hơn kiểm thử chức năng? (Chọn nhiều đáp án)",
+      "q": "Vì sao kiểm thử bảo mật thường khó hơn kiểm thử chức năng?",
       "options": [
-        "Yêu cầu bảo mật thường là điều \"không được xảy ra\" nên khó kiểm tra hết",
-        "Người tấn công thông minh, chủ động thử nghiệm để tìm lỗ hổng",
+        "Yêu cầu bảo mật thường là điều \"không được xảy ra\" nên khó kiểm tra hết, đồng thời kẻ tấn công thông minh và chủ động tìm lỗ hổng",
+        "Kiểm thử bảo mật không thể sử dụng bất kỳ công cụ phân tích hay kiểm thử tự động nào",
         "Kiểm thử bảo mật chỉ làm được sau khi hệ thống đã bị tấn công",
         "Yêu cầu bảo mật không bao giờ được viết ra trong tài liệu"
       ],
       "key": [
-        0,
-        1
+        0
       ],
       "source": "Ch13 Security engineering.pdf (Slide 68)",
-      "why": "Hai lý do ở slide 68. Muốn chứng minh \"không ai đọc được hồ sơ trái phép\" thì phải xét mọi đường tấn công, trong khi kiểm thử chức năng chỉ cần kiểm tra các hành vi đã nêu.",
+      "why": "Slide 68 nêu hai lý do chính khiến kiểm thử bảo mật khó hơn kiểm thử chức năng: yêu cầu bảo mật thường mang tính phủ định (\"không được xảy ra\") nên phải xét mọi đường tấn công, và kẻ tấn công thông minh, chủ động dò tìm lỗ hổng. Các phương án còn lại đều sai.",
       "bloom": 4
     },
     {
@@ -3971,7 +3875,7 @@ window.QUIZ_SUBJECTS["CO3065"] = {
     },
     {
       "section": "4.4 Thiết kế hệ thống bảo mật",
-      "q": "Ba quyết định thiết kế khi dùng COTS cho Mentcare là gì? (Chọn nhiều đáp án)",
+      "q": "Quyết định nào sau đây KHÔNG nằm trong ba quyết định thiết kế ban đầu khi dùng COTS cho hệ thống Mentcare?",
       "options": [
         "Kiến trúc client–server truy cập qua trình duyệt web",
         "Đăng nhập bằng tên và mật khẩu",
@@ -3979,29 +3883,26 @@ window.QUIZ_SUBJECTS["CO3065"] = {
         "Xác thực bằng dấu vân tay tại từng máy khách"
       ],
       "key": [
-        0,
-        1,
-        2
+        3
       ],
       "source": "Ch13 Security engineering.pdf (Slide 51)",
-      "why": "Slide 51 nêu ba quyết định, slide 52 chỉ ra lỗ hổng của từng quyết định, slide 53 đưa ra yêu cầu bảo mật tương ứng.",
+      "why": "Slide 51 nêu ba quyết định thiết kế khi dùng COTS cho Mentcare: kiến trúc client–server qua trình duyệt web, đăng nhập bằng tên và mật khẩu, và trình bày thông tin dưới dạng biểu mẫu web chỉnh sửa được. Xác thực bằng dấu vân tay không nằm trong ba quyết định này.",
       "bloom": 1
     },
     {
       "section": "4.4 Thiết kế hệ thống bảo mật",
-      "q": "Các hướng dẫn thiết kế bảo mật phục vụ hai mục đích nào? (Chọn nhiều đáp án)",
+      "q": "Các hướng dẫn thiết kế bảo mật (security design guidelines) phục vụ hai mục đích chính nào?",
       "options": [
-        "Quy định mức phạt cho người gây ra lỗ hổng",
-        "Nâng cao nhận thức về bảo mật trong nhóm",
-        "Làm cơ sở cho danh sách kiểm tra khi thẩm định hệ thống",
-        "Thay thế hoàn toàn việc kiểm thử bảo mật"
+        "Quy định mức phạt cho người gây ra lỗ hổng và phân bổ ngân sách bảo mật",
+        "Nâng cao nhận thức về bảo mật trong nhóm và làm cơ sở cho danh sách kiểm tra khi thẩm định hệ thống",
+        "Tự động sinh mã nguồn bảo mật và loại bỏ nhu cầu thiết kế kiến trúc",
+        "Thay thế hoàn toàn việc kiểm thử bảo mật và kiểm thử xâm nhập"
       ],
       "key": [
-        1,
-        2
+        1
       ],
       "source": "Ch13 Security engineering.pdf (Slide 59)",
-      "why": "Slide 59: hướng dẫn đúc kết thực hành tốt, giúp cân nhắc bảo mật khi ra quyết định thiết kế, và dùng làm checklist khi thẩm định.",
+      "why": "Slide 59 nêu rõ hai mục đích của hướng dẫn thiết kế bảo mật: nâng cao nhận thức về bảo mật để nhóm cân nhắc khi ra quyết định thiết kế, và làm cơ sở tạo danh sách kiểm tra (checklist) khi thẩm định hệ thống.",
       "bloom": 2
     },
     {
@@ -4230,19 +4131,18 @@ window.QUIZ_SUBJECTS["CO3065"] = {
     },
     {
       "section": "5.4 Thiết kế hệ thống phục hồi & Phân tích khả năng sống sót",
-      "q": "Với sự kiện \"máy khách nhiễm mã độc\" trong Mentcare, biện pháp nào thuộc nhóm nhận diện (recognition)? (Chọn nhiều đáp án)",
+      "q": "Với sự kiện \"máy khách nhiễm mã độc\" trong Mentcare, biện pháp nào thuộc nhóm nhận diện (recognition)?",
       "options": [
-        "Tự động quét mã độc khi khởi động",
+        "Tự động quét mã độc khi khởi động và có kênh để người dùng báo hành vi bất thường của máy",
         "Vô hiệu hóa cổng USB trên máy khách",
-        "Kênh để người dùng báo hành vi bất thường của máy",
-        "Hội thảo nâng cao nhận thức bảo mật"
+        "Cài đặt tường lửa và hạn chế quyền cài đặt phần mềm của người dùng",
+        "Tổ chức hội thảo nâng cao nhận thức bảo mật cho nhân viên"
       ],
       "key": [
-        0,
-        2
+        0
       ],
       "source": "Ch14 Resilience engineering.pdf (Slide 35)",
-      "why": "Nhận diện là phát hiện dấu hiệu. Vô hiệu hóa USB, hội thảo nhận thức, cài phần mềm bảo mật là kháng cự, vì chúng làm giảm khả năng bị nhiễm (slide 35).",
+      "why": "Theo slide 35, nhận diện (recognition) là phát hiện dấu hiệu hệ thống bị nhiễm mã độc, gồm tự động quét mã độc khi khởi động và kênh cho người dùng báo hành vi bất thường. Các biện pháp còn lại thuộc nhóm kháng cự (resistance) nhằm giảm khả năng bị nhiễm.",
       "bloom": 3
     },
     {
@@ -4311,7 +4211,7 @@ window.QUIZ_SUBJECTS["CO3065"] = {
     },
     {
       "section": "5.4 Thiết kế hệ thống phục hồi & Phân tích khả năng sống sót",
-      "q": "Đặc điểm nào đúng với hệ thống Mentcare? (Chọn nhiều đáp án)",
+      "q": "Đặc điểm nào sau đây KHÔNG đúng với hệ thống Mentcare?",
       "options": [
         "Tự kê đơn thuốc mà không cần bác sĩ",
         "Hỗ trợ nhân viên y tế điều trị bệnh nhân có vấn đề sức khỏe tâm thần",
@@ -4319,29 +4219,26 @@ window.QUIZ_SUBJECTS["CO3065"] = {
         "Dựa trên kiến trúc client–server"
       ],
       "key": [
-        1,
-        2,
-        3
+        0
       ],
       "source": "Ch14 Resilience engineering.pdf (Slide 30)",
-      "why": "Slide 30. Mentcare cung cấp thông tin và hồ sơ khám cho bác sĩ, điều dưỡng; quyết định điều trị vẫn thuộc về con người.",
+      "why": "Slide 30: Mentcare là hệ thống client–server hỗ trợ nhân viên y tế điều trị bệnh nhân sức khỏe tâm thần và đánh dấu bệnh nhân có thể nguy hiểm/tự gây hại. Mentcare chỉ cung cấp thông tin và hồ sơ khám, không tự kê đơn thuốc thay bác sĩ.",
       "bloom": 2
     },
     {
       "section": "5.4 Thiết kế hệ thống phục hồi & Phân tích khả năng sống sót",
-      "q": "Tài sản nào của Mentcare cần cho dịch vụ cảnh báo bệnh nhân có thể nguy hiểm? (Chọn nhiều đáp án)",
+      "q": "Cặp tài sản nào sau đây của Mentcare cần thiết cho dịch vụ cảnh báo bệnh nhân có thể nguy hiểm?",
       "options": [
-        "Bộ quy tắc xác định bệnh nhân có thể nguy hiểm",
-        "Trang tin công khai của bệnh viện",
-        "Phần mềm máy khách làm nổi bật các bệnh nhân đó",
-        "Máy in hóa đơn của phòng khám"
+        "Bộ quy tắc xác định bệnh nhân có thể nguy hiểm và phần mềm máy khách làm nổi bật các bệnh nhân đó",
+        "Trang tin công khai của bệnh viện và hệ thống quản lý bãi đỗ xe",
+        "Hệ thống chấm công nhân sự và phần mềm kế toán nội bộ",
+        "Máy in hóa đơn của phòng khám và bảng hiển thị số thứ tự thanh toán"
       ],
       "key": [
-        0,
-        2
+        0
       ],
       "source": "Ch14 Resilience engineering.pdf (Slide 33)",
-      "why": "Slide 33 liệt kê: CSDL bệnh nhân, máy chủ CSDL, mạng, máy tính của nhân viên, bộ quy tắc nhận biết bệnh nhân nguy hiểm, phần mềm hiển thị cảnh báo. CSDL và mạng cũng cần, nhưng không có trong các phương án.",
+      "why": "Slide 33 liệt kê các tài sản cần cho dịch vụ cảnh báo bệnh nhân nguy hiểm gồm: CSDL bệnh nhân, máy chủ CSDL, mạng, máy tính nhân viên, bộ quy tắc nhận biết bệnh nhân nguy hiểm và phần mềm máy khách hiển thị cảnh báo. Các phương án còn lại đều là tài sản không liên quan đến dịch vụ này.",
       "bloom": 3
     },
     {
@@ -4362,7 +4259,7 @@ window.QUIZ_SUBJECTS["CO3065"] = {
     },
     {
       "section": "6.1 Nguyên lý Agile & Tuyên ngôn Agile",
-      "q": "Đặc điểm nào đúng với phát triển phần mềm nhanh (rapid software development)? (Chọn nhiều đáp án)",
+      "q": "Đặc điểm nào sau đây KHÔNG đúng với phát triển phần mềm nhanh (rapid software development)?",
       "options": [
         "Hệ thống được phát triển thành chuỗi phiên bản có các bên liên quan đánh giá",
         "Mỗi phiên bản phải có bộ tài liệu thiết kế hoàn chỉnh trước khi viết mã",
@@ -4370,12 +4267,10 @@ window.QUIZ_SUBJECTS["CO3065"] = {
         "Dùng nhiều công cụ hỗ trợ, ví dụ kiểm thử tự động"
       ],
       "key": [
-        0,
-        2,
-        3
+        1
       ],
       "source": "Ch3. Agile SW Dev.pdf (Slide 3, 4)",
-      "why": "Slide 4 nêu ba ý đúng, cùng với bàn giao thường xuyên và tài liệu tối thiểu. Phương án còn lại là cách làm theo kế hoạch, trái với \"minimal documentation – focus on working code\".",
+      "why": "Slide 4 nêu các đặc điểm của phát triển phần mềm nhanh: đặc tả, thiết kế và hiện thực đan xen; phát triển theo chuỗi phiên bản có các bên liên quan đánh giá; dùng nhiều công cụ hỗ trợ và tài liệu tối thiểu. Yêu cầu bộ tài liệu thiết kế hoàn chỉnh trước khi viết mã thuộc cách làm theo kế hoạch (plan-driven).",
       "bloom": 2
     },
     {
@@ -4428,19 +4323,18 @@ window.QUIZ_SUBJECTS["CO3065"] = {
     },
     {
       "section": "6.1 Nguyên lý Agile & Tuyên ngôn Agile",
-      "q": "Agile đặc biệt phù hợp với loại dự án nào? (Chọn nhiều đáp án)",
+      "q": "Phương pháp Agile đặc biệt phù hợp với nhóm dự án nào sau đây?",
       "options": [
         "Hệ thống lớn do nhiều công ty ở nhiều nước cùng làm theo hợp đồng cố định",
-        "Phát triển hệ thống trong nội bộ tổ chức, khách hàng cam kết tham gia và ít ràng buộc bên ngoài",
-        "Công ty phần mềm làm sản phẩm cỡ nhỏ hoặc vừa để bán",
-        "Hệ thống an toàn tối quan trọng, phải có phân tích và chứng nhận đầy đủ trước"
+        "Sản phẩm cỡ nhỏ hoặc vừa để bán, hoặc hệ thống nội bộ tổ chức có khách hàng cam kết tham gia và ít ràng buộc bên ngoài",
+        "Hệ thống nhúng quy mô lớn đòi hỏi đặc tả hình thức toàn diện và khóa cứng yêu cầu ngay từ đầu",
+        "Hệ thống an toàn tối quan trọng, phải có phân tích và chứng nhận đầy đủ trước khi triển khai"
       ],
       "key": [
-        1,
-        2
+        1
       ],
       "source": "Ch3. Agile SW Dev.pdf (Slide 11)",
-      "why": "Hai ý đúng nằm ở slide 11. Hệ thống phải chứng nhận hoặc phân tán nhiều tổ chức thường cần thêm yếu tố theo kế hoạch, nên agile thuần túy khó áp dụng.",
+      "why": "Slide 11 nêu hai loại dự án Agile phù hợp nhất: sản phẩm cỡ nhỏ/vừa để bán và hệ thống phát triển nội bộ tổ chức có khách hàng cam kết tham gia, ít ràng buộc bên ngoài. Các hệ thống an toàn tối quan trọng, khóa cứng yêu cầu hay phân tán nhiều tổ chức thường cần cách tiếp cận theo kế hoạch.",
       "bloom": 2
     },
     {
@@ -4541,7 +4435,7 @@ window.QUIZ_SUBJECTS["CO3065"] = {
     },
     {
       "section": "6.2 Kỹ thuật phát triển Agile (XP)",
-      "q": "Việc nào là ví dụ đúng của tái cấu trúc (refactoring)? (Chọn nhiều đáp án)",
+      "q": "Việc làm nào sau đây KHÔNG phải là tái cấu trúc mã nguồn (refactoring)?",
       "options": [
         "Thêm chức năng xuất báo cáo mà khách hàng vừa yêu cầu",
         "Đổi tên thuộc tính và phương thức cho dễ hiểu hơn",
@@ -4549,12 +4443,10 @@ window.QUIZ_SUBJECTS["CO3065"] = {
         "Tổ chức lại cây kế thừa để bỏ mã trùng lặp"
       ],
       "key": [
-        1,
-        2,
-        3
+        0
       ],
       "source": "Ch3. Agile SW Dev.pdf (Slide 23, 24)",
-      "why": "Slide 24 nêu ba ví dụ đúng này. Tái cấu trúc cải thiện cấu trúc bên trong mà không đổi hành vi bên ngoài, nên thêm chức năng mới không phải là tái cấu trúc.",
+      "why": "Slide 23–24: tái cấu trúc (refactoring) là cải thiện cấu trúc bên trong của mã (như đổi tên cho dễ hiểu, thay mã tự viết bằng hàm thư viện, tổ chức lại cây kế thừa để bỏ mã trùng lặp) mà không thay đổi hành vi bên ngoài. Thêm chức năng xuất báo cáo mới làm thay đổi hành vi hệ thống nên không phải refactoring.",
       "bloom": 3
     },
     {
@@ -4575,7 +4467,7 @@ window.QUIZ_SUBJECTS["CO3065"] = {
     },
     {
       "section": "6.2 Kỹ thuật phát triển Agile (XP)",
-      "q": "Những đặc điểm nào thuộc về kiểm thử trong XP? (Chọn nhiều đáp án)",
+      "q": "Đặc điểm nào sau đây KHÔNG thuộc về kiểm thử trong Extreme Programming (XP)?",
       "options": [
         "Người dùng tham gia viết và thẩm định kiểm thử",
         "Phát triển kiểm thử tăng dần từ kịch bản",
@@ -4583,12 +4475,10 @@ window.QUIZ_SUBJECTS["CO3065"] = {
         "Viết kiểm thử trước khi viết mã"
       ],
       "key": [
-        0,
-        1,
-        3
+        2
       ],
       "source": "Ch3. Agile SW Dev.pdf (Slide 25)",
-      "why": "Đặc điểm thứ tư ở slide 25 là dùng bộ chạy kiểm thử tự động để chạy toàn bộ kiểm thử mỗi lần có bản phát hành mới, trái với \"thủ công một lần\".",
+      "why": "Slide 25 nêu 4 đặc điểm kiểm thử trong XP: viết kiểm thử trước khi viết mã, phát triển kiểm thử tăng dần từ kịch bản, người dùng tham gia viết/thẩm định kiểm thử, và dùng bộ chạy kiểm thử tự động cho mỗi bản phát hành — trái ngược với việc chỉ chạy kiểm thử thủ công một lần trước khi phát hành.",
       "bloom": 1
     },
     {
@@ -4673,7 +4563,7 @@ window.QUIZ_SUBJECTS["CO3065"] = {
     },
     {
       "section": "6.3 Quản trị dự án Agile & Scrum",
-      "q": "Lợi ích nào của Scrum được nêu trong slide? (Chọn nhiều đáp án)",
+      "q": "Phát biểu nào sau đây KHÔNG phải là lợi ích của Scrum được nêu trong slide?",
       "options": [
         "Sản phẩm được chia thành các phần dễ quản lý và dễ hiểu",
         "Khách hàng thấy các phần được giao đúng hạn và phản hồi về cách chúng hoạt động",
@@ -4681,12 +4571,10 @@ window.QUIZ_SUBJECTS["CO3065"] = {
         "Yêu cầu chưa ổn định không làm công việc bị đình trệ"
       ],
       "key": [
-        0,
-        1,
-        3
+        2
       ],
       "source": "Ch3. Agile SW Dev.pdf (Slide 42)",
-      "why": "Slide 42 còn nêu: cả nhóm nhìn thấy mọi thứ nên giao tiếp tốt hơn, và tạo được niềm tin giữa khách hàng với nhóm. Phương án còn lại trái với ý này.",
+      "why": "Slide 42 nêu các lợi ích của Scrum gồm: chia sản phẩm thành phần dễ quản lý, yêu cầu chưa ổn định không làm đình trệ, khách hàng thấy phần bàn giao đúng hạn để phản hồi, và cả nhóm nhìn thấy mọi thứ nên giao tiếp tốt hơn. Việc không cần giao tiếp trái ngược hoàn toàn với tinh thần Scrum.",
       "bloom": 2
     },
     {
@@ -4723,19 +4611,18 @@ window.QUIZ_SUBJECTS["CO3065"] = {
     },
     {
       "section": "6.4 Mở rộng Agile (Scaling) & Thực tiễn hiện đại",
-      "q": "Vấn đề nào thường gặp khi bảo trì hệ thống phát triển theo agile? (Chọn nhiều đáp án)",
+      "q": "Vấn đề nào sau đây thường gặp khi bảo trì hệ thống phát triển theo Agile?",
       "options": [
-        "Hệ thống agile không có kiểm thử để chạy lại khi sửa",
-        "Mã nguồn agile không thể sửa sau khi đã phát hành",
-        "Khó giữ khách hàng tiếp tục tham gia và giữ nhóm phát triển ổn định",
-        "Thiếu tài liệu về sản phẩm"
+        "Hệ thống Agile không có bộ kiểm thử để chạy lại khi sửa lỗi",
+        "Mã nguồn Agile không thể chỉnh sửa sau khi đã phát hành",
+        "Thiếu tài liệu sản phẩm, khó giữ khách hàng tiếp tục tham gia và khó duy trì sự ổn định của nhóm phát triển",
+        "Không thể áp dụng kiểm thử tự động trong giai đoạn bảo trì"
       ],
       "key": [
-        2,
-        3
+        2
       ],
       "source": "Ch3. Agile SW Dev.pdf (Slide 50)",
-      "why": "Slide 50 nêu ba vấn đề: thiếu tài liệu sản phẩm, giữ khách hàng tham gia, giữ sự liên tục của nhóm. Agile dựa nhiều vào hiểu biết của nhóm, nên khi nhóm tan rã thì mất kiến thức. Agile thường có nhiều kiểm thử tự động để chạy lại khi sửa.",
+      "why": "Slide 50 nêu ba vấn đề chính khi bảo trì hệ thống Agile: thiếu tài liệu sản phẩm, khó giữ khách hàng tiếp tục tham gia và khó giữ sự liên tục của nhóm (nhóm tan rã dẫn đến mất kiến thức). Các phương án còn lại sai vì hệ thống Agile thường có bộ kiểm thử tự động tốt và vẫn sửa đổi, bảo trì được.",
       "bloom": 2
     },
     {
@@ -4772,7 +4659,7 @@ window.QUIZ_SUBJECTS["CO3065"] = {
     },
     {
       "section": "6.4 Mở rộng Agile (Scaling) & Thực tiễn hiện đại",
-      "q": "Yếu tố nào có trong hình các yếu tố của hệ thống phần mềm lớn? (Chọn nhiều đáp án)",
+      "q": "Yếu tố nào sau đây KHÔNG phải là đặc trưng của hệ thống phần mềm lớn (large software systems) trong slide?",
       "options": [
         "Nhiều bên liên quan khác nhau",
         "Yêu cầu luôn cố định trong suốt dự án",
@@ -4780,12 +4667,10 @@ window.QUIZ_SUBJECTS["CO3065"] = {
         "Thời gian mua sắm và phát triển kéo dài"
       ],
       "key": [
-        0,
-        2,
-        3
+        1
       ],
       "source": "Ch3. Agile SW Dev.pdf (Slide 58, 60)",
-      "why": "Slide 60 gồm: hệ của các hệ thống, brownfield, các bên liên quan đa dạng, ràng buộc quy định, cấu hình hệ thống, mua sắm kéo dài. Chính vì kéo dài nên yêu cầu và nhân sự dễ thay đổi, không \"cố định\".",
+      "why": "Slide 60 liệt kê các đặc trưng của hệ thống phần mềm lớn gồm: nhiều bên liên quan khác nhau, phát triển trên nền hệ thống có sẵn (brownfield), thời gian mua sắm/phát triển kéo dài, ràng buộc quy định, cấu hình hệ thống. Do thời gian kéo dài nên yêu cầu thường xuyên thay đổi chứ không cố định.",
       "bloom": 1
     },
     {
@@ -4806,7 +4691,7 @@ window.QUIZ_SUBJECTS["CO3065"] = {
     },
     {
       "section": "6.4 Mở rộng Agile (Scaling) & Thực tiễn hiện đại",
-      "q": "Phát biểu nào đúng khi mở rộng agile cho hệ thống lớn? (Chọn nhiều đáp án)",
+      "q": "Phát biểu nào sau đây là SAI khi mở rộng Agile cho các hệ thống lớn?",
       "options": [
         "Cần có cơ chế giao tiếp giữa các nhóm",
         "Không thể chỉ có một Product Owner hoặc một đại diện khách hàng",
@@ -4814,12 +4699,10 @@ window.QUIZ_SUBJECTS["CO3065"] = {
         "Không thể chỉ tập trung vào mã, cần thiết kế và tài liệu trước nhiều hơn"
       ],
       "key": [
-        0,
-        1,
-        3
+        2
       ],
       "source": "Ch3. Agile SW Dev.pdf (Slide 62)",
-      "why": "Slide 62: với hệ thống lớn, tích hợp toàn bộ sau mỗi lần đưa mã lên là gần như bất khả thi, nhưng vẫn cần build thường xuyên và phát hành đều đặn.",
+      "why": "Slide 62: khi mở rộng Agile cho hệ thống lớn, cần cơ chế giao tiếp giữa các nhóm, nhiều Product Owner/đại diện khách hàng, và thiết kế/tài liệu trước nhiều hơn. Việc tích hợp liên tục toàn bộ hệ thống mỗi khi có người đưa mã lên là gần như bất khả thi ở quy mô lớn (chỉ build thường xuyên và phát hành đều đặn).",
       "bloom": 2
     },
     {
@@ -4840,7 +4723,7 @@ window.QUIZ_SUBJECTS["CO3065"] = {
     },
     {
       "section": "6.4 Mở rộng Agile (Scaling) & Thực tiễn hiện đại",
-      "q": "Vì sao khó đưa agile vào các công ty lớn? (Chọn nhiều đáp án)",
+      "q": "Yếu tố nào sau đây KHÔNG phải là lý do gây khó khăn khi đưa Agile vào các công ty lớn theo slide?",
       "options": [
         "Quản lý chưa có kinh nghiệm agile ngại rủi ro",
         "Năng lực thành viên chênh lệch lớn và có thể có sức ì văn hóa",
@@ -4848,12 +4731,10 @@ window.QUIZ_SUBJECTS["CO3065"] = {
         "Quy trình và tiêu chuẩn chất lượng quan liêu, khó hợp với agile"
       ],
       "key": [
-        0,
-        1,
-        3
+        2
       ],
       "source": "Ch3. Agile SW Dev.pdf (Slide 64)",
-      "why": "Slide 64 nêu ba lý do đúng. Thiếu khách hàng để thử nghiệm không có trong slide và cũng không phải vấn đề của công ty lớn.",
+      "why": "Slide 64 nêu các rào cản khi áp dụng Agile tại công ty lớn gồm: quản lý chưa có kinh nghiệm ngại rủi ro, năng lực thành viên chênh lệch lớn kèm sức ì văn hóa, và quy trình/tiêu chuẩn chất lượng quan liêu. Việc thiếu khách hàng thử nghiệm không phải là lý do được nêu.",
       "bloom": 4
     },
     {
@@ -4938,7 +4819,7 @@ window.QUIZ_SUBJECTS["CO3065"] = {
     },
     {
       "section": "6.4 Mở rộng Agile (Scaling) & Thực tiễn hiện đại",
-      "q": "Câu hỏi nào liên quan đến nhóm và tổ chức khi chọn giữa agile và theo kế hoạch? (Chọn nhiều đáp án)",
+      "q": "Câu hỏi nào sau đây KHÔNG liên quan đến yếu tố nhóm và tổ chức khi lựa chọn giữa Agile và phát triển theo kế hoạch?",
       "options": [
         "Phần mềm sẽ dùng phông chữ nào trên giao diện",
         "Tổ chức có thói quen viết đặc tả chi tiết không",
@@ -4946,12 +4827,10 @@ window.QUIZ_SUBJECTS["CO3065"] = {
         "Đại diện khách hàng có sẵn để phản hồi về từng phần không"
       ],
       "key": [
-        1,
-        2,
-        3
+        0
       ],
       "source": "Ch3. Agile SW Dev.pdf (Slide 56, 57)",
-      "why": "Slide 56 (nhóm): năng lực, cách tổ chức, công cụ hỗ trợ. Slide 57 (tổ chức): văn hóa theo kế hoạch, thói quen viết đặc tả, khách hàng phản hồi, mức phù hợp với văn hóa tài liệu.",
+      "why": "Slide 56–57 xét các yếu tố nhóm và tổ chức như thói quen viết đặc tả chi tiết, mức độ phân tán của nhóm, và sự sẵn sàng phản hồi của đại diện khách hàng. Việc chọn phông chữ giao diện là chi tiết thiết kế UI, không liên quan đến quyết định chọn quy trình.",
       "bloom": 4
     },
     {
@@ -5068,7 +4947,7 @@ window.QUIZ_SUBJECTS["CO3065"] = {
     },
     {
       "section": "7.1 Quy trình & Mô hình quy trình phần mềm",
-      "q": "Những lợi ích nào của phát triển tăng dần (incremental development) là đúng? (Chọn nhiều đáp án)",
+      "q": "Phát biểu nào sau đây KHÔNG phải là lợi ích của phát triển tăng dần (incremental development)?",
       "options": [
         "Dễ lấy phản hồi của khách hàng về phần việc đã làm",
         "Có thể bàn giao và triển khai phần mềm hữu ích sớm hơn",
@@ -5076,12 +4955,10 @@ window.QUIZ_SUBJECTS["CO3065"] = {
         "Giảm chi phí đáp ứng khi yêu cầu của khách hàng thay đổi"
       ],
       "key": [
-        0,
-        1,
-        3
+        2
       ],
       "source": "Ch2 SW Processes.pdf (Slide 12)",
-      "why": "Ba lợi ích ở slide 12: thay đổi rẻ hơn, dễ lấy phản hồi, bàn giao sớm hơn. Phương án còn lại ngược với thực tế: thêm dần tính năng mà không tái cấu trúc sẽ làm cấu trúc xuống cấp (slide 13).",
+      "why": "Slide 12 nêu 3 lợi ích của phát triển tăng dần: giảm chi phí đáp ứng thay đổi yêu cầu, dễ lấy phản hồi khách hàng và bàn giao sớm phần mềm hữu ích. Trái lại, thêm dần tính năng mà không tái cấu trúc sẽ làm cấu trúc hệ thống xuống cấp theo thời gian (slide 13).",
       "bloom": 2
     },
     {
@@ -5550,7 +5427,7 @@ window.QUIZ_SUBJECTS["CO3065"] = {
     },
     {
       "section": "7.3 Ứng phó với thay đổi: Bản mẫu & Bàn giao tăng dần",
-      "q": "Lợi ích nào của bản mẫu được nêu trong slide? (Chọn nhiều đáp án)",
+      "q": "Phát biểu nào sau đây KHÔNG phải là lợi ích của việc dùng bản mẫu (prototyping) được nêu trong slide?",
       "options": [
         "Chất lượng thiết kế tốt hơn",
         "Sát nhu cầu thật của người dùng hơn",
@@ -5558,12 +5435,10 @@ window.QUIZ_SUBJECTS["CO3065"] = {
         "Hệ thống dễ dùng hơn"
       ],
       "key": [
-        0,
-        1,
-        3
+        2
       ],
       "source": "Ch2 SW Processes.pdf (Slide 38)",
-      "why": "Slide 38 còn nêu dễ bảo trì hơn và giảm công sức phát triển. Bản mẫu không thay thế kiểm thử.",
+      "why": "Slide 38 nêu các lợi ích của bản mẫu: hệ thống dễ dùng hơn, sát nhu cầu thật của người dùng hơn, chất lượng thiết kế tốt hơn, dễ bảo trì hơn và giảm công sức phát triển. Bản mẫu không thay thế việc kiểm thử hệ thống.",
       "bloom": 1
     },
     {
@@ -5680,7 +5555,7 @@ window.QUIZ_SUBJECTS["CO3065"] = {
     },
     {
       "section": "8.1 Lợi ích, vấn đề & bức tranh tái sử dụng",
-      "q": "Ghép đúng cách tiếp cận tái sử dụng với mô tả. (Chọn nhiều đáp án)",
+      "q": "Cặp ghép nào giữa cách tiếp cận tái sử dụng và mô tả của nó dưới đây là SAI?",
       "options": [
         "Bọc hệ thống cũ: định nghĩa các giao diện để truy cập hệ thống cũ",
         "Phát triển hướng khía cạnh: đan thành phần dùng chung vào nhiều chỗ khi biên dịch",
@@ -5688,12 +5563,10 @@ window.QUIZ_SUBJECTS["CO3065"] = {
         "Kỹ nghệ hướng mô hình: sinh mã từ các mô hình miền"
       ],
       "key": [
-        0,
-        1,
-        3
+        2
       ],
       "source": "ASE_Chap6 - Software reuse.pdf (Slide 12, 13, 14)",
-      "why": "Liên kết dịch vụ dùng chung là hệ thống hướng dịch vụ (service-oriented). Bộ sinh chương trình chứa kiến thức về một loại ứng dụng và sinh hệ thống từ mô hình do người dùng cung cấp.",
+      "why": "Liên kết các dịch vụ do bên ngoài cung cấp là mô tả của hệ thống hướng dịch vụ (service-oriented systems), không phải bộ sinh chương trình. Bộ sinh chương trình (program generators) chứa kiến thức miền ứng dụng và sinh hệ thống từ mô hình do người dùng cung cấp (slide 12–14).",
       "bloom": 3
     },
     {
@@ -5762,7 +5635,7 @@ window.QUIZ_SUBJECTS["CO3065"] = {
     },
     {
       "section": "8.2 Khung ứng dụng (Application Frameworks)",
-      "q": "Tính năng nào thường có trong khung ứng dụng web (WAF)? (Chọn nhiều đáp án)",
+      "q": "Tính năng nào sau đây KHÔNG thường có sẵn trong khung ứng dụng web (Web Application Framework - WAF)?",
       "options": [
         "Xác thực người dùng và kiểm soát truy cập",
         "Giao diện trừu tượng tới nhiều loại CSDL",
@@ -5770,12 +5643,10 @@ window.QUIZ_SUBJECTS["CO3065"] = {
         "Tự động lập hồ sơ an toàn cho hệ thống"
       ],
       "key": [
-        0,
-        1,
-        2
+        3
       ],
       "source": "ASE_Chap6 - Software reuse.pdf (Slide 22)",
-      "why": "Slide 22: bảo mật, trang web động, hỗ trợ CSDL, quản lý phiên, tương tác người dùng (AJAX). Hồ sơ an toàn không liên quan đến WAF.",
+      "why": "Slide 22 nêu các tính năng phổ biến của WAF gồm: bảo mật (xác thực, kiểm soát truy cập), trang web động, giao diện trừu tượng tới CSDL, quản lý phiên và hỗ trợ tương tác người dùng (AJAX). WAF không có tính năng tự động lập hồ sơ an toàn (safety case).",
       "bloom": 1
     },
     {
@@ -5844,19 +5715,18 @@ window.QUIZ_SUBJECTS["CO3065"] = {
     },
     {
       "section": "8.3 Dòng sản phẩm phần mềm (Software Product Lines)",
-      "q": "Điểm khác nhau nào giữa application framework và dòng sản phẩm phần mềm là đúng? (Chọn nhiều đáp án)",
+      "q": "Điểm khác nhau nào sau đây giữa khung ứng dụng (application framework) và dòng sản phẩm phần mềm (software product line) là ĐÚNG?",
       "options": [
-        "Framework dựa vào đặc tính hướng đối tượng, dòng sản phẩm thì không bắt buộc",
-        "Framework luôn thuộc một công ty, dòng sản phẩm luôn là mã nguồn mở",
-        "Framework chỉ điều khiển thiết bị, dòng sản phẩm chỉ dùng cho trang web",
-        "Framework hỗ trợ kỹ thuật là chính, dòng sản phẩm chứa kiến thức miền và nền tảng"
+        "Framework dựa vào đặc tính hướng đối tượng và tập trung hỗ trợ kỹ thuật, còn dòng sản phẩm không bắt buộc hướng đối tượng và chứa kiến thức miền cùng nền tảng",
+        "Framework luôn thuộc sở hữu một công ty duy nhất, còn dòng sản phẩm luôn là phần mềm mã nguồn mở",
+        "Framework chỉ dùng để điều khiển thiết bị phần cứng, còn dòng sản phẩm chỉ dùng cho ứng dụng web",
+        "Framework không cho phép mở rộng mã nguồn, còn dòng sản phẩm bắt buộc viết lại hoàn toàn cho từng khách hàng"
       ],
       "key": [
-        0,
-        3
+        0
       ],
       "source": "ASE_Chap6 - Software reuse.pdf (Slide 30)",
-      "why": "Slide 30: dòng sản phẩm thường dùng điều khiển thiết bị và thường thuộc cùng một tổ chức. Hai phương án sai đã đảo ngược các ý này.",
+      "why": "Slide 30 nêu rõ: application framework dựa trên hướng đối tượng và thiên về hỗ trợ kỹ thuật tổng quát; trong khi dòng sản phẩm phần mềm không bắt buộc hướng đối tượng, chứa kiến thức miền và nền tảng, thường dùng trong điều khiển thiết bị và thường thuộc cùng một tổ chức.",
       "bloom": 4
     },
     {
@@ -5941,7 +5811,7 @@ window.QUIZ_SUBJECTS["CO3065"] = {
     },
     {
       "section": "8.4 Tái sử dụng hệ thống ứng dụng (COTS, ERP)",
-      "q": "Nhận định nào về tái sử dụng hệ thống ứng dụng có sẵn là đúng? (Chọn nhiều đáp án)",
+      "q": "Nhận định nào sau đây là SAI về tái sử dụng hệ thống ứng dụng có sẵn (COTS/ERP)?",
       "options": [
         "Yêu cầu thường phải thay đổi theo cách làm việc của sản phẩm",
         "Triển khai nhanh hơn và dễ đánh giá vì thấy được chức năng có sẵn",
@@ -5949,12 +5819,10 @@ window.QUIZ_SUBJECTS["CO3065"] = {
         "Mọi giả định của sản phẩm đều có thể đổi dễ dàng qua cấu hình"
       ],
       "key": [
-        0,
-        1,
-        2
+        3
       ],
       "source": "ASE_Chap6 - Software reuse.pdf (Slide 43, 44)",
-      "why": "Slide 44: sản phẩm có thể dựa trên các giả định gần như không thể thay đổi. Ví dụ: phần mềm học phí giả định mỗi sinh viên chỉ học một ngành.",
+      "why": "Slide 43–44: khi tái sử dụng ứng dụng có sẵn, triển khai thường nhanh hơn nhưng yêu cầu phải điều chỉnh theo sản phẩm và nhà cung cấp kiểm soát tiến hóa. Đặc biệt, sản phẩm có thể dựa trên các giả định ngầm gần như không thể thay đổi qua cấu hình (ví dụ phần mềm học phí giả định mỗi sinh viên chỉ học một ngành).",
       "bloom": 2
     },
     {
@@ -5975,7 +5843,7 @@ window.QUIZ_SUBJECTS["CO3065"] = {
     },
     {
       "section": "8.4 Tái sử dụng hệ thống ứng dụng (COTS, ERP)",
-      "q": "Kiến trúc hệ thống ERP gồm những phần nào? (Chọn nhiều đáp án)",
+      "q": "Thành phần nào sau đây KHÔNG thuộc kiến trúc tiêu chuẩn của một hệ thống ERP?",
       "options": [
         "Quy trình nghiệp vụ gắn với từng mô-đun",
         "Một CSDL chung và bộ quy tắc nghiệp vụ",
@@ -5983,12 +5851,10 @@ window.QUIZ_SUBJECTS["CO3065"] = {
         "Một CSDL riêng, tách biệt cho mỗi mô-đun"
       ],
       "key": [
-        0,
-        1,
-        2
+        3
       ],
       "source": "ASE_Chap6 - Software reuse.pdf (Slide 48, 49)",
-      "why": "Slide 49: CSDL chung lưu thông tin của mọi chức năng, và quy tắc nghiệp vụ áp dụng cho mọi dữ liệu trong đó. CSDL chung chính là điểm giúp các mô-đun nhất quán.",
+      "why": "Slide 48–49: kiến trúc ERP gồm các mô-đun chức năng nghiệp vụ, quy trình nghiệp vụ gắn với từng mô-đun, bộ quy tắc nghiệp vụ và một cơ sở dữ liệu dùng chung để đảm bảo dữ liệu nhất quán, không phải mỗi mô-đun một CSDL riêng tách biệt.",
       "bloom": 1
     },
     {
@@ -6153,7 +6019,7 @@ window.QUIZ_SUBJECTS["CO3065"] = {
     },
     {
       "section": "9.1 Khái niệm & Độ phức tạp của hệ của các hệ thống (SoS)",
-      "q": "Đặc tính nào thuộc các đặc tính thiết yếu của SoS? (Chọn nhiều đáp án)",
+      "q": "Đặc tính nào sau đây KHÔNG thuộc các đặc tính thiết yếu của Hệ của các hệ thống (System of Systems - SoS)?",
       "options": [
         "Phát triển tiến hóa",
         "Phân tán địa lý",
@@ -6161,12 +6027,10 @@ window.QUIZ_SUBJECTS["CO3065"] = {
         "Độc lập về vận hành"
       ],
       "key": [
-        0,
-        1,
-        3
+        2
       ],
       "source": "ASE_Chap7.pdf (Slide 5)",
-      "why": "Bảy đặc tính ở slide 5: độc lập vận hành, độc lập quản lý, phát triển tiến hóa, tính nổi trội, phân tán địa lý, nhiều dữ liệu, không đồng nhất. \"Một chủ sở hữu\" trái với độc lập quản lý.",
+      "why": "Slide 5 liệt kê 7 đặc tính thiết yếu của SoS: độc lập vận hành, độc lập quản lý, phát triển tiến hóa, tính nổi trội, phân tán địa lý, nhiều dữ liệu và không đồng nhất. \"Có một chủ sở hữu duy nhất\" trái ngược với tính độc lập quản lý.",
       "bloom": 1
     },
     {
@@ -6379,7 +6243,7 @@ window.QUIZ_SUBJECTS["CO3065"] = {
     },
     {
       "section": "9.4 Kỹ nghệ hệ của các hệ thống",
-      "q": "Những vấn đề nào là đặc trưng của kỹ nghệ SoS? (Chọn nhiều đáp án)",
+      "q": "Phát biểu nào sau đây KHÔNG phải là vấn đề đặc trưng của kỹ nghệ Hệ của các hệ thống (SoS)?",
       "options": [
         "Thiếu kiểm soát chức năng và hiệu năng của hệ thống",
         "Các hệ có giả định khác nhau và không tương thích",
@@ -6387,12 +6251,10 @@ window.QUIZ_SUBJECTS["CO3065"] = {
         "Chiến lược và lịch tiến hóa của các hệ khác nhau"
       ],
       "key": [
-        0,
-        1,
-        3
+        2
       ],
       "source": "ASE_Chap7.pdf (Slide 28)",
-      "why": "Slide 28: vấn đề thứ tư là thiếu hỗ trợ từ chủ hệ thống khi có trục trặc, ngược với phương án còn lại. Các vấn đề này giống khi tích hợp hệ thống ứng dụng ở phần tái sử dụng.",
+      "why": "Slide 28 nêu 4 vấn đề đặc trưng của kỹ nghệ SoS: thiếu kiểm soát chức năng/hiệu năng, các hệ có giả định khác nhau không tương thích, chiến lược/lịch tiến hóa khác nhau, và thiếu sự hỗ trợ từ chủ hệ thống thành phần khi có sự cố — trái ngược với việc mọi chủ hệ thống luôn sẵn sàng hỗ trợ.",
       "bloom": 2
     },
     {
@@ -6461,7 +6323,7 @@ window.QUIZ_SUBJECTS["CO3065"] = {
     },
     {
       "section": "9.4 Kỹ nghệ hệ của các hệ thống",
-      "q": "Vì sao kiểm thử SoS khó hơn kiểm thử một hệ thống đơn? (Chọn nhiều đáp án)",
+      "q": "Phát biểu nào sau đây là SAI khi giải thích về việc kiểm thử Hệ của các hệ thống (SoS)?",
       "options": [
         "Không thể dùng kiểm thử tự động cho hệ của các hệ thống",
         "Hệ thành phần có thể thay đổi trong lúc kiểm thử, nên khó lặp lại kết quả",
@@ -6469,17 +6331,15 @@ window.QUIZ_SUBJECTS["CO3065"] = {
         "Khi có lỗi, có thể không yêu cầu được hệ thành phần sửa"
       ],
       "key": [
-        1,
-        2,
-        3
+        0
       ],
       "source": "ASE_Chap7.pdf (Slide 40, 41)",
-      "why": "Slide 41: ngược lại, kiểm thử tự động của agile rất hữu ích, vì dễ chạy lại để phát hiện thay đổi bất ngờ. Agile còn giúp vì không cần đặc tả đầy đủ và có các bên liên quan tham gia.",
+      "why": "Slide 40–41: kiểm thử SoS khó do có thể thiếu đặc tả chi tiết, hệ thành phần thay đổi trong lúc kiểm thử và khó yêu cầu họ sửa lỗi. Tuy nhiên, kiểm thử tự động (như trong Agile) hoàn toàn dùng được và rất hữu ích để chạy lại nhằm phát hiện thay đổi bất ngờ.",
       "bloom": 4
     },
     {
       "section": "9.5 Kiến trúc hệ của các hệ thống",
-      "q": "Nguyên tắc kiến trúc SoS nào là đúng? (Chọn nhiều đáp án)",
+      "q": "Phát biểu nào sau đây KHÔNG phải là nguyên tắc kiến trúc đúng cho Hệ của các hệ thống (SoS)?",
       "options": [
         "Giả định luôn kiểm soát được mọi hệ thành phần",
         "Thiết kế để hệ thống vẫn mang lại giá trị khi chưa hoàn chỉnh",
@@ -6487,12 +6347,10 @@ window.QUIZ_SUBJECTS["CO3065"] = {
         "Tập trung vào giao diện giữa các hệ thống"
       ],
       "key": [
-        1,
-        2,
-        3
+        0
       ],
       "source": "ASE_Chap7.pdf (Slide 43)",
-      "why": "Slide 43 có bảy nguyên tắc, trong đó có \"thực tế về những gì kiểm soát được\". Các nguyên tắc còn lại: kiến trúc nút và mạng, mô tả hành vi bằng dịch vụ giữa các nút, hiểu và quản lý lỗ hổng.",
+      "why": "Slide 43 nêu nguyên tắc kiến trúc SoS là phải thực tế về những gì kiểm soát được (chứ không giả định kiểm soát được mọi hệ thành phần), cùng với việc tập trung vào giao diện, tạo động lực hợp tác và thiết kế để hệ thống vẫn mang lại giá trị khi chưa hoàn chỉnh.",
       "bloom": 2
     },
     {
@@ -6545,19 +6403,18 @@ window.QUIZ_SUBJECTS["CO3065"] = {
     },
     {
       "section": "9.5 Kiến trúc hệ của các hệ thống",
-      "q": "Nhược điểm nào thuộc về mẫu \"hệ thống trong khung chứa\"? (Chọn nhiều đáp án)",
+      "q": "Nhược điểm nào sau đây thuộc về mẫu kiến trúc \"hệ thống trong khung chứa\" (systems as containers) trong SoS?",
       "options": [
-        "Mọi hệ thống phải được cài vào cùng một máy chủ vật lý",
-        "Không có dịch vụ dùng chung nào như xác thực hay lưu trữ",
-        "Phải viết giao diện riêng cho mỗi hệ được duyệt nên chỉ hỗ trợ được ít hệ",
-        "Chủ khung chứa không kiểm soát được các hệ bên trong, chúng có thể bị rút đi bất cứ lúc nào"
+        "Mọi hệ thống thành phần bắt buộc phải cài đặt trên cùng một máy chủ vật lý",
+        "Không cung cấp được các dịch vụ dùng chung như xác thực hay lưu trữ",
+        "Phải viết giao diện riêng cho mỗi hệ được duyệt nên chỉ hỗ trợ được ít hệ, đồng thời chủ khung chứa không kiểm soát được việc các hệ bên trong bị rút đi",
+        "Người dùng bắt buộc phải đăng nhập lại riêng lẻ cho từng hệ thống thành phần bên trong khung chứa"
       ],
       "key": [
-        2,
-        3
+        2
       ],
       "source": "ASE_Chap7.pdf (Slide 53, 57)",
-      "why": "Slide 57. \"Không có dịch vụ dùng chung\" là sai, vì điểm mạnh của mẫu này chính là dịch vụ chung như đăng nhập một lần, lưu trữ. \"Khung chứa\" là ảo, không phải đặt chung máy chủ thật (slide 53).",
+      "why": "Slide 53 và 57: khung chứa là ảo (không đòi hỏi chung máy chủ vật lý) và có điểm mạnh là cung cấp dịch vụ dùng chung như đăng nhập một lần (SSO) và lưu trữ. Nhược điểm thực sự của mẫu này là phải viết giao diện riêng cho từng hệ nên hỗ trợ ít hệ, và chủ khung chứa không kiểm soát được các hệ bên trong (chúng có thể bị rút đi bất cứ lúc nào).",
       "bloom": 2
     },
     {
@@ -6706,7 +6563,7 @@ window.QUIZ_SUBJECTS["CO3065"] = {
     },
     {
       "section": "10.1 Thách thức & Tích hợp mã nguồn",
-      "q": "Khi dự án lớn dần, yếu tố nào làm việc phát triển phức tạp hơn theo slide? (Chọn nhiều đáp án)",
+      "q": "Khi dự án phần mềm lớn dần, yếu tố nào sau đây KHÔNG nằm trong các yếu tố làm việc phát triển phức tạp hơn theo slide?",
       "options": [
         "Số phiên bản của các gói thư viện",
         "Kích thước mã nguồn và số phụ thuộc",
@@ -6714,12 +6571,10 @@ window.QUIZ_SUBJECTS["CO3065"] = {
         "Số lượng lập trình viên"
       ],
       "key": [
-        0,
-        1,
-        3
+        2
       ],
       "source": "11_Ch11_CI_CD_DevOps_2023.pdf (Slide 3, 9)",
-      "why": "Slide 3 nêu bốn yếu tố: kích thước mã, phụ thuộc, số lập trình viên, phiên bản gói. Từ đó nảy sinh câu hỏi ở slide 9: làm sao build trên nhiều nền tảng, nhiều phiên bản mà không làm hỏng hệ thống.",
+      "why": "Slide 3 nêu 4 yếu tố làm dự án lớn phức tạp hơn: kích thước mã nguồn, số phụ thuộc, số lượng lập trình viên và số phiên bản các gói thư viện. Số màu sắc dùng trong giao diện không thuộc nhóm yếu tố này.",
       "bloom": 2
     },
     {
@@ -6788,7 +6643,7 @@ window.QUIZ_SUBJECTS["CO3065"] = {
     },
     {
       "section": "10.2 Tích hợp liên tục (Continuous Integration)",
-      "q": "Lợi ích nào của CI được nêu trong slide? (Chọn nhiều đáp án)",
+      "q": "Phát biểu nào sau đây KHÔNG phải là lợi ích của Tích hợp liên tục (CI) được nêu trong slide?",
       "options": [
         "Ghi lại đầy đủ ai đã làm gì",
         "Phản hồi sớm và nhanh về lỗi biên dịch, kiểm thử, chuẩn viết mã",
@@ -6796,12 +6651,10 @@ window.QUIZ_SUBJECTS["CO3065"] = {
         "Không cần viết kiểm thử vì máy chủ CI tự tìm lỗi"
       ],
       "key": [
-        0,
-        1,
-        2
+        3
       ],
       "source": "11_Ch11_CI_CD_DevOps_2023.pdf (Slide 17)",
-      "why": "Máy chủ CI chỉ chạy các kiểm thử mà nhóm đã viết. Slide 18 yêu cầu lập trình viên viết kiểm thử tự động để CI có tác dụng.",
+      "why": "Slide 17–18: CI giúp ghi nhận ai làm gì, phản hồi sớm về lỗi biên dịch/kiểm thử/chuẩn mã, và luôn có phiên bản chạy được. Tuy nhiên, máy chủ CI chỉ chạy các kiểm thử do nhóm phát triển viết sẵn chứ không tự tìm lỗi thay lập trình viên.",
       "bloom": 2
     },
     {
@@ -6822,7 +6675,7 @@ window.QUIZ_SUBJECTS["CO3065"] = {
     },
     {
       "section": "10.2 Tích hợp liên tục (Continuous Integration)",
-      "q": "Trong mô hình CI ở slide 19, phần nào là một thành phần cần có? (Chọn nhiều đáp án)",
+      "q": "Thành phần nào sau đây KHÔNG nằm trong mô hình Tích hợp liên tục (CI) ở slide 19?",
       "options": [
         "Phần mềm kế toán dự án",
         "Phần mềm quản lý phiên bản",
@@ -6830,12 +6683,10 @@ window.QUIZ_SUBJECTS["CO3065"] = {
         "Phần mềm kiểm thử tự động"
       ],
       "key": [
-        1,
-        2,
-        3
+        0
       ],
       "source": "11_Ch11_CI_CD_DevOps_2023.pdf (Slide 19)",
-      "why": "Slide 19: version control, dependency management, automated testing, CI framework, infrastructure management, build automation.",
+      "why": "Slide 19 liệt kê các thành phần của mô hình CI gồm: quản lý phiên bản, quản lý phụ thuộc, kiểm thử tự động, CI framework, quản lý hạ tầng và tự động hóa build. Phần mềm kế toán dự án không phải thành phần của mô hình CI.",
       "bloom": 1
     },
     {
@@ -7464,20 +7315,18 @@ window.QUIZ_SUBJECTS["CO3065"] = {
     },
     {
       "section": "11.3 Các sự kiện Scrum",
-      "q": "Daily Scrum kéo dài 45 phút vì mỗi người báo cáo chi tiết cho trưởng phòng. Điểm nào sai với Scrum Guide? (Chọn nhiều đáp án)",
+      "q": "Trong tình huống Daily Scrum kéo dài 45 phút vào cùng giờ, cùng chỗ mỗi ngày để từng người báo cáo chi tiết cho trưởng phòng, chi tiết nào sau đây là ĐÚNG với Scrum Guide 2020?",
       "options": [
         "Không tập trung vào tiến độ hướng tới Sprint Goal và kế hoạch cho ngày làm việc tiếp theo",
-        "Vượt 15 phút",
+        "Kéo dài vượt quá thời lượng 15 phút",
         "Tổ chức vào cùng giờ và cùng chỗ mỗi ngày",
-        "Trở thành buổi báo cáo cho cấp trên thay vì sự kiện dành cho Developers"
+        "Biến buổi họp thành buổi báo cáo cho cấp trên thay vì sự kiện dành cho Developers"
       ],
       "key": [
-        0,
-        1,
-        3
+        2
       ],
       "source": "2020-Scrum-Guide-US.pdf (Trang 10)",
-      "why": "Daily Scrum là sự kiện 15 phút dành cho Developers, cùng giờ và cùng địa điểm để giảm phức tạp. Developers có thể chọn cách tổ chức, miễn là tập trung vào Sprint Goal và cho ra kế hoạch hành động.",
+      "why": "Theo Scrum Guide 2020 (Trang 10), Daily Scrum được tổ chức vào cùng giờ và cùng địa điểm mỗi ngày làm việc để giảm độ phức tạp. Ba điểm còn lại đều vi phạm Scrum Guide vì Daily Scrum là sự kiện tối đa 15 phút dành cho Developers, tập trung vào tiến độ hướng tới Sprint Goal và kế hoạch hành động cho ngày tiếp theo.",
       "bloom": 4
     },
     {
@@ -7530,19 +7379,18 @@ window.QUIZ_SUBJECTS["CO3065"] = {
     },
     {
       "section": "11.3 Các sự kiện Scrum",
-      "q": "Trong Sprint, thay đổi nào là được phép? (Chọn nhiều đáp án)",
+      "q": "Theo Scrum Guide 2020, thay đổi nào sau đây ĐƯỢC PHÉP thực hiện trong quá trình diễn ra một Sprint?",
       "options": [
-        "Thêm việc khiến nhóm không đạt được Sprint Goal",
-        "Tinh chỉnh Product Backlog khi cần",
-        "Làm rõ và thương lượng lại phạm vi với Product Owner khi hiểu thêm",
-        "Hạ mức chất lượng để kịp hoàn thành mọi mục"
+        "Thêm công việc khiến nhóm không thể đạt được Sprint Goal",
+        "Tinh chỉnh Product Backlog khi cần và làm rõ, thương lượng lại phạm vi với Product Owner khi hiểu thêm",
+        "Kéo dài thời lượng Sprint thêm vài ngày để hoàn thành hết các mục còn dang dở",
+        "Hạ mức chất lượng sản phẩm để kịp hoàn thành mọi mục trong Sprint Backlog"
       ],
       "key": [
-        1,
-        2
+        1
       ],
       "source": "2020-Scrum-Guide-US.pdf (Trang 8)",
-      "why": "Bốn quy tắc trong Sprint: không thay đổi gây nguy hiểm cho Sprint Goal; chất lượng không giảm; Product Backlog được tinh chỉnh khi cần; phạm vi có thể làm rõ và thương lượng lại.",
+      "why": "Scrum Guide 2020 (Trang 8) quy định 4 nguyên tắc trong Sprint: không thay đổi gây nguy hiểm cho Sprint Goal; chất lượng không giảm; Product Backlog được tinh chỉnh khi cần; và phạm vi có thể được làm rõ, thương lượng lại với Product Owner khi nhóm học hỏi thêm. Thời lượng Sprint là cố định (timeboxed), không kéo dài.",
       "bloom": 4
     },
     {
@@ -7563,19 +7411,18 @@ window.QUIZ_SUBJECTS["CO3065"] = {
     },
     {
       "section": "11.4 Tạo phẩm & cam kết",
-      "q": "Phát biểu nào đúng về tinh chỉnh Product Backlog (refinement)? (Chọn nhiều đáp án)",
+      "q": "Phát biểu nào sau đây ĐÚNG về hoạt động tinh chỉnh Product Backlog (Product Backlog refinement) theo Scrum Guide 2020?",
       "options": [
-        "Là hoạt động liên tục để chia nhỏ và làm rõ các mục",
-        "Developers làm công việc đó chịu trách nhiệm ước lượng kích thước",
-        "Là một trong năm sự kiện chính thức, có thời lượng cố định 2 giờ",
-        "Chỉ được thực hiện một lần, trước khi Sprint đầu tiên bắt đầu"
+        "Là hoạt động liên tục để chia nhỏ, làm rõ các mục và Developers làm công việc đó chịu trách nhiệm ước lượng kích thước",
+        "Chỉ do Scrum Master thực hiện độc lập mà không cần sự tham gia của Developers",
+        "Là một trong năm sự kiện chính thức của Scrum với thời lượng cố định 2 giờ mỗi tuần",
+        "Chỉ được thực hiện duy nhất một lần trước khi Sprint đầu tiên bắt đầu"
       ],
       "key": [
-        0,
-        1
+        0
       ],
       "source": "2020-Scrum-Guide-US.pdf (Trang 11, 12)",
-      "why": "Năm sự kiện là Sprint, Sprint Planning, Daily Scrum, Sprint Review, Sprint Retrospective; refinement không nằm trong đó. Product Owner có thể ảnh hưởng ước lượng bằng cách giúp hiểu và chọn đánh đổi.",
+      "why": "Theo Scrum Guide 2020 (Trang 11–12), tinh chỉnh Product Backlog là hoạt động diễn ra liên tục để chia nhỏ và làm rõ các mục, trong đó Developers thực hiện công việc chịu trách nhiệm ước lượng kích thước. Đây không phải là một trong 5 sự kiện chính thức của Scrum và không chỉ làm một lần duy nhất.",
       "bloom": 2
     },
     {
