@@ -33,7 +33,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch10 Dependable systems.pptx (Slide 3)",
       "why": "Theo Sommerville (Ch10, Slide 3), dependability phản ánh mức độ tin tưởng (degree of trust) và sự tự tin của người dùng rằng hệ thống vận hành đúng mong đợi và không bị lỗi khi sử dụng bình thường.",
-      "bloom": 2
+      "bloom": 2,
+      "lo": "L.O.1.1"
     },
     {
       "section": "1.1 Khái niệm & Thuộc tính tin cậy",
@@ -49,7 +50,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch10 Dependable systems.pptx (Slide 5)",
       "why": "Slide 5 chia nguyên nhân lỗi thành 3 loại (Hardware, Software, Operational) và nhấn mạnh Operational failure (sai sót của người vận hành) hiện là nguyên nhân đơn lẻ lớn nhất trong các hệ thống kỹ thuật – xã hội.",
-      "bloom": 1
+      "bloom": 1,
+      "lo": "L.O.1.1"
     },
     {
       "section": "1.1 Khái niệm & Thuộc tính tin cậy",
@@ -65,7 +67,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch10 Dependable systems.pptx (Slide 8-9)",
       "why": "5 thuộc tính chính của Dependability gồm: Availability, Reliability, Safety, Security và Resilience. Portability và CPU Throughput không thuộc 5 thuộc tính chính này.",
-      "bloom": 1
+      "bloom": 1,
+      "lo": "L.O.1.1"
     },
     {
       "section": "1.1 Khái niệm & Thuộc tính tin cậy",
@@ -81,7 +84,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch10 Dependable systems.pptx (Slide 8)",
       "why": "Availability phản ánh xác suất hệ thống đang chạy (up and running) và phục vụ được, còn Reliability phản ánh xác suất hệ thống cung cấp đúng dịch vụ theo kỳ vọng.",
-      "bloom": 2
+      "bloom": 2,
+      "lo": "L.O.1.1"
     },
     {
       "section": "1.1 Khái niệm & Thuộc tính tin cậy",
@@ -97,7 +101,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch10 Dependable systems.pptx (Slide 10)",
       "why": "Slide 10 liệt kê 3 thuộc tính tin cậy bổ sung: Repairability (mức độ có thể sửa khi lỗi), Maintainability (thích nghi yêu cầu mới) và Error tolerance (tránh/chịu lỗi nhập liệu của người dùng). Data compression không thuộc nhóm này.",
-      "bloom": 1
+      "bloom": 1,
+      "lo": "L.O.1.1"
     },
     {
       "section": "1.1 Khái niệm & Thuộc tính tin cậy",
@@ -113,7 +118,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch10 Dependable systems.pptx (Slide 14-16)",
       "why": "Slide 14 chỉ ra 2 lý do chính khiến chi phí tăng theo hàm mũ: (1) phải dùng kỹ thuật phát triển và phần cứng đắt đỏ hơn, và (2) khối lượng kiểm thử/thẩm định tăng mạnh để chứng minh với khách hàng và cơ quan quản lý.",
-      "bloom": 2
+      "bloom": 2,
+      "lo": "L.O.1.1"
     },
     {
       "section": "1.2 Hệ thống kỹ thuật – xã hội (STS)",
@@ -129,7 +135,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch10 Dependable systems.pptx (Slide 19-21)",
       "why": "Ngăn xếp STS từ thấp đến cao gồm 7 tầng: Equipment, Operating system, Communications & data management (middleware), Application systems, Business processes, Organizations và Society.",
-      "bloom": 1
+      "bloom": 1,
+      "lo": "L.O.1.2"
     },
     {
       "section": "1.2 Hệ thống kỹ thuật – xã hội (STS)",
@@ -145,7 +152,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch10 Dependable systems.pptx (Slide 22, 25)",
       "why": "Slide 22 nhấn mạnh các tầng STS có tương tác và phụ thuộc lẫn nhau (changes ripple through other levels), đồng thời Slide 25 khẳng định quy định tuân thủ áp dụng cho toàn bộ hệ thống kỹ thuật – xã hội.",
-      "bloom": 2
+      "bloom": 2,
+      "lo": "L.O.1.2"
     },
     {
       "section": "1.2 Hệ thống kỹ thuật – xã hội (STS)",
@@ -161,7 +169,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch10 Dependable systems.pptx (Slide 24)",
       "why": "Slide 24 liệt kê các hệ thống chịu sự phê duyệt của cơ quan quản lý bên ngoài gồm: hệ thống hạt nhân, kiểm soát không lưu và thiết bị y tế (phải lập hồ sơ an toàn/tin cậy). Ứng dụng ghi chú cá nhân ngoại tuyến không thuộc nhóm này.",
-      "bloom": 1
+      "bloom": 1,
+      "lo": "L.O.1.2"
     },
     {
       "section": "1.3 Dự phòng và Đa dạng (Redundancy & Diversity)",
@@ -177,7 +186,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch10 Dependable systems.pptx (Slide 27) & FINAL-251 Q1",
       "why": "Slide 27 định nghĩa rõ: Redundancy giữ nhiều bản sao thành phần quan trọng làm backup; Diversity hiện thực cùng chức năng bằng nhiều cách khác nhau (ngôn ngữ, OS, thuật toán) nhằm tránh lỗi đồng thời (common-mode failures).",
-      "bloom": 2
+      "bloom": 2,
+      "lo": "L.O.1.2"
     },
     {
       "section": "1.3 Dự phòng và Đa dạng (Redundancy & Diversity)",
@@ -193,7 +203,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch10 Dependable systems.pptx (Slide 27-29)",
       "why": "Đa dạng OS, đa dạng ngôn ngữ lập trình và đa dạng quy trình V&V đều là Diversity. Sao chép bản thực thi giống hệt nhau lên hai máy chủ có cấu hình và OS giống hệt nhau chỉ là dự phòng đồng nhất (Redundancy), không có tính đa dạng nên vẫn dễ gặp common-mode failure.",
-      "bloom": 2
+      "bloom": 2,
+      "lo": "L.O.1.2"
     },
     {
       "section": "1.3 Dự phòng và Đa dạng (Redundancy & Diversity)",
@@ -209,7 +220,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch10 Dependable systems.pptx (Slide 30)",
       "why": "Slide 30 nêu rõ redundancy & diversity làm tăng độ phức tạp và rủi ro tương tác ngoài dự kiến; vì vậy một số kỹ sư ủng hộ sự đơn giản kèm V&V sâu rộng (ví dụ Boeing 777 FCS không dùng đa dạng phần mềm, khác với Airbus FCS).",
-      "bloom": 2
+      "bloom": 2,
+      "lo": "L.O.1.2"
     },
     {
       "section": "1.4 Quy trình tin cậy (Dependable Processes)",
@@ -225,7 +237,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch10 Dependable systems.pptx (Slide 32-33)",
       "why": "Slide 33 nhấn mạnh hai đặc trưng cốt lõi là Explicitly defined (có mô hình quy trình rõ ràng, thu thập dữ liệu chứng minh tuân thủ) và Repeatable (không phụ thuộc diễn giải cá nhân, lặp lại được qua các dự án/nhóm).",
-      "bloom": 1
+      "bloom": 1,
+      "lo": "L.O.2.1"
     },
     {
       "section": "1.4 Quy trình tin cậy (Dependable Processes)",
@@ -241,7 +254,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch10 Dependable systems.pptx (Slide 34)",
       "why": "Theo Slide 34: Auditable nghĩa là người ngoài nhóm có thể hiểu và kiểm toán việc tuân thủ chuẩn; Robust là phục hồi khi hoạt động đơn lẻ thất bại; Diverse là có các hoạt động V&V đa dạng.",
-      "bloom": 1
+      "bloom": 1,
+      "lo": "L.O.2.1"
     },
     {
       "section": "1.4 Quy trình tin cậy (Dependable Processes)",
@@ -257,7 +271,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch10 Dependable systems.pptx (Slide 37-38)",
       "why": "Slide 37-38 giải thích hệ thống tin cậy cần tài liệu để chứng nhận và phân tích yêu cầu trước (up-front) nhằm phát hiện xung đột an toàn/bảo mật; có thể kết hợp kỹ thuật Agile nhưng phải bổ sung lập kế hoạch và tài liệu.",
-      "bloom": 2
+      "bloom": 2,
+      "lo": "L.O.2.1"
     },
     {
       "section": "1.5 Phương pháp hình thức (Formal Methods)",
@@ -273,7 +288,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch10 Dependable systems.pptx (Slide 44-45)",
       "why": "Phát hiện mâu thuẫn và thiếu sót trong đặc tả thực tế chính là lợi ích nổi bật của Formal Methods (Slide 43-44), không phải hạn chế. Ba phương án còn lại đều là các rào cản được liệt kê ở Slide 45.",
-      "bloom": 2
+      "bloom": 2,
+      "lo": "L.O.3.1"
     },
     {
       "section": "1.1 Bài tập nâng cao · Tính toán Độ sẵn sàng (Availability)",
@@ -290,7 +306,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       "source": "CO3065 · Bài tập nâng cao · Chương 1",
       "why": "Áp dụng công thức độ sẵn sàng: A = MTTF / (MTTF + MTTR) = 1.995 / (1.995 + 5) = 1.995 / 2.000 = 0,9975 = 99,75%. Tỷ lệ ngừng hoạt động là 1 − A = 0,0025. Trong 1 năm 365 ngày (8.760 giờ = 525.600 phút), tổng downtime kỳ vọng = 0,0025 × 8.760 = 21,9 giờ = 1.314 phút.",
       "level": "advanced",
-      "bloom": 3
+      "bloom": 3,
+      "lo": "L.O.1.1"
     },
     {
       "section": "1.2 Bài tập nâng cao · Ngân sách Downtime & SLA",
@@ -307,7 +324,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       "source": "CO3065 · Bài tập nâng cao · Chương 1",
       "why": "Tổng số phút trong 1 năm (365 ngày) là 365 × 24 × 60 = 525.600 phút. Với SLA 99,99%, ngân sách downtime tối đa = (1 − 0,9999) × 525.600 = 52,56 phút/năm. Chia đều cho 4 sự cố/năm, MTTR tối đa là 52,56 / 4 = 13,14 phút/sự cố. Với SLA 99,999% ('five nines'), downtime tối đa giảm 10 lần xuống còn 0,00001 × 525.600 = 5,256 ≈ 5,26 phút/năm.",
       "level": "advanced",
-      "bloom": 3
+      "bloom": 3,
+      "lo": "L.O.1.1"
     },
     {
       "section": "1.3 Bài tập nâng cao · Chuỗi Fault → Error → Failure",
@@ -324,7 +342,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       "source": "CO3065 · Bài tập nâng cao · Chương 1",
       "why": "Theo mô hình Avizienis/Sommerville: Fault (khiếm khuyết/nguyên nhân gốc) là lỗi trong thiết kế phần mềm (thiếu validation/cảnh báo liều trần) kết hợp lỗi vận hành; Error (trạng thái sai lệch bên trong hệ thống) là bản ghi đơn thuốc chứa giá trị 500 mg không hợp lệ nằm trong bộ nhớ/CSDL; Failure (hỏng hóc quan sát được từ bên ngoài) xảy ra khi hệ thống xuất chỉ định sai ra môi trường thực tế dẫn tới quá liều.",
       "level": "advanced",
-      "bloom": 4
+      "bloom": 4,
+      "lo": "L.O.1.2"
     },
     {
       "section": "1.4 Bài tập nâng cao · Đánh đổi giữa các thuộc tính Dependability",
@@ -341,7 +360,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       "source": "CO3065 · Bài tập nâng cao · Chương 1",
       "why": "Các thuộc tính của Dependability thường xung đột nhau. Ngắt bơm khi nghi ngờ lỗi giúp giữ hệ thống ở trạng thái an toàn (Safety), nhưng khiến dịch vụ ngừng hoạt động (giảm Availability). Tương tự, khóa tài khoản chống tấn công brute-force giúp tăng Bảo mật (Security), nhưng lại khiến người dùng hợp pháp tạm thời không truy cập được (giảm Availability, thậm chí bị lợi dụng cho tấn công DoS).",
       "level": "advanced",
-      "bloom": 4
+      "bloom": 4,
+      "lo": "L.O.1.1"
     },
     {
       "section": "1.5 Bài tập nâng cao · Hệ thống kỹ thuật-xã hội & Phân tầng rủi ro",
@@ -358,7 +378,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       "source": "CO3065 · Bài tập nâng cao · Chương 1",
       "why": "Nhận định sai là phương án chọn: nhân bản cùng một mã nguồn trên cùng nền tảng không loại bỏ được lỗi thiết kế/lập trình dùng chung (common-mode software bugs). Ba nhận định còn lại đều đúng về vai trò lỗi tổ chức, tính chất trồi (emergent properties) và tính không hoàn toàn tất định của hệ thống kỹ thuật-xã hội.",
       "level": "advanced",
-      "bloom": 4
+      "bloom": 4,
+      "lo": "L.O.1.2"
     },
     {
       "section": "2.1 Lỗi, Sai sót và Hỏng hóc (Faults, Errors, Failures)",
@@ -374,7 +395,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch11 Reliability Engineering.pptx (Slide 4) & FINAL-251 Q7",
       "why": "Slide 4 phân biệt rõ: Human error = lập trình viên quên kiểm tra; System fault = đoạn mã lỗi tồn tại trong hệ thống; System error = trạng thái sai của hệ thống khi chạy (24.XX); System failure = hệ thống không cung cấp dịch vụ như kỳ vọng (không truyền được dữ liệu).",
-      "bloom": 3
+      "bloom": 3,
+      "lo": "L.O.1.2"
     },
     {
       "section": "2.1 Lỗi, Sai sót và Hỏng hóc (Faults, Errors, Failures)",
@@ -390,7 +412,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch11 Reliability Engineering.pptx (Slide 5)",
       "why": "Trình biên dịch của ngôn ngữ bậc cao không thể tự động sửa toàn bộ lỗi logic của lập trình viên. Ba lý do còn lại đều đúng theo Slide 5: đoạn mã lỗi có thể không bao giờ chạy, trạng thái lỗi thoáng qua có thể bị ghi đè/sửa, hoặc hệ thống có cơ chế phát hiện/phục hồi và bảo vệ ngăn error thành failure.",
-      "bloom": 2
+      "bloom": 2,
+      "lo": "L.O.1.2"
     },
     {
       "section": "2.1 Lỗi, Sai sót và Hỏng hóc (Faults, Errors, Failures)",
@@ -406,7 +429,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch11 Reliability Engineering.pptx (Slide 6-7)",
       "why": "Slide 6-7 định nghĩa 3 trụ cột quản lý lỗi để đạt độ tin cậy: Fault avoidance (tránh tạo fault), Fault detection & removal (V&V trước khi triển khai) và Fault tolerance (kỹ thuật run-time giúp hệ thống vẫn chạy khi có fault).",
-      "bloom": 1
+      "bloom": 1,
+      "lo": "L.O.1.2"
     },
     {
       "section": "2.2 Cảm nhận độ tin cậy & Độ đo (Metrics)",
@@ -422,7 +446,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch11 Reliability Engineering.pptx (Slide 11-16)",
       "why": "Slide 16 chỉ rõ: lỗi nằm ở nhánh mã hiếm khi chạy không ảnh hưởng nhiều đến perceived reliability, và người dùng thường tự điều chỉnh hành vi để tránh tính năng lỗi.",
-      "bloom": 2
+      "bloom": 2,
+      "lo": "L.O.1.1"
     },
     {
       "section": "2.2 Cảm nhận độ tin cậy & Độ đo (Metrics)",
@@ -438,7 +463,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch11 Reliability Engineering.pptx (Slide 20, 30)",
       "why": "POFOD phù hợp nhất cho hệ thống bảo vệ, hệ thống có yêu cầu gián đoạn/không thường xuyên và hậu quả nghiêm trọng nếu không đáp ứng (như emergency shutdown, insulin pump).",
-      "bloom": 3
+      "bloom": 3,
+      "lo": "L.O.1.1"
     },
     {
       "section": "2.2 Cảm nhận độ tin cậy & Độ đo (Metrics)",
@@ -454,7 +480,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch11 Reliability Engineering.pptx (Slide 21-22) & Note.txt",
       "why": "Phát biểu sai là Availability bỏ qua MTTR: thực tế Availability có tính đến thời gian sửa chữa và khởi động lại (MTTR), phù hợp cho hệ thống chạy liên tục 24/7. Ba phát biểu còn lại về ROCOF, MTTF và Availability đều chính xác theo Slide 21-22.",
-      "bloom": 2
+      "bloom": 2,
+      "lo": "L.O.1.1"
     },
     {
       "section": "2.2 Cảm nhận độ tin cậy & Độ đo (Metrics)",
@@ -470,7 +497,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch11 Reliability Engineering.pptx (Slide 23)",
       "why": "Theo bảng Slide 23: 0.9 → 144 phút/ngày; 0.99 → 14.4 phút/ngày; 0.999 → ~84 giây (1.44 phút)/ngày; 0.9999 → ~8.4 giây/ngày (~1 phút/tuần).",
-      "bloom": 3
+      "bloom": 3,
+      "lo": "L.O.1.1"
     },
     {
       "section": "2.2 Cảm nhận độ tin cậy & Độ đo (Metrics)",
@@ -486,7 +514,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch11 Reliability Engineering.pptx (Slide 27-29)",
       "why": "Slide 28-29 giải thích: dịch vụ CSDL là tối quan trọng vì sự cố sẽ làm tê liệt toàn bộ mạng ATM (cần 0.9999 từ 7h–23h, <1 phút/tuần), trong khi mỗi máy ATM riêng lẻ chấp nhận 0.999.",
-      "bloom": 4
+      "bloom": 4,
+      "lo": "L.O.1.1"
     },
     {
       "section": "2.3 Yêu cầu độ tin cậy & Kiến trúc chịu lỗi",
@@ -502,7 +531,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch11 Reliability Engineering.pptx (Slide 31-32)",
       "why": "Slide 31-32 phân loại 4 nhóm functional reliability requirements: Checking (kiểm tra dữ liệu), Recovery (phục hồi), Redundancy (dự phòng) và Process (quy trình). RR2 là ví dụ trực tiếp của Recovery & Redundancy.",
-      "bloom": 3
+      "bloom": 3,
+      "lo": "L.O.1.2"
     },
     {
       "section": "2.3 Yêu cầu độ tin cậy & Kiến trúc chịu lỗi",
@@ -518,7 +548,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch11 Reliability Engineering.pptx (Slide 35-44) & FINAL-251 Q2",
       "why": "Protection system dùng để ngắt khẩn cấp hệ thống an toàn (như lò phản ứng/tàu hỏa), làm mất tính sẵn sàng. Với communications switch cần 24/7 availability (không safety-critical), cần kiến trúc chịu lỗi duy trì vận hành liên tục như Self-monitoring song song hoặc hệ thống dự phòng/N-version.",
-      "bloom": 5
+      "bloom": 5,
+      "lo": "L.O.1.2"
     },
     {
       "section": "2.3 Yêu cầu độ tin cậy & Kiến trúc chịu lỗi",
@@ -534,7 +565,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch11 Reliability Engineering.pptx (Slide 36-38)",
       "why": "Theo Slide 36-38, hệ thống bảo vệ phải giám sát độc lập, sử dụng công nghệ đa dạng (khác với hệ thống điều khiển chính), đơn giản hơn và hướng tới POFOD rất thấp — không dùng chung vi xử lý và mã nguồn với hệ thống điều khiển chính.",
-      "bloom": 2
+      "bloom": 2,
+      "lo": "L.O.1.2"
     },
     {
       "section": "2.3 Yêu cầu độ tin cậy & Kiến trúc chịu lỗi",
@@ -550,7 +582,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch11 Reliability Engineering.pptx (Slide 44-52)",
       "why": "Slide 48-52 chỉ ra các vấn đề của thiết kế đa dạng / N-version: lỗi đặc trưng giống nhau, cùng phụ thuộc đặc tả gốc sai (specification dependency), chi phí phát triển lớn và cải thiện thực tế khoảng 5–9 lần.",
-      "bloom": 2
+      "bloom": 2,
+      "lo": "L.O.1.2"
     },
     {
       "section": "2.4 Lập trình vì độ tin cậy (Dependable Programming)",
@@ -566,7 +599,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch11 Reliability Engineering.pptx (Slide 55-69)",
       "why": "Lệnh goto, con trỏ không kiểm soát và cấp phát bộ nhớ động không giới hạn là các cấu trúc dễ gây lỗi (error-prone constructs) cần tránh tối đa (Slide 62-65). Ba phương án còn lại đều nằm trong 8 nguyên tắc lập trình tin cậy được khuyến nghị (Slide 55).",
-      "bloom": 1
+      "bloom": 1,
+      "lo": "L.O.2.1"
     },
     {
       "section": "2.4 Lập trình vì độ tin cậy (Dependable Programming)",
@@ -582,7 +616,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch11 Reliability Engineering.pptx (Slide 58)",
       "why": "Slide 58 lấy chính ví dụ 'names do not include numerals' cho Representation checks (kiểm tra ký tự không thuộc dạng biểu diễn hợp lệ).",
-      "bloom": 3
+      "bloom": 3,
+      "lo": "L.O.2.1"
     },
     {
       "section": "2.4 Lập trình vì độ tin cậy (Dependable Programming)",
@@ -598,7 +633,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch11 Reliability Engineering.pptx (Slide 68)",
       "why": "Slide 68 giải thích trong hệ thống phân tán, máy từ xa có thể chết im lặng; timeout giúp chương trình phát hiện hết thời gian chờ, giả định có lỗi và thực hiện hành động phục hồi.",
-      "bloom": 2
+      "bloom": 2,
+      "lo": "L.O.2.1"
     },
     {
       "section": "2.5 Đo lường độ tin cậy & Kiểm thử thống kê",
@@ -614,7 +650,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch11 Reliability Engineering.pptx (Slide 72-78)",
       "why": "Slide 72-78 phân biệt rõ Statistical testing khác Defect testing: nó cần Operational profile phản ánh đúng phân bố đầu vào thực tế, nhưng profile này không tĩnh và khó sinh tự động cho hệ thống tương tác hoặc hệ thống mới.",
-      "bloom": 2
+      "bloom": 2,
+      "lo": "L.O.3.2"
     },
     {
       "section": "2.1 Bài tập nâng cao · Tính toán POFOD, ROCOF và MTBF",
@@ -631,7 +668,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       "source": "CO3065 · Bài tập nâng cao · Chương 2",
       "why": "POFOD (Probability of Failure on Demand) = số yêu cầu thất bại / tổng số yêu cầu = 15 / 50.000 = 0,0003 = 3,0 × 10⁻⁴. ROCOF (Rate of Occurrence of Failure) = số sự cố / tổng thời gian vận hành = 6 / 2.400 = 0,0025 sự cố/giờ. MTBF (Mean Time Between Failures) = 1 / ROCOF = 2.400 / 6 = 400 giờ.",
       "level": "advanced",
-      "bloom": 3
+      "bloom": 3,
+      "lo": "L.O.1.1"
     },
     {
       "section": "2.2 Bài tập nâng cao · Độ tin cậy hệ thống nối tiếp & song song",
@@ -648,7 +686,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       "source": "CO3065 · Bài tập nâng cao · Chương 2",
       "why": "Trước hết tính độ tin cậy của cụm DB song song 3 node: R_db_cluster = 1 − (1 − 0,90)³ = 1 − 0,1³ = 1 − 0,001 = 0,999. Vì API Gateway, Auth Service và cụm DB mắc nối tiếp nhau (lỗi 1 khâu làm hỏng toàn hệ thống), ta có: R_sys = R₁ × R₂ × R_db_cluster = 0,99 × 0,98 × 0,999 = 0,9692298 ≈ 96,92%.",
       "level": "advanced",
-      "bloom": 3
+      "bloom": 3,
+      "lo": "L.O.1.2"
     },
     {
       "section": "2.3 Bài tập nâng cao · Thiết kế số node dự phòng song song",
@@ -665,7 +704,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       "source": "CO3065 · Bài tập nâng cao · Chương 2",
       "why": "Công thức hệ thống song song: R_sys = 1 − (1 − R)^n ≥ 0,9999 ⇔ (1 − 0,92)^n ≤ 0,0001 ⇔ 0,08^n ≤ 10⁻⁴. Kiểm tra từng giá trị: với n = 3, 0,08³ = 0,000512 > 0,0001 (R = 0,999488, chưa đạt); với n = 4, 0,08⁴ = 0,00004096 ≤ 0,0001 (R = 0,99995904 ≥ 0,9999, đạt yêu cầu). Vậy cần tối thiểu n = 4 node.",
       "level": "advanced",
-      "bloom": 3
+      "bloom": 3,
+      "lo": "L.O.1.2"
     },
     {
       "section": "2.4 Bài tập nâng cao · N-Version Programming & Lỗi chế độ chung",
@@ -682,7 +722,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       "source": "CO3065 · Bài tập nâng cao · Chương 2",
       "why": "Nghiên cứu thực nghiệm của Knight & Leveson (1986) chứng minh giả định 'lỗi giữa các phiên bản phần mềm hoàn toàn độc lập thống kê' là không đúng trong thực tế. Các nhóm lập trình độc lập vẫn dễ mắc lỗi tương quan (common-mode failures) ở các trường hợp biên khó hiểu trong SRS, lỗi chung của compiler/OS, và bản thân voter cũng là một điểm lỗi đơn (single point of failure).",
       "level": "advanced",
-      "bloom": 4
+      "bloom": 4,
+      "lo": "L.O.1.2"
     },
     {
       "section": "2.5 Bài tập nâng cao · Tránh lỗi, Phát hiện lỗi và Chịu lỗi",
@@ -699,7 +740,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       "source": "CO3065 · Bài tập nâng cao · Chương 2",
       "why": "Phát biểu sai là phương án chọn: dự phòng phần cứng đơn thuần không che giấu được lỗi logic phần mềm giống nhau trên mọi bản sao, nên vẫn bắt buộc kết hợp Fault Avoidance và Fault Detection. Ba phát biểu còn lại phân loại chính xác 3 chiến lược tránh lỗi, phát hiện lỗi và chịu lỗi.",
       "level": "advanced",
-      "bloom": 4
+      "bloom": 4,
+      "lo": "L.O.2.1"
     },
     {
       "section": "3.1 Khái niệm An toàn & Hệ thống an toàn tối quan trọng",
@@ -715,7 +757,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch12 Safety engineering.pptx (Slide 5)",
       "why": "Slide 5 nhấn mạnh: Reliability quan tâm đến sự tuân thủ đặc tả, còn Safety đảm bảo hệ thống không gây hại bất kể có tuân đặc tả hay không (đặc tả có thể sai/thiếu). Do đó reliability là điều kiện cần nhưng không đủ (reliable systems can be unsafe).",
-      "bloom": 2
+      "bloom": 2,
+      "lo": "L.O.1.1"
     },
     {
       "section": "3.1 Khái niệm An toàn & Hệ thống an toàn tối quan trọng",
@@ -731,7 +774,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch12 Safety engineering.pptx (Slide 8)",
       "why": "Slide 8 định nghĩa rõ: Primary safety-critical (nhúng, lỗi trực tiếp đe dọa con người, ví dụ insulin pump) và Secondary safety-critical (lỗi gây ra fault ở hệ thống khác rồi mới dẫn tới hậu quả an toàn, ví dụ Mentcare kê đơn sai hoặc hệ thống hạ tầng).",
-      "bloom": 2
+      "bloom": 2,
+      "lo": "L.O.1.1"
     },
     {
       "section": "3.1 Khái niệm An toàn & Hệ thống an toàn tối quan trọng",
@@ -747,7 +791,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch12 Safety engineering.pptx (Slide 9, 11)",
       "why": "Slide 9 và 11 định nghĩa rõ: Hazard là điều kiện có khả năng dẫn tới tai nạn (nhưng không tất yếu nếu có biện pháp phòng ngừa), còn Accident là biến cố thực tế gây thương vong/thiệt hại.",
-      "bloom": 2
+      "bloom": 2,
+      "lo": "L.O.1.1"
     },
     {
       "section": "3.1 Khái niệm An toàn & Hệ thống an toàn tối quan trọng",
@@ -763,7 +808,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch12 Safety engineering.pptx (Slide 11)",
       "why": "Slide 11 định nghĩa Risk là thước đo xác suất hệ thống gây tai nạn, được đánh giá qua 3 yếu tố: hazard probability, hazard severity và xác suất hazard dẫn đến accident.",
-      "bloom": 1
+      "bloom": 1,
+      "lo": "L.O.1.1"
     },
     {
       "section": "3.1 Khái niệm An toàn & Hệ thống an toàn tối quan trọng",
@@ -779,7 +825,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch12 Safety engineering.pptx (Slide 12)",
       "why": "Slide 12 giải thích các hệ thống phức tạp đã được thiết kế chống single point of failure, nên tai nạn thực tế thường do tổ hợp nhiều trục trặc mà con người không thể dự đoán hết.",
-      "bloom": 2
+      "bloom": 2,
+      "lo": "L.O.1.1"
     },
     {
       "section": "3.2 Yêu cầu an toàn & Phân tích mối nguy",
@@ -795,7 +842,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch12 Safety engineering.pptx (Slide 15)",
       "why": "Slide 15 nêu rõ 4 bước tuần tự của Hazard-driven analysis: Hazard identification → Hazard assessment → Hazard analysis → Safety requirements specification.",
-      "bloom": 1
+      "bloom": 1,
+      "lo": "L.O.1.1"
     },
     {
       "section": "3.2 Yêu cầu an toàn & Phân tích mối nguy",
@@ -811,7 +859,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch12 Safety engineering.pptx (Slide 18-19)",
       "why": "Tam giác rủi ro (Risk triangle) chia làm 3 vùng: Intolerable (tuyệt đối không được xảy ra), ALARP (giảm thiểu hợp lý trong giới hạn chi phí/tiến độ) và Acceptable (chấp nhận được, không tốn thêm chi phí giảm).",
-      "bloom": 1
+      "bloom": 1,
+      "lo": "L.O.1.1"
     },
     {
       "section": "3.2 Yêu cầu an toàn & Phân tích mối nguy",
@@ -827,7 +876,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch12 Safety engineering.pptx (Slide 21)",
       "why": "Theo bảng Slide 21, chỉ có cặp 'Tính toán quá liều insulin' (Medium prob, High severity) và 'Lắp đặt máy sai cách' (High prob, High severity) đều thuộc mức Intolerable. 'Hết pin / mất nguồn' và 'Phản ứng dị ứng nhẹ' được xếp loại Acceptable.",
-      "bloom": 1
+      "bloom": 1,
+      "lo": "L.O.1.1"
     },
     {
       "section": "3.2 Yêu cầu an toàn & Phân tích mối nguy",
@@ -843,7 +893,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch12 Safety engineering.pptx (Slide 22-23)",
       "why": "Slide 22-23 phân biệt rõ Inductive (bottom-up) và Deductive (top-down), trong đó Fault-tree analysis là kỹ thuật deductive top-down liên kết các điều kiện bằng cổng AND và OR.",
-      "bloom": 2
+      "bloom": 2,
+      "lo": "L.O.1.1"
     },
     {
       "section": "3.2 Yêu cầu an toàn & Phân tích mối nguy",
@@ -859,7 +910,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch12 Safety engineering.pptx (Slide 10, 26-27)",
       "why": "Slide 10 và 26 liệt kê đúng 3 chiến lược giảm thiểu rủi ro: Hazard avoidance, Hazard detection and removal, và Damage limitation. Việc loại bỏ bước kiểm tra đầu vào để tăng tốc độ không phải chiến lược an toàn mà còn làm tăng nguy cơ tai nạn.",
-      "bloom": 1
+      "bloom": 1,
+      "lo": "L.O.1.1"
     },
     {
       "section": "3.2 Yêu cầu an toàn & Phân tích mối nguy",
@@ -875,7 +927,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch12 Safety engineering.pptx (Slide 28-29) & FINAL-251 Q4",
       "why": "Cho phép nhập giá trị liều tối đa bất kỳ mà không kiểm tra biên hay xác nhận lại sẽ dẫn đến nguy cơ tiêm quá liều gây tử vong. Ba phương án còn lại tương ứng với các yêu cầu an toàn SR1, SR2, SR5 và SR6 trong Slide 29.",
-      "bloom": 3
+      "bloom": 3,
+      "lo": "L.O.1.1"
     },
     {
       "section": "3.3 Quy trình kỹ nghệ an toàn & Phân tích tĩnh",
@@ -891,7 +944,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch12 Safety engineering.pptx (Slide 35)",
       "why": "Slide 35 nêu rõ Model checking xây dựng extended finite state model, duyệt tất cả các đường đi để kiểm tra thuộc tính; cực kỳ hữu ích cho concurrent systems (dù chi phí tính toán cao nên thực tế phù hợp hệ thống nhỏ đến trung bình).",
-      "bloom": 2
+      "bloom": 2,
+      "lo": "L.O.3.1"
     },
     {
       "section": "3.3 Quy trình kỹ nghệ an toàn & Phân tích tĩnh",
@@ -907,7 +961,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch12 Safety engineering.pptx (Slide 37-39)",
       "why": "Bảng Slide 38 liệt kê 5 nhóm lỗi phân tích tĩnh phát hiện được: Data, Control, Input/output, Interface, Storage management. Phân tích tĩnh không thể tự biết yêu cầu nghiệp vụ bị viết sai ý định khách hàng nếu điều đó không nằm trong mã nguồn/đặc tả.",
-      "bloom": 2
+      "bloom": 2,
+      "lo": "L.O.3.1"
     },
     {
       "section": "3.3 Quy trình kỹ nghệ an toàn & Phân tích tĩnh",
@@ -923,7 +978,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch12 Safety engineering.pptx (Slide 34)",
       "why": "Slide 34 nêu chính xác 2 lý do khiến Formal methods không thể đảm bảo tuyệt đối an toàn: (1) đặc tả hình thức có thể không phản ánh đúng yêu cầu thực của người dùng, và (2) bản thân chứng minh hình thức có thể chứa lỗi.",
-      "bloom": 2
+      "bloom": 2,
+      "lo": "L.O.3.1"
     },
     {
       "section": "3.4 Hồ sơ an toàn & Lập luận an toàn (Safety Cases)",
@@ -939,7 +995,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch12 Safety engineering.pptx (Slide 41-44)",
       "why": "Slide 41-42 định nghĩa Safety case là tập bằng chứng và lập luận có cấu trúc chứng minh hệ thống đủ an toàn để cơ quan quản lý phê duyệt chứng nhận.",
-      "bloom": 2
+      "bloom": 2,
+      "lo": "L.O.3.1"
     },
     {
       "section": "3.4 Hồ sơ an toàn & Lập luận an toàn (Safety Cases)",
@@ -955,7 +1012,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch12 Safety engineering.pptx (Slide 48-54)",
       "why": "Slide 50-51 nêu rõ: Safety arguments yếu hơn correctness arguments (chỉ cần chỉ ra không thể vào trạng thái mất an toàn), dùng proof by contradiction: giả sử điều kiện thoát an toàn bị sai, rồi đi ngược từ cuối đoạn mã chỉ ra mọi đường đi đều mâu thuẫn giả sử đó.",
-      "bloom": 4
+      "bloom": 4,
+      "lo": "L.O.3.1"
     },
     {
       "section": "3.1 Bài tập nâng cao · Tính xác suất Cây lỗi (Fault Tree Analysis)",
@@ -972,7 +1030,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       "source": "CO3065 · Bài tập nâng cao · Chương 3",
       "why": "Tính nhánh cổng AND: P(E₁ AND E₂) = P(E₁) × P(E₂) = 0,02 × 0,05 = 0,001. Tính cổng OR ở đỉnh: P(H) = 1 − (1 − P(E₁ AND E₂)) × (1 − P(E₃)) = 1 − (1 − 0,001) × (1 − 0,004) = 1 − 0,999 × 0,996 = 1 − 0,995004 = 0,004996. Tập cắt tối thiểu (minimal cut sets) là {E₁, E₂} (bậc 2, đóng góp 0,001) và {E₃} (bậc 1 — điểm lỗi đơn, đóng góp 0,004 ≈ 80% tổng rủi ro).",
       "level": "advanced",
-      "bloom": 3
+      "bloom": 3,
+      "lo": "L.O.1.2"
     },
     {
       "section": "3.2 Bài tập nâng cao · So sánh phương án giảm rủi ro trên Cây lỗi",
@@ -989,7 +1048,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       "source": "CO3065 · Bài tập nâng cao · Chương 3",
       "why": "Tính toán chính xác: P(H_base) = 1 − (1 − 0,01×0,01)(1 − 0,005) = 1 − 0,9999×0,995 = 0,0050995 ≈ 5,10 × 10⁻³. Với Phương án A (thêm van V₂ qua cổng AND để triệt tiêu điểm lỗi đơn V): P(V_new) = 0,005 × 0,005 = 2,5 × 10⁻⁵ → P(H_A) = 1 − (1 − 10⁻⁴)(1 − 2,5×10⁻⁵) ≈ 0,000125 (1,25 × 10⁻⁴), giảm khoảng 40,8 lần! Với Phương án B: P(H_B) = 1 − (1 − 10⁻⁵)(1 − 0,005) ≈ 0,00500995 (gần như không đổi vì vẫn bị V chi phối). Bài học cốt lõi của FTA: luôn ưu tiên loại bỏ tập cắt tối thiểu bậc 1.",
       "level": "advanced",
-      "bloom": 5
+      "bloom": 5,
+      "lo": "L.O.1.2"
     },
     {
       "section": "3.3 Bài tập nâng cao · Nguyên tắc Tam giác rủi ro ALARP",
@@ -1006,7 +1066,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       "source": "CO3065 · Bài tập nâng cao · Chương 3",
       "why": "Tam giác ALARP chia rủi ro thành 3 vùng: (1) Intolerable: rủi ro không thể biện minh dưới bất kỳ lý do kinh tế nào — bắt buộc phải thiết kế lại để hạ rủi ro hoặc dừng hệ thống; (2) ALARP (Tolerable): phải tiếp tục giảm rủi ro cho đến khi chứng minh được chi phí/nỗ lực giảm thêm là bất tương xứng nghiêm trọng (grossly disproportionate) so với lợi ích an toàn; (3) Broadly Acceptable: rủi ro rất thấp, chỉ cần duy trì giám sát định kỳ.",
       "level": "advanced",
-      "bloom": 4
+      "bloom": 4,
+      "lo": "L.O.1.1"
     },
     {
       "section": "3.4 Bài tập nâng cao · Hồ sơ an toàn (Safety Case) & Ký pháp GSN",
@@ -1023,7 +1084,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       "source": "CO3065 · Bài tập nâng cao · Chương 3",
       "why": "Phát biểu sai là phương án chọn: trong GSN, thiếu Context và Assumption sẽ làm lập luận an toàn trở nên vô nghĩa khi môi trường vận hành thay đổi; chỉ liệt kê file log là không đủ. Ba phát biểu còn lại về ký pháp GSN, giới hạn của kiểm thử thống kê hộp đen cho mức 10⁻⁹/giờ và sự kết hợp đa dạng bằng chứng đều đúng.",
       "level": "advanced",
-      "bloom": 4
+      "bloom": 4,
+      "lo": "L.O.3.1"
     },
     {
       "section": "3.5 Bài tập nâng cao · Tránh nguy hại, Phát hiện & Giảm nhẹ thiệt hại",
@@ -1040,7 +1102,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       "source": "CO3065 · Bài tập nâng cao · Chương 3",
       "why": "Phát biểu sai là phương án chọn: nguyên tắc an toàn ưu tiên khóa cơ khí/phần cứng đơn giản, độc lập và dễ kiểm chứng hơn so với phần mềm phức tạp kết nối mạng. Ba phát biểu còn lại ghép chính xác khóa liên động (Hazard Avoidance), watchdog timer (Hazard Detection & Removal) và xả áp/phanh khẩn cấp (Damage Limitation).",
       "level": "advanced",
-      "bloom": 4
+      "bloom": 4,
+      "lo": "L.O.1.2"
     },
     {
       "section": "4.1 Khái niệm, Chiều & Cấp độ bảo mật",
@@ -1056,7 +1119,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch13 Security engineering.pptx (Slide 4) & FINAL-251 Q3",
       "why": "Slide 4 định nghĩa 3 chiều bảo mật: Confidentiality (không lộ cho người không được phép), Integrity (không bị sửa đổi/phá hỏng trái phép) và Availability (truy cập được khi cần).",
-      "bloom": 1
+      "bloom": 1,
+      "lo": "L.O.1.1"
     },
     {
       "section": "4.1 Khái niệm, Chiều & Cấp độ bảo mật",
@@ -1072,7 +1136,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch13 Security engineering.pptx (Slide 5-9) & FINAL-251 Q3",
       "why": "Slide 5-9 phân biệt 3 cấp độ: Infrastructure security (bài toán quản trị hệ thống/mạng), Application security (bài toán kỹ nghệ phần mềm thiết kế ứng dụng chống tấn công) và Operational security (vấn đề con người/xã hội khi vận hành).",
-      "bloom": 1
+      "bloom": 1,
+      "lo": "L.O.1.1"
     },
     {
       "section": "4.1 Khái niệm, Chiều & Cấp độ bảo mật",
@@ -1088,7 +1153,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch13 Security engineering.pptx (Slide 11-12, 18-19)",
       "why": "Slide 12 và 19 giải thích: nếu hệ thống nối mạng bị tấn công làm biến đổi mã thực thi hoặc dữ liệu, các giả định khi kiểm chứng độ tin cậy và safety case sẽ không còn đúng nữa.",
-      "bloom": 2
+      "bloom": 2,
+      "lo": "L.O.1.1"
     },
     {
       "section": "4.1 Khái niệm, Chiều & Cấp độ bảo mật",
@@ -1104,7 +1170,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch13 Security engineering.pptx (Slide 13-14)",
       "why": "Theo Slide 13, Asset mới là tài sản có giá trị cần được bảo vệ; còn Exposure là tổn thất hoặc thiệt hại có thể xảy ra (mất dữ liệu, thiệt hại tài chính, uy tín, công sức phục hồi). Ba định nghĩa còn lại về Control, Attack và Vulnerability đều chính xác.",
-      "bloom": 1
+      "bloom": 1,
+      "lo": "L.O.1.1"
     },
     {
       "section": "4.1 Khái niệm, Chiều & Cấp độ bảo mật",
@@ -1120,7 +1187,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch13 Security engineering.pptx (Slide 15-16)",
       "why": "Slide 16 lấy chính ví dụ chèn giao dịch chuyển tiền giả trong hệ thống ngân hàng cho Fabrication threat. Interception là đọc trộm, Interruption là DoS làm mất sẵn sàng, Modification là sửa/xóa bản ghi có sẵn.",
-      "bloom": 3
+      "bloom": 3,
+      "lo": "L.O.1.1"
     },
     {
       "section": "4.2 Bảo mật trong tổ chức & Quản trị rủi ro",
@@ -1136,7 +1204,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch13 Security engineering.pptx (Slide 21-24)",
       "why": "Slide 21-23 nhấn mạnh: quyết định bảo mật phải hiệu quả về chi phí (cost-effective) theo hướng tiếp cận dựa trên rủi ro, phân loại tài sản để bảo vệ tương xứng, và chính sách bảo mật phải ngắn gọn dễ hiểu cho mọi người.",
-      "bloom": 2
+      "bloom": 2,
+      "lo": "L.O.1.1"
     },
     {
       "section": "4.2 Bảo mật trong tổ chức & Quản trị rủi ro",
@@ -1152,7 +1221,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch13 Security engineering.pptx (Slide 25-28)",
       "why": "Slide 25-28 mô tả 3 giai đoạn: Preliminary (xác định rủi ro tổng quát và yêu cầu bảo mật ban đầu), Life cycle/Design (cập nhật theo quyết định thiết kế, nền tảng, COTS) và Operational (tập trung hành vi con người và thay đổi tổ chức sau triển khai).",
-      "bloom": 1
+      "bloom": 1,
+      "lo": "L.O.1.1"
     },
     {
       "section": "4.3 Yêu cầu bảo mật & Misuse Cases",
@@ -1168,7 +1238,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch13 Security engineering.pptx (Slide 30) & FINAL-251 Q3",
       "why": "Kỹ nghệ bảo mật vẫn có các hướng dẫn thiết kế (như 10 nguyên tắc của Sommerville) và các phương pháp kiểm thử (SAST, DAST, penetration testing). Ba phương án còn lại đều là lý do thực sự được nêu ở Slide 30 (ngắt hệ thống có thể là mục tiêu DoS, kẻ tấn công che giấu dấu vết, và đối thủ thông minh chủ động dò tìm lỗ hổng).",
-      "bloom": 4
+      "bloom": 4,
+      "lo": "L.O.1.1"
     },
     {
       "section": "4.3 Yêu cầu bảo mật & Misuse Cases",
@@ -1184,7 +1255,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch13 Security engineering.pptx (Slide 32, 38)",
       "why": "Slide 32 chia 3 loại: Risk avoidance (thiết kế để rủi ro không thể phát sinh), Risk detection (phát hiện & vô hiệu hóa trước khi mất mát), và Risk mitigation (khôi phục tài sản sau khi tổn thất xảy ra).",
-      "bloom": 3
+      "bloom": 3,
+      "lo": "L.O.1.1"
     },
     {
       "section": "4.3 Yêu cầu bảo mật & Misuse Cases",
@@ -1200,7 +1272,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch13 Security engineering.pptx (Slide 42-43)",
       "why": "Slide 43 chỉ ra yêu cầu bảo mật cho Misuse case 'Intercept transfer' là sử dụng SSL/HTTPS kết hợp xác thực bằng chứng chỉ số và mã hóa đường truyền, cùng khóa phòng thiết bị mạng.",
-      "bloom": 3
+      "bloom": 3,
+      "lo": "L.O.1.1"
     },
     {
       "section": "4.4 Thiết kế hệ thống bảo mật",
@@ -1216,7 +1289,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch13 Security engineering.pptx (Slide 54-57)",
       "why": "Slide 54 nêu 2 vấn đề kiến trúc cốt lõi: Protection (kiến trúc bảo vệ phân lớp: platform, application, record) và Distribution (phân tán tài sản giúp chống DoS và tránh mất toàn bộ dịch vụ, nhưng chi phí bảo vệ cao hơn).",
-      "bloom": 2
+      "bloom": 2,
+      "lo": "L.O.1.2"
     },
     {
       "section": "4.4 Thiết kế hệ thống bảo mật",
@@ -1232,7 +1306,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch13 Security engineering.pptx (Slide 55-56)",
       "why": "Slide 55 định nghĩa 3 lớp của layered protection architecture: Platform-level protection, Application-level protection và Record-level protection.",
-      "bloom": 1
+      "bloom": 1,
+      "lo": "L.O.1.2"
     },
     {
       "section": "4.4 Thiết kế hệ thống bảo mật",
@@ -1248,7 +1323,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch13 Security engineering.pptx (Slide 60-61)",
       "why": "Slide 61 định nghĩa 'Fail securely': khi hệ thống gặp sự cố, dữ liệu nhạy cảm vẫn phải được bảo vệ khỏi truy cập trái phép dù quy trình bảo mật bình thường không khả dụng.",
-      "bloom": 2
+      "bloom": 2,
+      "lo": "L.O.1.2"
     },
     {
       "section": "4.4 Thiết kế hệ thống bảo mật",
@@ -1264,7 +1340,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch13 Security engineering.pptx (Slide 60-63)",
       "why": "Nguyên tắc đầu tiên yêu cầu xây dựng dựa trên chính sách bảo mật tường minh và phổ biến cho tổ chức, không phải che giấu khỏi nhân viên. Ba phương án còn lại đều nằm trong 10 hướng dẫn thiết kế hệ thống bảo mật của Sommerville (Slide 60).",
-      "bloom": 1
+      "bloom": 1,
+      "lo": "L.O.1.2"
     },
     {
       "section": "4.5 Kiểm thử & Đảm bảo bảo mật",
@@ -1280,7 +1357,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch13 Security engineering.pptx (Slide 69)",
       "why": "Slide 69 liệt kê đúng 4 phương pháp security validation: Experience-based testing, Penetration testing, Tool-based analysis (như password checker) và Formal verification.",
-      "bloom": 1
+      "bloom": 1,
+      "lo": "L.O.3.2"
     },
     {
       "section": "4.5 Kiểm thử & Đảm bảo bảo mật",
@@ -1296,7 +1374,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch13 Security engineering.pptx (Slide 68-70) & FINAL-251 Q5",
       "why": "Chỉ kiểm tra đăng nhập thành công với một mật khẩu đúng là kiểm thử chức năng cơ bản, hoàn toàn không đủ để thẩm định bảo mật. Slide 68-70 nhấn mạnh cần kết hợp công cụ kiểm tra độ mạnh mật khẩu, penetration testing (brute-force, giới hạn nhập sai, hết phiên) và phân tích tĩnh/kiểm thử đầu vào.",
-      "bloom": 3
+      "bloom": 3,
+      "lo": "L.O.3.2"
     },
     {
       "section": "4.1 Bài tập nâng cao · Đánh giá rủi ro bảo mật định lượng (ALE/SLE)",
@@ -1313,7 +1392,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       "source": "CO3065 · Bài tập nâng cao · Chương 4",
       "why": "Tính toán theo mô hình đánh giá rủi ro định lượng: SLE (Single Loss Expectancy) = AV × EF = 2.000 × 0,40 = 800 triệu VNĐ. ALE trước khi có kiểm soát = SLE × ARO_before = 800 × 0,5 = 400 triệu VNĐ/năm. ALE sau khi có kiểm soát = 800 × 0,05 = 40 triệu VNĐ/năm. Lợi ích ròng hàng năm = (ALE_before − ALE_after) − Cost = (400 − 40) − 150 = 210 triệu VNĐ/năm → Rất đáng đầu tư.",
       "level": "advanced",
-      "bloom": 3
+      "bloom": 3,
+      "lo": "L.O.1.1"
     },
     {
       "section": "4.2 Bài tập nâng cao · Mô hình Kiểm soát Truy cập Bell-LaPadula & Clark-Wilson",
@@ -1330,7 +1410,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       "source": "CO3065 · Bài tập nâng cao · Chương 4",
       "why": "Bell-LaPadula bảo vệ Confidentiality với 2 quy tắc cốt lõi: Simple Security Property (No Read Up — không đọc mức cao hơn) và *-Property (No Write Down — không ghi xuống mức thấp hơn để tránh rò rỉ). Clark-Wilson là mô hình chuẩn cho Integrity trong hệ thống thương mại/ngân hàng, yêu cầu dữ liệu chỉ được thay đổi thông qua Transformation Procedures (giao dịch chuẩn hóa) và áp dụng Separation of Duties (ví dụ người tạo lệnh khác người duyệt lệnh).",
       "level": "advanced",
-      "bloom": 4
+      "bloom": 4,
+      "lo": "L.O.1.2"
     },
     {
       "section": "4.3 Bài tập nâng cao · So sánh RBAC và ABAC trong hệ thống đa người thuê",
@@ -1347,7 +1428,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       "source": "CO3065 · Bài tập nâng cao · Chương 4",
       "why": "RBAC (Role-Based Access Control) gán quyền theo vai trò tĩnh; khi chính sách phụ thuộc nhiều ngữ cảnh động (bệnh viện, khoa, quan hệ bác sĩ–bệnh nhân, khung giờ ca trực, IP, trạng thái cấp cứu), số lượng role tăng theo tích Đề-các gây 'role explosion' rất khó quản trị. ABAC (hoặc kết hợp RBAC + ABAC) cho phép viết chính sách động dựa trên thuộc tính (subject, resource, action, environment).",
       "level": "advanced",
-      "bloom": 5
+      "bloom": 5,
+      "lo": "L.O.1.2"
     },
     {
       "section": "4.4 Bài tập nâng cao · Mô hình hóa mối đe dọa STRIDE & Phòng thủ theo chiều sâu",
@@ -1364,7 +1446,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       "source": "CO3065 · Bài tập nâng cao · Chương 4",
       "why": "Sửa/xóa log là Tampering (giả mạo tính toàn vẹn dữ liệu) nhằm thực hiện Repudiation (chối bỏ trách nhiệm giao dịch). Phòng thủ theo chiều sâu chống insider đòi hỏi: (1) lưu log sang hệ thống lưu trữ bất biến (WORM/append-only) tách biệt quyền quản trị, (2) áp dụng hash-chaining/chữ ký số để phát hiện mọi thay đổi (tamper-evident), và (3) tách quyền vận hành khỏi quyền kiểm toán.",
       "level": "advanced",
-      "bloom": 4
+      "bloom": 4,
+      "lo": "L.O.1.2"
     },
     {
       "section": "4.5 Bài tập nâng cao · Đảm bảo bảo mật (Security Assurance): SAST vs DAST/Pentest",
@@ -1381,7 +1464,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       "source": "CO3065 · Bài tập nâng cao · Chương 4",
       "why": "Nhận định sai là phương án chọn: SAST đạt 0 cảnh báo không đủ chứng minh hệ thống không còn lỗ hổng, vì SAST không thể phát hiện hết lỗi logic nghiệp vụ, cấu hình hạ tầng hay lỗi thiết kế kiến trúc. Ba nhận định còn lại về SAST, DAST/Pentest và băm mật khẩu chậm có salt (Argon2id/bcrypt) đều đúng.",
       "level": "advanced",
-      "bloom": 4
+      "bloom": 4,
+      "lo": "L.O.3.2"
     },
     {
       "section": "5.1 Khái niệm & Giả định Kỹ nghệ phục hồi",
@@ -1397,7 +1481,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch14 Resilience engineering.pptx (Slide 3-5)",
       "why": "Slide 4-5 nhấn mạnh 3 ý cốt lõi: dịch vụ cốt lõi (critical services), biến cố gây gián đoạn (disruptive events), và resilience là một judgment (không có metric đo trực tiếp); đồng thời giả định KHÔNG THỂ tránh hoàn toàn sự cố nên tập trung hạn chế thiệt hại và phục hồi.",
-      "bloom": 2
+      "bloom": 2,
+      "lo": "L.O.1.1"
     },
     {
       "section": "5.1 Khái niệm & Giả định Kỹ nghệ phục hồi",
@@ -1413,7 +1498,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch14 Resilience engineering.pptx (Slide 6-7, 41)",
       "why": "Slide 6 và 41 định nghĩa mô hình 4R: Recognition (nhận diện dấu hiệu sớm), Resistance (kháng cự giảm xác suất hỏng), Recovery (khôi phục nhanh dịch vụ cốt lõi) và Reinstatement (đưa toàn bộ hệ thống về vận hành bình thường).",
-      "bloom": 1
+      "bloom": 1,
+      "lo": "L.O.1.1"
     },
     {
       "section": "5.1 Khái niệm & Giả định Kỹ nghệ phục hồi",
@@ -1429,7 +1515,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch14 Resilience engineering.pptx (Slide 6)",
       "why": "Slide 6 phân biệt rõ: Recovery đảm bảo các critical system services được khôi phục nhanh nhất; Reinstatement là bước cuối cùng khôi phục toàn bộ tất cả các dịch vụ hệ thống về hoạt động bình thường.",
-      "bloom": 2
+      "bloom": 2,
+      "lo": "L.O.1.1"
     },
     {
       "section": "5.2 An ninh mạng (Cybersecurity) & Lập kế hoạch phục hồi",
@@ -1445,7 +1532,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch14 Resilience engineering.pptx (Slide 9)",
       "why": "Slide 9 khẳng định Cybersecurity rộng hơn system security engineering, là vấn đề sociotechnical bao quát mọi tài sản CNTT của tổ chức từ hạ tầng mạng đến hệ thống ứng dụng.",
-      "bloom": 2
+      "bloom": 2,
+      "lo": "L.O.1.1"
     },
     {
       "section": "5.2 An ninh mạng (Cybersecurity) & Lập kế hoạch phục hồi",
@@ -1461,7 +1549,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch14 Resilience engineering.pptx (Slide 10)",
       "why": "Áp dụng xác thực đa bước và mã hóa dữ liệu truyền là biện pháp tăng cường bảo mật, không phải nguyên nhân gây thất bại. Ba phương án còn lại đều nằm trong 4 nguyên nhân gây thất bại an ninh mạng ở Slide 10.",
-      "bloom": 1
+      "bloom": 1,
+      "lo": "L.O.1.1"
     },
     {
       "section": "5.2 An ninh mạng (Cybersecurity) & Lập kế hoạch phục hồi",
@@ -1477,7 +1566,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch14 Resilience engineering.pptx (Slide 13)",
       "why": "Slide 13 phân biệt rõ: sao lưu dữ liệu/phần mềm trên máy tách biệt phục vụ Recovery & Reinstatement; còn xác thực đa tầng đa dạng và over-provisioning máy chủ quan trọng là biện pháp Resistance.",
-      "bloom": 3
+      "bloom": 3,
+      "lo": "L.O.1.1"
     },
     {
       "section": "5.2 An ninh mạng (Cybersecurity) & Lập kế hoạch phục hồi",
@@ -1493,7 +1583,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch14 Resilience engineering.pptx (Slide 15-16)",
       "why": "Slide 15-16 liệt kê 6 bước của Cyber resilience planning: Asset classification, Threat identification, Threat recognition, Threat resistance, Asset recovery và Asset reinstatement.",
-      "bloom": 1
+      "bloom": 1,
+      "lo": "L.O.1.1"
     },
     {
       "section": "5.3 Phục hồi kỹ thuật – xã hội & Mô hình Swiss Cheese",
@@ -1509,7 +1600,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch14 Resilience engineering.pptx (Slide 20-21)",
       "why": "Slide 21 mô tả Swiss Cheese Model: mỗi lớp phòng thủ đều có lỗ hổng động (dynamic vulnerabilities); sự cố chỉ xảy ra khi các lỗ hổng trên mọi lớp thẳng hàng (line up) làm toàn bộ hàng rào thất bại.",
-      "bloom": 2
+      "bloom": 2,
+      "lo": "L.O.1.2"
     },
     {
       "section": "5.3 Phục hồi kỹ thuật – xã hội & Mô hình Swiss Cheese",
@@ -1525,7 +1617,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch14 Resilience engineering.pptx (Slide 22)",
       "why": "Dùng nhiều lớp phòng thủ hoàn toàn giống hệt nhau về công nghệ sẽ khiến các lỗ hổng nằm ở cùng vị trí (dễ bị xuyên thủng đồng thời bởi cùng một lỗi/tấn công). Slide 22 nhấn mạnh cần tăng số lớp phòng thủ, đa dạng hóa hàng rào và giảm điều kiện tiềm ẩn (latent conditions).",
-      "bloom": 2
+      "bloom": 2,
+      "lo": "L.O.1.2"
     },
     {
       "section": "5.3 Phục hồi kỹ thuật – xã hội & Mô hình Swiss Cheese",
@@ -1541,7 +1634,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch14 Resilience engineering.pptx (Slide 17, 21, 42) & FINAL-251 Q6",
       "why": "Con người chắc chắn có thể mắc sai sót trong vận hành thực tế, nên phát biểu 'không bao giờ mắc sai sót' là sai. Ba lý do còn lại đều đúng theo góc nhìn sociotechnical resilience (FINAL-251 Q6): chính sách hình sự tạo văn hóa sợ hãi/che giấu near-misses, làm giảm sự chủ động khi khẩn cấp và phủ nhận bản chất hệ thống của tai nạn.",
-      "bloom": 5
+      "bloom": 5,
+      "lo": "L.O.1.2"
     },
     {
       "section": "5.3 Phục hồi kỹ thuật – xã hội & Mô hình Swiss Cheese",
@@ -1557,7 +1651,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch14 Resilience engineering.pptx (Slide 42)",
       "why": "Slide 42 (Key points) nhấn mạnh: để người vận hành và quản lý ứng phó được với sự cố, quy trình cần linh hoạt và thích ứng; tự động hóa quy trình có thể khiến con người khó xoay xở khi có sự cố ngoài dự kiến.",
-      "bloom": 4
+      "bloom": 4,
+      "lo": "L.O.1.2"
     },
     {
       "section": "5.4 Thiết kế hệ thống phục hồi & Phân tích khả năng sống sót",
@@ -1573,7 +1668,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch14 Resilience engineering.pptx (Slide 25-27)",
       "why": "Slide 25-27 trình bày 4 giai đoạn của Survivable systems analysis: System understanding → Critical service identification → Attack simulation → Survivability analysis (tìm thành phần vừa thiết yếu vừa dễ bị tổn thương để đề xuất chiến lược 3R/4R).",
-      "bloom": 1
+      "bloom": 1,
+      "lo": "L.O.1.2"
     },
     {
       "section": "5.4 Thiết kế hệ thống phục hồi & Phân tích khả năng sống sót",
@@ -1589,7 +1685,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch14 Resilience engineering.pptx (Slide 32)",
       "why": "Slide 32 xác định 2 critical services của Mentcare: (1) Information service (chẩn đoán & phác đồ) và (2) Warning service (cảnh báo bệnh nhân nguy hiểm/có nguy cơ tự hại).",
-      "bloom": 1
+      "bloom": 1,
+      "lo": "L.O.1.2"
     },
     {
       "section": "5.4 Thiết kế hệ thống phục hồi & Phân tích khả năng sống sót",
@@ -1605,7 +1702,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch14 Resilience engineering.pptx (Slide 35)",
       "why": "Tắt ghi nhật ký giao dịch không giúp nhận diện sự cố mà còn làm mất khả năng phát hiện và phục hồi dữ liệu. Ba phương án còn lại đều là biện pháp nhận diện được liệt kê ở Slide 35 (watchdog timer, cryptographic checksums & kiểm tra toàn vẹn định kỳ, báo cáo người dùng và cảnh báo quản trị viên).",
-      "bloom": 3
+      "bloom": 3,
+      "lo": "L.O.1.2"
     },
     {
       "section": "5.4 Thiết kế hệ thống phục hồi & Phân tích khả năng sống sót",
@@ -1621,7 +1719,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch14 Resilience engineering.pptx (Slide 39-40)",
       "why": "Tải toàn bộ CSDL của mọi bệnh nhân về mọi laptop sẽ làm tăng nghiêm trọng rủi ro lộ lọt thông tin bí mật. Slide 40 quy định chỉ tải bản tóm tắt hồ sơ bệnh nhân có lịch khám trong ngày, mã hóa ổ đĩa/giao dịch mạng và xóa an toàn ngay khi kết thúc buổi khám.",
-      "bloom": 3
+      "bloom": 3,
+      "lo": "L.O.1.2"
     },
     {
       "section": "5.4 Thiết kế hệ thống phục hồi & Phân tích khả năng sống sót",
@@ -1637,7 +1736,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch14 Resilience engineering.pptx (Slide 37-38), Note.txt, FINAL-251 Q9 & BTL 242",
       "why": "Gộp máy chủ ứng dụng, CSDL chính và bản sao lưu duy nhất vào chung một máy chủ vật lý tạo ra điểm lỗi đơn lẻ (SPOF) nghiêm trọng. Ba phương án còn lại đều giúp loại bỏ SPOF và nâng cao khả năng phục hồi.",
-      "bloom": 6
+      "bloom": 6,
+      "lo": "L.O.1.2"
     },
     {
       "section": "5.1 Bài tập nâng cao · Tính toán RTO và RPO trong Khôi phục thảm họa",
@@ -1654,7 +1754,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       "source": "CO3065 · Bài tập nâng cao · Chương 5",
       "why": "Tổng thời gian khôi phục thực tế (Actual Recovery Time) = 3 (phát hiện) + 8 (nâng cấp standby) + 4 (replay log) = 15 phút ≤ RTO mục tiêu (20 phút) → Đạt RTO. Về mất dữ liệu: nhờ có log shipping mỗi 5 phút, bản log mới nhất đã đồng bộ sang site dự phòng là lúc 14:20; sự cố lúc 14:23 nên dữ liệu mất tối đa trong tình huống này là 3 phút (và trong trường hợp xấu nhất là 5 phút) ≤ RPO mục tiêu (10 phút) → Đạt RPO.",
       "level": "advanced",
-      "bloom": 3
+      "bloom": 3,
+      "lo": "L.O.1.1"
     },
     {
       "section": "5.2 Bài tập nâng cao · 4 giai đoạn Phục hồi không gian mạng (Cyber-Resilience)",
@@ -1671,7 +1772,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       "source": "CO3065 · Bài tập nâng cao · Chương 5",
       "why": "Theo Sommerville (Resilience Engineering), 4 giai đoạn của khả năng phục hồi hệ thống gồm: (1) Recognition (Nhận diện sự cố/tấn công), (2) Resistance (Chống chịu/ngăn chặn lan rộng để giữ dịch vụ cốt lõi), (3) Recovery (Khôi phục các dịch vụ thiết yếu ở mức hoạt động chấp nhận được), và (4) Reinstatement (Tái thiết lập trạng thái vận hành bình thường hoàn toàn sau khi đã xử lý triệt để nguyên nhân gốc để tránh tái nhiễm).",
       "level": "advanced",
-      "bloom": 3
+      "bloom": 3,
+      "lo": "L.O.1.1"
     },
     {
       "section": "5.3 Bài tập nâng cao · Mẫu kiến trúc chịu lỗi (Circuit Breaker, Bulkhead, Graceful Degradation)",
@@ -1688,7 +1790,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       "source": "CO3065 · Bài tập nâng cao · Chương 5",
       "why": "Để chặn lỗi dây chuyền (cascading failure): Bulkhead cô lập tài nguyên (pool riêng cho cổng thanh toán) để không làm cạn tài nguyên của Xem sản phẩm/Giỏ hàng; Timeout chặt tránh treo luồng vô hạn; Circuit Breaker (Closed → Open → Half-Open) giúp fail-fast giảm tải cho đối tác đang quá tải; Graceful Degradation giữ các chức năng cốt lõi hoạt động mượt mà trong khi xếp hàng/hoãn xử lý thanh toán.",
       "level": "advanced",
-      "bloom": 5
+      "bloom": 5,
+      "lo": "L.O.1.2"
     },
     {
       "section": "5.4 Bài tập nâng cao · Kiến trúc Sinh tồn (Survivability Architecture)",
@@ -1705,7 +1808,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       "source": "CO3065 · Bài tập nâng cao · Chương 5",
       "why": "Nguyên tắc sai là phương án chọn: cố giữ 100% tính năng phụ ở mức tối đa khi đang bị tấn công DDoS sẽ làm cạn kiệt tài nguyên của các dịch vụ thiết yếu (Essential Services). Ba phương án còn lại là các trụ cột chuẩn của Survivability Engineering.",
       "level": "advanced",
-      "bloom": 4
+      "bloom": 4,
+      "lo": "L.O.1.2"
     },
     {
       "section": "5.5 Bài tập nâng cao · Thực hành kỹ nghệ phục hồi trong hệ thống phân tán",
@@ -1722,7 +1826,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       "source": "CO3065 · Bài tập nâng cao · Chương 5",
       "why": "Thực hành sai là phương án chọn: Chaos Engineering chuẩn mực luôn định nghĩa kịch bản đo lường trạng thái ổn định (steady-state hypothesis) và kiểm soát chặt bán kính ảnh hưởng (blast radius), chứ không chỉ chạy trên máy lập trình viên mà bỏ qua các rào chắn này. Ba thực hành còn lại về Exponential Backoff + Jitter, Idempotency và deadline propagation đều đúng.",
       "level": "advanced",
-      "bloom": 5
+      "bloom": 5,
+      "lo": "L.O.1.2"
     },
     {
       "section": "6.1 Nguyên lý Agile & Tuyên ngôn Agile",
@@ -1738,7 +1843,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch3. Agile SW Dev.pptx (Slide 9)",
       "why": "Tuyên ngôn Agile (Slide 9) đề cao 'Phần mềm chạy được hơn tài liệu đầy đủ chi tiết' và 'Cá nhân & sự tương tác hơn quy trình & công cụ', ngược lại với phương án chọn. Ba phương án còn lại trích đúng 4 cặp giá trị của Agile Manifesto.",
-      "bloom": 1
+      "bloom": 1,
+      "lo": "L.O.4.2"
     },
     {
       "section": "6.1 Nguyên lý Agile & Tuyên ngôn Agile",
@@ -1754,7 +1860,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch3. Agile SW Dev.pptx (Slide 4-6)",
       "why": "Slide 6 nêu rõ: Plan-driven có các giai đoạn tách biệt và đầu ra định trước (không nhất thiết là thác nước, vẫn có thể plan-driven incremental); Agile đan xen đặc tả, thiết kế, cài đặt, kiểm thử và quyết định đầu ra qua trao đổi liên tục.",
-      "bloom": 2
+      "bloom": 2,
+      "lo": "L.O.4.2"
     },
     {
       "section": "6.1 Nguyên lý Agile & Tuyên ngôn Agile",
@@ -1770,7 +1877,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch3. Agile SW Dev.pptx (Slide 10)",
       "why": "Slide 10 trình bày bảng 5 nguyên lý của phương pháp Agile: Customer involvement, Incremental delivery, People not process, Embrace change và Maintain simplicity.",
-      "bloom": 1
+      "bloom": 1,
+      "lo": "L.O.4.2"
     },
     {
       "section": "6.2 Kỹ thuật phát triển Agile (XP)",
@@ -1786,7 +1894,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch3. Agile SW Dev.pptx (Slide 13-17)",
       "why": "XP đề cao thực hành 'On-site customer' (khách hàng làm việc trực tiếp cùng nhóm phát triển), hoàn toàn trái ngược với việc cấm khách hàng tiếp xúc. Ba phương án còn lại mô tả đúng các thực hành cốt lõi của XP (Slide 13-17).",
-      "bloom": 2
+      "bloom": 2,
+      "lo": "L.O.2.2"
     },
     {
       "section": "6.2 Kỹ thuật phát triển Agile (XP)",
@@ -1802,7 +1911,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch3. Agile SW Dev.pptx (Slide 22-24)",
       "why": "Slide 22-23 giải thích XP cho rằng không thể dự đoán chắc chắn thay đổi nên chọn refactoring liên tục; tuy nhiên cũng lưu ý rằng thay đổi đòi hỏi tái cấu trúc kiến trúc (architecture refactoring) vẫn rất tốn kém.",
-      "bloom": 2
+      "bloom": 2,
+      "lo": "L.O.4.1"
     },
     {
       "section": "6.2 Kỹ thuật phát triển Agile (XP)",
@@ -1818,7 +1928,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch3. Agile SW Dev.pptx (Slide 26-30)",
       "why": "TDD tận dụng mạnh mẽ tự động hóa kiểm thử (như JUnit) để chạy lại toàn bộ các bài kiểm thử cũ một cách tự động. Ba phương án còn lại đúng là 3 khó khăn của test-first development được nêu ở Slide 30.",
-      "bloom": 2
+      "bloom": 2,
+      "lo": "L.O.3.1"
     },
     {
       "section": "6.2 Kỹ thuật phát triển Agile (XP)",
@@ -1834,7 +1945,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch3. Agile SW Dev.pptx (Slide 31-32)",
       "why": "Pair programming đòi hỏi hai người giao tiếp chặt chẽ và không cắt giảm một nửa số giờ công cho mọi bài toán. Slide 31-32 nêu rõ lợi ích thực tế của nó là informal review, khuyến khích refactoring, sở hữu mã tập thể và lan tỏa tri thức.",
-      "bloom": 2
+      "bloom": 2,
+      "lo": "L.O.4.1"
     },
     {
       "section": "6.3 Quản trị dự án Agile & Scrum",
@@ -1850,7 +1962,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch3. Agile SW Dev.pptx (Slide 35)",
       "why": "Slide 35 mô tả 3 pha trong Scrum: Outline planning (mục tiêu chung & kiến trúc), chuỗi Sprint cycles (mỗi sprint tạo một increment), và Project closure (hoàn thiện tài liệu hướng dẫn và rút kinh nghiệm).",
-      "bloom": 1
+      "bloom": 1,
+      "lo": "L.O.2.2"
     },
     {
       "section": "6.3 Quản trị dự án Agile & Scrum",
@@ -1866,7 +1979,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch3. Agile SW Dev.pptx (Slide 36) & Note.txt",
       "why": "Slide 36 định nghĩa Product Owner là người đại diện nhu cầu nghiệp vụ/khách hàng, xác định và ưu tiên các hạng mục trong Product Backlog.",
-      "bloom": 1
+      "bloom": 1,
+      "lo": "L.O.2.2"
     },
     {
       "section": "6.3 Quản trị dự án Agile & Scrum",
@@ -1882,7 +1996,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch3. Agile SW Dev.pptx (Slide 37, 40-41) & Note.txt",
       "why": "Slide 37 và 40-41 nhấn mạnh ScrumMaster là facilitator, bảo vệ nhóm khỏi can thiệp bên ngoài, hướng dẫn áp dụng Scrum đúng cách và theo dõi tiến độ/backlog chứ không phải project manager kiểu truyền thống.",
-      "bloom": 1
+      "bloom": 1,
+      "lo": "L.O.2.2"
     },
     {
       "section": "6.3 Quản trị dự án Agile & Scrum",
@@ -1898,7 +2013,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch3. Agile SW Dev.pptx (Slide 36-37)",
       "why": "Slide 36-37 định nghĩa rõ Velocity giúp ước lượng năng lực nhóm cho mỗi Sprint và đo cải thiện hiệu suất; Potentially shippable product increment là sản phẩm gia tăng ở trạng thái hoàn chỉnh sau Sprint.",
-      "bloom": 2
+      "bloom": 2,
+      "lo": "L.O.2.2"
     },
     {
       "section": "6.3 Quản trị dự án Agile & Scrum",
@@ -1914,7 +2030,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch3. Agile SW Dev.pptx (Slide 39-41) & Note.txt",
       "why": "Trong khi Sprint đang chạy, nhóm phát triển được ScrumMaster bảo vệ khỏi các can thiệp và xao nhãng trực tiếp từ bên ngoài; thay đổi yêu cầu phải đi qua Product Owner và Product Backlog. Ba phát biểu còn lại mô tả đúng chu kỳ Sprint (Slide 39-41).",
-      "bloom": 2
+      "bloom": 2,
+      "lo": "L.O.2.2"
     },
     {
       "section": "6.4 Mở rộng Agile (Scaling) & Thực tiễn hiện đại",
@@ -1930,7 +2047,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch3. Agile SW Dev.pptx (Slide 46)",
       "why": "Slide 46 định nghĩa rõ trong ngữ cảnh Agile: Scaling up = áp dụng cho hệ thống lớn (nhiều nhóm), Scaling out = triển khai rộng khắp một tổ chức lớn có sẵn văn hóa/quy trình lâu năm.",
-      "bloom": 2
+      "bloom": 2,
+      "lo": "L.O.4.2"
     },
     {
       "section": "6.4 Mở rộng Agile (Scaling) & Thực tiễn hiện đại",
@@ -1946,7 +2064,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch3. Agile SW Dev.pptx (Slide 47-50, 58-59)",
       "why": "Agile rất phù hợp và được áp dụng rộng rãi cho các ứng dụng web và di động. Ba phương án còn lại đều là các thách thức thực tiễn đối với tổ chức lớn/hệ thống vòng đời dài được phân tích ở Slide 47-50 và 58-59.",
-      "bloom": 2
+      "bloom": 2,
+      "lo": "L.O.4.2"
     },
     {
       "section": "6.4 Mở rộng Agile (Scaling) & Thực tiễn hiện đại",
@@ -1962,7 +2081,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch3. Agile SW Dev.pptx (Slide 63)",
       "why": "Slide 63 nêu đúng 4 kỹ thuật Multi-team Scrum: Role replication, Product architects, Release alignment và daily Scrum of Scrums.",
-      "bloom": 1
+      "bloom": 1,
+      "lo": "L.O.4.2"
     },
     {
       "section": "6.4 Mở rộng Agile (Scaling) & Thực tiễn hiện đại",
@@ -1978,7 +2098,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Note.txt (Day 6-7: Axon Active Agile/Scrum, SDLC, AI-Ready User Story & AI Agent Frameworks)",
       "why": "Theo ghi chú buổi 6–7 (Axon Active), việc kết hợp Scrum/SDLC với AI-Assisted workflow và AI-Ready User Story nhằm cung cấp đặc tả/ngữ cảnh rõ ràng để con người và các khung AI Agent hỗ trợ hiệu quả xuyên suốt vòng đời phần mềm, vẫn giữ sự kiểm soát và thẩm định của nhóm.",
-      "bloom": 2
+      "bloom": 2,
+      "lo": "L.O.4.2"
     },
     {
       "section": "6.1 Bài tập nâng cao · Tính toán Velocity & Lập kế hoạch năng lực Sprint",
@@ -1995,7 +2116,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       "source": "CO3065 · Bài tập nâng cao · Chương 6",
       "why": "Vận tốc trung bình 4 Sprint gần nhất = (30 + 34 + 32 + 24) / 4 = 120 / 4 = 30 SP/Sprint. Ở Sprint 5, 1/5 thành viên vắng mặt (năng lực còn 80%), nên công suất dự kiến Sprint 5 = 30 × 0,8 = 24 SP. Sau Sprint 5, khối lượng còn lại = 144 − 24 = 120 SP. Từ Sprint 6 trở đi nhóm đạt tốc độ trung bình 30 SP/Sprint, cần thêm 120 / 30 = 4 Sprint nữa. Tổng cộng cần 1 + 4 = 5 Sprint (từ Sprint 5 đến hết Sprint 9).",
       "level": "advanced",
-      "bloom": 3
+      "bloom": 3,
+      "lo": "L.O.2.2"
     },
     {
       "section": "6.2 Bài tập nâng cao · Đọc hiểu Biểu đồ Burndown (Sprint Burndown Chart)",
@@ -2012,7 +2134,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       "source": "CO3065 · Bài tập nâng cao · Chương 6",
       "why": "Trên Sprint Burndown Chart, trục tung biểu diễn công việc còn lại (Remaining Work). Đường đi ngang nhiều ngày đầu thường do task/story quá to (không đạt 'Done' từng phần nhỏ) hoặc bị dồn ứ ở khâu Review/QA ('mini-waterfall' trong Sprint). Đường đi lên giữa Sprint cho thấy có thêm công việc mới (scope creep) hoặc phát hiện độ phức tạp ngoài dự kiến khiến ước lượng còn lại tăng lên.",
       "level": "advanced",
-      "bloom": 4
+      "bloom": 4,
+      "lo": "L.O.2.2"
     },
     {
       "section": "6.3 Bài tập nâng cao · Xử lý thay đổi phạm vi (Scope Creep) giữa Sprint",
@@ -2029,7 +2152,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       "source": "CO3065 · Bài tập nâng cao · Chương 6",
       "why": "Theo Scrum Guide: (1) Mọi yêu cầu mới phải đi qua Product Owner (người chịu trách nhiệm duy nhất về Product Backlog); (2) Thời lượng Sprint là cố định (time-boxed), không kéo dài Sprint; (3) Không thực hiện thay đổi làm nguy hại đến Sprint Goal; (4) Chỉ duy nhất Product Owner mới có thẩm quyền hủy Sprint (nếu Sprint Goal trở nên lỗi thời), không phải Scrum Master hay bên liên quan khác.",
       "level": "advanced",
-      "bloom": 5
+      "bloom": 5,
+      "lo": "L.O.4.2"
     },
     {
       "section": "6.4 Bài tập nâng cao · Definition of Done (DoD) vs Acceptance Criteria (AC)",
@@ -2046,7 +2170,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       "source": "CO3065 · Bài tập nâng cao · Chương 6",
       "why": "Acceptance Criteria (Tiêu chí chấp nhận) đặc thù cho từng PBI/User Story (ví dụ: người dùng lọc được đơn thuốc theo ngày). Definition of Done (DoD) là chuẩn chất lượng chung cho toàn bộ Increment (ví dụ: đã duyệt mã, unit test ≥ 85%, SAST 0 lỗi nghiêm trọng, triển khai thành công trên staging). Một hạng mục chưa đạt DoD thì KHÔNG được coi là hoàn thành và không được cộng vào Velocity.",
       "level": "advanced",
-      "bloom": 4
+      "bloom": 4,
+      "lo": "L.O.3.2"
     },
     {
       "section": "6.5 Bài tập nâng cao · CI/CD, TDD, Pair Programming & Quản trị AI-Assisted SDLC",
@@ -2063,7 +2188,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       "source": "CO3065 · Bài tập nâng cao · Chương 6",
       "why": "Nhận định sai là phương án chọn: loại bỏ duyệt mã (Code Review) và kiểm thử tự động khi dùng AI là cực kỳ nguy hiểm với hệ thống tin cậy vì mã do AI sinh ra mang tính xác suất và có thể chứa lỗi tinh vi hoặc lỗ hổng bảo mật. Ba nhận định còn lại đều đúng.",
       "level": "advanced",
-      "bloom": 5
+      "bloom": 5,
+      "lo": "L.O.3.1"
     },
     {
       "section": "1.1 Khái niệm & Thuộc tính tin cậy",
@@ -2079,7 +2205,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch10 Dependable systems.pdf (Slide 5)",
       "why": "Hardware failure do lỗi thiết kế, chế tạo hoặc linh kiện hết tuổi thọ; software failure do lỗi trong đặc tả, thiết kế, hiện thực; operational failure do người vận hành sai sót. Hiện nay lỗi vận hành có lẽ là nguyên nhân đơn lẻ lớn nhất.",
-      "bloom": 1
+      "bloom": 1,
+      "lo": "L.O.1.1"
     },
     {
       "section": "1.1 Khái niệm & Thuộc tính tin cậy",
@@ -2095,7 +2222,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch10 Dependable systems.pdf (Slide 11)",
       "why": "Slide 11: tấn công từ chối dịch vụ nhằm làm hệ thống không dùng được, tức mất sẵn sàng. Dữ liệu bị làm hỏng khiến kết quả sai, tức hệ thống không tin cậy (unreliable). Đây là lý do các thuộc tính phụ thuộc lẫn nhau, và bảo mật là nền tảng cho phần còn lại.",
-      "bloom": 4
+      "bloom": 4,
+      "lo": "L.O.1.1"
     },
     {
       "section": "1.1 Khái niệm & Thuộc tính tin cậy",
@@ -2111,7 +2239,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch10 Dependable systems.pdf (Slide 16)",
       "why": "Slide 16: vì chi phí rất cao, đôi khi chấp nhận hệ thống kém tin cậy hơn và trả chi phí hỏng hóc lại kinh tế hơn; với hệ thống nghiệp vụ, mức vừa phải có thể là đủ. Nhưng còn phải xét uy tín và yếu tố xã hội. Tránh nhầm: chi phí tăng theo hàm mũ, không tăng đều.",
-      "bloom": 5
+      "bloom": 5,
+      "lo": "L.O.1.1"
     },
     {
       "section": "1.2 Hệ thống kỹ thuật – xã hội (STS)",
@@ -2127,7 +2256,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch10 Dependable systems.pdf (Slide 21)",
       "why": "Slide 21: Society gồm luật, quy định, văn hóa. Organization là hoạt động chiến lược cấp cao. Business processes là các quy trình có người và máy tính tham gia để hỗ trợ nghiệp vụ.",
-      "bloom": 1
+      "bloom": 1,
+      "lo": "L.O.1.2"
     },
     {
       "section": "1.2 Hệ thống kỹ thuật – xã hội (STS)",
@@ -2143,7 +2273,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch10 Dependable systems.pdf (Slide 22)",
       "why": "Slide 22: thay đổi quy định (tầng xã hội) dẫn đến thay đổi quy trình nghiệp vụ và phần mềm ứng dụng. Vì vậy cần nhìn cả hệ thống, không chỉ phần mềm.",
-      "bloom": 3
+      "bloom": 3,
+      "lo": "L.O.1.2"
     },
     {
       "section": "1.2 Hệ thống kỹ thuật – xã hội (STS)",
@@ -2159,7 +2290,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch10 Dependable systems.pdf (Slide 25)",
       "why": "Cơ quan quản lý cần hồ sơ an toàn chi tiết chứng minh toàn bộ hệ thống kỹ thuật – xã hội tuân thủ quy định, nên chỉ nộp mã nguồn đã kiểm thử là chưa đủ. Ba phát biểu còn lại đều đúng theo Slide 25.",
-      "bloom": 2
+      "bloom": 2,
+      "lo": "L.O.1.2"
     },
     {
       "section": "1.3 Dự phòng và Đa dạng (Redundancy & Diversity)",
@@ -2175,7 +2307,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch10 Dependable systems.pdf (Slide 28)",
       "why": "Dự phòng là có nhiều hơn một bản; đa dạng là các bản được làm theo cách khác nhau. Hai máy giống hệt nhau sẽ cùng dính một lỗ hổng hoặc lỗi chung. Muốn đa dạng, có thể dùng hai hệ điều hành khác nhau như ví dụ Windows và Linux ở slide 28.",
-      "bloom": 3
+      "bloom": 3,
+      "lo": "L.O.1.2"
     },
     {
       "section": "1.3 Dự phòng và Đa dạng (Redundancy & Diversity)",
@@ -2191,7 +2324,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch10 Dependable systems.pdf (Slide 30)",
       "why": "Slide 30: thêm dự phòng và đa dạng làm hệ thống phức tạp hơn, có thể sinh lỗi do tương tác ngoài dự kiến; vì vậy một số kỹ sư chọn đơn giản cộng V&V rộng. Hai hãng máy bay chọn hai hướng khác nhau, nên đây là sự đánh đổi chứ không có một đáp án cho mọi trường hợp.",
-      "bloom": 5
+      "bloom": 5,
+      "lo": "L.O.1.2"
     },
     {
       "section": "1.4 Quy trình tin cậy (Dependable Processes)",
@@ -2207,7 +2341,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch10 Dependable systems.pdf (Slide 34)",
       "why": "Robust: quy trình phục hồi được khi một hoạt động riêng lẻ thất bại. Auditable: người ngoài hiểu và kiểm tra được. Documentable: có mô hình quy trình nêu rõ hoạt động và tài liệu. Standardized: có bộ tiêu chuẩn đầy đủ.",
-      "bloom": 3
+      "bloom": 3,
+      "lo": "L.O.2.1"
     },
     {
       "section": "1.4 Quy trình tin cậy (Dependable Processes)",
@@ -2223,7 +2358,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch10 Dependable systems.pdf (Slide 35)",
       "why": "Slide 35: requirements management kiểm soát thay đổi yêu cầu và hiểu tác động. Requirements reviews kiểm tra yêu cầu đầy đủ, nhất quán. Đừng nhầm \"rà soát\" (kiểm tra nội dung) với \"quản lý\" (kiểm soát thay đổi).",
-      "bloom": 1
+      "bloom": 1,
+      "lo": "L.O.2.1"
     },
     {
       "section": "1.4 Quy trình tin cậy (Dependable Processes)",
@@ -2239,7 +2375,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch10 Dependable systems.pdf (Slide 37, 38)",
       "why": "Slide 38: có thể định nghĩa quy trình agile có phát triển lặp, kiểm thử trước, người dùng tham gia; miễn là nhóm theo đúng quy trình và ghi lại. Nhưng phải thêm tài liệu và kế hoạch, nên \"pure agile\" không thực tế.",
-      "bloom": 6
+      "bloom": 6,
+      "lo": "L.O.2.1"
     },
     {
       "section": "1.5 Phương pháp hình thức (Formal Methods)",
@@ -2255,7 +2392,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch10 Dependable systems.pdf (Slide 41)",
       "why": "Slide 41: verification-based chứng minh đặc tả và chương trình tương đương, cho thấy không có lỗi hiện thực. Refinement-based biến đổi có hệ thống sang mức thấp hơn; nếu phép biến đổi đúng thì các biểu diễn tương đương.",
-      "bloom": 2
+      "bloom": 2,
+      "lo": "L.O.3.1"
     },
     {
       "section": "1.5 Phương pháp hình thức (Formal Methods)",
@@ -2271,7 +2409,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch10 Dependable systems.pdf (Slide 43)",
       "why": "Slide 43 chia hai nhóm: (1) lỗi và thiếu sót về đặc tả, thiết kế, gồm cả trạng thái không mong muốn như deadlock tìm được bằng model checking; (2) không nhất quán giữa đặc tả và chương trình, phát hiện bằng chứng minh chương trình hoặc tránh được nhờ tinh chỉnh.",
-      "bloom": 4
+      "bloom": 4,
+      "lo": "L.O.3.1"
     },
     {
       "section": "1.5 Phương pháp hình thức (Formal Methods)",
@@ -2287,7 +2426,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch10 Dependable systems.pdf (Slide 44)",
       "why": "Trái với phương án chọn, Slide 45 nêu rõ chủ bài toán/khách hàng thường không hiểu đặc tả hình thức nên khó đánh giá nó có đúng yêu cầu của mình hay không. Ba phương án còn lại là các lợi ích được nêu ở Slide 44.",
-      "bloom": 2
+      "bloom": 2,
+      "lo": "L.O.3.1"
     },
     {
       "section": "1.1 Khái niệm & Thuộc tính tin cậy",
@@ -2303,7 +2443,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch10 Dependable systems.pdf (Slide 4)",
       "why": "Ngược lại với phương án chọn, hệ thống càng đáng tin cậy thì chi phí phát triển và kiểm thử càng cao (Slide 14). Ba phương án còn lại đều là lý do giải thích tầm quan trọng của độ tin cậy theo Slide 4.",
-      "bloom": 2
+      "bloom": 2,
+      "lo": "L.O.1.1"
     },
     {
       "section": "1.1 Khái niệm & Thuộc tính tin cậy",
@@ -2319,7 +2460,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch10 Dependable systems.pdf (Slide 12, 13)",
       "why": "Slide 12–13 liệt kê: tránh lỗi khi phát triển, V&V hiệu quả, dung thứ lỗi, chống tấn công, cấu hình đúng, nhận biết và kháng cự tấn công, cơ chế phục hồi. Cấu hình sai có thể làm hỏng cả một phần mềm được viết tốt.",
-      "bloom": 3
+      "bloom": 3,
+      "lo": "L.O.1.1"
     },
     {
       "section": "1.2 Hệ thống kỹ thuật – xã hội (STS)",
@@ -2335,7 +2477,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch10 Dependable systems.pdf (Slide 18)",
       "why": "Slide 18: hệ thống thời tiết hoang dã là một phần của hệ thống ghi nhận và dự báo, gồm phần cứng, phần mềm, quy trình dự báo, người dùng và tổ chức phụ thuộc vào dự báo.",
-      "bloom": 4
+      "bloom": 4,
+      "lo": "L.O.1.2"
     },
     {
       "section": "1.2 Hệ thống kỹ thuật – xã hội (STS)",
@@ -2351,7 +2494,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch10 Dependable systems.pdf (Slide 23)",
       "why": "Slide 23: công ty tư nhân cung cấp sản phẩm để có lợi nhuận; nhà nước giới hạn sự tự do đó để sản phẩm phải theo tiêu chuẩn an toàn và bảo mật.",
-      "bloom": 2
+      "bloom": 2,
+      "lo": "L.O.1.2"
     },
     {
       "section": "1.4 Quy trình tin cậy (Dependable Processes)",
@@ -2367,7 +2511,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch10 Dependable systems.pdf (Slide 29, 36)",
       "why": "Slide 29: V&V không nên phụ thuộc một cách duy nhất. Slide 36: thanh tra do nhiều người khác nhau kiểm tra, phân tích tĩnh là kiểm tra tự động trên mã nguồn, kiểm thử phải được quản lý để bao phủ yêu cầu.",
-      "bloom": 4
+      "bloom": 4,
+      "lo": "L.O.2.1"
     },
     {
       "section": "1.5 Phương pháp hình thức (Formal Methods)",
@@ -2383,7 +2528,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch10 Dependable systems.pdf (Slide 40)",
       "why": "Slide 40 nêu các hoạt động thuộc phương pháp hình thức gồm: đặc tả hình thức, phân tích và chứng minh đặc tả, phát triển bằng biến đổi và kiểm chứng chương trình (đều dựa trên biểu diễn và phân tích toán học). Kiểm thử chấp nhận với người dùng không phải hoạt động của phương pháp hình thức.",
-      "bloom": 1
+      "bloom": 1,
+      "lo": "L.O.3.1"
     },
     {
       "section": "1.5 Phương pháp hình thức (Formal Methods)",
@@ -2399,7 +2545,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch10 Dependable systems.pdf (Slide 42)",
       "why": "Slide 42: lợi ích chính là giảm số lỗi, nên lĩnh vực phù hợp là hệ thống tin cậy, nơi phải tránh chi phí hỏng hóc cao và do đó dễ đạt hiệu quả chi phí.",
-      "bloom": 5
+      "bloom": 5,
+      "lo": "L.O.3.1"
     },
     {
       "section": "2.1 Lỗi, Sai sót và Hỏng hóc (Faults, Errors, Failures)",
@@ -2415,7 +2562,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch11 Reliability Engineering.pdf (Slide 4)",
       "why": "Chuỗi: human error (nghĩ sai) → system fault (đoạn mã sai) → system error (trạng thái sai: biến có giá trị không hợp lệ) → system failure (dịch vụ không được cung cấp). Mẹo: fault nằm trong mã, error nằm trong trạng thái khi chạy, failure là điều người dùng thấy.",
-      "bloom": 3
+      "bloom": 3,
+      "lo": "L.O.1.2"
     },
     {
       "section": "2.1 Lỗi, Sai sót và Hỏng hóc (Faults, Errors, Failures)",
@@ -2431,7 +2579,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch11 Reliability Engineering.pdf (Slide 7)",
       "why": "Tránh lỗi: kỹ thuật ngăn sai sót đưa lỗi vào hệ thống. Phát hiện và loại bỏ: V&V trước khi đưa vào dùng. Dung thứ: kỹ thuật lúc chạy để lỗi không dẫn đến hỏng hóc.",
-      "bloom": 3
+      "bloom": 3,
+      "lo": "L.O.1.2"
     },
     {
       "section": "2.1 Lỗi, Sai sót và Hỏng hóc (Faults, Errors, Failures)",
@@ -2447,7 +2596,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch11 Reliability Engineering.pdf (Slide 8)",
       "why": "Đường cong đi lên khi số lỗi còn lại chuyển từ \"nhiều\" sang \"rất ít\": lỗi dễ đã tìm hết, còn lại các lỗi khó gặp. Vì vậy có lúc nên dừng loại bỏ lỗi và chấp nhận chi phí của một số hỏng hóc.",
-      "bloom": 4
+      "bloom": 4,
+      "lo": "L.O.1.2"
     },
     {
       "section": "2.2 Cảm nhận độ tin cậy & Độ đo (Metrics)",
@@ -2463,7 +2613,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch11 Reliability Engineering.pdf (Slide 11)",
       "why": "Slide 11: về hình thức, failure là sai lệch so với đặc tả. Nhưng hệ thống đúng đặc tả vẫn có thể \"hỏng\" trong mắt người dùng nếu đặc tả sai hoặc thiếu.",
-      "bloom": 2
+      "bloom": 2,
+      "lo": "L.O.1.1"
     },
     {
       "section": "2.2 Cảm nhận độ tin cậy & Độ đo (Metrics)",
@@ -2479,7 +2630,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch11 Reliability Engineering.pdf (Slide 13, 15)",
       "why": "Chương trình là ánh xạ từ đầu vào sang đầu ra; chỉ những đầu vào thuộc tập gây lỗi mới cho kết quả sai. Độ tin cậy cảm nhận phụ thuộc vào việc người dùng có hay chọn những đầu vào đó không.",
-      "bloom": 4
+      "bloom": 4,
+      "lo": "L.O.1.1"
     },
     {
       "section": "2.2 Cảm nhận độ tin cậy & Độ đo (Metrics)",
@@ -2495,7 +2647,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch11 Reliability Engineering.pdf (Slide 20, 30)",
       "why": "1 / 0,002 = 500 yêu cầu. Nhớ: POFOD là xác suất hỏng cho mỗi lần yêu cầu, không phải theo thời gian. Lỗi vĩnh viễn (phải cài lại phần mềm) đòi POFOD dưới 0,00002, tức dưới 1 lần trong 50.000 yêu cầu.",
-      "bloom": 3
+      "bloom": 3,
+      "lo": "L.O.1.1"
     },
     {
       "section": "2.2 Cảm nhận độ tin cậy & Độ đo (Metrics)",
@@ -2511,7 +2664,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch11 Reliability Engineering.pdf (Slide 21)",
       "why": "MTTF = 1 / ROCOF = 1 / 0,004 = 250 giờ. MTTF hữu ích với giao dịch dài: nó phải lớn hơn độ dài giao dịch dự kiến, nếu không người dùng dễ mất công việc giữa chừng.",
-      "bloom": 3
+      "bloom": 3,
+      "lo": "L.O.1.1"
     },
     {
       "section": "2.2 Cảm nhận độ tin cậy & Độ đo (Metrics)",
@@ -2527,7 +2681,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch11 Reliability Engineering.pdf (Slide 20, 21, 22)",
       "why": "Slide 22: availability phù hợp cho hệ thống chạy liên tục như tổng đài, tín hiệu đường sắt. ROCOF và MTTF chỉ nói về tần suất hỏng, không cho biết mất bao lâu để hoạt động lại.",
-      "bloom": 5
+      "bloom": 5,
+      "lo": "L.O.1.1"
     },
     {
       "section": "2.3 Yêu cầu độ tin cậy & Kiến trúc chịu lỗi",
@@ -2543,7 +2698,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch11 Reliability Engineering.pdf (Slide 26)",
       "why": "Slide 26 khuyến nghị cân nhắc cơ chế thay thế và đặt mức độ tin cậy khác nhau cho từng loại hỏng hóc, từng loại dịch vụ. Đặt một mức cao nhất chung cho mọi dịch vụ làm chi phí tăng rất mạnh mà không mang lại lợi ích tương xứng.",
-      "bloom": 2
+      "bloom": 2,
+      "lo": "L.O.1.2"
     },
     {
       "section": "2.3 Yêu cầu độ tin cậy & Kiến trúc chịu lỗi",
@@ -2559,7 +2715,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch11 Reliability Engineering.pdf (Slide 28)",
       "why": "Khung giờ: 16 giờ × 7 ngày = 112 giờ = 6.720 phút. Phần không sẵn sàng: 1 − 0,9999 = 0,0001. 6.720 × 0,0001 = 0,672 phút, đúng với slide: dưới 1 phút mỗi tuần.",
-      "bloom": 3
+      "bloom": 3,
+      "lo": "L.O.1.2"
     },
     {
       "section": "2.3 Yêu cầu độ tin cậy & Kiến trúc chịu lỗi",
@@ -2575,7 +2732,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch11 Reliability Engineering.pdf (Slide 31, 32)",
       "why": "Đây là RR4 ở slide 32. Nó quy định cách phát triển, nên là process requirement. Đừng bị từ \"kiểm tra\" đánh lừa: checking requirement là hệ thống tự kiểm tra dữ liệu đầu vào khi chạy, như RR1.",
-      "bloom": 3
+      "bloom": 3,
+      "lo": "L.O.1.2"
     },
     {
       "section": "2.3 Yêu cầu độ tin cậy & Kiến trúc chịu lỗi",
@@ -2591,7 +2749,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch11 Reliability Engineering.pdf (Slide 36, 37)",
       "why": "Slide 36: hệ thống bảo vệ giám sát độc lập thiết bị và môi trường, ví dụ dừng tàu khi vượt đèn đỏ, tắt lò phản ứng khi quá nhiệt. Bỏ phiếu theo đa số là N-version programming.",
-      "bloom": 2
+      "bloom": 2,
+      "lo": "L.O.1.2"
     },
     {
       "section": "2.3 Yêu cầu độ tin cậy & Kiến trúc chịu lỗi",
@@ -2607,7 +2766,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch11 Reliability Engineering.pdf (Slide 39, 41)",
       "why": "Slide 39: kết quả khác nhau thì giả định có hỏng hóc và phát sinh ngoại lệ. Với hai kênh thì không có đa số để bỏ phiếu. Muốn sẵn sàng cao, phải chạy nhiều hệ tự giám sát song song như Airbus (slide 41, 42).",
-      "bloom": 4
+      "bloom": 4,
+      "lo": "L.O.1.2"
     },
     {
       "section": "2.3 Yêu cầu độ tin cậy & Kiến trúc chịu lỗi",
@@ -2623,7 +2783,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch11 Reliability Engineering.pdf (Slide 42, 43)",
       "why": "Hình ở slide 42 có ba primary và hai secondary flight control system, mỗi máy là một hệ tự giám sát hai kênh. Các máy dùng phần cứng và phần mềm đa dạng để tránh lỗi chung.",
-      "bloom": 1
+      "bloom": 1,
+      "lo": "L.O.1.2"
     },
     {
       "section": "2.3 Yêu cầu độ tin cậy & Kiến trúc chịu lỗi",
@@ -2639,7 +2800,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch11 Reliability Engineering.pdf (Slide 45)",
       "why": "Slide 45: ba thành phần giống hệt nhau, nhận cùng đầu vào, đầu ra được so sánh; đầu ra khác hai cái kia bị bỏ qua. Giả định này không đúng với lỗi thiết kế, vì ba bản giống nhau sẽ cùng sai. Do đó phần mềm cần các phiên bản đa dạng.",
-      "bloom": 2
+      "bloom": 2,
+      "lo": "L.O.1.2"
     },
     {
       "section": "2.3 Yêu cầu độ tin cậy & Kiến trúc chịu lỗi",
@@ -2655,7 +2817,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch11 Reliability Engineering.pdf (Slide 50, 51)",
       "why": "Slide 51: các cách dự phòng phần mềm đều dễ bị lỗi đặc tả. Cách giảm bớt: dùng nhiều cách biểu diễn đặc tả, hoặc viết các đặc tả riêng từ cùng một yêu cầu người dùng.",
-      "bloom": 4
+      "bloom": 4,
+      "lo": "L.O.1.2"
     },
     {
       "section": "2.3 Yêu cầu độ tin cậy & Kiến trúc chịu lỗi",
@@ -2671,7 +2834,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch11 Reliability Engineering.pdf (Slide 52)",
       "why": "Slide 52: mức cải thiện quan sát được là 5 đến 9 lần, câu hỏi là có đáng với chi phí tăng thêm không. Với phần mềm thư viện, hậu quả hỏng hóc nhỏ nên khó bù được chi phí.",
-      "bloom": 5
+      "bloom": 5,
+      "lo": "L.O.1.2"
     },
     {
       "section": "2.4 Lập trình vì độ tin cậy (Dependable Programming)",
@@ -2687,7 +2851,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch11 Reliability Engineering.pdf (Slide 58)",
       "why": "Slide 58: reasonableness check dùng hiểu biết về đầu vào để xem giá trị có hợp lý không, thay vì cực đoan. Size check xét độ dài, representation check xét ký tự không hợp lệ.",
-      "bloom": 3
+      "bloom": 3,
+      "lo": "L.O.2.1"
     },
     {
       "section": "2.4 Lập trình vì độ tin cậy (Dependable Programming)",
@@ -2703,7 +2868,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch11 Reliability Engineering.pdf (Slide 59, 61)",
       "why": "Ba chiến lược ở slide 61: báo cho thành phần gọi, xử lý thay thế, hoặc chuyển cho run-time support. Xử lý thay thế chỉ dùng được khi trình xử lý có đủ thông tin để phục hồi, và ở đây thì không.",
-      "bloom": 4
+      "bloom": 4,
+      "lo": "L.O.2.1"
     },
     {
       "section": "2.4 Lập trình vì độ tin cậy (Dependable Programming)",
@@ -2719,7 +2885,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch11 Reliability Engineering.pdf (Slide 63, 64, 65)",
       "why": "Vấn đề của kế thừa là mã nguồn phân tán không nằm tại một chỗ nên khó hiểu và dễ gây hành vi bất ngờ khi thay đổi (slide 64), không phải làm rò rỉ bộ nhớ động. Ba cặp ghép còn lại (số thực dấu phẩy động, đệ quy, song song) đều đúng.",
-      "bloom": 2
+      "bloom": 2,
+      "lo": "L.O.2.1"
     },
     {
       "section": "2.4 Lập trình vì độ tin cậy (Dependable Programming)",
@@ -2735,7 +2902,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch11 Reliability Engineering.pdf (Slide 66)",
       "why": "Slide 66: với giao dịch dài, cần lưu bản sao biểu mẫu hoặc lưu trạng thái định kỳ để người dùng không phải làm lại từ đầu.",
-      "bloom": 3
+      "bloom": 3,
+      "lo": "L.O.2.1"
     },
     {
       "section": "2.4 Lập trình vì độ tin cậy (Dependable Programming)",
@@ -2751,7 +2919,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch11 Reliability Engineering.pdf (Slide 69)",
       "why": "Slide 69: đặt tên cho hằng số biểu diễn giá trị thực tế, để khi đổi chỉ cần sửa một nơi và ít gõ nhầm.",
-      "bloom": 4
+      "bloom": 4,
+      "lo": "L.O.2.1"
     },
     {
       "section": "2.5 Đo lường độ tin cậy & Kiểm thử thống kê",
@@ -2767,7 +2936,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch11 Reliability Engineering.pdf (Slide 74)",
       "why": "Phải biết người dùng dùng hệ thống ra sao trước, rồi mới tạo dữ liệu kiểm thử theo đúng tần suất đó, chạy và tính.",
-      "bloom": 1
+      "bloom": 1,
+      "lo": "L.O.3.2"
     },
     {
       "section": "2.5 Đo lường độ tin cậy & Kiểm thử thống kê",
@@ -2783,7 +2953,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch11 Reliability Engineering.pdf (Slide 72)",
       "why": "Slide 72: kiểm thử tìm lỗi cố ý chọn trường hợp hiếm và biên, nên tỉ lệ hỏng không phản ánh sử dụng thật. Đo độ tin cậy cần tập dữ liệu mô phỏng đúng mẫu đầu vào.",
-      "bloom": 4
+      "bloom": 4,
+      "lo": "L.O.3.2"
     },
     {
       "section": "2.5 Đo lường độ tin cậy & Kiểm thử thống kê",
@@ -2799,7 +2970,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch11 Reliability Engineering.pdf (Slide 75)",
       "why": "Slide 75, vấn đề \"statistical uncertainty\". Ba vấn đề khác: hồ sơ vận hành không chắc đúng, chi phí tạo dữ liệu cao, khó nhận biết đâu là hỏng hóc.",
-      "bloom": 4
+      "bloom": 4,
+      "lo": "L.O.3.2"
     },
     {
       "section": "2.5 Đo lường độ tin cậy & Kiểm thử thống kê",
@@ -2815,7 +2987,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch11 Reliability Engineering.pdf (Slide 58, 66, 68)",
       "why": "Kết hợp bốn hướng dẫn: timeout khi gọi thành phần ngoài (7), kiểm tra tính hợp lệ của đầu vào (2), xử lý mọi ngoại lệ (3), khả năng khởi động lại (5). Mỗi phương án sai bỏ ít nhất một hướng dẫn.",
-      "bloom": 6
+      "bloom": 6,
+      "lo": "L.O.3.2"
     },
     {
       "section": "2.2 Cảm nhận độ tin cậy & Độ đo (Metrics)",
@@ -2831,7 +3004,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch11 Reliability Engineering.pdf (Slide 3)",
       "why": "Slide 3: khách hàng mong mọi phần mềm đều đáng tin, nhưng có thể chấp nhận một số hỏng hóc ở ứng dụng không quan trọng. Hệ thống y tế, viễn thông, điện, hàng không cần kỹ thuật đặc biệt để đạt độ tin cậy rất cao.",
-      "bloom": 2
+      "bloom": 2,
+      "lo": "L.O.1.1"
     },
     {
       "section": "2.2 Cảm nhận độ tin cậy & Độ đo (Metrics)",
@@ -2847,7 +3021,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch11 Reliability Engineering.pdf (Slide 10)",
       "why": "Độ tin cậy là xác suất chạy không hỏng trong một khoảng thời gian: A ít hỏng hơn. Tính sẵn sàng: A ngừng 5/365 ngày ≈ 1,4% thời gian; B ngừng khoảng 52 giây mỗi năm, gần như luôn sẵn sàng.",
-      "bloom": 3
+      "bloom": 3,
+      "lo": "L.O.1.1"
     },
     {
       "section": "2.2 Cảm nhận độ tin cậy & Độ đo (Metrics)",
@@ -2863,7 +3038,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch11 Reliability Engineering.pdf (Slide 19)",
       "why": "Slide 19: với hệ thống quan trọng cần chương trình đo dài hạn. Ba nhóm độ đo: POFOD, ROCOF/MTTF, AVAIL.",
-      "bloom": 1
+      "bloom": 1,
+      "lo": "L.O.1.1"
     },
     {
       "section": "2.3 Yêu cầu độ tin cậy & Kiến trúc chịu lỗi",
@@ -2879,7 +3055,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch11 Reliability Engineering.pdf (Slide 18, 24)",
       "why": "Phi chức năng: đưa ra con số theo POFOD, ROCOF hoặc AVAIL. Chức năng: nêu tính năng để tránh, phát hiện, dung thứ lỗi như kiểm tra, dự phòng, phục hồi.",
-      "bloom": 3
+      "bloom": 3,
+      "lo": "L.O.1.2"
     },
     {
       "section": "2.3 Yêu cầu độ tin cậy & Kiến trúc chịu lỗi",
@@ -2895,7 +3072,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch11 Reliability Engineering.pdf (Slide 25)",
       "why": "Slide 25 nêu 4 lợi ích của đặc tả độ tin cậy bằng con số: làm rõ nhu cầu các bên liên quan, đánh giá các chiến lược thiết kế, xác định khi nào có thể dừng kiểm thử, và làm bằng chứng cho cơ quan quản lý. Đặc tả bằng con số không tự loại bỏ hay bảo đảm chương trình không còn lỗi lập trình.",
-      "bloom": 2
+      "bloom": 2,
+      "lo": "L.O.1.2"
     },
     {
       "section": "2.3 Yêu cầu độ tin cậy & Kiến trúc chịu lỗi",
@@ -2911,7 +3089,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch11 Reliability Engineering.pdf (Slide 34)",
       "why": "Slide 34: dung thứ lỗi nghĩa là hệ thống tiếp tục hoạt động dù phần mềm hỏng. Cần khi yêu cầu sẵn sàng cao hoặc chi phí hỏng rất lớn.",
-      "bloom": 4
+      "bloom": 4,
+      "lo": "L.O.1.2"
     },
     {
       "section": "2.4 Lập trình vì độ tin cậy (Dependable Programming)",
@@ -2927,7 +3106,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch11 Reliability Engineering.pdf (Slide 54, 56, 61, 67)",
       "why": "Slide 54: thực hành lập trình tốt hỗ trợ cả tránh, phát hiện và dung thứ lỗi. Kiểm tra giới hạn mảng bắt truy cập sai khi chạy; che giấu thông tin ngăn hỏng dữ liệu do nhầm; xử lý ngoại lệ là cơ chế dung thứ lỗi (slide 61). Cách ghép này là phân tích của người soạn, slide không có bảng ghép sẵn.",
-      "bloom": 4
+      "bloom": 4,
+      "lo": "L.O.2.1"
     },
     {
       "section": "2.5 Đo lường độ tin cậy & Kiểm thử thống kê",
@@ -2943,7 +3123,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch11 Reliability Engineering.pdf (Slide 71)",
       "why": "Slide 71: số hỏng trên số yêu cầu dùng cho POFOD (4/20.000 = 0,0002); thời gian hoặc số giao dịch giữa các lần hỏng dùng cho ROCOF, MTTF; thời gian sửa hoặc khởi động lại dùng cho tính sẵn sàng.",
-      "bloom": 3
+      "bloom": 3,
+      "lo": "L.O.3.2"
     },
     {
       "section": "3.1 Khái niệm An toàn & Hệ thống an toàn tối quan trọng",
@@ -2959,7 +3140,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch12 Safety engineering.pdf (Slide 5)",
       "why": "Tin cậy là làm đúng đặc tả; an toàn là không gây hại dù có đúng đặc tả hay không. Slide 5: \"Reliable systems can be unsafe\".",
-      "bloom": 4
+      "bloom": 4,
+      "lo": "L.O.1.1"
     },
     {
       "section": "3.1 Khái niệm An toàn & Hệ thống an toàn tối quan trọng",
@@ -2975,7 +3157,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch12 Safety engineering.pdf (Slide 8)",
       "why": "Primary: phần mềm nhúng, hỏng thì phần cứng trực tiếp đe dọa con người. Secondary: hỏng thì gây lỗi ở hệ thống khác rồi mới dẫn đến hậu quả an toàn, ví dụ Mentcare hoặc hệ thống điều khiển hạ tầng.",
-      "bloom": 3
+      "bloom": 3,
+      "lo": "L.O.1.1"
     },
     {
       "section": "3.1 Khái niệm An toàn & Hệ thống an toàn tối quan trọng",
@@ -2991,7 +3174,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch12 Safety engineering.pdf (Slide 10)",
       "why": "Hazard avoidance: thiết kế sao cho mối nguy không thể xảy ra. Phát hiện và loại bỏ: mối nguy có xảy ra nhưng bị xử lý trước khi thành tai nạn. Hạn chế thiệt hại: giảm hậu quả sau tai nạn, như túi khí.",
-      "bloom": 3
+      "bloom": 3,
+      "lo": "L.O.1.1"
     },
     {
       "section": "3.1 Khái niệm An toàn & Hệ thống an toàn tối quan trọng",
@@ -3007,7 +3191,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch12 Safety engineering.pdf (Slide 11)",
       "why": "Hazard là điều kiện có khả năng gây ra hoặc góp phần gây tai nạn. Chỉ khi bệnh nhân bị tiêm quá liều thì mới là tai nạn. Rủi ro là xác suất hệ thống gây tai nạn, xét cả xác suất và mức nghiêm trọng của mối nguy.",
-      "bloom": 3
+      "bloom": 3,
+      "lo": "L.O.1.1"
     },
     {
       "section": "3.2 Yêu cầu an toàn & Phân tích mối nguy",
@@ -3023,7 +3208,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch12 Safety engineering.pdf (Slide 16, 17)",
       "why": "Slide 17: sinh học gồm nhiễm trùng và dị ứng; vật lý gồm cảm biến tiếp xúc kém, bộ phận gãy trong cơ thể; điện gồm hết pin, nhiễu điện; hỏng dịch vụ gồm tiêm quá liều và thiếu liều.",
-      "bloom": 3
+      "bloom": 3,
+      "lo": "L.O.1.1"
     },
     {
       "section": "3.2 Yêu cầu an toàn & Phân tích mối nguy",
@@ -3039,7 +3225,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch12 Safety engineering.pdf (Slide 21)",
       "why": "Rủi ro kết hợp cả xác suất và mức nghiêm trọng. Hết pin: xác suất cao, nghiêm trọng thấp → rủi ro thấp. Ngược lại, lắp máy sai: xác suất cao, nghiêm trọng cao → không thể chấp nhận.",
-      "bloom": 4
+      "bloom": 4,
+      "lo": "L.O.1.1"
     },
     {
       "section": "3.2 Yêu cầu an toàn & Phân tích mối nguy",
@@ -3055,7 +3242,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch12 Safety engineering.pdf (Slide 18, 19)",
       "why": "Hình tam giác rủi ro: vùng ALARP chỉ chấp nhận rủi ro khi việc giảm là không khả thi hoặc quá tốn kém. Phải giảm bằng mọi giá là vùng không thể chấp nhận; không cần tốn thêm chi phí là vùng chấp nhận được.",
-      "bloom": 5
+      "bloom": 5,
+      "lo": "L.O.1.1"
     },
     {
       "section": "3.2 Yêu cầu an toàn & Phân tích mối nguy",
@@ -3071,7 +3259,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch12 Safety engineering.pdf (Slide 24, 25)",
       "why": "Ba nhánh: đo sai mức đường huyết, giao đúng liều sai thời điểm, hỏng hệ thống tiêm. Cổng OR cần một, cổng AND cần tất cả. Do đó nhiều cổng OR nghĩa là hệ thống dễ bị tổn thương bởi một lỗi đơn.",
-      "bloom": 4
+      "bloom": 4,
+      "lo": "L.O.1.1"
     },
     {
       "section": "3.2 Yêu cầu an toàn & Phân tích mối nguy",
@@ -3087,7 +3276,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch12 Safety engineering.pdf (Slide 28)",
       "why": "Slide 28: arithmetic error là tràn trên hoặc tràn dưới, xử lý bằng exception handler. Algorithmic error khó phát hiện hơn, xử lý bằng cách so với liều trước hoặc liều tối đa rồi giảm nếu quá cao.",
-      "bloom": 3
+      "bloom": 3,
+      "lo": "L.O.1.1"
     },
     {
       "section": "3.2 Yêu cầu an toàn & Phân tích mối nguy",
@@ -3103,7 +3293,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch12 Safety engineering.pdf (Slide 29)",
       "why": "Theo mẫu SR1, SR2, SR6 ở slide 29: yêu cầu an toàn thường nói hệ thống không được làm gì, có ngưỡng cụ thể, và nêu hành động khi có bất thường. \"Thật an toàn\" không kiểm chứng được; các phương án còn lại không ngăn được mối nguy.",
-      "bloom": 6
+      "bloom": 6,
+      "lo": "L.O.1.1"
     },
     {
       "section": "3.3 Quy trình kỹ nghệ an toàn & Phân tích tĩnh",
@@ -3119,7 +3310,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch12 Safety engineering.pdf (Slide 30, 31)",
       "why": "Slide 30–31: hazard log ghi mối nguy, người xác định, mức nguy cấp, rủi ro, cây lỗi, người kiểm tra. Rà soát an toàn (slide 32) dựa vào sổ này để đánh giá từng mối nguy.",
-      "bloom": 2
+      "bloom": 2,
+      "lo": "L.O.3.1"
     },
     {
       "section": "3.3 Quy trình kỹ nghệ an toàn & Phân tích tĩnh",
@@ -3135,7 +3327,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch12 Safety engineering.pdf (Slide 35, 36)",
       "why": "Model checker nhận mô hình trạng thái hữu hạn mở rộng và thuộc tính mong muốn, duyệt mọi đường đi, rồi trả về xác nhận hoặc phản ví dụ (counter-example). Nó không tự sửa mã.",
-      "bloom": 1
+      "bloom": 1,
+      "lo": "L.O.3.1"
     },
     {
       "section": "3.3 Quy trình kỹ nghệ an toàn & Phân tích tĩnh",
@@ -3151,7 +3344,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch12 Safety engineering.pdf (Slide 37)",
       "why": "Slide 37: \"a supplement to but not a replacement for inspections\". Công cụ tìm tốt các mẫu lỗi như biến chưa khởi tạo, nhưng không biết chương trình có làm đúng điều cần làm không. Phân tích tĩnh không chạy chương trình.",
-      "bloom": 4
+      "bloom": 4,
+      "lo": "L.O.3.1"
     },
     {
       "section": "3.3 Quy trình kỹ nghệ an toàn & Phân tích tĩnh",
@@ -3167,7 +3361,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch12 Safety engineering.pdf (Slide 38)",
       "why": "Interface faults: sai kiểu hoặc số lượng tham số, không dùng kết quả hàm, hàm không được gọi. Data faults: biến chưa khởi tạo, vượt giới hạn mảng. Control faults: mã không tới được. Storage management: rò rỉ bộ nhớ, con trỏ.",
-      "bloom": 3
+      "bloom": 3,
+      "lo": "L.O.3.1"
     },
     {
       "section": "3.4 Hồ sơ an toàn & Lập luận an toàn (Safety Cases)",
@@ -3183,7 +3378,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch12 Safety engineering.pdf (Slide 43)",
       "why": "Theo slide 43: system description mô tả tổng quan và thành phần quan trọng; hazard and risk analysis ghi mối nguy và biện pháp; design analysis chứa lập luận; V&V chứa quy trình và kết quả kiểm thử.",
-      "bloom": 1
+      "bloom": 1,
+      "lo": "L.O.3.1"
     },
     {
       "section": "3.4 Hồ sơ an toàn & Lập luận an toàn (Safety Cases)",
@@ -3199,7 +3395,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch12 Safety engineering.pdf (Slide 46, 47)",
       "why": "Claim: liều đơn tối đa không vượt MaxDose. Evidence: dữ liệu kiểm thử, báo cáo phân tích tĩnh. Argument: phần nối bằng chứng với khẳng định, giải thích vì sao bằng chứng đủ thuyết phục.",
-      "bloom": 3
+      "bloom": 3,
+      "lo": "L.O.3.1"
     },
     {
       "section": "3.4 Hồ sơ an toàn & Lập luận an toàn (Safety Cases)",
@@ -3215,7 +3412,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch12 Safety engineering.pdf (Slide 48, 49)",
       "why": "Slide 48: bắt đầu từ các lá, chứng minh chúng đúng, thì suy ra các khẳng định cao hơn đúng. Lưu ý khác với cây lỗi: cây lỗi phân tích từ gốc xuống.",
-      "bloom": 2
+      "bloom": 2,
+      "lo": "L.O.3.1"
     },
     {
       "section": "3.4 Hồ sơ an toàn & Lập luận an toàn (Safety Cases)",
@@ -3231,7 +3429,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch12 Safety engineering.pdf (Slide 52, 54)",
       "why": "7 không nhỏ hơn 1 nên bỏ nhánh đầu; 7 > 5 nên currentDose = maxDose = 5. Ba đường đi lần lượt cho 0, maxDose, hoặc giá trị trong khoảng [minimumDose, maxDose], nên liều không bao giờ vượt maxDose.",
-      "bloom": 3
+      "bloom": 3,
+      "lo": "L.O.3.1"
     },
     {
       "section": "3.4 Hồ sơ an toàn & Lập luận an toàn (Safety Cases)",
@@ -3247,7 +3446,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch12 Safety engineering.pdf (Slide 50, 51)",
       "why": "Phản chứng: giả định điều không an toàn xảy ra, rồi đi ngược từ cuối mã, chỉ ra mỗi đường đi đều mâu thuẫn với giả định đó. Tránh nhầm: giả định \"đều an toàn\" là giả định luôn điều cần chứng minh.",
-      "bloom": 4
+      "bloom": 4,
+      "lo": "L.O.3.1"
     },
     {
       "section": "3.4 Hồ sơ an toàn & Lập luận an toàn (Safety Cases)",
@@ -3263,7 +3463,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch12 Safety engineering.pdf (Slide 42, 47, 50)",
       "why": "Hồ sơ an toàn phải là tập bằng chứng có tài liệu, kèm lập luận thuyết phục rằng hệ thống đủ an toàn cho một ứng dụng trong một môi trường cụ thể (slide 42). Chứng minh hình thức là một nguồn có thể dùng, không bắt buộc.",
-      "bloom": 5
+      "bloom": 5,
+      "lo": "L.O.3.1"
     },
     {
       "section": "3.1 Khái niệm An toàn & Hệ thống an toàn tối quan trọng",
@@ -3279,7 +3480,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch12 Safety engineering.pdf (Slide 3)",
       "why": "Các phương án sai lần lượt mô tả độ tin cậy, bảo mật và khả năng phục hồi. Điểm riêng của an toàn là \"normally or abnormally\": kể cả khi hoạt động bất thường cũng không được gây hại.",
-      "bloom": 2
+      "bloom": 2,
+      "lo": "L.O.1.1"
     },
     {
       "section": "3.1 Khái niệm An toàn & Hệ thống an toàn tối quan trọng",
@@ -3295,7 +3497,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch12 Safety engineering.pdf (Slide 4)",
       "why": "Slide 4 dùng đúng ví dụ này. Tránh nhầm với phương án \"mọi phần mềm trên máy bay\": hệ thống giải trí cho hành khách không thuộc loại này.",
-      "bloom": 4
+      "bloom": 4,
+      "lo": "L.O.1.1"
     },
     {
       "section": "3.1 Khái niệm An toàn & Hệ thống an toàn tối quan trọng",
@@ -3311,7 +3514,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch12 Safety engineering.pdf (Slide 7)",
       "why": "Slide 7 định nghĩa hệ thống an toàn tối quan trọng là hệ thống phải luôn vận hành an toàn, không gây hại cho người hoặc môi trường (như điều khiển phanh/động cơ ô tô, quy trình sản xuất hóa chất, điều khiển máy bay). Hệ thống đặt vé xem phim trực tuyến không thuộc nhóm này.",
-      "bloom": 1
+      "bloom": 1,
+      "lo": "L.O.1.1"
     },
     {
       "section": "3.2 Yêu cầu an toàn & Phân tích mối nguy",
@@ -3327,7 +3531,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch12 Safety engineering.pdf (Slide 14)",
       "why": "Slide 14: mục tiêu của yêu cầu an toàn là xác định các yêu cầu bảo vệ (dạng \"không được\", kiểm tra/phục hồi, chống hỏng hóc và tấn công bên ngoài) để hỏng hóc không gây thương vong hay hại môi trường, chứ không phải chỉ nêu về tốc độ và giao diện.",
-      "bloom": 2
+      "bloom": 2,
+      "lo": "L.O.1.1"
     },
     {
       "section": "3.2 Yêu cầu an toàn & Phân tích mối nguy",
@@ -3343,7 +3548,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch12 Safety engineering.pdf (Slide 20)",
       "why": "Slide 20: mục tiêu là loại trừ các rủi ro dễ xảy ra hoặc có mức nghiêm trọng cao, và mức tương đối đủ để xếp thứ tự ưu tiên.",
-      "bloom": 4
+      "bloom": 4,
+      "lo": "L.O.1.1"
     },
     {
       "section": "3.3 Quy trình kỹ nghệ an toàn & Phân tích tĩnh",
@@ -3359,7 +3565,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch12 Safety engineering.pdf (Slide 33)",
       "why": "Slide 33: phân tích toán học đặc tả phát hiện lỗi đặc tả; lập luận hình thức rằng chương trình khớp đặc tả phát hiện lỗi thiết kế và lập trình.",
-      "bloom": 2
+      "bloom": 2,
+      "lo": "L.O.3.1"
     },
     {
       "section": "3.3 Quy trình kỹ nghệ an toàn & Phân tích tĩnh",
@@ -3375,7 +3582,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch12 Safety engineering.pdf (Slide 32)",
       "why": "Slide 32: rà soát được dẫn dắt bởi sổ mối nguy; với mỗi mối nguy, nhóm đánh giá và phán đoán hệ thống có đối phó an toàn được không.",
-      "bloom": 3
+      "bloom": 3,
+      "lo": "L.O.3.1"
     },
     {
       "section": "3.4 Hồ sơ an toàn & Lập luận an toàn (Safety Cases)",
@@ -3391,7 +3599,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch12 Safety engineering.pdf (Slide 45)",
       "why": "Slide 45: hồ sơ an toàn dựa trên các lập luận có cấu trúc, trình bày bằng chứng để biện minh cho khẳng định. Chỉ có bằng chứng mà không có lập luận thì người đọc không biết nó chứng minh điều gì.",
-      "bloom": 2
+      "bloom": 2,
+      "lo": "L.O.3.1"
     },
     {
       "section": "4.1 Khái niệm, Chiều & Cấp độ bảo mật",
@@ -3407,7 +3616,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch13 Security engineering.pdf (Slide 7, 8)",
       "why": "Bảo mật hạ tầng là bài toán quản lý hệ thống: cấu hình hạ tầng để chống tấn công. Bảo mật ứng dụng là bài toán kỹ nghệ phần mềm: thiết kế hệ thống chống tấn công. Slide không có cấp \"bảo mật dữ liệu\".",
-      "bloom": 3
+      "bloom": 3,
+      "lo": "L.O.1.1"
     },
     {
       "section": "4.1 Khái niệm, Chiều & Cấp độ bảo mật",
@@ -3423,7 +3633,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch13 Security engineering.pdf (Slide 9)",
       "why": "Slide 9: bảo mật vận hành chủ yếu là vấn đề con người và xã hội. Người dùng đôi khi làm điều không an toàn để dễ làm việc hơn, nên phải cân bằng giữa bảo mật và hiệu quả của hệ thống.",
-      "bloom": 4
+      "bloom": 4,
+      "lo": "L.O.1.1"
     },
     {
       "section": "4.1 Khái niệm, Chiều & Cấp độ bảo mật",
@@ -3439,7 +3650,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch13 Security engineering.pdf (Slide 13, 14)",
       "why": "Lỗ hổng: hệ thống mật khẩu yếu, cho đặt mật khẩu dễ đoán. Mối đe dọa: người lạ đoán được thông tin đăng nhập. Tấn công: mạo danh người dùng hợp lệ. Exposure: thiệt hại tài chính, uy tín. Control: biện pháp làm giảm lỗ hổng.",
-      "bloom": 3
+      "bloom": 3,
+      "lo": "L.O.1.1"
     },
     {
       "section": "4.1 Khái niệm, Chiều & Cấp độ bảo mật",
@@ -3455,7 +3667,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch13 Security engineering.pdf (Slide 15, 16)",
       "why": "Interception: đọc được tài sản. Interruption: làm một phần hệ thống không dùng được. Modification: sửa hoặc phá tài sản có sẵn. Fabrication: chèn thêm thông tin giả. Mẹo phân biệt: sửa cái đã có là modification, thêm cái mới là fabrication.",
-      "bloom": 3
+      "bloom": 3,
+      "lo": "L.O.1.1"
     },
     {
       "section": "4.1 Khái niệm, Chiều & Cấp độ bảo mật",
@@ -3471,7 +3684,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch13 Security engineering.pdf (Slide 17)",
       "why": "Slide 17: tránh lỗ hổng, ví dụ không nối mạng ngoài; phát hiện và loại bỏ tấn công, ví dụ trình quét virus; hạn chế tổn thất và phục hồi, ví dụ sao lưu.",
-      "bloom": 3
+      "bloom": 3,
+      "lo": "L.O.1.1"
     },
     {
       "section": "4.1 Khái niệm, Chiều & Cấp độ bảo mật",
@@ -3487,7 +3701,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch13 Security engineering.pdf (Slide 19)",
       "why": "Slide 19: kiểm tra an toàn dựa trên phân tích mã nguồn và giả định mã thực thi là bản dịch chính xác của mã nguồn đó. Nếu tấn công làm mã bị thay đổi thì giả định này sai, và hồ sơ an toàn không còn hiệu lực.",
-      "bloom": 4
+      "bloom": 4,
+      "lo": "L.O.1.1"
     },
     {
       "section": "4.2 Bảo mật trong tổ chức & Quản trị rủi ro",
@@ -3503,7 +3718,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch13 Security engineering.pdf (Slide 21, 23)",
       "why": "Slide 21: không nên chi nhiều hơn giá trị tài sản để bảo vệ nó. Slide 23: nhiều tài sản không bí mật và có thể công khai; thông tin cá nhân nhạy cảm mới cần mức bảo vệ cao.",
-      "bloom": 5
+      "bloom": 5,
+      "lo": "L.O.1.1"
     },
     {
       "section": "4.2 Bảo mật trong tổ chức & Quản trị rủi ro",
@@ -3519,7 +3735,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch13 Security engineering.pdf (Slide 22, 24)",
       "why": "Slide 22: mục đích của chính sách bảo mật là để mọi người trong tổ chức hiểu về bảo mật, nên cần ngắn gọn, không quá kỹ thuật; nó nêu tài sản cần bảo vệ, trách nhiệm các bên và chiến lược truy cập chung, không mô tả chi tiết cấu hình từng máy chủ.",
-      "bloom": 2
+      "bloom": 2,
+      "lo": "L.O.1.1"
     },
     {
       "section": "4.2 Bảo mật trong tổ chức & Quản trị rủi ro",
@@ -3535,7 +3752,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch13 Security engineering.pdf (Slide 25, 28)",
       "why": "Slide 28: đánh giá rủi ro vận hành tập trung vào việc sử dụng và hành vi con người, tiếp tục sau khi cài đặt. Sơ bộ: rủi ro chung ở mức cao, trước thiết kế. Thiết kế: dựa trên quyết định thiết kế và hiện thực trong lúc phát triển.",
-      "bloom": 3
+      "bloom": 3,
+      "lo": "L.O.1.1"
     },
     {
       "section": "4.3 Yêu cầu bảo mật & Misuse Cases",
@@ -3551,7 +3769,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch13 Security engineering.pdf (Slide 31)",
       "why": "Authentication: hệ thống kiểm chứng danh tính người dùng. Authorisation: người dùng được làm gì. Non-repudiation: bên tham gia không thể chối đã giao dịch. Privacy: bảo vệ thông tin cá nhân.",
-      "bloom": 3
+      "bloom": 3,
+      "lo": "L.O.1.1"
     },
     {
       "section": "4.3 Yêu cầu bảo mật & Misuse Cases",
@@ -3567,7 +3786,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch13 Security engineering.pdf (Slide 32)",
       "why": "Tránh: thiết kế để rủi ro không thể xảy ra. Phát hiện: nhận ra rủi ro khi nó xảy ra và vô hiệu hóa trước khi mất mát. Giảm nhẹ: phục hồi tài sản sau khi đã mất mát.",
-      "bloom": 3
+      "bloom": 3,
+      "lo": "L.O.1.1"
     },
     {
       "section": "4.3 Yêu cầu bảo mật & Misuse Cases",
@@ -3583,7 +3803,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch13 Security engineering.pdf (Slide 33, 34, 35)",
       "why": "Trình tự: xác định tài sản → đánh giá giá trị → đánh giá tổn thất; xác định mối đe dọa → đánh giá tấn công → xác định biện pháp kiểm soát → đánh giá khả thi → định nghĩa yêu cầu bảo mật.",
-      "bloom": 1
+      "bloom": 1,
+      "lo": "L.O.1.1"
     },
     {
       "section": "4.3 Yêu cầu bảo mật & Misuse Cases",
@@ -3599,7 +3820,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch13 Security engineering.pdf (Slide 37)",
       "why": "Slide 37: sinh trắc học khả thi về kỹ thuật nhưng chi phí cao, người dùng có thể phản đối; ghi nhật ký đơn giản, trong suốt với người dùng và hỗ trợ phục hồi. Xác suất của mối đe dọa này được đánh giá là cao. Lưu ý: nhật ký chỉ giúp phát hiện và truy vết, không ngăn được việc đọc trộm.",
-      "bloom": 5
+      "bloom": 5,
+      "lo": "L.O.1.1"
     },
     {
       "section": "4.3 Yêu cầu bảo mật & Misuse Cases",
@@ -3615,7 +3837,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch13 Security engineering.pdf (Slide 39, 40)",
       "why": "Misuse case là thực thể của mối đe dọa, gắn với use case. Trong Mentcare: \"Impersonate receptionist\" gắn với \"View patient info\", \"Intercept transfer\" gắn với \"Transfer data\".",
-      "bloom": 2
+      "bloom": 2,
+      "lo": "L.O.1.1"
     },
     {
       "section": "4.3 Yêu cầu bảo mật & Misuse Cases",
@@ -3631,7 +3854,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch13 Security engineering.pdf (Slide 42, 43)",
       "why": "Mẫu \"Intercept transfer\" ở slide 42–43 có: Actors, Description, Data (assets), Attacks, Mitigations, Requirements. Điểm quan trọng là đi từ tấn công đến biện pháp rồi thành yêu cầu cụ thể.",
-      "bloom": 6
+      "bloom": 6,
+      "lo": "L.O.1.1"
     },
     {
       "section": "4.4 Thiết kế hệ thống bảo mật",
@@ -3647,7 +3871,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch13 Security engineering.pdf (Slide 49)",
       "why": "Slide 49: bản sao cục bộ bảo vệ khỏi tấn công từ chối dịch vụ vào máy chủ, nhưng có thể cần được mã hóa. Đây là ví dụ biện pháp giúp tính sẵn sàng nhưng gây rủi ro cho tính bí mật.",
-      "bloom": 4
+      "bloom": 4,
+      "lo": "L.O.1.2"
     },
     {
       "section": "4.4 Thiết kế hệ thống bảo mật",
@@ -3663,7 +3888,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch13 Security engineering.pdf (Slide 50, 52)",
       "why": "Slide 52: client/server với trình duyệt → từ chối dịch vụ, thông tin mật trong cache, lỗ hổng trình duyệt. Mật khẩu dễ đoán là của lựa chọn \"đăng nhập bằng tên/mật khẩu\"; không phân quyền theo vai trò và không ghi nhật ký chi tiết là của lựa chọn \"biểu mẫu web chỉnh sửa được\".",
-      "bloom": 4
+      "bloom": 4,
+      "lo": "L.O.1.2"
     },
     {
       "section": "4.4 Thiết kế hệ thống bảo mật",
@@ -3679,7 +3905,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch13 Security engineering.pdf (Slide 53)",
       "why": "Slide 53: chạy password checker hằng ngày; chỉ cho truy cập từ máy khách được duyệt; mọi máy khách chỉ cài một trình duyệt được duyệt. Đây là ví dụ quyết định thiết kế sinh ra yêu cầu bảo mật mới.",
-      "bloom": 3
+      "bloom": 3,
+      "lo": "L.O.1.2"
     },
     {
       "section": "4.4 Thiết kế hệ thống bảo mật",
@@ -3695,7 +3922,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch13 Security engineering.pdf (Slide 57, 58)",
       "why": "Slide 57: phân tán tài sản để tấn công một hệ thống không làm mất toàn bộ dịch vụ; mỗi nền tảng có bảo vệ riêng và nên khác nhau. Đổi lại, phân tán làm chi phí bảo vệ tăng (slide 54).",
-      "bloom": 4
+      "bloom": 4,
+      "lo": "L.O.1.2"
     },
     {
       "section": "4.4 Thiết kế hệ thống bảo mật",
@@ -3711,7 +3939,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch13 Security engineering.pdf (Slide 60, 61)",
       "why": "Slide 61: bảo đảm hỏng bảo mật chỉ xảy ra khi có nhiều hơn một lỗi trong thủ tục, ví dụ mật khẩu cộng câu hỏi xác thực. Phân khu tài sản là chia tài sản thành vùng, người dùng chỉ vào được phần mình cần.",
-      "bloom": 3
+      "bloom": 3,
+      "lo": "L.O.1.2"
     },
     {
       "section": "4.4 Thiết kế hệ thống bảo mật",
@@ -3727,7 +3956,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch13 Security engineering.pdf (Slide 46, 62)",
       "why": "Slide 62: tránh các thủ tục bảo mật khiến hệ thống khó dùng; đôi khi phải chấp nhận bảo mật yếu hơn để dễ dùng hơn. Người dùng thấy phiền sẽ tìm cách lách, làm bảo mật thực tế kém đi.",
-      "bloom": 5
+      "bloom": 5,
+      "lo": "L.O.1.2"
     },
     {
       "section": "4.4 Thiết kế hệ thống bảo mật",
@@ -3743,7 +3973,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch13 Security engineering.pdf (Slide 55, 56)",
       "why": "Slide 56: platform level có xác thực, phân quyền hệ thống, quản lý toàn vẹn tệp; application level có đăng nhập, phân quyền CSDL, quản lý giao dịch, phục hồi CSDL; record level có phân quyền, mã hóa, toàn vẹn từng bản ghi.",
-      "bloom": 6
+      "bloom": 6,
+      "lo": "L.O.1.2"
     },
     {
       "section": "4.5 Kiểm thử & Đảm bảo bảo mật",
@@ -3759,7 +3990,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch13 Security engineering.pdf (Slide 65)",
       "why": "Slide 65: chương trình không kiểm tra giới hạn mảng vừa dễ sập, vừa dễ bị khai thác tràn bộ đệm. Java kiểm tra tự động nên không có lỗ hổng này; C và C++ thì không, nhưng vẫn được dùng nhiều vì hiệu năng.",
-      "bloom": 4
+      "bloom": 4,
+      "lo": "L.O.3.2"
     },
     {
       "section": "4.5 Kiểm thử & Đảm bảo bảo mật",
@@ -3775,7 +4007,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch13 Security engineering.pdf (Slide 68)",
       "why": "Slide 68 nêu hai lý do chính khiến kiểm thử bảo mật khó hơn kiểm thử chức năng: yêu cầu bảo mật thường mang tính phủ định (\"không được xảy ra\") nên phải xét mọi đường tấn công, và kẻ tấn công thông minh, chủ động dò tìm lỗ hổng. Các phương án còn lại đều sai.",
-      "bloom": 4
+      "bloom": 4,
+      "lo": "L.O.3.2"
     },
     {
       "section": "4.5 Kiểm thử & Đảm bảo bảo mật",
@@ -3791,7 +4024,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch13 Security engineering.pdf (Slide 69)",
       "why": "Experience-based: rà soát theo các kiểu tấn công đã biết. Penetration: lập nhóm có mục tiêu phá bảo mật bằng cách mô phỏng tấn công. Tool-based: dùng công cụ như password checker. Formal: kiểm chứng theo đặc tả bảo mật hình thức.",
-      "bloom": 3
+      "bloom": 3,
+      "lo": "L.O.3.2"
     },
     {
       "section": "4.5 Kiểm thử & Đảm bảo bảo mật",
@@ -3807,7 +4041,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch13 Security engineering.pdf (Slide 70)",
       "why": "Mục 2 ở slide 70: phiên còn mở có thể cho phép truy cập trái phép qua máy không có người trông. Ba câu còn lại cũng nằm trong danh sách nhưng xử lý vấn đề khác.",
-      "bloom": 3
+      "bloom": 3,
+      "lo": "L.O.3.2"
     },
     {
       "section": "4.1 Khái niệm, Chiều & Cấp độ bảo mật",
@@ -3823,7 +4058,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch13 Security engineering.pdf (Slide 3)",
       "why": "Slide 3: là một lĩnh vực con của bảo mật máy tính nói chung, bao gồm cả giai đoạn bảo trì chứ không chỉ lúc phát triển.",
-      "bloom": 1
+      "bloom": 1,
+      "lo": "L.O.1.1"
     },
     {
       "section": "4.3 Yêu cầu bảo mật & Misuse Cases",
@@ -3839,7 +4075,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch13 Security engineering.pdf (Slide 36)",
       "why": "Slide 36: hệ thống thông tin và CSDL bệnh nhân có giá trị cao, tổn thất cao vì cần cho mọi buổi khám. Một hồ sơ riêng lẻ thường thấp, nhưng có thể cao với bệnh nhân được nhiều người biết đến.",
-      "bloom": 4
+      "bloom": 4,
+      "lo": "L.O.1.1"
     },
     {
       "section": "4.3 Yêu cầu bảo mật & Misuse Cases",
@@ -3855,7 +4092,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch13 Security engineering.pdf (Slide 41)",
       "why": "Slide 41: tác nhân là lễ tân và hệ thống hồ sơ bệnh nhân (PRS); dữ liệu gồm thông tin cá nhân hoặc tóm tắt chẩn đoán, điều trị. Lễ tân phải có quyền xem thông tin bệnh nhân và quyền trên PRS. Đây là use case mà misuse case \"Intercept transfer\" nhắm tới.",
-      "bloom": 3
+      "bloom": 3,
+      "lo": "L.O.1.1"
     },
     {
       "section": "4.4 Thiết kế hệ thống bảo mật",
@@ -3871,7 +4109,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch13 Security engineering.pdf (Slide 45, 47)",
       "why": "Slide 45: bảo mật phải được thiết kế vào trong hệ thống. Slide 47: khi có thêm thông tin về nền tảng, kiến trúc, tổ chức dữ liệu, cần đánh giá rủi ro thiết kế để tìm lỗ hổng do chính các lựa chọn đó.",
-      "bloom": 5
+      "bloom": 5,
+      "lo": "L.O.1.2"
     },
     {
       "section": "4.4 Thiết kế hệ thống bảo mật",
@@ -3887,7 +4126,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch13 Security engineering.pdf (Slide 51)",
       "why": "Slide 51 nêu ba quyết định thiết kế khi dùng COTS cho Mentcare: kiến trúc client–server qua trình duyệt web, đăng nhập bằng tên và mật khẩu, và trình bày thông tin dưới dạng biểu mẫu web chỉnh sửa được. Xác thực bằng dấu vân tay không nằm trong ba quyết định này.",
-      "bloom": 1
+      "bloom": 1,
+      "lo": "L.O.1.2"
     },
     {
       "section": "4.4 Thiết kế hệ thống bảo mật",
@@ -3903,7 +4143,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch13 Security engineering.pdf (Slide 59)",
       "why": "Slide 59 nêu rõ hai mục đích của hướng dẫn thiết kế bảo mật: nâng cao nhận thức về bảo mật để nhóm cân nhắc khi ra quyết định thiết kế, và làm cơ sở tạo danh sách kiểm tra (checklist) khi thẩm định hệ thống.",
-      "bloom": 2
+      "bloom": 2,
+      "lo": "L.O.1.2"
     },
     {
       "section": "4.5 Kiểm thử & Đảm bảo bảo mật",
@@ -3919,7 +4160,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch13 Security engineering.pdf (Slide 66)",
       "why": "Kẻ tấn công ghi vượt quá phần tử cuối của mảng để chèn mã thực thi. Kiểm tra giới hạn mảng chặn việc này. Slide 66 nhắc lại tám hướng dẫn tin cậy vì chúng cũng giúp tăng bảo mật.",
-      "bloom": 3
+      "bloom": 3,
+      "lo": "L.O.3.2"
     },
     {
       "section": "5.1 Khái niệm & Giả định Kỹ nghệ phục hồi",
@@ -3935,7 +4177,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch14 Resilience engineering.pdf (Slide 5)",
       "why": "Slide 5: giả định thứ nhất là không thể tránh hết hỏng hóc. Giả định thứ hai: các thực hành độ tin cậy tốt đã được dùng để giảm lỗi kỹ thuật, nên phục hồi chú trọng hỏng hóc do sự kiện bên ngoài như lỗi vận hành hoặc tấn công mạng.",
-      "bloom": 2
+      "bloom": 2,
+      "lo": "L.O.1.1"
     },
     {
       "section": "5.1 Khái niệm & Giả định Kỹ nghệ phục hồi",
@@ -3951,7 +4194,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch14 Resilience engineering.pdf (Slide 6, 7)",
       "why": "Recovery khôi phục nhanh các dịch vụ quan trọng (mua vé). Reinstatement khôi phục toàn bộ dịch vụ để hệ thống hoạt động bình thường trở lại.",
-      "bloom": 3
+      "bloom": 3,
+      "lo": "L.O.1.1"
     },
     {
       "section": "5.1 Khái niệm & Giả định Kỹ nghệ phục hồi",
@@ -3967,7 +4211,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch14 Resilience engineering.pdf (Slide 7)",
       "why": "Mũi tên \"Attack repelled\" quay về Recognition với trạng thái hoạt động bình thường. Chỉ khi \"Attack successful\" thì mới sang Recovery, và khi \"Repair complete\" thì sang Reinstatement.",
-      "bloom": 4
+      "bloom": 4,
+      "lo": "L.O.1.1"
     },
     {
       "section": "5.2 An ninh mạng (Cybersecurity) & Lập kế hoạch phục hồi",
@@ -3983,7 +4228,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch14 Resilience engineering.pdf (Slide 11)",
       "why": "Slide 11: đe dọa sẵn sàng là ngăn người dùng hợp lệ dùng tài sản. Đe dọa bí mật là dữ liệu bị lộ cho người không được phép, ở đây chưa xảy ra. Mã độc này cũng làm hỏng dữ liệu nên có ảnh hưởng tính toàn vẹn, nhưng phương án đó không có trong danh sách.",
-      "bloom": 3
+      "bloom": 3,
+      "lo": "L.O.1.1"
     },
     {
       "section": "5.2 An ninh mạng (Cybersecurity) & Lập kế hoạch phục hồi",
@@ -3999,7 +4245,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch14 Resilience engineering.pdf (Slide 12)",
       "why": "Slide 12: xác thực là người dùng chứng minh được phép truy cập; mã hóa là biến đổi dữ liệu để người không được phép không đọc được; tường lửa lọc gói tin theo quy tắc.",
-      "bloom": 3
+      "bloom": 3,
+      "lo": "L.O.1.1"
     },
     {
       "section": "5.2 An ninh mạng (Cybersecurity) & Lập kế hoạch phục hồi",
@@ -4015,7 +4262,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch14 Resilience engineering.pdf (Slide 13)",
       "why": "Slide 13: bản sao dữ liệu giúp phục hồi sau khi tấn công thành công. Xác thực nhiều bước chống tấn công mật khẩu, là biện pháp kháng cự.",
-      "bloom": 4
+      "bloom": 4,
+      "lo": "L.O.1.1"
     },
     {
       "section": "5.2 An ninh mạng (Cybersecurity) & Lập kế hoạch phục hồi",
@@ -4031,7 +4279,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch14 Resilience engineering.pdf (Slide 15, 16)",
       "why": "Slide 15: asset classification xem xét phần cứng, phần mềm và con người rồi phân loại theo mức thiết yếu. Bước kế tiếp là xác định mối đe dọa cho từng tài sản, ít nhất là tài sản quan trọng.",
-      "bloom": 3
+      "bloom": 3,
+      "lo": "L.O.1.1"
     },
     {
       "section": "5.3 Phục hồi kỹ thuật – xã hội & Mô hình Swiss Cheese",
@@ -4047,7 +4296,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch14 Resilience engineering.pdf (Slide 18, 20, 22)",
       "why": "Slide 22: dùng các loại rào chắn đa dạng để lỗ hổng nằm ở những chỗ khác nhau, giảm khả năng thẳng hàng. Hỏng hóc xảy ra khi các lỗ thẳng hàng và mọi lớp đều thất bại.",
-      "bloom": 4
+      "bloom": 4,
+      "lo": "L.O.1.2"
     },
     {
       "section": "5.3 Phục hồi kỹ thuật – xã hội & Mô hình Swiss Cheese",
@@ -4063,7 +4313,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch14 Resilience engineering.pdf (Slide 20, 22)",
       "why": "Hình ở slide 20: lỗi con người là hỏng hóc chủ động (active failure), khởi đầu chuỗi sự kiện; điều kiện tiềm ẩn là lỗ hổng có sẵn trong các lớp phòng thủ. Giảm số lượng và kích thước điều kiện tiềm ẩn là một cách tăng khả năng phục hồi.",
-      "bloom": 3
+      "bloom": 3,
+      "lo": "L.O.1.2"
     },
     {
       "section": "5.3 Phục hồi kỹ thuật – xã hội & Mô hình Swiss Cheese",
@@ -4079,7 +4330,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch14 Resilience engineering.pdf (Slide 18, 19, 22)",
       "why": "Cần cả lớp kỹ thuật lẫn lớp kỹ thuật – xã hội, mỗi lớp bắt lỗi theo cách khác nhau. Bốn hộp thoại giống nhau có lỗ hổng ở cùng một chỗ, vì người dùng bấm theo thói quen. Trừ lương không tạo thêm lớp phòng thủ và dễ khiến người ta giấu lỗi.",
-      "bloom": 6
+      "bloom": 6,
+      "lo": "L.O.1.2"
     },
     {
       "section": "5.4 Thiết kế hệ thống phục hồi & Phân tích khả năng sống sót",
@@ -4095,7 +4347,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch14 Resilience engineering.pdf (Slide 24)",
       "why": "Slide 24: dịch vụ quan trọng là phần cho phép hệ thống thực hiện mục đích chính. Ví dụ cách hỗ trợ nhận diện: watchdog timer phát hiện hệ thống không phản hồi sự kiện.",
-      "bloom": 3
+      "bloom": 3,
+      "lo": "L.O.1.2"
     },
     {
       "section": "5.4 Thiết kế hệ thống phục hồi & Phân tích khả năng sống sót",
@@ -4111,7 +4364,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch14 Resilience engineering.pdf (Slide 26)",
       "why": "Slide 26: \"essential and compromisable\". Với các thành phần này, cần xác định chiến lược dựa trên kháng cự, nhận diện và phục hồi. Một thành phần chỉ thiết yếu hoặc chỉ dễ bị tấn công thì ít cấp bách hơn.",
-      "bloom": 2
+      "bloom": 2,
+      "lo": "L.O.1.2"
     },
     {
       "section": "5.4 Thiết kế hệ thống phục hồi & Phân tích khả năng sống sót",
@@ -4127,7 +4381,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch14 Resilience engineering.pdf (Slide 28, 29)",
       "why": "Slide 28: \"Identify business resilience requirements\" rồi mới tách thành các luồng: khôi phục đầy đủ, nhận diện và kháng cự, phục hồi, kiểm thử. Slide 42 cũng nhấn mạnh đây là điểm bắt đầu.",
-      "bloom": 4
+      "bloom": 4,
+      "lo": "L.O.1.2"
     },
     {
       "section": "5.4 Thiết kế hệ thống phục hồi & Phân tích khả năng sống sót",
@@ -4143,7 +4398,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch14 Resilience engineering.pdf (Slide 35)",
       "why": "Theo slide 35, nhận diện (recognition) là phát hiện dấu hiệu hệ thống bị nhiễm mã độc, gồm tự động quét mã độc khi khởi động và kênh cho người dùng báo hành vi bất thường. Các biện pháp còn lại thuộc nhóm kháng cự (resistance) nhằm giảm khả năng bị nhiễm.",
-      "bloom": 3
+      "bloom": 3,
+      "lo": "L.O.1.2"
     },
     {
       "section": "5.4 Thiết kế hệ thống phục hồi & Phân tích khả năng sống sót",
@@ -4159,7 +4415,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch14 Resilience engineering.pdf (Slide 31, 36, 37)",
       "why": "Slide 37: hồ sơ tóm tắt lưu cục bộ; các máy trao đổi qua mạng hoặc mạng tạo từ điện thoại; máy chủ dự phòng có thể thay máy chính. Chỉ tải hồ sơ của bệnh nhân có lịch khám để hạn chế rủi ro lộ thông tin.",
-      "bloom": 4
+      "bloom": 4,
+      "lo": "L.O.1.2"
     },
     {
       "section": "5.4 Thiết kế hệ thống phục hồi & Phân tích khả năng sống sót",
@@ -4175,7 +4432,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch14 Resilience engineering.pdf (Slide 40)",
       "why": "Slide 40 nêu bốn biện pháp: chỉ tải hồ sơ của bệnh nhân có lịch, mã hóa đĩa, xóa an toàn cuối buổi, mã hóa giao dịch mạng. Đây là đánh đổi giữa sẵn sàng và bí mật.",
-      "bloom": 5
+      "bloom": 5,
+      "lo": "L.O.1.2"
     },
     {
       "section": "5.4 Thiết kế hệ thống phục hồi & Phân tích khả năng sống sót",
@@ -4191,7 +4449,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch14 Resilience engineering.pdf (Slide 38)",
       "why": "Slide 38: kiểm tra toàn vẹn chạy nền; nếu phát hiện dữ liệu hỏng thì khôi phục từ bản sao lưu; nhật ký giao dịch giúp cập nhật các thay đổi sau thời điểm sao lưu.",
-      "bloom": 2
+      "bloom": 2,
+      "lo": "L.O.1.2"
     },
     {
       "section": "5.3 Phục hồi kỹ thuật – xã hội & Mô hình Swiss Cheese",
@@ -4207,7 +4466,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch14 Resilience engineering.pdf (Slide 17)",
       "why": "Slide 17: để tăng khả năng phục hồi, nhà thiết kế phải nghĩ về các hàng rào chống lỗi con người. Cách tiếp cận cá nhân (đổ lỗi, kỷ luật) khiến người ta che giấu sự cố và không sửa được nguyên nhân hệ thống.",
-      "bloom": 2
+      "bloom": 2,
+      "lo": "L.O.1.2"
     },
     {
       "section": "5.4 Thiết kế hệ thống phục hồi & Phân tích khả năng sống sót",
@@ -4223,7 +4483,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch14 Resilience engineering.pdf (Slide 30)",
       "why": "Slide 30: Mentcare là hệ thống client–server hỗ trợ nhân viên y tế điều trị bệnh nhân sức khỏe tâm thần và đánh dấu bệnh nhân có thể nguy hiểm/tự gây hại. Mentcare chỉ cung cấp thông tin và hồ sơ khám, không tự kê đơn thuốc thay bác sĩ.",
-      "bloom": 2
+      "bloom": 2,
+      "lo": "L.O.1.2"
     },
     {
       "section": "5.4 Thiết kế hệ thống phục hồi & Phân tích khả năng sống sót",
@@ -4239,7 +4500,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch14 Resilience engineering.pdf (Slide 33)",
       "why": "Slide 33 liệt kê các tài sản cần cho dịch vụ cảnh báo bệnh nhân nguy hiểm gồm: CSDL bệnh nhân, máy chủ CSDL, mạng, máy tính nhân viên, bộ quy tắc nhận biết bệnh nhân nguy hiểm và phần mềm máy khách hiển thị cảnh báo. Các phương án còn lại đều là tài sản không liên quan đến dịch vụ này.",
-      "bloom": 3
+      "bloom": 3,
+      "lo": "L.O.1.2"
     },
     {
       "section": "5.4 Thiết kế hệ thống phục hồi & Phân tích khả năng sống sót",
@@ -4255,7 +4517,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch14 Resilience engineering.pdf (Slide 34)",
       "why": "Slide 34 xếp việc làm hỏng CSDL hoặc bộ quy tắc, dù cố ý hay vô tình, là sự kiện bất lợi. Đây là đe dọa tính toàn vẹn, khó nhận ra hơn mất máy chủ, nên cần kiểm tra toàn vẹn tự động.",
-      "bloom": 4
+      "bloom": 4,
+      "lo": "L.O.1.2"
     },
     {
       "section": "6.1 Nguyên lý Agile & Tuyên ngôn Agile",
@@ -4271,7 +4534,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch3. Agile SW Dev.pdf (Slide 3, 4)",
       "why": "Slide 4 nêu các đặc điểm của phát triển phần mềm nhanh: đặc tả, thiết kế và hiện thực đan xen; phát triển theo chuỗi phiên bản có các bên liên quan đánh giá; dùng nhiều công cụ hỗ trợ và tài liệu tối thiểu. Yêu cầu bộ tài liệu thiết kế hoàn chỉnh trước khi viết mã thuộc cách làm theo kế hoạch (plan-driven).",
-      "bloom": 2
+      "bloom": 2,
+      "lo": "L.O.4.2"
     },
     {
       "section": "6.1 Nguyên lý Agile & Tuyên ngôn Agile",
@@ -4287,7 +4551,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch3. Agile SW Dev.pdf (Slide 6)",
       "why": "Slide 6: trong agile, các hoạt động đan xen và đầu ra được quyết định qua thương lượng khi phát triển. Plan-driven thì lập trước đầu ra của từng giai đoạn. Lưu ý: plan-driven không nhất thiết là thác nước, vì vẫn có thể theo kế hoạch mà tăng dần.",
-      "bloom": 3
+      "bloom": 3,
+      "lo": "L.O.4.2"
     },
     {
       "section": "6.1 Nguyên lý Agile & Tuyên ngôn Agile",
@@ -4303,7 +4568,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch3. Agile SW Dev.pdf (Slide 9)",
       "why": "Tuyên ngôn viết: vế bên phải vẫn có giá trị, nhưng chúng tôi coi trọng vế bên trái hơn. Đây là lỗi hiểu nhầm phổ biến nhất về agile.",
-      "bloom": 2
+      "bloom": 2,
+      "lo": "L.O.4.2"
     },
     {
       "section": "6.1 Nguyên lý Agile & Tuyên ngôn Agile",
@@ -4319,7 +4585,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch3. Agile SW Dev.pdf (Slide 10)",
       "why": "Năm nguyên lý ở slide 10: khách hàng tham gia, bàn giao tăng dần, con người hơn quy trình, đón nhận thay đổi, duy trì sự đơn giản. Nguyên lý \"duy trì sự đơn giản\" yêu cầu chủ động loại bỏ độ phức tạp trong cả phần mềm lẫn quy trình.",
-      "bloom": 3
+      "bloom": 3,
+      "lo": "L.O.4.2"
     },
     {
       "section": "6.1 Nguyên lý Agile & Tuyên ngôn Agile",
@@ -4335,7 +4602,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch3. Agile SW Dev.pdf (Slide 11)",
       "why": "Slide 11 nêu hai loại dự án Agile phù hợp nhất: sản phẩm cỡ nhỏ/vừa để bán và hệ thống phát triển nội bộ tổ chức có khách hàng cam kết tham gia, ít ràng buộc bên ngoài. Các hệ thống an toàn tối quan trọng, khóa cứng yêu cầu hay phân tán nhiều tổ chức thường cần cách tiếp cận theo kế hoạch.",
-      "bloom": 2
+      "bloom": 2,
+      "lo": "L.O.4.2"
     },
     {
       "section": "6.2 Kỹ thuật phát triển Agile (XP)",
@@ -4351,7 +4619,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch3. Agile SW Dev.pdf (Slide 13)",
       "why": "Slide 13: phiên bản mới có thể được build nhiều lần mỗi ngày, phần tăng giao cho khách mỗi hai tuần, và mọi kiểm thử phải chạy cho mỗi bản build; bản build chỉ được nhận nếu tất cả kiểm thử qua.",
-      "bloom": 1
+      "bloom": 1,
+      "lo": "L.O.2.2"
     },
     {
       "section": "6.2 Kỹ thuật phát triển Agile (XP)",
@@ -4367,7 +4636,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch3. Agile SW Dev.pdf (Slide 14)",
       "why": "Hình ở slide 14: chọn story → chia thành task → lập kế hoạch phát hành → phát triển/tích hợp/kiểm thử → phát hành → đánh giá hệ thống → quay lại chọn story.",
-      "bloom": 1
+      "bloom": 1,
+      "lo": "L.O.2.2"
     },
     {
       "section": "6.2 Kỹ thuật phát triển Agile (XP)",
@@ -4383,7 +4653,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch3. Agile SW Dev.pdf (Slide 15, 16)",
       "why": "Sở hữu tập thể: các cặp làm trên mọi phần của hệ thống, ai cũng chịu trách nhiệm về toàn bộ mã và được sửa bất cứ chỗ nào. Nhịp độ bền vững nói về không làm thêm giờ quá nhiều.",
-      "bloom": 3
+      "bloom": 3,
+      "lo": "L.O.2.2"
     },
     {
       "section": "6.2 Kỹ thuật phát triển Agile (XP)",
@@ -4399,7 +4670,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch3. Agile SW Dev.pdf (Slide 16)",
       "why": "Slide 16, thực hành \"Sustainable pace\": làm thêm nhiều thường làm giảm chất lượng mã và năng suất trung hạn, chứ không tăng tốc như mong muốn.",
-      "bloom": 2
+      "bloom": 2,
+      "lo": "L.O.2.2"
     },
     {
       "section": "6.2 Kỹ thuật phát triển Agile (XP)",
@@ -4415,7 +4687,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch3. Agile SW Dev.pdf (Slide 18)",
       "why": "Slide 18: XP nặng về kỹ thuật, khó ghép với cách quản lý của đa số tổ chức, nên ít dùng nguyên bản. Các thực hành được giữ lại: user story, tái cấu trúc, kiểm thử trước, lập trình cặp. Tránh nhầm: Scrum mới là phần quản lý, XP là phần kỹ thuật.",
-      "bloom": 2
+      "bloom": 2,
+      "lo": "L.O.4.1"
     },
     {
       "section": "6.2 Kỹ thuật phát triển Agile (XP)",
@@ -4431,7 +4704,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch3. Agile SW Dev.pdf (Slide 19, 21)",
       "why": "Nhóm phát triển chia story thành các task hiện thực (slide 19, ví dụ ở slide 21). Task là cơ sở để ước lượng lịch và chi phí; khách hàng chọn story theo ưu tiên và ước lượng.",
-      "bloom": 3
+      "bloom": 3,
+      "lo": "L.O.2.2"
     },
     {
       "section": "6.2 Kỹ thuật phát triển Agile (XP)",
@@ -4447,7 +4721,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch3. Agile SW Dev.pdf (Slide 23, 24)",
       "why": "Slide 23–24: tái cấu trúc (refactoring) là cải thiện cấu trúc bên trong của mã (như đổi tên cho dễ hiểu, thay mã tự viết bằng hàm thư viện, tổ chức lại cây kế thừa để bỏ mã trùng lặp) mà không thay đổi hành vi bên ngoài. Thêm chức năng xuất báo cáo mới làm thay đổi hành vi hệ thống nên không phải refactoring.",
-      "bloom": 3
+      "bloom": 3,
+      "lo": "L.O.4.1"
     },
     {
       "section": "6.2 Kỹ thuật phát triển Agile (XP)",
@@ -4463,7 +4738,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch3. Agile SW Dev.pdf (Slide 23)",
       "why": "Slide 23: tái cấu trúc làm phần mềm dễ hiểu hơn nên giảm nhu cầu tài liệu, và thay đổi cũng dễ hơn. Tuy vậy, một số thay đổi đòi hỏi tái cấu trúc kiến trúc, và việc này tốn kém hơn nhiều.",
-      "bloom": 4
+      "bloom": 4,
+      "lo": "L.O.4.1"
     },
     {
       "section": "6.2 Kỹ thuật phát triển Agile (XP)",
@@ -4479,7 +4755,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch3. Agile SW Dev.pdf (Slide 25)",
       "why": "Slide 25 nêu 4 đặc điểm kiểm thử trong XP: viết kiểm thử trước khi viết mã, phát triển kiểm thử tăng dần từ kịch bản, người dùng tham gia viết/thẩm định kiểm thử, và dùng bộ chạy kiểm thử tự động cho mỗi bản phát hành — trái ngược với việc chỉ chạy kiểm thử thủ công một lần trước khi phát hành.",
-      "bloom": 1
+      "bloom": 1,
+      "lo": "L.O.3.1"
     },
     {
       "section": "6.2 Kỹ thuật phát triển Agile (XP)",
@@ -4495,7 +4772,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch3. Agile SW Dev.pdf (Slide 26)",
       "why": "Slide 26: viết kiểm thử trước mã làm rõ các yêu cầu cần hiện thực. Khi phải ghi đầu vào và kết quả mong đợi, những chỗ mơ hồ sẽ lộ ra. Tránh nhầm: kiểm thử viết trước ban đầu sẽ thất bại vì chưa có mã.",
-      "bloom": 4
+      "bloom": 4,
+      "lo": "L.O.2.2"
     },
     {
       "section": "6.2 Kỹ thuật phát triển Agile (XP)",
@@ -4511,7 +4789,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch3. Agile SW Dev.pdf (Slide 28)",
       "why": "40 mg ≤ 50 mg nên liều đơn đúng; 40 × 5 = 200 mg > 150 mg nên vượt tổng do số lần quá nhiều. Các phương án khác: 60 và 70 mg sai ngay ở liều đơn; 40 × 3 = 120 mg là trường hợp hợp lệ.",
-      "bloom": 3
+      "bloom": 3,
+      "lo": "L.O.2.2"
     },
     {
       "section": "6.2 Kỹ thuật phát triển Agile (XP)",
@@ -4527,7 +4806,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch3. Agile SW Dev.pdf (Slide 30)",
       "why": "Slide 30: lập trình viên có thể viết kiểm thử thiếu, một số kiểm thử rất khó viết tăng dần, và khó đánh giá độ đầy đủ của bộ kiểm thử. Kiểm thử qua hết chỉ cho biết những trường hợp đã thử là đúng.",
-      "bloom": 5
+      "bloom": 5,
+      "lo": "L.O.2.2"
     },
     {
       "section": "6.2 Kỹ thuật phát triển Agile (XP)",
@@ -4543,7 +4823,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch3. Agile SW Dev.pdf (Slide 32)",
       "why": "Slide 32: các cặp được tạo động, giúp chia sẻ kiến thức và giảm rủi ro khi có người rời nhóm. Hai người ngồi cùng một máy để phát triển phần mềm.",
-      "bloom": 2
+      "bloom": 2,
+      "lo": "L.O.2.2"
     },
     {
       "section": "6.3 Quản trị dự án Agile & Scrum",
@@ -4559,7 +4840,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch3. Agile SW Dev.pdf (Slide 34)",
       "why": "Slide 34: cách chuẩn là theo kế hoạch, nêu rõ giao gì, khi nào, ai làm. Quản lý agile phải phù hợp với phát triển tăng dần và các thực hành của agile.",
-      "bloom": 2
+      "bloom": 2,
+      "lo": "L.O.2.2"
     },
     {
       "section": "6.3 Quản trị dự án Agile & Scrum",
@@ -4575,7 +4857,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch3. Agile SW Dev.pdf (Slide 42)",
       "why": "Slide 42 nêu các lợi ích của Scrum gồm: chia sản phẩm thành phần dễ quản lý, yêu cầu chưa ổn định không làm đình trệ, khách hàng thấy phần bàn giao đúng hạn để phản hồi, và cả nhóm nhìn thấy mọi thứ nên giao tiếp tốt hơn. Việc không cần giao tiếp trái ngược hoàn toàn với tinh thần Scrum.",
-      "bloom": 2
+      "bloom": 2,
+      "lo": "L.O.2.2"
     },
     {
       "section": "6.3 Quản trị dự án Agile & Scrum",
@@ -4591,7 +4874,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch3. Agile SW Dev.pdf (Slide 43)",
       "why": "Slide 43: ScrumMaster nên ngồi cùng nhóm phát triển. Product Owner nên đến thăm nhóm và xây dựng quan hệ tin cậy. Ngoài ra cần họp video, nhắn tin nhanh, môi trường phát triển chung và tích hợp liên tục.",
-      "bloom": 3
+      "bloom": 3,
+      "lo": "L.O.2.2"
     },
     {
       "section": "6.4 Mở rộng Agile (Scaling) & Thực tiễn hiện đại",
@@ -4607,7 +4891,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch3. Agile SW Dev.pdf (Slide 47, 48)",
       "why": "Slide 48: hợp đồng thường gắn với đặc tả. Với agile, nên dùng hợp đồng trả theo thời gian phát triển thay vì theo chức năng, nhưng nhiều phòng pháp chế coi là rủi ro vì không đảm bảo được phần sẽ giao.",
-      "bloom": 4
+      "bloom": 4,
+      "lo": "L.O.4.2"
     },
     {
       "section": "6.4 Mở rộng Agile (Scaling) & Thực tiễn hiện đại",
@@ -4623,7 +4908,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch3. Agile SW Dev.pdf (Slide 50)",
       "why": "Slide 50 nêu ba vấn đề chính khi bảo trì hệ thống Agile: thiếu tài liệu sản phẩm, khó giữ khách hàng tiếp tục tham gia và khó giữ sự liên tục của nhóm (nhóm tan rã dẫn đến mất kiến thức). Các phương án còn lại sai vì hệ thống Agile thường có bộ kiểm thử tự động tốt và vẫn sửa đổi, bảo trì được.",
-      "bloom": 2
+      "bloom": 2,
+      "lo": "L.O.4.2"
     },
     {
       "section": "6.4 Mở rộng Agile (Scaling) & Thực tiễn hiện đại",
@@ -4639,7 +4925,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch3. Agile SW Dev.pdf (Slide 55)",
       "why": "Các câu hỏi ở slide 55–57: có cần đặc tả chi tiết trước không, hệ thống lớn không, có cần phân tích nhiều trước khi viết mã không, có bị quản lý bên ngoài không. Phần mềm phanh tàu trả lời \"có\" cho nhiều câu, nên cần tài liệu và kế hoạch chi tiết.",
-      "bloom": 5
+      "bloom": 5,
+      "lo": "L.O.4.2"
     },
     {
       "section": "6.4 Mở rộng Agile (Scaling) & Thực tiễn hiện đại",
@@ -4655,7 +4942,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch3. Agile SW Dev.pdf (Slide 54)",
       "why": "Slide 54: Hệ thống gồm loại, tuổi thọ, quy mô, quy định. Nhóm gồm công nghệ, phân tán, năng lực. Tổ chức gồm hợp đồng, cách bàn giao, văn hóa.",
-      "bloom": 3
+      "bloom": 3,
+      "lo": "L.O.4.2"
     },
     {
       "section": "6.4 Mở rộng Agile (Scaling) & Thực tiễn hiện đại",
@@ -4671,7 +4959,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch3. Agile SW Dev.pdf (Slide 58, 60)",
       "why": "Slide 60 liệt kê các đặc trưng của hệ thống phần mềm lớn gồm: nhiều bên liên quan khác nhau, phát triển trên nền hệ thống có sẵn (brownfield), thời gian mua sắm/phát triển kéo dài, ràng buộc quy định, cấu hình hệ thống. Do thời gian kéo dài nên yêu cầu thường xuyên thay đổi chứ không cố định.",
-      "bloom": 1
+      "bloom": 1,
+      "lo": "L.O.4.2"
     },
     {
       "section": "6.4 Mở rộng Agile (Scaling) & Thực tiễn hiện đại",
@@ -4687,7 +4976,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch3. Agile SW Dev.pdf (Slide 61)",
       "why": "Lõi là agile tập trung vào xây dựng; lớp giữa thêm khung quản trị và vòng đời bàn giao đầy đủ; lớp ngoài tính đến các yếu tố quy mô như nhóm lớn, phân tán địa lý, tuân thủ quy định.",
-      "bloom": 1
+      "bloom": 1,
+      "lo": "L.O.4.2"
     },
     {
       "section": "6.4 Mở rộng Agile (Scaling) & Thực tiễn hiện đại",
@@ -4703,7 +4993,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch3. Agile SW Dev.pdf (Slide 62)",
       "why": "Slide 62: khi mở rộng Agile cho hệ thống lớn, cần cơ chế giao tiếp giữa các nhóm, nhiều Product Owner/đại diện khách hàng, và thiết kế/tài liệu trước nhiều hơn. Việc tích hợp liên tục toàn bộ hệ thống mỗi khi có người đưa mã lên là gần như bất khả thi ở quy mô lớn (chỉ build thường xuyên và phát hành đều đặn).",
-      "bloom": 2
+      "bloom": 2,
+      "lo": "L.O.4.2"
     },
     {
       "section": "6.4 Mở rộng Agile (Scaling) & Thực tiễn hiện đại",
@@ -4719,7 +5010,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch3. Agile SW Dev.pdf (Slide 63)",
       "why": "Bốn đặc điểm ở slide 63: nhân bản vai trò, kiến trúc sư sản phẩm từ mỗi nhóm, căn lịch phát hành, Scrum of Scrums hằng ngày. Lưu ý: Scrum Guide 2020 nói khác, các nhóm cùng làm một sản phẩm thì dùng chung một Product Owner.",
-      "bloom": 6
+      "bloom": 6,
+      "lo": "L.O.4.2"
     },
     {
       "section": "6.4 Mở rộng Agile (Scaling) & Thực tiễn hiện đại",
@@ -4735,7 +5027,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch3. Agile SW Dev.pdf (Slide 64)",
       "why": "Slide 64 nêu các rào cản khi áp dụng Agile tại công ty lớn gồm: quản lý chưa có kinh nghiệm ngại rủi ro, năng lực thành viên chênh lệch lớn kèm sức ì văn hóa, và quy trình/tiêu chuẩn chất lượng quan liêu. Việc thiếu khách hàng thử nghiệm không phải là lý do được nêu.",
-      "bloom": 4
+      "bloom": 4,
+      "lo": "L.O.4.2"
     },
     {
       "section": "6.1 Nguyên lý Agile & Tuyên ngôn Agile",
@@ -4751,7 +5044,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch3. Agile SW Dev.pdf (Slide 8)",
       "why": "Slide 8: agile tập trung vào mã hơn thiết kế, phát triển lặp, giao phần mềm chạy được nhanh. Mục tiêu là giảm overhead (ví dụ hạn chế tài liệu) và đáp ứng thay đổi mà không phải làm lại nhiều.",
-      "bloom": 2
+      "bloom": 2,
+      "lo": "L.O.4.2"
     },
     {
       "section": "6.4 Mở rộng Agile (Scaling) & Thực tiễn hiện đại",
@@ -4767,7 +5061,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch3. Agile SW Dev.pdf (Slide 45)",
       "why": "Slide 45: thành công thường được cho là nhờ giao tiếp. Mở rộng agile nghĩa là điều chỉnh cho dự án lớn hơn, dài hơn, nhiều nhóm và có thể ở nhiều nơi, khi giao tiếp trực tiếp không còn dễ.",
-      "bloom": 2
+      "bloom": 2,
+      "lo": "L.O.4.2"
     },
     {
       "section": "6.4 Mở rộng Agile (Scaling) & Thực tiễn hiện đại",
@@ -4783,7 +5078,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch3. Agile SW Dev.pdf (Slide 51)",
       "why": "Slide 51 đưa ba câu hỏi: có cần đặc tả chi tiết trước không, giao tăng dần với phản hồi nhanh có thực tế không, hệ thống lớn cỡ nào. Chỉ câu trả lời \"có\" cho câu thứ hai nghiêng về agile.",
-      "bloom": 5
+      "bloom": 5,
+      "lo": "L.O.4.2"
     },
     {
       "section": "6.4 Mở rộng Agile (Scaling) & Thực tiễn hiện đại",
@@ -4799,7 +5095,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch3. Agile SW Dev.pdf (Slide 52)",
       "why": "Slide 52: khách hàng cần sẵn lòng và có thời gian ở cùng nhóm. Các bên ngoài như cơ quan quản lý còn khó đại diện hơn. \"Đón nhận thay đổi\" cũng khó vì mỗi bên có ưu tiên khác nhau.",
-      "bloom": 4
+      "bloom": 4,
+      "lo": "L.O.4.2"
     },
     {
       "section": "6.4 Mở rộng Agile (Scaling) & Thực tiễn hiện đại",
@@ -4815,7 +5112,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch3. Agile SW Dev.pdf (Slide 53)",
       "why": "Slide 53: dưới áp lực lịch giao, thành viên có thể không có thời gian đơn giản hóa hệ thống. Nguyên lý \"con người, không phải quy trình\" cũng có khó khăn riêng: tính cách một số người không hợp với cách làm việc gắn kết cao.",
-      "bloom": 3
+      "bloom": 3,
+      "lo": "L.O.4.2"
     },
     {
       "section": "6.4 Mở rộng Agile (Scaling) & Thực tiễn hiện đại",
@@ -4831,7 +5129,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch3. Agile SW Dev.pdf (Slide 56, 57)",
       "why": "Slide 56–57 xét các yếu tố nhóm và tổ chức như thói quen viết đặc tả chi tiết, mức độ phân tán của nhóm, và sự sẵn sàng phản hồi của đại diện khách hàng. Việc chọn phông chữ giao diện là chi tiết thiết kế UI, không liên quan đến quyết định chọn quy trình.",
-      "bloom": 4
+      "bloom": 4,
+      "lo": "L.O.4.2"
     },
     {
       "section": "7.1 Quy trình & Mô hình quy trình phần mềm",
@@ -4847,7 +5146,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch2 SW Processes.pdf (Slide 3)",
       "why": "Slide 3 nêu bốn hoạt động chung: specification (hệ thống phải làm gì), design and implementation (tổ chức và xây dựng), validation (có đúng điều khách hàng cần không), evolution (thay đổi theo nhu cầu). Tránh nhầm: các phương án còn lại trộn hoạt động quản lý hoặc kỹ thuật riêng lẻ, không phải quy trình nào cũng có.",
-      "bloom": 1
+      "bloom": 1,
+      "lo": "L.O.3.1"
     },
     {
       "section": "7.1 Quy trình & Mô hình quy trình phần mềm",
@@ -4863,7 +5163,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch2 SW Processes.pdf (Slide 4)",
       "why": "Mô tả quy trình gồm sản phẩm (products), vai trò (roles) và điều kiện trước/sau. Ví dụ: trước khi thiết kế kiến trúc, mọi yêu cầu đã được khách hàng duyệt; sau đó, mô hình UML của kiến trúc đã được rà soát. Tránh nhầm: người chịu trách nhiệm thuộc phần \"vai trò\".",
-      "bloom": 2
+      "bloom": 2,
+      "lo": "L.O.1.1"
     },
     {
       "section": "7.1 Quy trình & Mô hình quy trình phần mềm",
@@ -4879,7 +5180,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch2 SW Processes.pdf (Slide 5)",
       "why": "Plan-driven lập kế hoạch trước cho mọi hoạt động rồi đo tiến độ theo kế hoạch; agile lập kế hoạch tăng dần nên dễ đổi hơn. Slide 5 nhấn mạnh: đa số quy trình thực tế có cả hai, và không có quy trình nào đúng hay sai tuyệt đối. Tránh nhầm: agile vẫn lập kế hoạch, chỉ là lập từng phần.",
-      "bloom": 2
+      "bloom": 2,
+      "lo": "L.O.2.2"
     },
     {
       "section": "7.1 Quy trình & Mô hình quy trình phần mềm",
@@ -4895,7 +5197,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch2 SW Processes.pdf (Slide 7)",
       "why": "Slide 7: waterfall, incremental development, integration and configuration. Hệ thống lớn thường dùng quy trình kết hợp cả ba. Tránh nhầm: Scrum và XP là phương pháp agile cụ thể, còn mô hình chữ V chỉ mô tả cách gắn kiểm thử với các pha.",
-      "bloom": 1
+      "bloom": 1,
+      "lo": "L.O.3.1"
     },
     {
       "section": "7.1 Quy trình & Mô hình quy trình phần mềm",
@@ -4911,7 +5214,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch2 SW Processes.pdf (Slide 9)",
       "why": "Năm pha đi từ \"cần gì\" đến \"thiết kế ra sao\", \"viết và thử từng phần\", \"ghép lại và thử toàn bộ\", rồi \"dùng và bảo trì\". Mẹo nhớ: phải có từng đơn vị chạy được thì mới tích hợp được.",
-      "bloom": 1
+      "bloom": 1,
+      "lo": "L.O.4.1"
     },
     {
       "section": "7.1 Quy trình & Mô hình quy trình phần mềm",
@@ -4927,7 +5231,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch2 SW Processes.pdf (Slide 10)",
       "why": "Slide 10: nhược điểm chính là khó đáp ứng thay đổi khi quy trình đã chạy, vì cách chia pha cứng nhắc. Do đó thác nước chỉ hợp khi yêu cầu được hiểu rõ và ít đổi. Tránh nhầm: thác nước có kiểm thử và có rất nhiều tài liệu.",
-      "bloom": 4
+      "bloom": 4,
+      "lo": "L.O.3.1"
     },
     {
       "section": "7.1 Quy trình & Mô hình quy trình phần mềm",
@@ -4943,7 +5248,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch2 SW Processes.pdf (Slide 10)",
       "why": "Thác nước hợp khi yêu cầu ổn định, và thường dùng cho dự án hệ thống lớn phát triển ở nhiều địa điểm, vì tính theo kế hoạch giúp phối hợp công việc. Ba phương án còn lại đều có yêu cầu đổi nhanh hoặc cần phản hồi sớm.",
-      "bloom": 5
+      "bloom": 5,
+      "lo": "L.O.1.1"
     },
     {
       "section": "7.1 Quy trình & Mô hình quy trình phần mềm",
@@ -4959,7 +5265,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch2 SW Processes.pdf (Slide 12)",
       "why": "Slide 12 nêu 3 lợi ích của phát triển tăng dần: giảm chi phí đáp ứng thay đổi yêu cầu, dễ lấy phản hồi khách hàng và bàn giao sớm phần mềm hữu ích. Trái lại, thêm dần tính năng mà không tái cấu trúc sẽ làm cấu trúc hệ thống xuống cấp theo thời gian (slide 13).",
-      "bloom": 2
+      "bloom": 2,
+      "lo": "L.O.1.1"
     },
     {
       "section": "7.1 Quy trình & Mô hình quy trình phần mềm",
@@ -4975,7 +5282,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch2 SW Processes.pdf (Slide 13)",
       "why": "Slide 13: \"The process is not visible\". Người quản lý cần các sản phẩm bàn giao đều đặn để đo tiến độ, nhưng viết tài liệu cho từng phiên bản thì tốn kém. Vấn đề thứ hai là cấu trúc hệ thống xuống cấp nếu không tái cấu trúc.",
-      "bloom": 4
+      "bloom": 4,
+      "lo": "L.O.2.2"
     },
     {
       "section": "7.1 Quy trình & Mô hình quy trình phần mềm",
@@ -4991,7 +5299,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch2 SW Processes.pdf (Slide 15)",
       "why": "Slide 15: stand-alone application systems (COTS), tập đối tượng đóng gói cho component framework như .NET hoặc J2EE, và web service gọi từ xa theo chuẩn dịch vụ.",
-      "bloom": 1
+      "bloom": 1,
+      "lo": "L.O.2.2"
     },
     {
       "section": "7.1 Quy trình & Mô hình quy trình phần mềm",
@@ -5007,7 +5316,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch2 SW Processes.pdf (Slide 16, 17)",
       "why": "Các giai đoạn: đặc tả yêu cầu → tìm và đánh giá phần mềm → tinh chỉnh yêu cầu → cấu hình hệ thống ứng dụng, hoặc điều chỉnh/viết thành phần rồi tích hợp. Phải tinh chỉnh yêu cầu trước thì mới biết nên cấu hình hay tích hợp.",
-      "bloom": 3
+      "bloom": 3,
+      "lo": "L.O.1.1"
     },
     {
       "section": "7.1 Quy trình & Mô hình quy trình phần mềm",
@@ -5023,7 +5333,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch2 SW Processes.pdf (Slide 18)",
       "why": "Slide 18: ưu điểm là giảm chi phí, giảm rủi ro và bàn giao nhanh hơn; nhược điểm là khó tránh thỏa hiệp về yêu cầu, và không kiểm soát được các phiên bản sau của phần tái sử dụng.",
-      "bloom": 5
+      "bloom": 5,
+      "lo": "L.O.1.1"
     },
     {
       "section": "7.2 Các hoạt động của quy trình",
@@ -5039,7 +5350,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch2 SW Processes.pdf (Slide 22)",
       "why": "Slide 22: elicitation and analysis (các bên cần gì), specification (viết yêu cầu chi tiết), validation (kiểm tra yêu cầu có hợp lệ không).",
-      "bloom": 1
+      "bloom": 1,
+      "lo": "L.O.3.1"
     },
     {
       "section": "7.2 Các hoạt động của quy trình",
@@ -5055,7 +5367,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch2 SW Processes.pdf (Slide 22)",
       "why": "Thẩm định yêu cầu kiểm tra chính bản yêu cầu, trước khi có chương trình. Tránh nhầm với kiểm thử hệ thống, là việc kiểm tra chương trình so với đặc tả.",
-      "bloom": 2
+      "bloom": 2,
+      "lo": "L.O.3.1"
     },
     {
       "section": "7.2 Các hoạt động của quy trình",
@@ -5071,7 +5384,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch2 SW Processes.pdf (Slide 25)",
       "why": "Slide 25: architectural design, database design, interface design, component selection and design. \"Giao diện\" ở đây là giao diện giữa các thành phần của hệ thống, không phải màn hình người dùng.",
-      "bloom": 1
+      "bloom": 1,
+      "lo": "L.O.2.2"
     },
     {
       "section": "7.2 Các hoạt động của quy trình",
@@ -5087,7 +5401,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch2 SW Processes.pdf (Slide 26)",
       "why": "Slide 26: lập trình là hoạt động cá nhân, không có quy trình chuẩn; debugging là tìm và sửa lỗi. Tránh nhầm: kiểm thử cho thấy có lỗi, còn gỡ lỗi mới tìm vị trí và sửa.",
-      "bloom": 2
+      "bloom": 2,
+      "lo": "L.O.3.1"
     },
     {
       "section": "7.2 Các hoạt động của quy trình",
@@ -5103,7 +5418,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch2 SW Processes.pdf (Slide 29)",
       "why": "Ba giai đoạn ở slide 29: thành phần (từng phần độc lập), hệ thống (toàn bộ, đặc biệt là các tính chất nổi trội), khách hàng (dùng dữ liệu của khách hàng). Từ khóa \"toàn hệ thống\" và \"tính chất nổi trội\" chỉ kiểm thử hệ thống.",
-      "bloom": 3
+      "bloom": 3,
+      "lo": "L.O.3.1"
     },
     {
       "section": "7.2 Các hoạt động của quy trình",
@@ -5119,7 +5435,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch2 SW Processes.pdf (Slide 30)",
       "why": "Theo hình ở slide 30, acceptance test plan nằm giữa requirements specification và system specification. Kế hoạch tích hợp hệ thống lấy từ system specification và system design; kế hoạch tích hợp hệ con lấy từ system design và detailed design. Ý chính: kế hoạch kiểm thử được lập từ sớm, ở nhánh trái của chữ V.",
-      "bloom": 3
+      "bloom": 3,
+      "lo": "L.O.3.1"
     },
     {
       "section": "7.2 Các hoạt động của quy trình",
@@ -5135,7 +5452,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch2 SW Processes.pdf (Slide 31)",
       "why": "Slide 31: phần mềm vốn linh hoạt và phải thay đổi theo nghiệp vụ. Vì rất ít hệ thống mới hoàn toàn, nên phát triển và tiến hóa được xem là một quá trình liên tục.",
-      "bloom": 2
+      "bloom": 2,
+      "lo": "L.O.4.1"
     },
     {
       "section": "7.3 Ứng phó với thay đổi: Bản mẫu & Bàn giao tăng dần",
@@ -5151,7 +5469,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch2 SW Processes.pdf (Slide 34, 35)",
       "why": "Slide 35: anticipation là thêm hoạt động để phát hiện thay đổi trước khi phải làm lại nhiều, ví dụ bản mẫu. Tolerance là thiết kế quy trình để thay đổi được với chi phí thấp, ví dụ phát triển tăng dần. Hai mục \"loại bỏ\" và \"trì hoãn\" không có trong slide.",
-      "bloom": 2
+      "bloom": 2,
+      "lo": "L.O.4.2"
     },
     {
       "section": "7.3 Ứng phó với thay đổi: Bản mẫu & Bàn giao tăng dần",
@@ -5167,7 +5486,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch2 SW Processes.pdf (Slide 40)",
       "why": "Slide 40: bản mẫu nên tập trung vào phần chưa hiểu rõ, có thể bỏ kiểm tra lỗi và phục hồi, và chú trọng yêu cầu chức năng hơn phi chức năng như độ tin cậy, bảo mật.",
-      "bloom": 3
+      "bloom": 3,
+      "lo": "L.O.4.2"
     },
     {
       "section": "7.3 Ứng phó với thay đổi: Bản mẫu & Bàn giao tăng dần",
@@ -5183,7 +5503,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch2 SW Processes.pdf (Slide 41)",
       "why": "Slide 41 nêu bốn lý do bỏ bản mẫu: khó tinh chỉnh để đạt yêu cầu phi chức năng, thường không có tài liệu, cấu trúc xuống cấp do sửa nhanh, và không đạt chuẩn chất lượng của tổ chức. Khách hàng duyệt giao diện không có nghĩa là phần bên trong đạt chất lượng.",
-      "bloom": 5
+      "bloom": 5,
+      "lo": "L.O.4.2"
     },
     {
       "section": "7.3 Ứng phó với thay đổi: Bản mẫu & Bàn giao tăng dần",
@@ -5199,7 +5520,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch2 SW Processes.pdf (Slide 43)",
       "why": "Slide 43: incremental development đánh giá từng phần trước khi làm phần kế, thường do người dùng hoặc đại diện khách hàng đánh giá. Incremental delivery triển khai từng phần cho người dùng cuối, nên đánh giá sát thực tế hơn nhưng khó áp dụng cho hệ thống thay thế.",
-      "bloom": 4
+      "bloom": 4,
+      "lo": "L.O.4.2"
     },
     {
       "section": "7.3 Ứng phó với thay đổi: Bản mẫu & Bàn giao tăng dần",
@@ -5215,7 +5537,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch2 SW Processes.pdf (Slide 45)",
       "why": "Slide 45: dịch vụ ưu tiên cao được làm trước, các phần sau được tích hợp vào nên chúng được thử đi thử lại nhiều lần. Các lợi ích khác: khách hàng có giá trị sớm, phần đầu đóng vai trò bản mẫu, giảm rủi ro thất bại toàn dự án.",
-      "bloom": 4
+      "bloom": 4,
+      "lo": "L.O.4.2"
     },
     {
       "section": "7.3 Ứng phó với thay đổi: Bản mẫu & Bàn giao tăng dần",
@@ -5231,7 +5554,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch2 SW Processes.pdf (Slide 46)",
       "why": "Slide 46: bản chất của quy trình lặp là đặc tả phát triển cùng phần mềm, mâu thuẫn với mô hình mua sắm đòi đặc tả đầy đủ trong hợp đồng. Một khó khăn khác là khó xác định sớm các chức năng dùng chung cho mọi phần.",
-      "bloom": 5
+      "bloom": 5,
+      "lo": "L.O.4.2"
     },
     {
       "section": "7.4 Cải tiến quy trình",
@@ -5247,7 +5571,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch2 SW Processes.pdf (Slide 49)",
       "why": "Slide 49: process maturity approach cải tiến quản lý quy trình, dự án và đưa thực hành tốt vào tổ chức. Agile approach tập trung vào phát triển lặp, giảm overhead, bàn giao nhanh và đáp ứng thay đổi.",
-      "bloom": 2
+      "bloom": 2,
+      "lo": "L.O.4.2"
     },
     {
       "section": "7.4 Cải tiến quy trình",
@@ -5263,7 +5588,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch2 SW Processes.pdf (Slide 50, 51)",
       "why": "Chu trình: đo lường (measure) để có mốc so sánh → phân tích (analyze) tìm điểm yếu và nút thắt → thay đổi (change) để khắc phục → đo lại.",
-      "bloom": 1
+      "bloom": 1,
+      "lo": "L.O.4.2"
     },
     {
       "section": "7.4 Cải tiến quy trình",
@@ -5279,7 +5605,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch2 SW Processes.pdf (Slide 53)",
       "why": "Slide 53 nêu ba loại: thời gian hoàn thành hoạt động, tài nguyên cần dùng (như số ngày công), và số lần xảy ra một sự kiện (như số lỗi tìm được). Số lỗi thuộc loại thứ ba.",
-      "bloom": 3
+      "bloom": 3,
+      "lo": "L.O.4.2"
     },
     {
       "section": "7.4 Cải tiến quy trình",
@@ -5295,7 +5622,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch2 SW Processes.pdf (Slide 54, 55)",
       "why": "Mức 1 không kiểm soát được; mức 2 có quản lý sản phẩm; mức 3 định nghĩa quy trình; mức 4 quản lý chất lượng; mức 5 cải tiến liên tục. Lưu ý: hình ở slide 54 dùng tên mới của CMMI, trong đó mức 2 là Managed và mức 4 là Quantitatively managed.",
-      "bloom": 1
+      "bloom": 1,
+      "lo": "L.O.4.2"
     },
     {
       "section": "7.4 Cải tiến quy trình",
@@ -5311,7 +5639,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch2 SW Processes.pdf (Slide 55)",
       "why": "Defined: quy trình và thủ tục quản lý đã được định nghĩa và sử dụng. Muốn lên mức 4 phải có chiến lược quản lý chất lượng, lên mức 5 phải có chiến lược cải tiến quy trình.",
-      "bloom": 3
+      "bloom": 3,
+      "lo": "L.O.4.2"
     },
     {
       "section": "7.4 Cải tiến quy trình",
@@ -5327,7 +5656,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch2 SW Processes.pdf (Slide 7, 46, 56)",
       "why": "Hệ thống lớn thường kết hợp nhiều mô hình (slide 7). Chọn theo đặc điểm từng phần: yêu cầu ổn định thì theo kế hoạch, chưa rõ thì làm bản mẫu và tăng dần, có sẵn thì tích hợp và cấu hình. Các phương án khác áp một cách duy nhất cho mọi phần.",
-      "bloom": 6
+      "bloom": 6,
+      "lo": "L.O.4.2"
     },
     {
       "section": "7.1 Quy trình & Mô hình quy trình phần mềm",
@@ -5343,7 +5673,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch2 SW Processes.pdf (Slide 20)",
       "why": "Slide 20: mọi mô hình đều có đủ đặc tả, phát triển, thẩm định, tiến hóa; khác nhau ở cách tổ chức chúng.",
-      "bloom": 4
+      "bloom": 4,
+      "lo": "L.O.3.1"
     },
     {
       "section": "7.1 Quy trình & Mô hình quy trình phần mềm",
@@ -5359,7 +5690,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch2 SW Processes.pdf (Slide 14)",
       "why": "Slide 14: hệ thống được ghép từ thành phần hoặc hệ thống ứng dụng có sẵn (COTS), có thể cấu hình hành vi và chức năng theo yêu cầu người dùng.",
-      "bloom": 2
+      "bloom": 2,
+      "lo": "L.O.1.1"
     },
     {
       "section": "7.2 Các hoạt động của quy trình",
@@ -5375,7 +5707,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch2 SW Processes.pdf (Slide 23)",
       "why": "Slide 23: hai hoạt động liên quan chặt chẽ và có thể đan xen, nhưng sản phẩm khác nhau: một bên là cấu trúc phần mềm, một bên là chương trình.",
-      "bloom": 2
+      "bloom": 2,
+      "lo": "L.O.2.2"
     },
     {
       "section": "7.2 Các hoạt động của quy trình",
@@ -5391,7 +5724,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch2 SW Processes.pdf (Slide 27)",
       "why": "Slide 27: V&V nhằm cho thấy hệ thống phù hợp với đặc tả và đáp ứng yêu cầu khách hàng, gồm kiểm tra, rà soát và kiểm thử hệ thống. Kiểm thử là hoạt động V&V phổ biến nhất.",
-      "bloom": 1
+      "bloom": 1,
+      "lo": "L.O.3.1"
     },
     {
       "section": "7.3 Ứng phó với thay đổi: Bản mẫu & Bàn giao tăng dần",
@@ -5407,7 +5741,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch2 SW Processes.pdf (Slide 34, 36)",
       "why": "Slide 36: bàn giao tăng dần để khách hàng nhận xét và thử nghiệm; bản mẫu thì hỗ trợ lường trước thay đổi. Thay đổi ở phần chưa làm thì gần như không tốn chi phí làm lại (slide 35).",
-      "bloom": 4
+      "bloom": 4,
+      "lo": "L.O.4.2"
     },
     {
       "section": "7.3 Ứng phó với thay đổi: Bản mẫu & Bàn giao tăng dần",
@@ -5423,7 +5758,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch2 SW Processes.pdf (Slide 37)",
       "why": "Slide 37: bản mẫu dùng được trong kỹ nghệ yêu cầu (khơi gợi, thẩm định), thiết kế (khám phá lựa chọn, làm giao diện) và kiểm thử (back-to-back). Nếu hai kết quả khác nhau thì ít nhất một bên có lỗi.",
-      "bloom": 3
+      "bloom": 3,
+      "lo": "L.O.4.2"
     },
     {
       "section": "7.3 Ứng phó với thay đổi: Bản mẫu & Bàn giao tăng dần",
@@ -5439,7 +5775,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch2 SW Processes.pdf (Slide 38)",
       "why": "Slide 38 nêu các lợi ích của bản mẫu: hệ thống dễ dùng hơn, sát nhu cầu thật của người dùng hơn, chất lượng thiết kế tốt hơn, dễ bảo trì hơn và giảm công sức phát triển. Bản mẫu không thay thế việc kiểm thử hệ thống.",
-      "bloom": 1
+      "bloom": 1,
+      "lo": "L.O.4.2"
     },
     {
       "section": "7.3 Ứng phó với thay đổi: Bản mẫu & Bàn giao tăng dần",
@@ -5455,7 +5792,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch2 SW Processes.pdf (Slide 42)",
       "why": "Slide 42: khi bắt đầu phát triển một phần thì yêu cầu của phần đó được đóng băng; yêu cầu cho các phần sau vẫn có thể tiếp tục thay đổi. Yêu cầu ưu tiên cao được đưa vào các phần đầu.",
-      "bloom": 3
+      "bloom": 3,
+      "lo": "L.O.4.2"
     },
     {
       "section": "7.4 Cải tiến quy trình",
@@ -5471,7 +5809,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "Ch2 SW Processes.pdf (Slide 48, 52)",
       "why": "Slide 52: khi chưa có tiêu chuẩn quy trình rõ ràng thì không biết đo gì. Số liệu dùng để đánh giá cải tiến, không phải để dẫn dắt; động lực phải là mục tiêu của tổ chức. Cải tiến quy trình nhằm tăng chất lượng, giảm chi phí hoặc thời gian (slide 48).",
-      "bloom": 5
+      "bloom": 5,
+      "lo": "L.O.4.2"
     },
     {
       "section": "8.1 Lợi ích, vấn đề & bức tranh tái sử dụng",
@@ -5487,7 +5826,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "ASE_Chap6 - Software reuse.pdf (Slide 4)",
       "why": "Slide 4: system reuse (cả hệ thống, có thể gồm nhiều ứng dụng), application reuse, component reuse (từ hệ con đến một đối tượng), object and function reuse (thành phần nhỏ hiện thực một đối tượng hoặc hàm).",
-      "bloom": 1
+      "bloom": 1,
+      "lo": "L.O.4.1"
     },
     {
       "section": "8.1 Lợi ích, vấn đề & bức tranh tái sử dụng",
@@ -5503,7 +5843,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "ASE_Chap6 - Software reuse.pdf (Slide 5, 6)",
       "why": "Slide 6: biết trước chi phí giúp giảm sai số khi ước lượng dự án, rõ nhất khi tái sử dụng thành phần lớn như hệ con. Phần mềm đã qua sử dụng thường đáng tin hơn, nhưng vẫn có thể còn lỗi.",
-      "bloom": 2
+      "bloom": 2,
+      "lo": "L.O.4.1"
     },
     {
       "section": "8.1 Lợi ích, vấn đề & bức tranh tái sử dụng",
@@ -5519,7 +5860,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "ASE_Chap6 - Software reuse.pdf (Slide 6)",
       "why": "Slide 6: tiêu chuẩn giao diện có thể hiện thực thành bộ thành phần dùng chung. Người dùng gặp giao diện quen thuộc nên ít sai, nhờ đó tăng độ tin cậy.",
-      "bloom": 3
+      "bloom": 3,
+      "lo": "L.O.4.1"
     },
     {
       "section": "8.1 Lợi ích, vấn đề & bức tranh tái sử dụng",
@@ -5535,7 +5877,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "ASE_Chap6 - Software reuse.pdf (Slide 8)",
       "why": "Slide 8: một phần do thiếu tin tưởng, một phần do viết mới được coi là thử thách hơn dùng lại mã của người khác.",
-      "bloom": 3
+      "bloom": 3,
+      "lo": "L.O.4.1"
     },
     {
       "section": "8.1 Lợi ích, vấn đề & bức tranh tái sử dụng",
@@ -5551,7 +5894,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "ASE_Chap6 - Software reuse.pdf (Slide 7)",
       "why": "Slide 7: nếu không có mã nguồn, ta không thể sửa phần tái sử dụng cho khớp khi hệ thống thay đổi, nên phải làm vòng qua nó.",
-      "bloom": 4
+      "bloom": 4,
+      "lo": "L.O.4.1"
     },
     {
       "section": "8.1 Lợi ích, vấn đề & bức tranh tái sử dụng",
@@ -5567,7 +5911,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "ASE_Chap6 - Software reuse.pdf (Slide 12, 13, 14)",
       "why": "Liên kết các dịch vụ do bên ngoài cung cấp là mô tả của hệ thống hướng dịch vụ (service-oriented systems), không phải bộ sinh chương trình. Bộ sinh chương trình (program generators) chứa kiến thức miền ứng dụng và sinh hệ thống từ mô hình do người dùng cung cấp (slide 12–14).",
-      "bloom": 3
+      "bloom": 3,
+      "lo": "L.O.4.1"
     },
     {
       "section": "8.1 Lợi ích, vấn đề & bức tranh tái sử dụng",
@@ -5583,7 +5928,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "ASE_Chap6 - Software reuse.pdf (Slide 15)",
       "why": "Các yếu tố ở slide 15: lịch phát triển, tuổi thọ phần mềm, kinh nghiệm nhóm, mức quan trọng và yêu cầu phi chức năng, miền ứng dụng, nền tảng chạy. Tuổi thọ dài và mức quan trọng cao khiến việc phụ thuộc phần không kiểm soát được trở nên rủi ro.",
-      "bloom": 5
+      "bloom": 5,
+      "lo": "L.O.4.1"
     },
     {
       "section": "8.2 Khung ứng dụng (Application Frameworks)",
@@ -5599,7 +5945,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "ASE_Chap6 - Software reuse.pdf (Slide 17, 18)",
       "why": "Slide 17–18: framework cung cấp kiến trúc tái sử dụng được, nằm giữa tái sử dụng hệ thống và thành phần. Ta hoàn thiện nó bằng cách thêm thành phần và hiện thực các lớp trừu tượng.",
-      "bloom": 2
+      "bloom": 2,
+      "lo": "L.O.4.1"
     },
     {
       "section": "8.2 Khung ứng dụng (Application Frameworks)",
@@ -5615,7 +5962,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "ASE_Chap6 - Software reuse.pdf (Slide 23, 24)",
       "why": "Hình ở slide 24: GUI, database, platform có event loop và gọi callback vào lớp của ứng dụng. Khác với thư viện, trong đó mã của ta gọi thư viện. Mẹo nhớ: \"Đừng gọi chúng tôi, chúng tôi sẽ gọi bạn\".",
-      "bloom": 4
+      "bloom": 4,
+      "lo": "L.O.4.1"
     },
     {
       "section": "8.2 Khung ứng dụng (Application Frameworks)",
@@ -5631,7 +5979,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "ASE_Chap6 - Software reuse.pdf (Slide 20, 21)",
       "why": "Hình ở slide 21: đầu vào của người dùng vào Controller; Controller sửa Model và gửi thông điệp thay đổi View; View truy vấn Model để hiển thị. MVC cho phép nhiều cách trình bày một đối tượng.",
-      "bloom": 1
+      "bloom": 1,
+      "lo": "L.O.4.1"
     },
     {
       "section": "8.2 Khung ứng dụng (Application Frameworks)",
@@ -5647,7 +5996,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "ASE_Chap6 - Software reuse.pdf (Slide 22)",
       "why": "Slide 22 nêu các tính năng phổ biến của WAF gồm: bảo mật (xác thực, kiểm soát truy cập), trang web động, giao diện trừu tượng tới CSDL, quản lý phiên và hỗ trợ tương tác người dùng (AJAX). WAF không có tính năng tự động lập hồ sơ an toàn (safety case).",
-      "bloom": 1
+      "bloom": 1,
+      "lo": "L.O.4.1"
     },
     {
       "section": "8.2 Khung ứng dụng (Application Frameworks)",
@@ -5663,7 +6013,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "ASE_Chap6 - Software reuse.pdf (Slide 25)",
       "why": "Slide 25 chia ba lớp: hạ tầng hệ thống (truyền thông, giao diện, trình biên dịch), tích hợp middleware (giao tiếp giữa thành phần), ứng dụng doanh nghiệp (ví dụ viễn thông, tài chính).",
-      "bloom": 3
+      "bloom": 3,
+      "lo": "L.O.4.1"
     },
     {
       "section": "8.2 Khung ứng dụng (Application Frameworks)",
@@ -5679,7 +6030,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "ASE_Chap6 - Software reuse.pdf (Slide 23)",
       "why": "Slide 23: vấn đề của framework là độ phức tạp, cần nhiều thời gian học. Với dự án rất ngắn và đơn giản, chi phí học có thể lớn hơn lợi ích. Đây là đánh giá theo bối cảnh, không phải framework luôn xấu.",
-      "bloom": 5
+      "bloom": 5,
+      "lo": "L.O.4.1"
     },
     {
       "section": "8.3 Dòng sản phẩm phần mềm (Software Product Lines)",
@@ -5695,7 +6047,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "ASE_Chap6 - Software reuse.pdf (Slide 27)",
       "why": "Slide 27. Phiên bản nối tiếp là tiến hóa phần mềm; dây chuyền tự động là pipeline CI/CD.",
-      "bloom": 2
+      "bloom": 2,
+      "lo": "L.O.4.1"
     },
     {
       "section": "8.3 Dòng sản phẩm phần mềm (Software Product Lines)",
@@ -5711,7 +6064,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "ASE_Chap6 - Software reuse.pdf (Slide 28, 29)",
       "why": "Slide 29: lõi cung cấp hạ tầng, thường giữ nguyên. Thành phần cấu hình được có thể sửa hoặc đặt cấu hình. Thành phần chuyên biệt có thể bị thay một phần hoặc toàn bộ.",
-      "bloom": 2
+      "bloom": 2,
+      "lo": "L.O.4.1"
     },
     {
       "section": "8.3 Dòng sản phẩm phần mềm (Software Product Lines)",
@@ -5727,7 +6081,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "ASE_Chap6 - Software reuse.pdf (Slide 30)",
       "why": "Slide 30 nêu rõ: application framework dựa trên hướng đối tượng và thiên về hỗ trợ kỹ thuật tổng quát; trong khi dòng sản phẩm phần mềm không bắt buộc hướng đối tượng, chứa kiến thức miền và nền tảng, thường dùng trong điều khiển thiết bị và thường thuộc cùng một tổ chức.",
-      "bloom": 4
+      "bloom": 4,
+      "lo": "L.O.4.1"
     },
     {
       "section": "8.3 Dòng sản phẩm phần mềm (Software Product Lines)",
@@ -5743,7 +6098,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "ASE_Chap6 - Software reuse.pdf (Slide 35)",
       "why": "Slide 35: môi trường vận hành, ví dụ loại thiết bị liên lạc khác nhau. Nền tảng là hệ điều hành, phần cứng khác nhau. Chức năng là yêu cầu khách hàng khác nhau. Quy trình là quy trình nghiệp vụ khác nhau.",
-      "bloom": 3
+      "bloom": 3,
+      "lo": "L.O.4.1"
     },
     {
       "section": "8.3 Dòng sản phẩm phần mềm (Software Product Lines)",
@@ -5759,7 +6115,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "ASE_Chap6 - Software reuse.pdf (Slide 36, 37)",
       "why": "Trình tự: thu thập yêu cầu → chọn hệ thống gần nhất → thương lượng lại yêu cầu → điều chỉnh hệ thống → bàn giao và ghi lại đặc điểm để dùng cho lần sau.",
-      "bloom": 1
+      "bloom": 1,
+      "lo": "L.O.4.1"
     },
     {
       "section": "8.3 Dòng sản phẩm phần mềm (Software Product Lines)",
@@ -5775,7 +6132,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "ASE_Chap6 - Software reuse.pdf (Slide 38, 40)",
       "why": "Slide 38: design time là đơn vị phát triển sửa lõi chung; deployment time là khách hàng hoặc tư vấn cấu hình hệ thống tổng quát. Ba mức ở slide 40: chọn thành phần, định nghĩa luồng công việc và quy tắc, định nghĩa tham số.",
-      "bloom": 3
+      "bloom": 3,
+      "lo": "L.O.4.1"
     },
     {
       "section": "8.3 Dòng sản phẩm phần mềm (Software Product Lines)",
@@ -5791,7 +6149,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "ASE_Chap6 - Software reuse.pdf (Slide 28, 31, 34)",
       "why": "Phần giống nhau ở mọi sản phẩm vào lõi, phần khác về giá trị hoặc quy tắc thì cấu hình, phần chỉ một miền cần thì chuyên biệt. Tách như vậy thì thay phần chuyên biệt mà không đụng đến lõi (slide 29, 31).",
-      "bloom": 6
+      "bloom": 6,
+      "lo": "L.O.4.1"
     },
     {
       "section": "8.4 Tái sử dụng hệ thống ứng dụng (COTS, ERP)",
@@ -5807,7 +6166,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "ASE_Chap6 - Software reuse.pdf (Slide 42)",
       "why": "Slide 42: ví dụ hệ thống hồ sơ bệnh nhân có thể định nghĩa biểu mẫu nhập và báo cáo khác nhau cho từng loại bệnh nhân bằng cấu hình.",
-      "bloom": 2
+      "bloom": 2,
+      "lo": "L.O.4.2"
     },
     {
       "section": "8.4 Tái sử dụng hệ thống ứng dụng (COTS, ERP)",
@@ -5823,7 +6183,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "ASE_Chap6 - Software reuse.pdf (Slide 43, 44)",
       "why": "Slide 43–44: khi tái sử dụng ứng dụng có sẵn, triển khai thường nhanh hơn nhưng yêu cầu phải điều chỉnh theo sản phẩm và nhà cung cấp kiểm soát tiến hóa. Đặc biệt, sản phẩm có thể dựa trên các giả định ngầm gần như không thể thay đổi qua cấu hình (ví dụ phần mềm học phí giả định mỗi sinh viên chỉ học một ngành).",
-      "bloom": 2
+      "bloom": 2,
+      "lo": "L.O.4.2"
     },
     {
       "section": "8.4 Tái sử dụng hệ thống ứng dụng (COTS, ERP)",
@@ -5839,7 +6200,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "ASE_Chap6 - Software reuse.pdf (Slide 46)",
       "why": "Slide 46: hệ thống cấu hình được là một sản phẩm, nhà cung cấp lo nền tảng và bảo trì. Hệ tích hợp gồm nhiều sản phẩm khác nhau, linh hoạt hơn nhưng chủ hệ thống lo nền tảng và bảo trì.",
-      "bloom": 4
+      "bloom": 4,
+      "lo": "L.O.4.2"
     },
     {
       "section": "8.4 Tái sử dụng hệ thống ứng dụng (COTS, ERP)",
@@ -5855,7 +6217,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "ASE_Chap6 - Software reuse.pdf (Slide 48, 49)",
       "why": "Slide 48–49: kiến trúc ERP gồm các mô-đun chức năng nghiệp vụ, quy trình nghiệp vụ gắn với từng mô-đun, bộ quy tắc nghiệp vụ và một cơ sở dữ liệu dùng chung để đảm bảo dữ liệu nhất quán, không phải mỗi mô-đun một CSDL riêng tách biệt.",
-      "bloom": 1
+      "bloom": 1,
+      "lo": "L.O.4.2"
     },
     {
       "section": "8.4 Tái sử dụng hệ thống ứng dụng (COTS, ERP)",
@@ -5871,7 +6234,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "ASE_Chap6 - Software reuse.pdf (Slide 50)",
       "why": "Slide 50: các hoạt động cấu hình ERP gồm chọn chức năng, mô hình dữ liệu, quy tắc nghiệp vụ, tương tác ngoài, biểu mẫu và báo cáo, quy trình nghiệp vụ mới, tham số triển khai.",
-      "bloom": 3
+      "bloom": 3,
+      "lo": "L.O.4.2"
     },
     {
       "section": "8.4 Tái sử dụng hệ thống ứng dụng (COTS, ERP)",
@@ -5887,7 +6251,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "ASE_Chap6 - Software reuse.pdf (Slide 52, 53)",
       "why": "Slide 52: mỗi sản phẩm có cấu trúc và định dạng dữ liệu riêng, nên phải viết adaptor chuyển từ biểu diễn này sang biểu diễn khác. Hình slide 53 có adaptor giữa hệ thương mại điện tử và hệ đặt hàng, lập hóa đơn.",
-      "bloom": 3
+      "bloom": 3,
+      "lo": "L.O.4.2"
     },
     {
       "section": "8.4 Tái sử dụng hệ thống ứng dụng (COTS, ERP)",
@@ -5903,7 +6268,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "ASE_Chap6 - Software reuse.pdf (Slide 54, 55)",
       "why": "Slide 54: nếu ứng dụng không có sẵn giao diện dịch vụ, người tích hợp viết wrapper; mỗi dịch vụ ứng với một đơn vị chức năng. Ứng dụng bên trong vẫn giữ nguyên.",
-      "bloom": 2
+      "bloom": 2,
+      "lo": "L.O.4.2"
     },
     {
       "section": "8.4 Tái sử dụng hệ thống ứng dụng (COTS, ERP)",
@@ -5919,7 +6285,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "ASE_Chap6 - Software reuse.pdf (Slide 46, 51, 56)",
       "why": "Slide 51: tích hợp dùng khi không có hệ nào đáp ứng hết, hoặc muốn ghép với hệ đang dùng. Slide 56 nêu rủi ro: thiếu kiểm soát chức năng và hiệu năng, khó tương tác, không kiểm soát tiến hóa, hỗ trợ có thể chấm dứt.",
-      "bloom": 5
+      "bloom": 5,
+      "lo": "L.O.4.2"
     },
     {
       "section": "8.1 Lợi ích, vấn đề & bức tranh tái sử dụng",
@@ -5935,7 +6302,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "ASE_Chap6 - Software reuse.pdf (Slide 3)",
       "why": "Slide 3: các ngành kỹ thuật khác từ lâu đã ghép hệ thống từ thành phần có sẵn; phần mềm trước đây thiên về viết mới. Muốn đạt mục tiêu trên cần quy trình thiết kế dựa trên tái sử dụng có hệ thống.",
-      "bloom": 2
+      "bloom": 2,
+      "lo": "L.O.4.1"
     },
     {
       "section": "8.1 Lợi ích, vấn đề & bức tranh tái sử dụng",
@@ -5951,7 +6319,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "ASE_Chap6 - Software reuse.pdf (Slide 10, 11)",
       "why": "Slide 10: tái sử dụng thường bị hiểu đơn giản là dùng lại thành phần. Hình ở slide 11 có mẫu thiết kế, khung ứng dụng, dòng sản phẩm, ERP, bọc hệ thống cũ, bộ sinh chương trình, thư viện...",
-      "bloom": 2
+      "bloom": 2,
+      "lo": "L.O.4.1"
     },
     {
       "section": "8.2 Khung ứng dụng (Application Frameworks)",
@@ -5967,7 +6336,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "ASE_Chap6 - Software reuse.pdf (Slide 19)",
       "why": "Slide 19: WAF hỗ trợ xây dựng trang web động làm giao diện cho ứng dụng web, có cho mọi ngôn ngữ lập trình web phổ biến như Java, Python, Ruby.",
-      "bloom": 1
+      "bloom": 1,
+      "lo": "L.O.4.1"
     },
     {
       "section": "8.4 Tái sử dụng hệ thống ứng dụng (COTS, ERP)",
@@ -5983,7 +6353,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "ASE_Chap6 - Software reuse.pdf (Slide 45, 47)",
       "why": "Slide 45 dùng đúng ví dụ này. ERP (slide 47) là hệ tổng quát hỗ trợ các quy trình chung như đặt hàng, hóa đơn, sản xuất, thường dùng trong công ty lớn và có lẽ là dạng tái sử dụng phổ biến nhất.",
-      "bloom": 3
+      "bloom": 3,
+      "lo": "L.O.4.2"
     },
     {
       "section": "9.1 Khái niệm & Độ phức tạp của hệ của các hệ thống (SoS)",
@@ -5999,7 +6370,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "ASE_Chap7.pdf (Slide 3)",
       "why": "Slide 3: SoS không có một người quản lý duy nhất cho mọi phần; các phần chịu chính sách quản lý khác nhau. Điều quyết định là tính độc lập về quản lý, không phải kích thước hay vị trí.",
-      "bloom": 1
+      "bloom": 1,
+      "lo": "L.O.4.2"
     },
     {
       "section": "9.1 Khái niệm & Độ phức tạp của hệ của các hệ thống (SoS)",
@@ -6015,7 +6387,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "ASE_Chap7.pdf (Slide 3, 4)",
       "why": "Slide 4 nêu ví dụ này, cùng với hệ quản lý đám mây và ngân hàng trực tuyến nối với hệ thống tín dụng. Các phương án khác có nhiều phần nhưng chỉ có một bên quản lý.",
-      "bloom": 3
+      "bloom": 3,
+      "lo": "L.O.1.2"
     },
     {
       "section": "9.1 Khái niệm & Độ phức tạp của hệ của các hệ thống (SoS)",
@@ -6031,7 +6404,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "ASE_Chap7.pdf (Slide 5)",
       "why": "Slide 5 liệt kê 7 đặc tính thiết yếu của SoS: độc lập vận hành, độc lập quản lý, phát triển tiến hóa, tính nổi trội, phân tán địa lý, nhiều dữ liệu và không đồng nhất. \"Có một chủ sở hữu duy nhất\" trái ngược với tính độc lập quản lý.",
-      "bloom": 1
+      "bloom": 1,
+      "lo": "L.O.4.2"
     },
     {
       "section": "9.1 Khái niệm & Độ phức tạp của hệ của các hệ thống (SoS)",
@@ -6047,7 +6421,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "ASE_Chap7.pdf (Slide 7)",
       "why": "Slide 7: ngoài số lượng, loại quan hệ (tĩnh hay động) cũng ảnh hưởng. Ví dụ quan hệ: gọi, kế thừa từ, là một phần của.",
-      "bloom": 2
+      "bloom": 2,
+      "lo": "L.O.1.2"
     },
     {
       "section": "9.1 Khái niệm & Độ phức tạp của hệ của các hệ thống (SoS)",
@@ -6063,7 +6438,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "ASE_Chap7.pdf (Slide 8)",
       "why": "Hình ở slide 8. Độ phức tạp do quan hệ quyết định, không chỉ do số phần tử. Nhiều quan hệ thì sửa một phần dễ gây ảnh hưởng ngoài ý muốn ở phần khác (slide 11).",
-      "bloom": 4
+      "bloom": 4,
+      "lo": "L.O.1.2"
     },
     {
       "section": "9.1 Khái niệm & Độ phức tạp của hệ của các hệ thống (SoS)",
@@ -6079,7 +6455,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "ASE_Chap7.pdf (Slide 12)",
       "why": "Slide 12: kỹ thuật là quan hệ giữa các thành phần; quản lý là quan hệ giữa hệ thống với người quản lý và giữa các người quản lý; quản trị là quan hệ giữa luật, quy định, chính sách và quy trình ra quyết định của các tổ chức.",
-      "bloom": 3
+      "bloom": 3,
+      "lo": "L.O.1.2"
     },
     {
       "section": "9.1 Khái niệm & Độ phức tạp của hệ của các hệ thống (SoS)",
@@ -6095,7 +6472,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "ASE_Chap7.pdf (Slide 14)",
       "why": "Slide 14 nói rõ: \"It is complexity that is the root cause of problems\", không phải quản lý kém hay thất bại kỹ thuật. Số tương tác quá lớn và luôn thay đổi làm cách tiếp cận truyền thống kém hiệu quả.",
-      "bloom": 2
+      "bloom": 2,
+      "lo": "L.O.1.2"
     },
     {
       "section": "9.2 Phân loại hệ của các hệ thống",
@@ -6111,7 +6489,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "ASE_Chap7.pdf (Slide 17)",
       "why": "Slide 17: organizational systems, federated systems, system of system coalitions. Đây là tên dễ hiểu hơn cho cách phân loại của Maier: directed, collaborative, virtual.",
-      "bloom": 1
+      "bloom": 1,
+      "lo": "L.O.1.2"
     },
     {
       "section": "9.2 Phân loại hệ của các hệ thống",
@@ -6127,7 +6506,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "ASE_Chap7.pdf (Slide 17)",
       "why": "Từ khóa: cơ quan tự nguyện có đại diện của mọi chủ hệ thống. Organizational: cùng một tổ chức quản trị và quản lý. Coalition: không có cơ chế quản trị chính thức. Trading là mẫu kiến trúc, không phải loại phân loại theo quản trị.",
-      "bloom": 3
+      "bloom": 3,
+      "lo": "L.O.1.2"
     },
     {
       "section": "9.2 Phân loại hệ của các hệ thống",
@@ -6143,7 +6523,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "ASE_Chap7.pdf (Slide 19)",
       "why": "Slide 19: phải tích hợp với quản lý mạng và hệ thống quản lý trường học của các cơ quan địa phương, mà không có quy trình quản trị chung. Độ phức tạp nằm ở quản trị, không ở kỹ thuật.",
-      "bloom": 4
+      "bloom": 4,
+      "lo": "L.O.1.2"
     },
     {
       "section": "9.2 Phân loại hệ của các hệ thống",
@@ -6159,7 +6540,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "ASE_Chap7.pdf (Slide 16, 17)",
       "why": "Slide 16–17: các phần tử có thể do nhiều bộ phận quản lý riêng, nhưng cùng một tổ chức sở hữu và quản trị thì là hệ tổ chức (directed SoS).",
-      "bloom": 5
+      "bloom": 5,
+      "lo": "L.O.1.2"
     },
     {
       "section": "9.3 Chủ nghĩa giản lược & Hệ thống phức tạp",
@@ -6175,7 +6557,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "ASE_Chap7.pdf (Slide 21)",
       "why": "Slide 21: xác định các phần, xây riêng từng phần rồi ghép lại. Đây là nền tảng của gần như mọi phương pháp kỹ nghệ phần mềm.",
-      "bloom": 2
+      "bloom": 2,
+      "lo": "L.O.1.2"
     },
     {
       "section": "9.3 Chủ nghĩa giản lược & Hệ thống phức tạp",
@@ -6191,7 +6574,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "ASE_Chap7.pdf (Slide 22)",
       "why": "Slide 22: cả thiết kế từ trên xuống, hướng đối tượng và agile đều phân rã hệ thống. Agile chỉ khác ở cách phân rã tăng dần.",
-      "bloom": 4
+      "bloom": 4,
+      "lo": "L.O.1.2"
     },
     {
       "section": "9.3 Chủ nghĩa giản lược & Hệ thống phức tạp",
@@ -6207,7 +6591,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "ASE_Chap7.pdf (Slide 24, 25)",
       "why": "Slide 24: system ownership and control, rational decision making, defined system boundaries.",
-      "bloom": 1
+      "bloom": 1,
+      "lo": "L.O.1.2"
     },
     {
       "section": "9.3 Chủ nghĩa giản lược & Hệ thống phức tạp",
@@ -6223,7 +6608,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "ASE_Chap7.pdf (Slide 25, 26)",
       "why": "Slide 25–26: thực tế của SoS là không có chủ sở hữu hay người kiểm soát duy nhất, quyết định theo động cơ chính trị, bài toán khó xác định và ranh giới luôn được thương lượng lại. Phần mềm không bị định luật vật lý ràng buộc.",
-      "bloom": 4
+      "bloom": 4,
+      "lo": "L.O.1.2"
     },
     {
       "section": "9.4 Kỹ nghệ hệ của các hệ thống",
@@ -6239,7 +6625,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "ASE_Chap7.pdf (Slide 29, 30, 31)",
       "why": "Hình ở slide 29: chọn hệ thống và thiết kế kiến trúc ảnh hưởng qua lại nên làm song song; chính sách quản trị và quản lý được đặt ra đồng thời.",
-      "bloom": 1
+      "bloom": 1,
+      "lo": "L.O.1.2"
     },
     {
       "section": "9.4 Kỹ nghệ hệ của các hệ thống",
@@ -6255,7 +6642,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "ASE_Chap7.pdf (Slide 28)",
       "why": "Slide 28 nêu 4 vấn đề đặc trưng của kỹ nghệ SoS: thiếu kiểm soát chức năng/hiệu năng, các hệ có giả định khác nhau không tương thích, chiến lược/lịch tiến hóa khác nhau, và thiếu sự hỗ trợ từ chủ hệ thống thành phần khi có sự cố — trái ngược với việc mọi chủ hệ thống luôn sẵn sàng hỗ trợ.",
-      "bloom": 2
+      "bloom": 2,
+      "lo": "L.O.4.2"
     },
     {
       "section": "9.4 Kỹ nghệ hệ của các hệ thống",
@@ -6271,7 +6659,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "ASE_Chap7.pdf (Slide 33, 34)",
       "why": "Slide 33: principal system là service broker, điều hướng lời gọi giữa các hệ. Dịch vụ được hiện thực bằng cách gọi API của hệ bên dưới hoặc mô phỏng thao tác người dùng.",
-      "bloom": 3
+      "bloom": 3,
+      "lo": "L.O.1.2"
     },
     {
       "section": "9.4 Kỹ nghệ hệ của các hệ thống",
@@ -6287,7 +6676,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "ASE_Chap7.pdf (Slide 35, 36)",
       "why": "Slide 36 nêu ba yếu tố: giả định tương tác của các hệ, cách dùng SoS, và độ mở. Với SoS mở, giao diện thống nhất là không thực tế. Vẫn cần một giao diện chung cho xác thực và truy cập (slide 35).",
-      "bloom": 5
+      "bloom": 5,
+      "lo": "L.O.1.2"
     },
     {
       "section": "9.4 Kỹ nghệ hệ của các hệ thống",
@@ -6303,7 +6693,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "ASE_Chap7.pdf (Slide 37)",
       "why": "Slide 37: bắt đầu từ các hệ đã triển khai, thêm hệ mới để bổ sung chức năng một cách mạch lạc. iLearn triển khai theo ba giai đoạn (slide 38).",
-      "bloom": 4
+      "bloom": 4,
+      "lo": "L.O.1.2"
     },
     {
       "section": "9.4 Kỹ nghệ hệ của các hệ thống",
@@ -6319,7 +6710,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "ASE_Chap7.pdf (Slide 38, 39)",
       "why": "Slide 38: giai đoạn 1 có xác thực, chức năng học cơ bản và nối với hệ quản lý trường; giai đoạn 2 thêm lưu trữ tích hợp và công cụ theo môn; giai đoạn 3 thêm cấu hình và thêm hệ thống mới. Slide chỉ có ba giai đoạn.",
-      "bloom": 3
+      "bloom": 3,
+      "lo": "L.O.1.2"
     },
     {
       "section": "9.4 Kỹ nghệ hệ của các hệ thống",
@@ -6335,7 +6727,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "ASE_Chap7.pdf (Slide 40, 41)",
       "why": "Slide 40–41: kiểm thử SoS khó do có thể thiếu đặc tả chi tiết, hệ thành phần thay đổi trong lúc kiểm thử và khó yêu cầu họ sửa lỗi. Tuy nhiên, kiểm thử tự động (như trong Agile) hoàn toàn dùng được và rất hữu ích để chạy lại nhằm phát hiện thay đổi bất ngờ.",
-      "bloom": 4
+      "bloom": 4,
+      "lo": "L.O.1.2"
     },
     {
       "section": "9.5 Kiến trúc hệ của các hệ thống",
@@ -6351,7 +6744,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "ASE_Chap7.pdf (Slide 43)",
       "why": "Slide 43 nêu nguyên tắc kiến trúc SoS là phải thực tế về những gì kiểm soát được (chứ không giả định kiểm soát được mọi hệ thành phần), cùng với việc tập trung vào giao diện, tạo động lực hợp tác và thiết kế để hệ thống vẫn mang lại giá trị khi chưa hoàn chỉnh.",
-      "bloom": 2
+      "bloom": 2,
+      "lo": "L.O.1.2"
     },
     {
       "section": "9.5 Kiến trúc hệ của các hệ thống",
@@ -6367,7 +6761,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "ASE_Chap7.pdf (Slide 45, 46)",
       "why": "Slide 45: TOGAF do The Open Group phát triển, hỗ trợ kiến trúc nghiệp vụ, dữ liệu, ứng dụng, công nghệ. ADM gồm các pha rời rạc xoay quanh quản lý yêu cầu.",
-      "bloom": 1
+      "bloom": 1,
+      "lo": "L.O.1.2"
     },
     {
       "section": "9.5 Kiến trúc hệ của các hệ thống",
@@ -6383,7 +6778,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "ASE_Chap7.pdf (Slide 49, 51)",
       "why": "Slide 49: có một hệ thống chính truy vấn dữ liệu từ các hệ khác, và các hệ nguồn thường không tương tác với nhau. Trading không có hệ thống chính.",
-      "bloom": 3
+      "bloom": 3,
+      "lo": "L.O.1.2"
     },
     {
       "section": "9.5 Kiến trúc hệ của các hệ thống",
@@ -6399,7 +6795,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "ASE_Chap7.pdf (Slide 51, 52)",
       "why": "Slide 51–52: biến thể \"unifying interface\" có lớp trung gian, nhờ đó hệ thống chính chỉ cần một kiểu truy vấn.",
-      "bloom": 4
+      "bloom": 4,
+      "lo": "L.O.1.2"
     },
     {
       "section": "9.5 Kiến trúc hệ của các hệ thống",
@@ -6415,7 +6812,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "ASE_Chap7.pdf (Slide 53, 57)",
       "why": "Slide 53 và 57: khung chứa là ảo (không đòi hỏi chung máy chủ vật lý) và có điểm mạnh là cung cấp dịch vụ dùng chung như đăng nhập một lần (SSO) và lưu trữ. Nhược điểm thực sự của mẫu này là phải viết giao diện riêng cho từng hệ nên hỗ trợ ít hệ, và chủ khung chứa không kiểm soát được các hệ bên trong (chúng có thể bị rút đi bất cứ lúc nào).",
-      "bloom": 2
+      "bloom": 2,
+      "lo": "L.O.1.2"
     },
     {
       "section": "9.5 Kiến trúc hệ của các hệ thống",
@@ -6431,7 +6829,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "ASE_Chap7.pdf (Slide 58, 60)",
       "why": "Slide 58: trading systems không có hệ thống chính, xử lý có thể diễn ra ở bất kỳ hệ nào. Slide 60: vấn đề lớn là không có cơ chế quản trị.",
-      "bloom": 3
+      "bloom": 3,
+      "lo": "L.O.1.2"
     },
     {
       "section": "9.5 Kiến trúc hệ của các hệ thống",
@@ -6447,7 +6846,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "ASE_Chap7.pdf (Slide 43, 53, 55)",
       "why": "Theo iLearn (slide 53–56): khung chứa cung cấp dịch vụ xác thực, lưu trữ, cấu hình. Kết hợp nguyên tắc \"có giá trị khi chưa hoàn chỉnh\" và triển khai theo giai đoạn. Quản trị là yếu tố quan trọng khi chọn hệ thống (slide 30).",
-      "bloom": 6
+      "bloom": 6,
+      "lo": "L.O.1.2"
     },
     {
       "section": "9.1 Khái niệm & Độ phức tạp của hệ của các hệ thống (SoS)",
@@ -6463,7 +6863,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "ASE_Chap7.pdf (Slide 13)",
       "why": "Trong bảng: phân tán địa lý có dấu X ở cả ba cột. Tính nổi trội, phát triển tiến hóa, không đồng nhất chỉ liên quan đến độ phức tạp kỹ thuật. Độc lập vận hành liên quan đến quản lý và quản trị.",
-      "bloom": 1
+      "bloom": 1,
+      "lo": "L.O.4.2"
     },
     {
       "section": "9.1 Khái niệm & Độ phức tạp của hệ của các hệ thống (SoS)",
@@ -6479,7 +6880,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "ASE_Chap7.pdf (Slide 9, 11)",
       "why": "Slide 9: quy trình phức tạp bản thân nó cũng là một hệ thống phức tạp, có thể có tính chất nổi trội không mong muốn. Độ phức tạp ảnh hưởng chính đến khả năng hiểu và khả năng thay đổi hệ thống (slide 11).",
-      "bloom": 4
+      "bloom": 4,
+      "lo": "L.O.1.2"
     },
     {
       "section": "9.3 Chủ nghĩa giản lược & Hệ thống phức tạp",
@@ -6495,7 +6897,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "ASE_Chap7.pdf (Slide 23)",
       "why": "Slide 23: phương pháp giản lược thành công khi có tương đối ít quan hệ và có thể mô hình hóa chúng. Các hệ còn lại có nhiều quan hệ khó phân tích và không có một chủ sở hữu.",
-      "bloom": 5
+      "bloom": 5,
+      "lo": "L.O.1.2"
     },
     {
       "section": "9.4 Kỹ nghệ hệ của các hệ thống",
@@ -6511,7 +6914,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "ASE_Chap7.pdf (Slide 32)",
       "why": "Slide 32: mục tiêu là các hệ giao tiếp trực tiếp không cần người can thiệp; nếu không có giao diện dịch vụ thì phải viết phần mềm dung hòa khác biệt. Slide 33 nêu cách gọi API hoặc mô phỏng thao tác người dùng.",
-      "bloom": 3
+      "bloom": 3,
+      "lo": "L.O.1.2"
     },
     {
       "section": "9.5 Kiến trúc hệ của các hệ thống",
@@ -6527,7 +6931,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "ASE_Chap7.pdf (Slide 44)",
       "why": "Slide 44: các khung nhìn được tạo và duy trì để mô tả, ghi lại hệ thống doanh nghiệp.",
-      "bloom": 2
+      "bloom": 2,
+      "lo": "L.O.1.2"
     },
     {
       "section": "9.5 Kiến trúc hệ của các hệ thống",
@@ -6543,7 +6948,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "ASE_Chap7.pdf (Slide 47)",
       "why": "Slide 47: phát triển mô hình ban đầu kéo dài, làm chậm cả hệ thống; giữ nhất quán khi tổ chức và các hệ con thay đổi rất tốn kém.",
-      "bloom": 5
+      "bloom": 5,
+      "lo": "L.O.1.2"
     },
     {
       "section": "9.5 Kiến trúc hệ của các hệ thống",
@@ -6559,7 +6965,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "ASE_Chap7.pdf (Slide 48)",
       "why": "Slide 48: mẫu kiến trúc là kiến trúc được khái quát, nhận ra được ở nhiều hệ thống khác nhau.",
-      "bloom": 2
+      "bloom": 2,
+      "lo": "L.O.1.2"
     },
     {
       "section": "10.1 Thách thức & Tích hợp mã nguồn",
@@ -6575,7 +6982,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "11_Ch11_CI_CD_DevOps_2023.pdf (Slide 3, 9)",
       "why": "Slide 3 nêu 4 yếu tố làm dự án lớn phức tạp hơn: kích thước mã nguồn, số phụ thuộc, số lượng lập trình viên và số phiên bản các gói thư viện. Số màu sắc dùng trong giao diện không thuộc nhóm yếu tố này.",
-      "bloom": 2
+      "bloom": 2,
+      "lo": "L.O.2.2"
     },
     {
       "section": "10.1 Thách thức & Tích hợp mã nguồn",
@@ -6591,7 +6999,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "11_Ch11_CI_CD_DevOps_2023.pdf (Slide 10)",
       "why": "Slide 10: nhiều người làm độc lập trên cùng mã nguồn, ví dụ A làm tính năng 1, B làm tính năng 2; xong thì phải tích hợp vào codebase chính.",
-      "bloom": 1
+      "bloom": 1,
+      "lo": "L.O.2.2"
     },
     {
       "section": "10.1 Thách thức & Tích hợp mã nguồn",
@@ -6607,7 +7016,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "11_Ch11_CI_CD_DevOps_2023.pdf (Slide 12, 13)",
       "why": "Slide 12: pull từ mainline, merge, và nếu bản build khỏe (healthy) thì mới push. Đẩy trước khi kiểm tra có thể làm hỏng mainline của cả nhóm.",
-      "bloom": 3
+      "bloom": 3,
+      "lo": "L.O.2.2"
     },
     {
       "section": "10.1 Thách thức & Tích hợp mã nguồn",
@@ -6623,7 +7033,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "11_Ch11_CI_CD_DevOps_2023.pdf (Slide 14, 15, 17)",
       "why": "Slide 14–15: đội xuất sắc tích hợp thường xuyên hơn hẳn. Slide 17: không còn bước tích hợp lớn, ít có khả năng làm hỏng. Xung đột vẫn có thể xảy ra, chỉ là nhỏ hơn.",
-      "bloom": 4
+      "bloom": 4,
+      "lo": "L.O.2.2"
     },
     {
       "section": "10.2 Tích hợp liên tục (Continuous Integration)",
@@ -6639,7 +7050,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "11_Ch11_CI_CD_DevOps_2023.pdf (Slide 16)",
       "why": "Slide 16: CI là thực hành tích hợp thường xuyên, thường vài lần mỗi ngày, mỗi lần được xác nhận bằng build tự động.",
-      "bloom": 1
+      "bloom": 1,
+      "lo": "L.O.2.2"
     },
     {
       "section": "10.2 Tích hợp liên tục (Continuous Integration)",
@@ -6655,7 +7067,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "11_Ch11_CI_CD_DevOps_2023.pdf (Slide 17)",
       "why": "Slide 17–18: CI giúp ghi nhận ai làm gì, phản hồi sớm về lỗi biên dịch/kiểm thử/chuẩn mã, và luôn có phiên bản chạy được. Tuy nhiên, máy chủ CI chỉ chạy các kiểm thử do nhóm phát triển viết sẵn chứ không tự tìm lỗi thay lập trình viên.",
-      "bloom": 2
+      "bloom": 2,
+      "lo": "L.O.2.2"
     },
     {
       "section": "10.2 Tích hợp liên tục (Continuous Integration)",
@@ -6671,7 +7084,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "11_Ch11_CI_CD_DevOps_2023.pdf (Slide 18)",
       "why": "Slide 18: \"Fix broken builds immediately\". Bản build hỏng khiến cả nhóm không biết thay đổi mới của mình có đúng hay không. Các thực hành khác: commit thường xuyên, commit nhỏ, build cục bộ trước, chỉ commit mã chạy được, viết kiểm thử.",
-      "bloom": 3
+      "bloom": 3,
+      "lo": "L.O.2.2"
     },
     {
       "section": "10.2 Tích hợp liên tục (Continuous Integration)",
@@ -6687,7 +7101,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "11_Ch11_CI_CD_DevOps_2023.pdf (Slide 19)",
       "why": "Slide 19 liệt kê các thành phần của mô hình CI gồm: quản lý phiên bản, quản lý phụ thuộc, kiểm thử tự động, CI framework, quản lý hạ tầng và tự động hóa build. Phần mềm kế toán dự án không phải thành phần của mô hình CI.",
-      "bloom": 1
+      "bloom": 1,
+      "lo": "L.O.2.2"
     },
     {
       "section": "10.2 Tích hợp liên tục (Continuous Integration)",
@@ -6703,7 +7118,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "11_Ch11_CI_CD_DevOps_2023.pdf (Slide 20)",
       "why": "Slide 20: kho mã gồm GitHub, Bitbucket, SVN; khung kiểm thử gồm JUnit, CppUnit, TestNG; CI gồm Jenkins, GitLab CI, Bamboo.",
-      "bloom": 3
+      "bloom": 3,
+      "lo": "L.O.2.2"
     },
     {
       "section": "10.2 Tích hợp liên tục (Continuous Integration)",
@@ -6719,7 +7135,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "11_Ch11_CI_CD_DevOps_2023.pdf (Slide 18)",
       "why": "CI là một thực hành của nhóm, không phải chỉ là công cụ. Slide 18: muốn CI hoạt động, mỗi người phải commit thường xuyên, thay đổi nhỏ, viết kiểm thử tự động.",
-      "bloom": 5
+      "bloom": 5,
+      "lo": "L.O.2.2"
     },
     {
       "section": "10.3 Pipeline: lint, test, build, deploy",
@@ -6735,7 +7152,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "11_Ch11_CI_CD_DevOps_2023.pdf (Slide 22)",
       "why": "Slide 22: bốn quy trình của pipeline CircleCI: kiểm tra mã tĩnh, kiểm thử, đóng gói, triển khai.",
-      "bloom": 1
+      "bloom": 1,
+      "lo": "L.O.3.2"
     },
     {
       "section": "10.3 Pipeline: lint, test, build, deploy",
@@ -6751,7 +7169,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "11_Ch11_CI_CD_DevOps_2023.pdf (Slide 23)",
       "why": "Slide 23: lint là một dạng phân tích tĩnh, nên chạy nhanh và thường đặt đầu pipeline. Liên hệ: phân tích tĩnh cũng được dùng trong kỹ nghệ an toàn và bảo mật.",
-      "bloom": 2
+      "bloom": 2,
+      "lo": "L.O.2.1"
     },
     {
       "section": "10.3 Pipeline: lint, test, build, deploy",
@@ -6767,7 +7186,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "11_Ch11_CI_CD_DevOps_2023.pdf (Slide 25)",
       "why": "Slide 25: integration test giả lập phụ thuộc bên thứ ba và xác nhận mã giao tiếp với chúng hoạt động như mong đợi. Performance test đo tốc độ và khả năng phản hồi.",
-      "bloom": 3
+      "bloom": 3,
+      "lo": "L.O.3.2"
     },
     {
       "section": "10.3 Pipeline: lint, test, build, deploy",
@@ -6783,7 +7203,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "11_Ch11_CI_CD_DevOps_2023.pdf (Slide 26)",
       "why": "Slide 26: chạy lại kiểm thử chức năng và phi chức năng sau thay đổi. Đưa về phiên bản cũ là rollback, khác với regression testing.",
-      "bloom": 2
+      "bloom": 2,
+      "lo": "L.O.3.2"
     },
     {
       "section": "10.3 Pipeline: lint, test, build, deploy",
@@ -6799,7 +7220,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "11_Ch11_CI_CD_DevOps_2023.pdf (Slide 26)",
       "why": "Ba kiểu ở slide 26: chạy lại tất cả, chọn lọc ca kiểm thử, sắp ưu tiên ca kiểm thử. Chạy tất cả sau mỗi commit sẽ làm mất phản hồi nhanh; có thể để dành cho bản build ban đêm.",
-      "bloom": 4
+      "bloom": 4,
+      "lo": "L.O.3.2"
     },
     {
       "section": "10.3 Pipeline: lint, test, build, deploy",
@@ -6815,7 +7237,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "11_Ch11_CI_CD_DevOps_2023.pdf (Slide 28)",
       "why": "Slide 28: deploy = false để build ảnh mà không push. Nếu Docker build thất bại thì công việc cũng thất bại, nên bước này vẫn kiểm tra được Dockerfile.",
-      "bloom": 3
+      "bloom": 3,
+      "lo": "L.O.3.2"
     },
     {
       "section": "10.3 Pipeline: lint, test, build, deploy",
@@ -6831,7 +7254,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "11_Ch11_CI_CD_DevOps_2023.pdf (Slide 29)",
       "why": "Slide 29: Docker là nền tảng mở để phát triển, chuyển giao và chạy ứng dụng trong container. Quản lý phiên bản là việc của Git.",
-      "bloom": 2
+      "bloom": 2,
+      "lo": "L.O.3.2"
     },
     {
       "section": "10.3 Pipeline: lint, test, build, deploy",
@@ -6847,7 +7271,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "11_Ch11_CI_CD_DevOps_2023.pdf (Slide 18, 22, 26)",
       "why": "Bước nhanh và rẻ đặt trước để có phản hồi sớm; chỉ mã đã qua kiểm thử mới được đóng gói và triển khai. Dừng ngay khi lỗi để không đưa bản hỏng đến người dùng.",
-      "bloom": 6
+      "bloom": 6,
+      "lo": "L.O.3.2"
     },
     {
       "section": "10.4 Chuyển giao liên tục & DevOps",
@@ -6863,7 +7288,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "11_Ch11_CI_CD_DevOps_2023.pdf (Slide 32)",
       "why": "Slide 32: nhóm làm việc theo chu kỳ ngắn để phần mềm có thể được phát hành tin cậy bất cứ lúc nào. CI dừng ở build và kiểm thử; CD tiếp tục đến triển khai.",
-      "bloom": 4
+      "bloom": 4,
+      "lo": "L.O.4.2"
     },
     {
       "section": "10.4 Chuyển giao liên tục & DevOps",
@@ -6879,7 +7305,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "11_Ch11_CI_CD_DevOps_2023.pdf (Slide 34)",
       "why": "Slide 34 chỉ nêu tên cạm bẫy, phần phân biệt là kiến thức bổ sung theo cách hiểu phổ biến. Lưu ý: định nghĩa ở slide 32 dùng cụm \"testing and/or production\", nên khi làm bài hãy đọc kỹ câu hỏi theo slide.",
-      "bloom": 4
+      "bloom": 4,
+      "lo": "L.O.4.2"
     },
     {
       "section": "10.4 Chuyển giao liên tục & DevOps",
@@ -6895,7 +7322,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "11_Ch11_CI_CD_DevOps_2023.pdf (Slide 34)",
       "why": "Slide 34 nêu các cạm bẫy: tự động hóa sai quy trình trước, nhầm delivery với deployment, phối hợp CI và CD kém, thiếu dashboard và số liệu, cần kỹ năng mới, bảo trì không dễ.",
-      "bloom": 5
+      "bloom": 5,
+      "lo": "L.O.4.2"
     },
     {
       "section": "10.4 Chuyển giao liên tục & DevOps",
@@ -6911,7 +7339,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "11_Ch11_CI_CD_DevOps_2023.pdf (Slide 35, 37)",
       "why": "Slide 37: DevOps phá bỏ rào cản giữa Dev và Ops, nhằm rút ngắn vòng đời phát triển và chuyển giao liên tục với chất lượng cao.",
-      "bloom": 1
+      "bloom": 1,
+      "lo": "L.O.4.2"
     },
     {
       "section": "10.4 Chuyển giao liên tục & DevOps",
@@ -6927,7 +7356,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "11_Ch11_CI_CD_DevOps_2023.pdf (Slide 38)",
       "why": "Slide 38: vòng phản hồi hai chiều. Số liệu từ ops giúp dev học từ thực tế; số liệu từ dev giúp ops dự đoán nhu cầu và góp ý sớm.",
-      "bloom": 4
+      "bloom": 4,
+      "lo": "L.O.4.2"
     },
     {
       "section": "10.4 Chuyển giao liên tục & DevOps",
@@ -6943,7 +7373,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "11_Ch11_CI_CD_DevOps_2023.pdf (Slide 41)",
       "why": "Slide 41 liệt kê các thực hành DevOps. IaC: mô tả hạ tầng bằng tệp mã. Fault injection: cố ý gây lỗi để thử khả năng chịu lỗi. Auto-scale: tự tăng giảm tài nguyên theo tải.",
-      "bloom": 3
+      "bloom": 3,
+      "lo": "L.O.4.2"
     },
     {
       "section": "10.4 Chuyển giao liên tục & DevOps",
@@ -6959,7 +7390,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "11_Ch11_CI_CD_DevOps_2023.pdf (Slide 40)",
       "why": "Slide 40: People → Process → Products. Thứ tự này nhắc rằng DevOps bắt đầu từ con người và sự hợp tác, công cụ đến sau cùng.",
-      "bloom": 1
+      "bloom": 1,
+      "lo": "L.O.4.2"
     },
     {
       "section": "10.1 Thách thức & Tích hợp mã nguồn",
@@ -6975,7 +7407,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "11_Ch11_CI_CD_DevOps_2023.pdf (Slide 4, 6, 7)",
       "why": "Slide 4 và 6–7: ví dụ Google có khoảng 2 tỷ dòng mã, Geant4 có gần 2 triệu dòng do 160 lập trình viên đóng góp với hơn 58.000 commit. Không cần thuộc các con số, chỉ cần hiểu ý chính.",
-      "bloom": 2
+      "bloom": 2,
+      "lo": "L.O.2.2"
     },
     {
       "section": "10.3 Pipeline: lint, test, build, deploy",
@@ -6991,7 +7424,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "11_Ch11_CI_CD_DevOps_2023.pdf (Slide 21, 24)",
       "why": "Kiểm thử so giá trị thật (200) với giá trị mong đợi (404), không khớp nên thất bại. 200 là phản hồi thành công của HTTP, nhưng ở đây là hành vi sai vì trang không tồn tại.",
-      "bloom": 3
+      "bloom": 3,
+      "lo": "L.O.3.2"
     },
     {
       "section": "10.3 Pipeline: lint, test, build, deploy",
@@ -7007,7 +7441,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "11_Ch11_CI_CD_DevOps_2023.pdf (Slide 27)",
       "why": "Slide 27: chạy kiểm thử ở mỗi commit là điều cốt yếu cho thành công của dự án. Liên hệ slide 17: phản hồi sớm và nhanh là lợi ích hàng đầu của CI.",
-      "bloom": 2
+      "bloom": 2,
+      "lo": "L.O.3.2"
     },
     {
       "section": "10.3 Pipeline: lint, test, build, deploy",
@@ -7023,7 +7458,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "11_Ch11_CI_CD_DevOps_2023.pdf (Slide 30)",
       "why": "Slide 30: bước này cài công cụ Heroku, đăng nhập container, đẩy ảnh lên và phát hành ảnh cho ứng dụng web. Khóa truy cập được lấy từ biến môi trường, không viết thẳng trong tệp.",
-      "bloom": 1
+      "bloom": 1,
+      "lo": "L.O.3.2"
     },
     {
       "section": "10.4 Chuyển giao liên tục & DevOps",
@@ -7039,7 +7475,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "11_Ch11_CI_CD_DevOps_2023.pdf (Slide 36, 37)",
       "why": "Slide 36: Development gồm planning, development, testing, quality assurance; Operations gồm infrastructure management, security & compliance, database admin, network technician. DevOps nối hai phía này.",
-      "bloom": 3
+      "bloom": 3,
+      "lo": "L.O.4.2"
     },
     {
       "section": "10.4 Chuyển giao liên tục & DevOps",
@@ -7055,7 +7492,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "11_Ch11_CI_CD_DevOps_2023.pdf (Slide 42, 43)",
       "why": "Lộ trình ở slide 43 chia theo nhóm: CI/CD (Jenkins, GitLab CI), dựng hạ tầng (Terraform), điều phối container (Kubernetes), giám sát (Prometheus, Grafana), quản lý nhật ký. Hai slide này chủ yếu là hình tham khảo, ít khả năng hỏi chi tiết.",
-      "bloom": 2
+      "bloom": 2,
+      "lo": "L.O.4.2"
     },
     {
       "section": "11.1 Định nghĩa, lý thuyết & giá trị Scrum",
@@ -7071,7 +7509,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "2020-Scrum-Guide-US.pdf (Trang 4)",
       "why": "Transparency, inspection, adaptation. Tránh nhầm: cam kết, tập trung, cởi mở, tôn trọng, can đảm là năm giá trị của Scrum.",
-      "bloom": 1
+      "bloom": 1,
+      "lo": "L.O.2.2"
     },
     {
       "section": "11.1 Định nghĩa, lý thuyết & giá trị Scrum",
@@ -7087,7 +7526,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "2020-Scrum-Guide-US.pdf (Trang 5)",
       "why": "Commitment, Focus, Openness, Respect, Courage. Phương án \"đơn giản, giao tiếp, phản hồi, tôn trọng, can đảm\" là các giá trị của XP, dễ nhầm.",
-      "bloom": 1
+      "bloom": 1,
+      "lo": "L.O.2.2"
     },
     {
       "section": "11.1 Định nghĩa, lý thuyết & giá trị Scrum",
@@ -7103,7 +7543,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "2020-Scrum-Guide-US.pdf (Trang 4)",
       "why": "Thực nghiệm (empiricism): tri thức đến từ kinh nghiệm, quyết định dựa trên điều quan sát được. Tinh gọn (lean thinking): giảm lãng phí và tập trung vào điều thiết yếu.",
-      "bloom": 2
+      "bloom": 2,
+      "lo": "L.O.2.2"
     },
     {
       "section": "11.1 Định nghĩa, lý thuyết & giá trị Scrum",
@@ -7119,7 +7560,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "2020-Scrum-Guide-US.pdf (Trang 4, 5)",
       "why": "Chuỗi phụ thuộc: minh bạch giúp kiểm tra có ý nghĩa; kiểm tra giúp thích ứng. \"Inspection without transparency is misleading and wasteful\"; \"Inspection without adaptation is considered pointless\".",
-      "bloom": 4
+      "bloom": 4,
+      "lo": "L.O.2.2"
     },
     {
       "section": "11.1 Định nghĩa, lý thuyết & giá trị Scrum",
@@ -7135,7 +7577,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "2020-Scrum-Guide-US.pdf (Trang 4, 14)",
       "why": "End Note: khung Scrum là bất biến; hiện thực chỉ một phần thì có thể, nhưng kết quả không phải Scrum. Đồng thời, Scrum cố ý không đầy đủ, nên được thêm kỹ thuật khác vào bên trong khung.",
-      "bloom": 4
+      "bloom": 4,
+      "lo": "L.O.2.2"
     },
     {
       "section": "11.2 Scrum Team & các trách nhiệm",
@@ -7151,7 +7594,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "2020-Scrum-Guide-US.pdf (Trang 6)",
       "why": "Scrum Guide 2020: \"typically 10 or fewer people\". Lưu ý: slide Chương 3 ghi nhóm phát triển không quá 7 người, là cách viết theo sách Sommerville. Đọc kỹ câu hỏi dựa trên nguồn nào.",
-      "bloom": 1
+      "bloom": 1,
+      "lo": "L.O.2.2"
     },
     {
       "section": "11.2 Scrum Team & các trách nhiệm",
@@ -7167,7 +7611,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "2020-Scrum-Guide-US.pdf (Trang 6)",
       "why": "Tránh nhầm: đa năng nói về cả nhóm, không đòi mỗi người biết mọi thứ. Ngoài ra, trong Scrum Team không có nhóm con hay cấp bậc.",
-      "bloom": 2
+      "bloom": 2,
+      "lo": "L.O.2.2"
     },
     {
       "section": "11.2 Scrum Team & các trách nhiệm",
@@ -7183,7 +7628,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "2020-Scrum-Guide-US.pdf (Trang 6)",
       "why": "Bốn trách nhiệm của Developers: tạo kế hoạch cho Sprint (Sprint Backlog); đảm bảo chất lượng bằng cách theo Definition of Done; điều chỉnh kế hoạch mỗi ngày; nhắc nhau có trách nhiệm như người làm nghề.",
-      "bloom": 3
+      "bloom": 3,
+      "lo": "L.O.2.2"
     },
     {
       "section": "11.2 Scrum Team & các trách nhiệm",
@@ -7199,7 +7645,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "2020-Scrum-Guide-US.pdf (Trang 7)",
       "why": "Product Owner có thể tự làm hoặc giao người khác, nhưng vẫn là người chịu trách nhiệm (remains accountable). Phân biệt: người làm việc và người chịu trách nhiệm có thể khác nhau.",
-      "bloom": 3
+      "bloom": 3,
+      "lo": "L.O.2.2"
     },
     {
       "section": "11.2 Scrum Team & các trách nhiệm",
@@ -7215,7 +7662,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "2020-Scrum-Guide-US.pdf (Trang 7)",
       "why": "\"The Product Owner is one person, not a committee.\" Ai muốn thay đổi backlog thì thuyết phục Product Owner. Lấy ý kiến nhiều người vẫn được, nhưng quyết định thuộc về một người.",
-      "bloom": 5
+      "bloom": 5,
+      "lo": "L.O.2.2"
     },
     {
       "section": "11.2 Scrum Team & các trách nhiệm",
@@ -7231,7 +7679,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "2020-Scrum-Guide-US.pdf (Trang 7)",
       "why": "Scrum Master \"causing the removal of impediments\", tức làm cho trở ngại được gỡ, không nhất thiết tự làm hết. Scrum Master là lãnh đạo phục vụ, không phân công việc; chỉ Product Owner có quyền hủy Sprint.",
-      "bloom": 3
+      "bloom": 3,
+      "lo": "L.O.2.2"
     },
     {
       "section": "11.2 Scrum Team & các trách nhiệm",
@@ -7247,7 +7696,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "2020-Scrum-Guide-US.pdf (Trang 6)",
       "why": "Lưu ý khác biệt nguồn: slide Chương 3 về multi-team Scrum nói mỗi nhóm có một Product Owner cho phần việc của mình. Nếu câu hỏi nhắc \"theo Scrum Guide\" thì chọn dùng chung.",
-      "bloom": 2
+      "bloom": 2,
+      "lo": "L.O.2.2"
     },
     {
       "section": "11.3 Các sự kiện Scrum",
@@ -7263,7 +7713,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "2020-Scrum-Guide-US.pdf (Trang 8)",
       "why": "Sprint là vật chứa, dài một tháng hoặc ngắn hơn. Sprint mới bắt đầu ngay sau khi Sprint trước kết thúc, không có \"tuần nghỉ\" ở giữa.",
-      "bloom": 1
+      "bloom": 1,
+      "lo": "L.O.4.2"
     },
     {
       "section": "11.3 Các sự kiện Scrum",
@@ -7279,7 +7730,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "2020-Scrum-Guide-US.pdf (Trang 10, 11)",
       "why": "Mẹo nhớ: 8 – 4 – 3, theo đúng thứ tự diễn ra. Daily Scrum luôn 15 phút, không phụ thuộc độ dài Sprint. Sprint ngắn hơn thì các sự kiện thường ngắn hơn.",
-      "bloom": 1
+      "bloom": 1,
+      "lo": "L.O.4.2"
     },
     {
       "section": "11.3 Các sự kiện Scrum",
@@ -7295,7 +7747,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "2020-Scrum-Guide-US.pdf (Trang 9)",
       "why": "Why → What → How, tương ứng Sprint Goal, các mục được chọn, và kế hoạch: ba thành phần của Sprint Backlog. \"Hôm qua, hôm nay, trở ngại\" là câu hỏi quen dùng ở Daily Scrum; \"tốt, chưa tốt, cải thiện\" thuộc Retrospective.",
-      "bloom": 2
+      "bloom": 2,
+      "lo": "L.O.4.2"
     },
     {
       "section": "11.3 Các sự kiện Scrum",
@@ -7311,7 +7764,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "2020-Scrum-Guide-US.pdf (Trang 9)",
       "why": "\"Through discussion with the Product Owner, the Developers select items\". Product Owner sắp thứ tự ưu tiên; Developers biết năng lực và Definition of Done nên chọn khối lượng.",
-      "bloom": 3
+      "bloom": 3,
+      "lo": "L.O.3.2"
     },
     {
       "section": "11.3 Các sự kiện Scrum",
@@ -7327,7 +7781,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "2020-Scrum-Guide-US.pdf (Trang 10)",
       "why": "Theo Scrum Guide 2020 (Trang 10), Daily Scrum được tổ chức vào cùng giờ và cùng địa điểm mỗi ngày làm việc để giảm độ phức tạp. Ba điểm còn lại đều vi phạm Scrum Guide vì Daily Scrum là sự kiện tối đa 15 phút dành cho Developers, tập trung vào tiến độ hướng tới Sprint Goal và kế hoạch hành động cho ngày tiếp theo.",
-      "bloom": 4
+      "bloom": 4,
+      "lo": "L.O.4.2"
     },
     {
       "section": "11.3 Các sự kiện Scrum",
@@ -7343,7 +7798,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "2020-Scrum-Guide-US.pdf (Trang 10)",
       "why": "Review nhìn vào sản phẩm; Retrospective nhìn vào cách làm việc. Sprint Review là buổi làm việc, không chỉ trình bày, và không bao giờ được xem là cổng để phát hành giá trị.",
-      "bloom": 2
+      "bloom": 2,
+      "lo": "L.O.4.2"
     },
     {
       "section": "11.3 Các sự kiện Scrum",
@@ -7359,7 +7815,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "2020-Scrum-Guide-US.pdf (Trang 11)",
       "why": "Retrospective xét con người, tương tác, quy trình, công cụ và Definition of Done để tìm cải tiến. Cải tiến quan trọng nhất có thể được đưa vào Sprint Backlog kế tiếp. Refinement là hoạt động, không phải sự kiện.",
-      "bloom": 3
+      "bloom": 3,
+      "lo": "L.O.3.2"
     },
     {
       "section": "11.3 Các sự kiện Scrum",
@@ -7375,7 +7832,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "2020-Scrum-Guide-US.pdf (Trang 9)",
       "why": "\"Only the Product Owner has the authority to cancel the Sprint\". Điều kiện là Sprint Goal đã lỗi thời, không phải vì nhóm làm chậm.",
-      "bloom": 3
+      "bloom": 3,
+      "lo": "L.O.4.2"
     },
     {
       "section": "11.3 Các sự kiện Scrum",
@@ -7391,7 +7849,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "2020-Scrum-Guide-US.pdf (Trang 8)",
       "why": "Scrum Guide 2020 (Trang 8) quy định 4 nguyên tắc trong Sprint: không thay đổi gây nguy hiểm cho Sprint Goal; chất lượng không giảm; Product Backlog được tinh chỉnh khi cần; và phạm vi có thể được làm rõ, thương lượng lại với Product Owner khi nhóm học hỏi thêm. Thời lượng Sprint là cố định (timeboxed), không kéo dài.",
-      "bloom": 4
+      "bloom": 4,
+      "lo": "L.O.4.2"
     },
     {
       "section": "11.4 Tạo phẩm & cam kết",
@@ -7407,7 +7866,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "2020-Scrum-Guide-US.pdf (Trang 11)",
       "why": "Mẹo: tên đi theo cặp: Product–Product Goal, Sprint–Sprint Goal, còn Increment là phần \"đã xong\" nên đi với Definition of Done.",
-      "bloom": 1
+      "bloom": 1,
+      "lo": "L.O.3.2"
     },
     {
       "section": "11.4 Tạo phẩm & cam kết",
@@ -7423,7 +7883,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "2020-Scrum-Guide-US.pdf (Trang 11, 12)",
       "why": "Theo Scrum Guide 2020 (Trang 11–12), tinh chỉnh Product Backlog là hoạt động diễn ra liên tục để chia nhỏ và làm rõ các mục, trong đó Developers thực hiện công việc chịu trách nhiệm ước lượng kích thước. Đây không phải là một trong 5 sự kiện chính thức của Scrum và không chỉ làm một lần duy nhất.",
-      "bloom": 2
+      "bloom": 2,
+      "lo": "L.O.4.2"
     },
     {
       "section": "11.4 Tạo phẩm & cam kết",
@@ -7439,7 +7900,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "2020-Scrum-Guide-US.pdf (Trang 12)",
       "why": "Sprint Backlog = why (Sprint Goal) + what (các mục) + how (kế hoạch). Nó do Developers lập, dành cho Developers, và được cập nhật suốt Sprint.",
-      "bloom": 2
+      "bloom": 2,
+      "lo": "L.O.4.2"
     },
     {
       "section": "11.4 Tạo phẩm & cam kết",
@@ -7455,7 +7917,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "2020-Scrum-Guide-US.pdf (Trang 13)",
       "why": "Mục không đạt Definition of Done thì không được phát hành, thậm chí không được trình bày ở Sprint Review; nó quay lại Product Backlog để xem xét sau.",
-      "bloom": 3
+      "bloom": 3,
+      "lo": "L.O.3.2"
     },
     {
       "section": "11.4 Tạo phẩm & cam kết",
@@ -7471,7 +7934,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "2020-Scrum-Guide-US.pdf (Trang 12, 13)",
       "why": "Có thể tạo nhiều Increment trong một Sprint. Đây là điểm nối Scrum với chuyển giao liên tục: mục nào đạt chuẩn là có thể giao ngay.",
-      "bloom": 4
+      "bloom": 4,
+      "lo": "L.O.3.2"
     },
     {
       "section": "11.4 Tạo phẩm & cam kết",
@@ -7487,7 +7951,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "2020-Scrum-Guide-US.pdf (Trang 12)",
       "why": "Sprint Goal là cam kết, nhưng cho phép linh hoạt về công việc cụ thể. Sprint có độ dài cố định nên không kéo dài; chất lượng không được giảm.",
-      "bloom": 5
+      "bloom": 5,
+      "lo": "L.O.4.2"
     },
     {
       "section": "11.4 Tạo phẩm & cam kết",
@@ -7503,7 +7968,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "2020-Scrum-Guide-US.pdf (Trang 12)",
       "why": "Sprint Goal là mục tiêu duy nhất của Sprint, nói vì sao Sprint có giá trị với các bên liên quan, tạo sự gắn kết và vẫn linh hoạt về cách làm. Danh sách mục, số dòng mã, hay nhiều việc rời rạc đều không cho biết giá trị.",
-      "bloom": 6
+      "bloom": 6,
+      "lo": "L.O.4.2"
     },
     {
       "section": "11.4 Tạo phẩm & cam kết",
@@ -7519,7 +7985,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "2020-Scrum-Guide-US.pdf (Trang 13)",
       "why": "Definition of Done mô tả trạng thái của Increment khi đạt chuẩn chất lượng, áp dụng cho mọi mục và kiểm tra được. Phương án về nút \"Chuyển tiền\" là tiêu chí chấp nhận (acceptance criteria) của riêng một mục.",
-      "bloom": 6
+      "bloom": 6,
+      "lo": "L.O.3.2"
     },
     {
       "section": "11.1 Định nghĩa, lý thuyết & giá trị Scrum",
@@ -7535,7 +8002,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "2020-Scrum-Guide-US.pdf (Trang 2, 4)",
       "why": "Trang 2 và 4: Scrum Guide chỉ định nghĩa các phần cần để hiện thực lý thuyết Scrum; nhiều quy trình, kỹ thuật có thể dùng bên trong khung. User story và story point không phải yêu cầu của Scrum.",
-      "bloom": 2
+      "bloom": 2,
+      "lo": "L.O.2.2"
     },
     {
       "section": "11.1 Định nghĩa, lý thuyết & giá trị Scrum",
@@ -7551,7 +8019,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "2020-Scrum-Guide-US.pdf (Trang 5)",
       "why": "\"Courage to do the right thing, to work on tough problems\". Cởi mở (openness) cũng gần nghĩa, nhưng không có trong các phương án.",
-      "bloom": 3
+      "bloom": 3,
+      "lo": "L.O.2.2"
     },
     {
       "section": "11.2 Scrum Team & các trách nhiệm",
@@ -7567,7 +8036,18 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       ],
       "source": "2020-Scrum-Guide-US.pdf (Trang 8)",
       "why": "Trang 7–8 chia ba nhóm phục vụ. Với Product Owner: kỹ thuật xác định Product Goal, quản lý backlog. Với Scrum Team: huấn luyện tự quản, bảo đảm sự kiện diễn ra. Với tổ chức: dẫn dắt áp dụng Scrum, gỡ rào cản giữa các bên liên quan và Scrum Team.",
-      "bloom": 4
+      "bloom": 4,
+      "lo": "L.O.2.2"
     }
-  ]
+  ],
+  "outcomes": {
+    "L.O.1.1": "Nắm được các nguyên lý chính của kỹ nghệ yêu cầu (Requirements Engineering)",
+    "L.O.1.2": "Đặc tả được các cấu trúc và hành vi phần mềm (Structures, Behaviors & Stability)",
+    "L.O.2.1": "Hiểu được các yêu cầu của cách viết mã chuẩn (Standard Coding & Best Practices)",
+    "L.O.2.2": "Vận dụng việc viết mã chuẩn trong một dự án phần mềm nhỏ (Coding & Integration in Projects)",
+    "L.O.3.1": "Biết cách viết unit test cho đoạn mã của mình (Unit Testing & Verification)",
+    "L.O.3.2": "Thực thi unit test và integration test cho đoạn mã của mình (Test Execution & CI/CD Testing)",
+    "L.O.4.1": "Phát biểu được nguyên lý của việc tiến hoá phần mềm (Software Evolution & Reuse Principles)",
+    "L.O.4.2": "Giải thích được vai trò của tiến hoá phần mềm trong phát triển phần mềm (Role of Evolution & Adaptation)"
+  }
 };
