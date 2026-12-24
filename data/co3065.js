@@ -1951,18 +1951,18 @@ window.QUIZ_SUBJECTS["CO3065"] = {
     },
     {
       "section": "6.3 Quản trị dự án Agile & Scrum",
-      "q": "Ba giai đoạn chính của một dự án theo khung làm việc Scrum (theo Sommerville Ch3) là gì?",
+      "q": "Theo Scrum Guide 2020, công việc để đạt Product Goal được tổ chức theo thời gian như thế nào?",
       "options": [
-        "Giai đoạn viết tài liệu đặc tả 100% → Giai đoạn lập trình 1 lần → Giai đoạn bảo trì 5 năm",
-        "Giai đoạn tuyển dụng → Giai đoạn đào tạo → Giai đoạn bán hàng",
-        "Giai đoạn lập kế hoạch sơ bộ & thiết kế kiến trúc (Outline planning) → Chuỗi các chu kỳ Sprint (Sprint cycles) → Giai đoạn đóng dự án (Project closure)",
-        "Giai đoạn phân tích mối nguy → Giai đoạn chứng minh hình thức → Giai đoạn chứng nhận"
+        "Giai đoạn lập kế hoạch và thiết kế kiến trúc, rồi chuỗi Sprint, rồi giai đoạn đóng dự án",
+        "Các Sprint xen kẽ với một tuần nghỉ để ổn định sản phẩm và chuẩn bị yêu cầu mới",
+        "Toàn bộ diễn ra trong các Sprint nối tiếp nhau; Sprint mới bắt đầu ngay khi Sprint trước kết thúc",
+        "Một Sprint đặc tả, một Sprint lập trình và một Sprint kiểm thử theo đúng thứ tự"
       ],
       "key": [
         2
       ],
-      "source": "Ch3. Agile SW Dev.pptx (Slide 35)",
-      "why": "Slide 35 mô tả 3 pha trong Scrum: Outline planning (mục tiêu chung & kiến trúc), chuỗi Sprint cycles (mỗi sprint tạo một increment), và Project closure (hoàn thiện tài liệu hướng dẫn và rút kinh nghiệm).",
+      "source": "2020-Scrum-Guide-US.pdf (The Sprint)",
+      "why": "Scrum Guide 2020: mọi công việc cần để đạt Product Goal, gồm Sprint Planning, Daily Scrum, Sprint Review và Sprint Retrospective, đều diễn ra trong Sprint. Không có giai đoạn riêng trước hay sau chuỗi Sprint. Tránh nhầm: \"lập kế hoạch sơ bộ → Sprint → đóng dự án\" là cách mô tả của slide Ch3, không có trong Scrum Guide.",
       "bloom": 1,
       "lo": "L.O.2.2"
     },
@@ -1970,67 +1970,67 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       "section": "6.3 Quản trị dự án Agile & Scrum",
       "q": "Trong Scrum, vai trò của Chủ sản phẩm (Product Owner) là gì?",
       "options": [
-        "Xác định các tính năng/yêu cầu sản phẩm, sắp xếp độ ưu tiên và liên tục rà soát Product Backlog để đảm bảo dự án đáp ứng tốt nhất nhu cầu kinh doanh cốt lõi",
-        "Đóng vai trò là quản lý dự án truyền thống kiểm soát giờ làm việc của từng cá nhân",
-        "Trực tiếp lập trình toàn bộ các tác vụ kỹ thuật và phân công chi tiết từng dòng mã cho lập trình viên",
-        "Tổ chức họp Daily Scrum và loại bỏ trở ngại quy trình cho nhóm phát triển"
+        "Tối đa hóa giá trị của sản phẩm; quản lý Product Backlog, trong đó có việc sắp thứ tự các mục",
+        "Đóng vai trò là quản lý dự án truyền thống, kiểm soát giờ làm việc của từng cá nhân",
+        "Trực tiếp lập trình các tác vụ kỹ thuật và phân công chi tiết cho từng Developer",
+        "Chủ trì Daily Scrum và gỡ bỏ trở ngại về quy trình cho các Developer"
       ],
       "key": [
         0
       ],
-      "source": "Ch3. Agile SW Dev.pptx (Slide 36) & Note.txt",
-      "why": "Slide 36 định nghĩa Product Owner là người đại diện nhu cầu nghiệp vụ/khách hàng, xác định và ưu tiên các hạng mục trong Product Backlog.",
+      "source": "2020-Scrum-Guide-US.pdf (Product Owner)",
+      "why": "Scrum Guide 2020: Product Owner chịu trách nhiệm tối đa hóa giá trị sản phẩm và quản lý Product Backlog hiệu quả: xây dựng và truyền đạt Product Goal, tạo và làm rõ các mục, sắp thứ tự, giữ backlog minh bạch. Product Owner là một người, không phải một nhóm hay ủy ban.",
       "bloom": 1,
       "lo": "L.O.2.2"
     },
     {
       "section": "6.3 Quản trị dự án Agile & Scrum",
-      "q": "Trong Scrum, vai trò của ScrumMaster là gì?",
+      "q": "Trong Scrum, trách nhiệm của Scrum Master là gì?",
       "options": [
-        "Là người duy nhất có quyền quyết định thứ tự ưu tiên kinh doanh của Product Backlog",
-        "Là người viết toàn bộ kịch bản kiểm thử chấp nhận thay cho khách hàng",
-        "Là người chịu trách nhiệm phê duyệt kiến trúc hạ tầng cho toàn công ty",
-        "Là người điều phối (facilitator) đảm bảo quy trình Scrum được tuân thủ, bảo vệ nhóm phát triển khỏi sự xao nhãng từ bên ngoài, tổ chức họp hàng ngày và làm cầu nối với khách hàng/tổ chức (không phải project manager truyền thống)"
+        "Quyết định thứ tự ưu tiên của các mục trong Product Backlog theo giá trị kinh doanh",
+        "Phân công công việc hằng ngày và theo dõi tiến độ của từng Developer trong nhóm",
+        "Làm đầu mối duy nhất, để mọi trao đổi giữa nhóm và bên ngoài đều đi qua mình",
+        "Thiết lập Scrum đúng theo Scrum Guide và chịu trách nhiệm về hiệu quả của Scrum Team"
       ],
       "key": [
         3
       ],
-      "source": "Ch3. Agile SW Dev.pptx (Slide 37, 40-41) & Note.txt",
-      "why": "Slide 37 và 40-41 nhấn mạnh ScrumMaster là facilitator, bảo vệ nhóm khỏi can thiệp bên ngoài, hướng dẫn áp dụng Scrum đúng cách và theo dõi tiến độ/backlog chứ không phải project manager kiểu truyền thống.",
+      "source": "2020-Scrum-Guide-US.pdf (Scrum Master)",
+      "why": "Scrum Guide 2020: Scrum Master huấn luyện nhóm tự quản, thúc đẩy việc gỡ trở ngại, bảo đảm các sự kiện diễn ra đúng thời lượng, phục vụ cả Product Owner và tổ chức. Tránh nhầm: Scrum Master gỡ rào cản giữa các bên liên quan và Scrum Team, không cách ly nhóm; Daily Scrum là của Developers, Scrum Master không điều khiển hay thu báo cáo.",
       "bloom": 1,
       "lo": "L.O.2.2"
     },
     {
       "section": "6.3 Quản trị dự án Agile & Scrum",
-      "q": "Trong thuật ngữ Scrum, 'Velocity' (Vận tốc) và 'Potentially shippable product increment' có nghĩa là gì?",
+      "q": "Theo Scrum Guide 2020, phát biểu nào đúng về Increment?",
       "options": [
-        "Velocity là ước lượng khối lượng công việc trong Product Backlog mà nhóm hoàn thành được trong một Sprint; Potentially shippable increment là phần gia tăng sản phẩm hoàn chỉnh sau mỗi Sprint có thể bàn giao ngay mà không cần kiểm thử thêm",
-        "Velocity là tốc độ phản hồi (ms) của máy chủ web; Increment là bản nháp mã chưa biên dịch được",
-        "Velocity là số lượng cuộc họp mỗi ngày; Increment là số thành viên mới gia nhập nhóm",
-        "Velocity là ngân sách tiêu tốn trong một tháng; Increment là danh sách lỗi tồn đọng"
+        "Phải dùng được và đạt Definition of Done; một Sprint có thể tạo ra nhiều Increment",
+        "Mỗi Sprint tạo ra đúng một Increment, chỉ hình thành khi Sprint Review kết thúc",
+        "Là phần mã đã viết xong trong Sprint, kể cả khi chưa được kiểm thử và tích hợp",
+        "Là bản mẫu để trình bày, không cần hoạt động cùng với các Increment trước đó"
       ],
       "key": [
         0
       ],
-      "source": "Ch3. Agile SW Dev.pptx (Slide 36-37)",
-      "why": "Slide 36-37 định nghĩa rõ Velocity giúp ước lượng năng lực nhóm cho mỗi Sprint và đo cải thiện hiệu suất; Potentially shippable product increment là sản phẩm gia tăng ở trạng thái hoàn chỉnh sau Sprint.",
+      "source": "2020-Scrum-Guide-US.pdf (Increment)",
+      "why": "Increment là bước cụ thể tiến tới Product Goal, cộng dồn với mọi Increment trước và được kiểm chứng kỹ. Mục nào đạt Definition of Done thì Increment ra đời ngay lúc đó và có thể giao trước khi Sprint kết thúc. Tránh nhầm: slide Ch3 gọi là \"potentially shippable product increment\"; Scrum Guide 2020 dùng \"usable Increment\". Velocity cũng không phải thuật ngữ của Scrum Guide.",
       "bloom": 2,
       "lo": "L.O.2.2"
     },
     {
       "section": "6.3 Quản trị dự án Agile & Scrum",
-      "q": "Trong một chu kỳ Sprint của Scrum (thường kéo dài 2–4 tuần), phát biểu nào sau đây là SAI?",
+      "q": "Theo Scrum Guide 2020, phát biểu nào sau đây về Sprint là SAI?",
       "options": [
-        "Cuối Sprint, kết quả hoàn thành được rà soát và trình bày cho các bên liên quan (Sprint Review) trước khi bắt đầu Sprint kế tiếp",
-        "Nhóm phát triển tự tổ chức (self-organizing) để phát triển, đồng thời họp Daily Scrum ngắn mỗi ngày để chia sẻ tiến độ, vướng mắc và kế hoạch ngày tiếp theo",
-        "Nhóm cùng khách hàng/Product Owner chọn các hạng mục ưu tiên từ Product Backlog để hiện thực trong Sprint",
-        "Trong lúc Sprint đang chạy, bất kỳ phòng ban nào bên ngoài cũng có thể tùy ý thay đổi trực tiếp yêu cầu với từng lập trình viên mà không qua ScrumMaster/PO"
+        "Sprint có độ dài cố định, từ một tháng trở xuống",
+        "Developers chọn các mục từ Product Backlog thông qua thảo luận với Product Owner",
+        "Không thực hiện thay đổi nào gây nguy hại cho Sprint Goal",
+        "Khi công việc chưa xong, nhóm có thể kéo dài Sprint thêm vài ngày để hoàn thành các mục đã chọn"
       ],
       "key": [
         3
       ],
-      "source": "Ch3. Agile SW Dev.pptx (Slide 39-41) & Note.txt",
-      "why": "Trong khi Sprint đang chạy, nhóm phát triển được ScrumMaster bảo vệ khỏi các can thiệp và xao nhãng trực tiếp từ bên ngoài; thay đổi yêu cầu phải đi qua Product Owner và Product Backlog. Ba phát biểu còn lại mô tả đúng chu kỳ Sprint (Slide 39-41).",
+      "source": "2020-Scrum-Guide-US.pdf (The Sprint; Sprint Planning)",
+      "why": "Sprint có độ dài cố định nên không được kéo dài. Mục chưa đạt Definition of Done quay lại Product Backlog. Tránh nhầm: Scrum Guide giới hạn \"một tháng trở xuống\", không quy định 2–4 tuần như slide Ch3; người chọn mục là Developers, không phải khách hàng.",
       "bloom": 2,
       "lo": "L.O.2.2"
     },
@@ -2070,18 +2070,18 @@ window.QUIZ_SUBJECTS["CO3065"] = {
     },
     {
       "section": "6.4 Mở rộng Agile (Scaling) & Thực tiễn hiện đại",
-      "q": "Trong mô hình Multi-team Scrum cho hệ thống lớn, bốn cơ chế phối hợp quan trọng bao gồm những gì?",
+      "q": "Theo Scrum Guide 2020, nhiều Scrum Team cùng làm một sản phẩm thì áp dụng Definition of Done thế nào?",
       "options": [
-        "Bỏ hoàn toàn vai trò Product Owner và để các nhóm tự phát hành vào các ngày ngẫu nhiên khác nhau",
-        "Gộp tất cả 50 lập trình viên vào một phòng họp Daily Scrum duy nhất kéo dài 3 tiếng",
-        "Nhân bản vai trò (Role replication – mỗi nhóm có PO và ScrumMaster riêng), Kiến trúc sư sản phẩm (Product architects phối hợp thiết kế kiến trúc chung), Đồng bộ lịch phát hành (Release alignment), và Scrum of Scrums hàng ngày",
-        "Chỉ dùng một kiến trúc sư duy nhất viết toàn bộ mã nguồn cho tất cả các nhóm"
+        "Mỗi nhóm tự đặt Definition of Done riêng và không cần cho nhóm khác biết",
+        "Chỉ nhóm phát hành sản phẩm mới cần có và tuân theo Definition of Done",
+        "Các nhóm cùng thống nhất và tuân theo một Definition of Done chung",
+        "Scrum Master của nhóm lớn nhất quyết định Definition of Done cho các nhóm khác"
       ],
       "key": [
         2
       ],
-      "source": "Ch3. Agile SW Dev.pptx (Slide 63)",
-      "why": "Slide 63 nêu đúng 4 kỹ thuật Multi-team Scrum: Role replication, Product architects, Release alignment và daily Scrum of Scrums.",
+      "source": "2020-Scrum-Guide-US.pdf (Commitment: Definition of Done)",
+      "why": "Các Increment phải hoạt động được cùng nhau nên các nhóm phải cùng định nghĩa và tuân theo một Definition of Done. Nếu tổ chức đã có chuẩn chung thì mọi nhóm phải theo chuẩn đó như mức tối thiểu. Các nhóm cũng dùng chung Product Goal, Product Backlog và Product Owner.",
       "bloom": 1,
       "lo": "L.O.4.2"
     },
@@ -2104,18 +2104,18 @@ window.QUIZ_SUBJECTS["CO3065"] = {
     },
     {
       "section": "6.1 Bài tập nâng cao · Tính toán Velocity & Lập kế hoạch năng lực Sprint",
-      "q": "Một nhóm Scrum gồm 5 lập trình viên ghi nhận vận tốc (Velocity) hoàn thành qua 4 Sprint gần nhất lần lượt là: 30, 34, 32 và 24 Story Points (SP). Ở Sprint 5 sắp tới, có 1 thành viên nghỉ phép trọn vẹn cả Sprint (năng lực nhóm giảm tỷ lệ thuận 20%). Hiện tại Product Backlog còn lại 144 SP cần hoàn thành (từ Sprint 6 trở đi cả 5 thành viên làm việc bình thường). Mức cam kết hợp lý cho Sprint 5 và tổng số Sprint dự kiến để hoàn thành toàn bộ 144 SP (tính từ Sprint 5) là bao nhiêu?",
+      "q": "Một nhóm Scrum gồm 5 lập trình viên ghi nhận vận tốc (Velocity) hoàn thành qua 4 Sprint gần nhất lần lượt là: 30, 34, 32 và 24 Story Points (SP). Ở Sprint 5 sắp tới, có 1 thành viên nghỉ phép trọn vẹn cả Sprint (năng lực nhóm giảm tỷ lệ thuận 20%). Hiện tại Product Backlog còn lại 144 SP cần hoàn thành (từ Sprint 6 trở đi cả 5 thành viên làm việc bình thường). Mức dự báo (forecast) hợp lý cho Sprint 5 và tổng số Sprint dự kiến để hoàn thành toàn bộ 144 SP (tính từ Sprint 5) là bao nhiêu?",
       "options": [
-        "Sprint 5 cam kết 27 SP; dự kiến cần tổng cộng 6 Sprint.",
-        "Sprint 5 cam kết 30 SP; dự kiến cần tổng cộng 4 Sprint.",
-        "Sprint 5 cam kết khoảng 24 SP; dự kiến cần tổng cộng 5 Sprint (Sprint 5 đến Sprint 9).",
-        "Sprint 5 cam kết 24 SP; dự kiến cần tổng cộng 6 Sprint."
+        "Sprint 5 dự báo 27 SP; dự kiến cần tổng cộng 6 Sprint.",
+        "Sprint 5 dự báo 30 SP; dự kiến cần tổng cộng 4 Sprint.",
+        "Sprint 5 dự báo khoảng 24 SP; dự kiến cần tổng cộng 5 Sprint (Sprint 5 đến Sprint 9).",
+        "Sprint 5 dự báo 24 SP; dự kiến cần tổng cộng 6 Sprint."
       ],
       "key": [
         2
       ],
       "source": "CO3065 · Bài tập nâng cao · Chương 6",
-      "why": "Vận tốc trung bình 4 Sprint gần nhất = (30 + 34 + 32 + 24) / 4 = 120 / 4 = 30 SP/Sprint. Ở Sprint 5, 1/5 thành viên vắng mặt (năng lực còn 80%), nên công suất dự kiến Sprint 5 = 30 × 0,8 = 24 SP. Sau Sprint 5, khối lượng còn lại = 144 − 24 = 120 SP. Từ Sprint 6 trở đi nhóm đạt tốc độ trung bình 30 SP/Sprint, cần thêm 120 / 30 = 4 Sprint nữa. Tổng cộng cần 1 + 4 = 5 Sprint (từ Sprint 5 đến hết Sprint 9).",
+      "why": "Vận tốc trung bình 4 Sprint gần nhất = (30 + 34 + 32 + 24) / 4 = 120 / 4 = 30 SP/Sprint. Ở Sprint 5, 1/5 thành viên vắng mặt (năng lực còn 80%), nên công suất dự kiến Sprint 5 = 30 × 0,8 = 24 SP. Sau Sprint 5, khối lượng còn lại = 144 − 24 = 120 SP. Từ Sprint 6 trở đi nhóm đạt tốc độ trung bình 30 SP/Sprint, cần thêm 120 / 30 = 4 Sprint nữa. Tổng cộng cần 1 + 4 = 5 Sprint (từ Sprint 5 đến hết Sprint 9). Lưu ý thuật ngữ: theo Scrum Guide 2020, khối lượng công việc trong Sprint là dự báo; điều Developers cam kết là Sprint Goal.",
       "level": "advanced",
       "bloom": 3,
       "lo": "L.O.2.2"
@@ -2143,7 +2143,7 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       "q": "Vào ngày thứ 4 của Sprint kéo dài 2 tuần, một giám đốc kinh doanh gửi email trực tiếp cho lập trình viên yêu cầu bổ sung ngay một tính năng báo cáo mới (ước lượng 8 SP) trong Sprint hiện tại. Tính năng này không nằm trong Sprint Goal hiện tại. Theo Scrum Guide, cách xử lý đúng chuẩn là gì?",
       "options": [
         "Lập trình viên âm thầm làm thêm giờ để hoàn thành cả tính năng mới lẫn Sprint Backlog cũ nhằm làm hài lòng lãnh đạo.",
-        "Điều hướng yêu cầu tới Product Owner để đưa vào Product Backlog và sắp xếp ưu tiên cho Sprint sau; không tự ý nhồi thêm phạm vi làm ảnh hưởng Sprint Goal (chỉ Product Owner mới có quyền thương lượng đổi hạng mục chưa bắt đầu nếu không phá vỡ Sprint Goal, hoặc hủy Sprint khi Sprint Goal đã lỗi thời).",
+        "Điều hướng yêu cầu tới Product Owner để đưa vào Product Backlog và sắp thứ tự; không thêm vào Sprint hiện tại nếu gây nguy hại cho Sprint Goal. Phạm vi trong Sprint chỉ được thương lượng giữa Developers và Product Owner.",
         "Scrum Master lập tức hủy Sprint hiện tại và bắt đầu Sprint mới với tính năng báo cáo.",
         "Nhóm phát triển tổ chức bỏ phiếu; nếu quá bán đồng ý thì tự động tăng thời gian Sprint hiện tại thêm 1 tuần."
       ],
@@ -4985,32 +4985,32 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       "q": "Phát biểu nào sau đây là SAI khi mở rộng Agile cho các hệ thống lớn?",
       "options": [
         "Cần có cơ chế giao tiếp giữa các nhóm",
-        "Không thể chỉ có một Product Owner hoặc một đại diện khách hàng",
+        "Các Scrum Team cùng làm một sản phẩm dùng chung một Product Owner",
         "Phải tích hợp liên tục toàn hệ thống mỗi khi có người đưa mã lên",
         "Không thể chỉ tập trung vào mã, cần thiết kế và tài liệu trước nhiều hơn"
       ],
       "key": [
         2
       ],
-      "source": "Ch3. Agile SW Dev.pdf (Slide 62)",
-      "why": "Slide 62: khi mở rộng Agile cho hệ thống lớn, cần cơ chế giao tiếp giữa các nhóm, nhiều Product Owner/đại diện khách hàng, và thiết kế/tài liệu trước nhiều hơn. Việc tích hợp liên tục toàn bộ hệ thống mỗi khi có người đưa mã lên là gần như bất khả thi ở quy mô lớn (chỉ build thường xuyên và phát hành đều đặn).",
+      "source": "Ch3. Agile SW Dev.pdf (Slide 62) & 2020-Scrum-Guide-US.pdf (Scrum Team)",
+      "why": "Slide 62: tích hợp toàn hệ thống mỗi khi có người đưa mã lên gần như bất khả thi ở quy mô lớn; thay vào đó cần build thường xuyên và phát hành đều đặn. Về Product Owner, Scrum Guide 2020 quy định các nhóm cùng làm một sản phẩm dùng chung một Product Owner, khác với slide 62.",
       "bloom": 2,
       "lo": "L.O.4.2"
     },
     {
       "section": "6.4 Mở rộng Agile (Scaling) & Thực tiễn hiện đại",
-      "q": "Bạn tổ chức 6 nhóm Scrum cùng làm một sản phẩm. Thiết kế nào đúng với \"multi-team Scrum\" trong slide?",
+      "q": "Bạn tổ chức 6 Scrum Team cùng làm một sản phẩm. Thiết kế nào đúng với Scrum Guide 2020?",
       "options": [
-        "Một Product Owner duy nhất cho cả 6 nhóm, một ScrumMaster chung, mỗi nhóm phát hành vào ngày khác nhau, chỉ họp chung vào cuối dự án",
-        "Mỗi nhóm có Product Owner riêng, không có kiến trúc sư, lịch phát hành tùy từng nhóm, trao đổi giữa các nhóm qua tài liệu cuối mỗi quý",
-        "Không có Product Owner, một kiến trúc sư trưởng giao việc cho cả 6 nhóm, lịch phát hành trùng nhau, họp hằng ngày toàn bộ mọi người",
-        "Mỗi nhóm có Product Owner và ScrumMaster riêng, mỗi nhóm cử kiến trúc sư sản phẩm, căn lịch phát hành trùng nhau, họp Scrum of Scrums hằng ngày"
+        "Mỗi nhóm có Product Owner và Product Backlog riêng; các nhóm ghép sản phẩm lại vào cuối dự án",
+        "Một hội đồng gồm 6 Product Owner bỏ phiếu về thứ tự; mỗi nhóm tự đặt Definition of Done riêng",
+        "Không có Product Owner; một kiến trúc sư trưởng giao việc cho cả 6 nhóm và duyệt kết quả hằng ngày",
+        "Một Product Owner, một Product Backlog và một Product Goal chung; các nhóm theo cùng một Definition of Done"
       ],
       "key": [
         3
       ],
-      "source": "Ch3. Agile SW Dev.pdf (Slide 63)",
-      "why": "Bốn đặc điểm ở slide 63: nhân bản vai trò, kiến trúc sư sản phẩm từ mỗi nhóm, căn lịch phát hành, Scrum of Scrums hằng ngày. Lưu ý: Scrum Guide 2020 nói khác, các nhóm cùng làm một sản phẩm thì dùng chung một Product Owner.",
+      "source": "2020-Scrum-Guide-US.pdf (Scrum Team; Definition of Done)",
+      "why": "Scrum Guide 2020: nhiều Scrum Team cùng một sản phẩm phải dùng chung Product Goal, Product Backlog và Product Owner, đồng thời cùng theo một Definition of Done. Tránh nhầm: slide 63 của Ch3 ghi mỗi nhóm có Product Owner riêng cho phần việc của mình.",
       "bloom": 6,
       "lo": "L.O.4.2"
     },
@@ -7696,7 +7696,7 @@ window.QUIZ_SUBJECTS["CO3065"] = {
         3
       ],
       "source": "2020-Scrum-Guide-US.pdf (Trang 6)",
-      "why": "Lưu ý khác biệt nguồn: slide Chương 3 về multi-team Scrum nói mỗi nhóm có một Product Owner cho phần việc của mình. Nếu câu hỏi nhắc \"theo Scrum Guide\" thì chọn dùng chung.",
+      "why": "Scrum Guide 2020: nếu Scrum Team quá lớn thì chia thành nhiều nhóm gắn kết, cùng tập trung vào một sản phẩm, nên dùng chung Product Goal, Product Backlog và Product Owner. Mỗi nhóm vẫn có Sprint Backlog riêng. Slide Ch3 ghi mỗi nhóm một Product Owner; ở đây chấm theo Scrum Guide.",
       "bloom": 2,
       "lo": "L.O.2.2"
     },
@@ -8177,7 +8177,7 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       "lo": "L.O.4.2"
     },
     {
-      "section": "12.1 Scrum theo hướng dẫn của Axon Active",
+      "section": "12.1 Nền tảng Scrum (Axon Active, chấm theo Scrum Guide 2020)",
       "q": "Theo bài hướng dẫn của Axon Active, Scrum phù hợp để tạo và quản lý sản phẩm (product) hơn là dự án (project). Lý do là gì?",
       "options": [
         "Sản phẩm liên tục tạo giá trị và phát triển lâu dài, còn dự án có thời gian và phạm vi giới hạn",
@@ -8194,41 +8194,41 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       "lo": "L.O.2.2"
     },
     {
-      "section": "12.1 Scrum theo hướng dẫn của Axon Active",
-      "q": "Bài của Axon Active mô tả khung Scrum gồm \"3 – 3 – 4\". Các con số này lần lượt chỉ điều gì?",
+      "section": "12.1 Nền tảng Scrum (Axon Active, chấm theo Scrum Guide 2020)",
+      "q": "Theo Scrum Guide 2020, Scrum gồm bao nhiêu trách nhiệm (accountabilities), tạo phẩm và sự kiện?",
       "options": [
-        "3 sự kiện, 3 vai trò, 4 tạo phẩm",
-        "3 trụ cột, 3 giá trị, 4 sự kiện",
-        "3 tạo phẩm, 3 trụ cột, 4 vai trò",
-        "3 vai trò, 3 tạo phẩm, 4 sự kiện"
+        "3 trách nhiệm, 3 tạo phẩm, 4 sự kiện",
+        "3 trách nhiệm, 5 tạo phẩm, 3 sự kiện",
+        "5 trách nhiệm, 3 tạo phẩm, 5 sự kiện",
+        "3 trách nhiệm, 3 tạo phẩm, 5 sự kiện"
       ],
       "key": [
         3
       ],
-      "source": "Axon Active – A Beginner's Guide to Agile Scrum",
-      "why": "3 vai trò: Product Owner, Scrum Master, Developers. 3 tạo phẩm: Product Backlog, Sprint Backlog, Increment. 4 sự kiện: Sprint Planning, Daily Scrum, Sprint Review, Sprint Retrospective. Tránh nhầm: Scrum Guide 2020 đếm 5 sự kiện vì tính cả Sprint, là sự kiện chứa bốn sự kiện kia.",
+      "source": "2020-Scrum-Guide-US.pdf (Inspection; Scrum Team; Scrum Events)",
+      "why": "3 trách nhiệm: Product Owner, Scrum Master, Developers. 3 tạo phẩm: Product Backlog, Sprint Backlog, Increment. 5 sự kiện: Sprint, Sprint Planning, Daily Scrum, Sprint Review, Sprint Retrospective. Tránh nhầm: con số 4 là do không đếm Sprint, sự kiện chứa bốn sự kiện kia.",
       "bloom": 1,
       "lo": "L.O.2.2"
     },
     {
-      "section": "12.1 Scrum theo hướng dẫn của Axon Active",
-      "q": "Theo Axon Active, Product Owner và Developers trả lời những câu hỏi nào khi lập kế hoạch?",
+      "section": "12.1 Nền tảng Scrum (Axon Active, chấm theo Scrum Guide 2020)",
+      "q": "Theo Scrum Guide 2020, ai quyết định nội dung các chủ đề Why, What, How trong Sprint Planning?",
       "options": [
-        "Product Owner trả lời \"When\"; Developers trả lời \"Why\" và \"What\" cần làm ngay",
-        "Product Owner trả lời \"How\"; Developers trả lời \"Why\" và \"Who\" sẽ làm",
-        "Product Owner trả lời \"Why\"; Developers trả lời \"How\" và \"What\" cần làm ngay",
-        "Product Owner trả lời \"Who\"; Developers trả lời \"When\" và \"Where\" cần làm"
+        "Why: Product Owner tự đặt Sprint Goal; What: Product Owner giao mục cho nhóm; How: Scrum Master hướng dẫn cách làm",
+        "Why: Scrum Master đặt Sprint Goal; What: các bên liên quan chọn mục; How: Developers và Product Owner cùng quyết định",
+        "Why: cả Scrum Team đặt Sprint Goal; What: Developers chọn mục qua thảo luận với Product Owner; How: Developers",
+        "Why: các bên liên quan đặt Sprint Goal; What: Scrum Master chọn mục theo năng lực; How: Product Owner"
       ],
       "key": [
         2
       ],
-      "source": "Axon Active – A Beginner's Guide to Agile Scrum",
-      "why": "Product Owner giữ tầm nhìn: vì sao cần sản phẩm và chức năng này (build the right things). Developers quyết định làm thế nào và làm gì lúc này (build the things right). Hai cụm tiếng Anh này rất dễ bị đảo khi ra đề.",
+      "source": "2020-Scrum-Guide-US.pdf (Sprint Planning)",
+      "why": "Why: Product Owner đề xuất cách tăng giá trị, sau đó cả Scrum Team cùng xác định Sprint Goal. What: Developers chọn các mục qua thảo luận với Product Owner. How: hoàn toàn do Developers quyết định. Tránh nhầm: bài của Axon Active nói gọn là \"Product Owner trả lời Why\", nhưng Product Owner chỉ đề xuất chứ không tự đặt Sprint Goal.",
       "bloom": 2,
       "lo": "L.O.2.2"
     },
     {
-      "section": "12.1 Scrum theo hướng dẫn của Axon Active",
+      "section": "12.1 Nền tảng Scrum (Axon Active, chấm theo Scrum Guide 2020)",
       "q": "Nhóm viết mã sạch, kiểm thử đầy đủ, nhưng làm ra chức năng không ai dùng. Theo cách nói trong bài của Axon Active, nhóm đã sai ở đâu?",
       "options": [
         "Xây sai thứ và sai cách, vì nhóm viết quá nhiều kiểm thử",
@@ -8245,13 +8245,13 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       "lo": "L.O.2.2"
     },
     {
-      "section": "12.1 Scrum theo hướng dẫn của Axon Active",
+      "section": "12.1 Nền tảng Scrum (Axon Active, chấm theo Scrum Guide 2020)",
       "q": "Hiểu lầm phổ biến nào về Scrum Master được bài của Axon Active nêu ra?",
       "options": [
         "Scrum Master là trưởng nhóm hoặc quản lý dự án",
         "Scrum Master là người hỗ trợ Product Owner và tổ chức",
         "Scrum Master là người gỡ bỏ trở ngại cho nhóm",
-        "Scrum Master là người huấn luyện nhóm tự tổ chức"
+        "Scrum Master là người huấn luyện nhóm tự quản và đa năng"
       ],
       "key": [
         0
@@ -8262,7 +8262,7 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       "lo": "L.O.2.2"
     },
     {
-      "section": "12.1 Scrum theo hướng dẫn của Axon Active",
+      "section": "12.1 Nền tảng Scrum (Axon Active, chấm theo Scrum Guide 2020)",
       "q": "Scrum Master bận họp nên không dự Daily Scrum hôm nay. Theo bài của Axon Active, điều này có được không?",
       "options": [
         "Được, nhưng Developers phải hủy buổi họp và gửi báo cáo bằng email thay thế",
@@ -8279,24 +8279,24 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       "lo": "L.O.2.2"
     },
     {
-      "section": "12.1 Scrum theo hướng dẫn của Axon Active",
-      "q": "Với Sprint 4 tuần, thời lượng tối đa theo bài của Axon Active cho Planning, Review, Retrospective là?",
+      "section": "12.1 Nền tảng Scrum (Axon Active, chấm theo Scrum Guide 2020)",
+      "q": "Theo Scrum Guide 2020, các giới hạn 8 giờ, 4 giờ, 3 giờ lần lượt áp dụng cho những sự kiện nào của Sprint một tháng?",
       "options": [
-        "8 giờ, 3 giờ, 4 giờ",
-        "3 giờ, 4 giờ, 8 giờ",
-        "4 giờ, 8 giờ, 3 giờ",
-        "8 giờ, 4 giờ, 3 giờ"
+        "Sprint Review, Sprint Planning, Sprint Retrospective",
+        "Sprint Planning, Sprint Retrospective, Sprint Review",
+        "Sprint Retrospective, Sprint Review, Sprint Planning",
+        "Sprint Planning, Sprint Review, Sprint Retrospective"
       ],
       "key": [
         3
       ],
-      "source": "Axon Active – A Beginner's Guide to Agile Scrum",
+      "source": "2020-Scrum-Guide-US.pdf (Scrum Events)",
       "why": "Mẹo nhớ theo thứ tự diễn ra, thời lượng giảm dần: 8 – 4 – 3. Sprint ngắn hơn thì các sự kiện thường ngắn hơn. Daily Scrum luôn tối đa 15 phút.",
       "bloom": 1,
       "lo": "L.O.2.2"
     },
     {
-      "section": "12.1 Scrum theo hướng dẫn của Axon Active",
+      "section": "12.1 Nền tảng Scrum (Axon Active, chấm theo Scrum Guide 2020)",
       "q": "Bảng Scrum (Scrum board) giúp nhóm điều gì theo bài của Axon Active?",
       "options": [
         "Cho phép mỗi người mở càng nhiều việc càng tốt",
@@ -8313,7 +8313,7 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       "lo": "L.O.2.2"
     },
     {
-      "section": "12.1 Scrum theo hướng dẫn của Axon Active",
+      "section": "12.1 Nền tảng Scrum (Axon Active, chấm theo Scrum Guide 2020)",
       "q": "Bài của Axon Active nhắc một nghiên cứu: chỉ khoảng 7% chức năng luôn được dùng, khoảng 45% không bao giờ được dùng. Số liệu này ủng hộ cách làm nào nhất?",
       "options": [
         "Xây đủ mọi chức năng ngay từ đầu để người dùng có nhiều lựa chọn hơn",
@@ -8330,24 +8330,24 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       "lo": "L.O.4.2"
     },
     {
-      "section": "12.1 Scrum theo hướng dẫn của Axon Active",
-      "q": "Bài của Axon Active dùng từ \"self-organizing\" (tự tổ chức), Scrum Guide 2020 dùng \"self-managing\" (tự quản). Khác biệt chính là gì?",
+      "section": "12.1 Nền tảng Scrum (Axon Active, chấm theo Scrum Guide 2020)",
+      "q": "Scrum Guide 2020 gọi Scrum Team là \"self-managing\" (tự quản). Điều này có nghĩa là gì?",
       "options": [
-        "Tự quản hẹp hơn: nhóm chỉ được quyết định giờ làm việc của mình",
-        "Tự quản nghĩa là nhóm không còn cần Product Owner và Sprint Goal",
-        "Tự quản rộng hơn: nhóm quyết định ai làm, làm thế nào và làm gì",
-        "Tự quản nghĩa là Scrum Master phân công việc cho từng Developer"
+        "Nhóm chỉ được tự chọn giờ làm việc, còn công việc do Scrum Master giao",
+        "Nhóm không cần Product Owner và Sprint Goal vì tự chọn mọi việc",
+        "Nhóm tự quyết định trong nội bộ ai làm gì, khi nào và làm thế nào",
+        "Nhóm không cần gặp các bên liên quan cho đến khi sản phẩm hoàn thành"
       ],
       "key": [
         2
       ],
-      "source": "Axon Active – A Beginner's Guide to Agile Scrum; Scrum Guide 2020",
-      "why": "Bản 2017 nói nhóm phát triển tự tổ chức: chọn ai và làm thế nào. Bản 2020 nói cả Scrum Team tự quản: chọn ai, làm thế nào và làm gì. Bài của Axon Active dẫn bản 2017, nên đề hỏi \"theo Scrum Guide 2020\" thì chọn \"self-managing\".",
+      "source": "2020-Scrum-Guide-US.pdf (Scrum Team)",
+      "why": "\"They internally decide who does what, when, and how.\" Tránh nhầm: bài của Axon Active và slide Ch3 dùng từ \"self-organizing\" (tự tổ chức) theo bản cũ; Scrum Guide 2020 dùng \"self-managing\". Tự quản không có nghĩa là bỏ Product Owner hay Sprint Goal.",
       "bloom": 4,
       "lo": "L.O.2.2"
     },
     {
-      "section": "12.1 Scrum theo hướng dẫn của Axon Active",
+      "section": "12.1 Nền tảng Scrum (Axon Active, chấm theo Scrum Guide 2020)",
       "q": "Theo Axon Active, ba yếu tố minh bạch, kiểm tra, thích nghi liên quan với nhau thế nào?",
       "options": [
         "Phải minh bạch thì kiểm tra mới đúng; kiểm tra thấy lệch thì phải thích nghi sớm",
