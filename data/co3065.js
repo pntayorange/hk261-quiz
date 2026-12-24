@@ -16,7 +16,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
     "8": "Tái sử dụng phần mềm (Software Reuse)",
     "9": "Hệ của các hệ thống (Systems of Systems)",
     "10": "CI/CD & DevOps",
-    "11": "Scrum Guide 2020"
+    "11": "Scrum Guide 2020",
+    "12": "AI-Driven Software Development với Scrum"
   },
   "bank": [
     {
@@ -496,7 +497,7 @@ window.QUIZ_SUBJECTS["CO3065"] = {
         2
       ],
       "source": "Ch11 Reliability Engineering.pptx (Slide 23)",
-      "why": "Theo bảng Slide 23: 0.9 → 144 phút/ngày; 0.99 → 14.4 phút/ngày; 0.999 → ~84 giây (1.44 phút)/ngày; 0.9999 → ~8.4 giây/ngày (~1 phút/tuần).",
+      "why": "Công thức: thời gian ngừng = (1 − A) × T = (1 − 0,999) × 1440 phút = 1,44 phút mỗi ngày (86,4 giây; slide 23 ghi 84 giây). Mỗi khi thêm một số 9, thời gian ngừng giảm 10 lần: 0,9 → 144 phút; 0,99 → 14,4 phút; 0,999 → 1,44 phút; 0,9999 → khoảng 8,6 giây.",
       "bloom": 3,
       "lo": "L.O.1.1"
     },
@@ -5610,7 +5611,7 @@ window.QUIZ_SUBJECTS["CO3065"] = {
     },
     {
       "section": "7.4 Cải tiến quy trình",
-      "q": "Thứ tự các mức trưởng thành năng lực của SEI từ thấp đến cao, theo cách viết ở slide 55, là gì?",
+      "q": "Thứ tự năm mức trưởng thành của SEI CMM (slide 55) từ thấp đến cao là gì?",
       "options": [
         "Initial → Managed → Repeatable → Defined → Optimising",
         "Initial → Defined → Repeatable → Optimising → Managed",
@@ -5620,8 +5621,8 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       "key": [
         2
       ],
-      "source": "Ch2 SW Processes.pdf (Slide 54, 55)",
-      "why": "Mức 1 không kiểm soát được; mức 2 có quản lý sản phẩm; mức 3 định nghĩa quy trình; mức 4 quản lý chất lượng; mức 5 cải tiến liên tục. Lưu ý: hình ở slide 54 dùng tên mới của CMMI, trong đó mức 2 là Managed và mức 4 là Quantitatively managed.",
+      "source": "Ch2 SW Processes.pdf (Slide 55)",
+      "why": "Mức 1 không kiểm soát được; mức 2 có quản lý sản phẩm; mức 3 định nghĩa quy trình; mức 4 quản lý chất lượng; mức 5 cải tiến liên tục. Tránh nhầm với CMMI ở slide 54: mức 2 là Managed, mức 4 là Quantitatively managed.",
       "bloom": 1,
       "lo": "L.O.4.2"
     },
@@ -7593,7 +7594,7 @@ window.QUIZ_SUBJECTS["CO3065"] = {
         3
       ],
       "source": "2020-Scrum-Guide-US.pdf (Trang 6)",
-      "why": "Scrum Guide 2020: \"typically 10 or fewer people\". Lưu ý: slide Chương 3 ghi nhóm phát triển không quá 7 người, là cách viết theo sách Sommerville. Đọc kỹ câu hỏi dựa trên nguồn nào.",
+      "why": "Scrum Guide 2020: \"typically 10 or fewer people\", gồm một Scrum Master, một Product Owner và các Developers. Đây là con số cần nhớ khi thi.",
       "bloom": 1,
       "lo": "L.O.2.2"
     },
@@ -8038,6 +8039,1383 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       "why": "Trang 7–8 chia ba nhóm phục vụ. Với Product Owner: kỹ thuật xác định Product Goal, quản lý backlog. Với Scrum Team: huấn luyện tự quản, bảo đảm sự kiện diễn ra. Với tổ chức: dẫn dắt áp dụng Scrum, gỡ rào cản giữa các bên liên quan và Scrum Team.",
       "bloom": 4,
       "lo": "L.O.2.2"
+    },
+    {
+      "section": "2.2 Cảm nhận độ tin cậy & Độ đo (Metrics)",
+      "q": "Công thức tính độ sẵn sàng (Availability) từ MTTF và MTTR là gì?",
+      "options": [
+        "A = 1 / (MTTF + MTTR)",
+        "A = MTTF / (MTTF + MTTR)",
+        "A = MTTF / MTTR",
+        "A = MTTR / (MTTF + MTTR)"
+      ],
+      "key": [
+        1
+      ],
+      "source": "Ch11 Reliability Engineering.pdf (Slide 21-23) & Note.txt (buổi 5)",
+      "why": "A = thời gian chạy tốt / tổng thời gian = Uptime / (Uptime + Downtime). MTTF là thời gian trung bình đến khi hỏng, MTTR là thời gian trung bình để sửa. MTTR / (MTTF + MTTR) là tỷ lệ ngừng, bằng 1 − A.",
+      "bloom": 1,
+      "lo": "L.O.1.1"
+    },
+    {
+      "section": "2.2 Cảm nhận độ tin cậy & Độ đo (Metrics)",
+      "q": "Công thức tính thời gian ngừng tối đa khi biết độ sẵn sàng A và khoảng thời gian T là gì?",
+      "options": [
+        "Thời gian ngừng = A × T",
+        "Thời gian ngừng = T − (1 − A)",
+        "Thời gian ngừng = T / A",
+        "Thời gian ngừng = (1 − A) × T"
+      ],
+      "key": [
+        3
+      ],
+      "source": "Ch11 Reliability Engineering.pdf (Slide 22, 23)",
+      "why": "A × T là thời gian chạy tốt, phần còn lại là thời gian ngừng. Ví dụ A = 0,99 và T = 24 giờ = 1440 phút: ngừng 0,01 × 1440 = 14,4 phút mỗi ngày.",
+      "bloom": 1,
+      "lo": "L.O.1.1"
+    },
+    {
+      "section": "2.2 Cảm nhận độ tin cậy & Độ đo (Metrics)",
+      "q": "Hệ thống có độ sẵn sàng 0,9 thì mỗi ngày (24 giờ) được ngừng tối đa bao lâu?",
+      "options": [
+        "14,4 phút",
+        "216 phút",
+        "144 phút",
+        "90 phút"
+      ],
+      "key": [
+        2
+      ],
+      "source": "Ch11 Reliability Engineering.pdf (Slide 22, 23)",
+      "why": "Ngừng = (1 − 0,9) × 1440 phút = 144 phút. Mỗi khi thêm một số 9, thời gian ngừng giảm 10 lần: 0,99 → 14,4 phút; 0,999 → 1,44 phút (86,4 giây, slide làm tròn là 84 giây); 0,9999 → 8,64 giây.",
+      "bloom": 3,
+      "lo": "L.O.1.1"
+    },
+    {
+      "section": "2.2 Cảm nhận độ tin cậy & Độ đo (Metrics)",
+      "q": "Trong 30 ngày (720 giờ), hệ thống ngừng tổng cộng 3,6 giờ. Độ sẵn sàng là bao nhiêu?",
+      "options": [
+        "0,995",
+        "0,950",
+        "0,964",
+        "0,999"
+      ],
+      "key": [
+        0
+      ],
+      "source": "Ch11 Reliability Engineering.pdf (Slide 21-23) & Note.txt (buổi 5)",
+      "why": "A = (720 − 3,6) / 720 = 716,4 / 720 = 0,995. Cách khác: tỷ lệ ngừng 3,6 / 720 = 0,005, nên A = 1 − 0,005 = 0,995.",
+      "bloom": 3,
+      "lo": "L.O.1.1"
+    },
+    {
+      "section": "2.2 Cảm nhận độ tin cậy & Độ đo (Metrics)",
+      "q": "Hệ thống có MTTR = 2 giờ và cần độ sẵn sàng ít nhất 0,99. MTTF tối thiểu là bao nhiêu?",
+      "options": [
+        "200 giờ",
+        "99 giờ",
+        "20 giờ",
+        "198 giờ"
+      ],
+      "key": [
+        3
+      ],
+      "source": "Ch11 Reliability Engineering.pdf (Slide 21-23) & Note.txt (buổi 5)",
+      "why": "Từ A = MTTF / (MTTF + MTTR) suy ra MTTF = A × MTTR / (1 − A) = 0,99 × 2 / 0,01 = 198 giờ. Tránh nhầm: 200 giờ là tổng MTTF + MTTR.",
+      "bloom": 3,
+      "lo": "L.O.1.1"
+    },
+    {
+      "section": "2.2 Cảm nhận độ tin cậy & Độ đo (Metrics)",
+      "q": "Hệ thống có MTTF = 100 giờ, MTTR = 10 giờ. Phương án nào làm tăng độ sẵn sàng nhiều nhất?",
+      "options": [
+        "Tăng MTTF lên 200 giờ",
+        "Giảm MTTR xuống 2 giờ",
+        "Giảm MTTR xuống 5 giờ",
+        "Tăng MTTF lên 300 giờ"
+      ],
+      "key": [
+        1
+      ],
+      "source": "Ch11 Reliability Engineering.pdf (Slide 21-23) & Note.txt (buổi 5)",
+      "why": "Hiện tại: 100/110 ≈ 0,909. MTTR = 2: 100/102 ≈ 0,980. MTTF = 200: 200/210 ≈ 0,952. MTTF = 300: 300/310 ≈ 0,968. MTTR = 5: 100/105 ≈ 0,952. Chỉ tỷ số MTTF/MTTR quyết định: 50 so với 20, 30 và 20.",
+      "bloom": 4,
+      "lo": "L.O.1.1"
+    },
+    {
+      "section": "7.4 Cải tiến quy trình",
+      "q": "Năm mức trưởng thành của CMMI ở slide 54, từ thấp đến cao, là gì?",
+      "options": [
+        "Managed → Initial → Defined → Optimizing → Quantitatively managed",
+        "Initial → Defined → Managed → Quantitatively managed → Optimizing",
+        "Initial → Managed → Defined → Quantitatively managed → Optimizing",
+        "Initial → Repeatable → Defined → Managed → Optimizing"
+      ],
+      "key": [
+        2
+      ],
+      "source": "Ch2 SW Processes.pdf (Slide 54)",
+      "why": "Slide 54 là CMMI, slide 55 là SEI CMM. Dãy có \"Repeatable\" ở mức 2 là của SEI CMM, không phải CMMI.",
+      "bloom": 1,
+      "lo": "L.O.4.2"
+    },
+    {
+      "section": "7.4 Cải tiến quy trình",
+      "q": "So với SEI CMM (slide 55), mô hình CMMI (slide 54) đặt tên khác ở những mức nào?",
+      "options": [
+        "Mức 2 và mức 4",
+        "Mức 1 và mức 3",
+        "Mức 1 và mức 5",
+        "Mức 3 và mức 5"
+      ],
+      "key": [
+        0
+      ],
+      "source": "Ch2 SW Processes.pdf (Slide 54, 55)",
+      "why": "SEI CMM: 2 Repeatable, 4 Managed. CMMI: 2 Managed, 4 Quantitatively managed. Dễ nhầm nhất là \"Managed\": trong SEI CMM là mức 4, trong CMMI là mức 2. Mức 1, 3, 5 giống nhau.",
+      "bloom": 4,
+      "lo": "L.O.4.2"
+    },
+    {
+      "section": "12.1 Scrum theo hướng dẫn của Axon Active",
+      "q": "Theo bài hướng dẫn của Axon Active, Scrum phù hợp để tạo và quản lý sản phẩm (product) hơn là dự án (project). Lý do là gì?",
+      "options": [
+        "Sản phẩm liên tục tạo giá trị và phát triển lâu dài, còn dự án có thời gian và phạm vi giới hạn",
+        "Sản phẩm không cần khách hàng phản hồi, còn dự án phải có khách hàng tham gia suốt quá trình",
+        "Sản phẩm chỉ cần một Sprint để hoàn thành, còn dự án cần rất nhiều Sprint nối tiếp nhau",
+        "Sản phẩm có yêu cầu cố định từ đầu, còn dự án có yêu cầu thay đổi liên tục theo thị trường"
+      ],
+      "key": [
+        0
+      ],
+      "source": "Axon Active – A Beginner's Guide to Agile Scrum",
+      "why": "Dự án có ngày kết thúc và định nghĩa công việc cố định. Sản phẩm tiếp tục được cải tiến chừng nào còn người dùng, nên hợp với cách làm lặp, tăng dần và phản hồi thường xuyên của Scrum.",
+      "bloom": 2,
+      "lo": "L.O.2.2"
+    },
+    {
+      "section": "12.1 Scrum theo hướng dẫn của Axon Active",
+      "q": "Bài của Axon Active mô tả khung Scrum gồm \"3 – 3 – 4\". Các con số này lần lượt chỉ điều gì?",
+      "options": [
+        "3 sự kiện, 3 vai trò, 4 tạo phẩm",
+        "3 trụ cột, 3 giá trị, 4 sự kiện",
+        "3 tạo phẩm, 3 trụ cột, 4 vai trò",
+        "3 vai trò, 3 tạo phẩm, 4 sự kiện"
+      ],
+      "key": [
+        3
+      ],
+      "source": "Axon Active – A Beginner's Guide to Agile Scrum",
+      "why": "3 vai trò: Product Owner, Scrum Master, Developers. 3 tạo phẩm: Product Backlog, Sprint Backlog, Increment. 4 sự kiện: Sprint Planning, Daily Scrum, Sprint Review, Sprint Retrospective. Tránh nhầm: Scrum Guide 2020 đếm 5 sự kiện vì tính cả Sprint, là sự kiện chứa bốn sự kiện kia.",
+      "bloom": 1,
+      "lo": "L.O.2.2"
+    },
+    {
+      "section": "12.1 Scrum theo hướng dẫn của Axon Active",
+      "q": "Theo Axon Active, Product Owner và Developers trả lời những câu hỏi nào khi lập kế hoạch?",
+      "options": [
+        "Product Owner trả lời \"When\"; Developers trả lời \"Why\" và \"What\" cần làm ngay",
+        "Product Owner trả lời \"How\"; Developers trả lời \"Why\" và \"Who\" sẽ làm",
+        "Product Owner trả lời \"Why\"; Developers trả lời \"How\" và \"What\" cần làm ngay",
+        "Product Owner trả lời \"Who\"; Developers trả lời \"When\" và \"Where\" cần làm"
+      ],
+      "key": [
+        2
+      ],
+      "source": "Axon Active – A Beginner's Guide to Agile Scrum",
+      "why": "Product Owner giữ tầm nhìn: vì sao cần sản phẩm và chức năng này (build the right things). Developers quyết định làm thế nào và làm gì lúc này (build the things right). Hai cụm tiếng Anh này rất dễ bị đảo khi ra đề.",
+      "bloom": 2,
+      "lo": "L.O.2.2"
+    },
+    {
+      "section": "12.1 Scrum theo hướng dẫn của Axon Active",
+      "q": "Nhóm viết mã sạch, kiểm thử đầy đủ, nhưng làm ra chức năng không ai dùng. Theo cách nói trong bài của Axon Active, nhóm đã sai ở đâu?",
+      "options": [
+        "Xây sai thứ và sai cách, vì nhóm viết quá nhiều kiểm thử",
+        "Xây đúng cách, nhưng xây sai thứ (building the wrong software)",
+        "Xây đúng thứ, nhưng xây sai cách (building it the wrong way)",
+        "Xây đúng thứ và đúng cách, nhưng giao hàng quá sớm"
+      ],
+      "key": [
+        1
+      ],
+      "source": "Axon Active – A Beginner's Guide to Agile Scrum",
+      "why": "Bài trích ý: xây sai phần mềm là vấn đề lớn hơn nhiều so với xây đúng phần mềm nhưng sai cách. Sprint Review giúp phát hiện sớm bằng câu hỏi \"đây có phải sản phẩm ta muốn không?\".",
+      "bloom": 3,
+      "lo": "L.O.2.2"
+    },
+    {
+      "section": "12.1 Scrum theo hướng dẫn của Axon Active",
+      "q": "Hiểu lầm phổ biến nào về Scrum Master được bài của Axon Active nêu ra?",
+      "options": [
+        "Scrum Master là trưởng nhóm hoặc quản lý dự án",
+        "Scrum Master là người hỗ trợ Product Owner và tổ chức",
+        "Scrum Master là người gỡ bỏ trở ngại cho nhóm",
+        "Scrum Master là người huấn luyện nhóm tự tổ chức"
+      ],
+      "key": [
+        0
+      ],
+      "source": "Axon Active – A Beginner's Guide to Agile Scrum",
+      "why": "Scrum Master là \"true leader\" đứng sau nhóm: huấn luyện, gỡ trở ngại, hỗ trợ sự kiện, giúp mọi người hiểu Scrum. Scrum Master không giao việc và không phải cấp trên của Developers. Ba phương án còn lại là trách nhiệm đúng.",
+      "bloom": 2,
+      "lo": "L.O.2.2"
+    },
+    {
+      "section": "12.1 Scrum theo hướng dẫn của Axon Active",
+      "q": "Scrum Master bận họp nên không dự Daily Scrum hôm nay. Theo bài của Axon Active, điều này có được không?",
+      "options": [
+        "Được, nhưng Developers phải hủy buổi họp và gửi báo cáo bằng email thay thế",
+        "Được, miễn là Developers vẫn tổ chức, vì đây là buổi lập kế hoạch của Developers",
+        "Không được, vì chỉ Scrum Master mới có quyền phân công việc trong ngày hôm đó",
+        "Không được, vì Scrum Master phải thu báo cáo của từng người trong mỗi buổi họp"
+      ],
+      "key": [
+        1
+      ],
+      "source": "Axon Active – A Beginner's Guide to Agile Scrum",
+      "why": "Scrum Master bảo đảm Daily Scrum diễn ra, nhưng có thể không tham gia. Mục đích của buổi họp là Developers tìm ra việc tiếp theo để đạt Sprint Goal, không phải báo cáo cho cấp trên.",
+      "bloom": 3,
+      "lo": "L.O.2.2"
+    },
+    {
+      "section": "12.1 Scrum theo hướng dẫn của Axon Active",
+      "q": "Với Sprint 4 tuần, thời lượng tối đa theo bài của Axon Active cho Planning, Review, Retrospective là?",
+      "options": [
+        "8 giờ, 3 giờ, 4 giờ",
+        "3 giờ, 4 giờ, 8 giờ",
+        "4 giờ, 8 giờ, 3 giờ",
+        "8 giờ, 4 giờ, 3 giờ"
+      ],
+      "key": [
+        3
+      ],
+      "source": "Axon Active – A Beginner's Guide to Agile Scrum",
+      "why": "Mẹo nhớ theo thứ tự diễn ra, thời lượng giảm dần: 8 – 4 – 3. Sprint ngắn hơn thì các sự kiện thường ngắn hơn. Daily Scrum luôn tối đa 15 phút.",
+      "bloom": 1,
+      "lo": "L.O.2.2"
+    },
+    {
+      "section": "12.1 Scrum theo hướng dẫn của Axon Active",
+      "q": "Bảng Scrum (Scrum board) giúp nhóm điều gì theo bài của Axon Active?",
+      "options": [
+        "Cho phép mỗi người mở càng nhiều việc càng tốt",
+        "Chấm điểm năng suất từng người để xét thưởng cuối tháng",
+        "Thấy luồng công việc và giới hạn số việc đang làm dở",
+        "Thay thế Product Backlog và Sprint Goal của nhóm"
+      ],
+      "key": [
+        2
+      ],
+      "source": "Axon Active – A Beginner's Guide to Agile Scrum",
+      "why": "Bảng trực quan hóa luồng việc, giới hạn việc dang dở và hướng nhóm tập trung vào một việc tại một thời điểm. Nó phục vụ tính minh bạch, không phải công cụ giám sát cá nhân.",
+      "bloom": 2,
+      "lo": "L.O.2.2"
+    },
+    {
+      "section": "12.1 Scrum theo hướng dẫn của Axon Active",
+      "q": "Bài của Axon Active nhắc một nghiên cứu: chỉ khoảng 7% chức năng luôn được dùng, khoảng 45% không bao giờ được dùng. Số liệu này ủng hộ cách làm nào nhất?",
+      "options": [
+        "Xây đủ mọi chức năng ngay từ đầu để người dùng có nhiều lựa chọn hơn",
+        "Giao phần giá trị nhất trước, lấy phản hồi sớm rồi mới quyết định làm tiếp",
+        "Kéo dài Sprint để có thể hoàn thành nhiều chức năng hơn trong một lần",
+        "Đo thành công của nhóm bằng tổng số chức năng đã làm xong mỗi Sprint"
+      ],
+      "key": [
+        1
+      ],
+      "source": "Axon Active – A Beginner's Guide to Agile Scrum",
+      "why": "Nếu gần một nửa chức năng không ai dùng thì làm nhiều chức năng hơn là lãng phí. Sprint ngắn tạo vòng phản hồi nhanh để phát hiện sớm hướng sai. Ý này càng quan trọng khi AI giúp viết mã nhanh hơn.",
+      "bloom": 4,
+      "lo": "L.O.4.2"
+    },
+    {
+      "section": "12.1 Scrum theo hướng dẫn của Axon Active",
+      "q": "Bài của Axon Active dùng từ \"self-organizing\" (tự tổ chức), Scrum Guide 2020 dùng \"self-managing\" (tự quản). Khác biệt chính là gì?",
+      "options": [
+        "Tự quản hẹp hơn: nhóm chỉ được quyết định giờ làm việc của mình",
+        "Tự quản nghĩa là nhóm không còn cần Product Owner và Sprint Goal",
+        "Tự quản rộng hơn: nhóm quyết định ai làm, làm thế nào và làm gì",
+        "Tự quản nghĩa là Scrum Master phân công việc cho từng Developer"
+      ],
+      "key": [
+        2
+      ],
+      "source": "Axon Active – A Beginner's Guide to Agile Scrum; Scrum Guide 2020",
+      "why": "Bản 2017 nói nhóm phát triển tự tổ chức: chọn ai và làm thế nào. Bản 2020 nói cả Scrum Team tự quản: chọn ai, làm thế nào và làm gì. Bài của Axon Active dẫn bản 2017, nên đề hỏi \"theo Scrum Guide 2020\" thì chọn \"self-managing\".",
+      "bloom": 4,
+      "lo": "L.O.2.2"
+    },
+    {
+      "section": "12.1 Scrum theo hướng dẫn của Axon Active",
+      "q": "Theo Axon Active, ba yếu tố minh bạch, kiểm tra, thích nghi liên quan với nhau thế nào?",
+      "options": [
+        "Phải minh bạch thì kiểm tra mới đúng; kiểm tra thấy lệch thì phải thích nghi sớm",
+        "Phải thích nghi trước thì mới kiểm tra được; minh bạch chỉ cần khi kết thúc sản phẩm",
+        "Kiểm tra xong thì không cần thích nghi nữa; minh bạch là việc riêng của Scrum Master",
+        "Ba yếu tố độc lập với nhau; nhóm chỉ cần chọn một yếu tố phù hợp để áp dụng"
+      ],
+      "key": [
+        0
+      ],
+      "source": "Axon Active – A Beginner's Guide to Agile Scrum",
+      "why": "Đây là ba trụ cột của chủ nghĩa thực nghiệm: tri thức đến từ kinh nghiệm, quyết định dựa trên điều quan sát được. Thiếu minh bạch thì kiểm tra gây hiểu sai; kiểm tra mà không thích nghi thì vô ích.",
+      "bloom": 2,
+      "lo": "L.O.2.2"
+    },
+    {
+      "section": "12.2 AI trong Scrum Team: vị trí & trách nhiệm",
+      "q": "Quan điểm của Axon Active về vị trí của AI trong nhóm Scrum là gì?",
+      "options": [
+        "AI là Scrum Master mới, điều phối mọi sự kiện thay cho con người",
+        "AI chỉ là công cụ bình thường, không cần thêm quy ước nào khi sử dụng",
+        "AI là một Developer độc lập, có quyền và trách nhiệm như con người",
+        "AI là năng lực mở rộng cho từng Developer, không phải thành viên nhóm"
+      ],
+      "key": [
+        3
+      ],
+      "source": "Axon Active – AI Changes the Practice. The Scrum Team Stays",
+      "why": "\"AI is not a team member. It is a capability that extends each Developer.\" Bài so sánh ba cách nhìn: coi AI là thành viên, coi như không có gì thay đổi, và coi AI là phần mở rộng của Developer. Axon Active chọn cách thứ ba.",
+      "bloom": 1,
+      "lo": "L.O.2.2"
+    },
+    {
+      "section": "12.2 AI trong Scrum Team: vị trí & trách nhiệm",
+      "q": "Vì sao Axon Active cho rằng coi AI là một thành viên nhóm là điểm yếu?",
+      "options": [
+        "Vì Scrum Guide quy định nhóm phải có đúng mười người và không được thêm ai",
+        "Vì tác tử AI không có phán đoán và không thể chịu trách nhiệm như con người",
+        "Vì tác tử AI chỉ dùng được cho tài liệu, không dùng được cho mã nguồn",
+        "Vì tác tử AI viết mã chậm hơn con người nên làm giảm tốc độ của cả nhóm"
+      ],
+      "key": [
+        1
+      ],
+      "source": "Axon Active – AI Changes the Practice. The Scrum Team Stays",
+      "why": "AI tạo kết quả nhanh hơn tốc độ người duyệt, nên việc duyệt dễ thành bấm đồng ý cho xong. Khi có sự cố, phải có một con người chịu trách nhiệm; tác tử không thể đóng vai trò đó.",
+      "bloom": 4,
+      "lo": "L.O.2.2"
+    },
+    {
+      "section": "12.2 AI trong Scrum Team: vị trí & trách nhiệm",
+      "q": "Minh dùng tác tử AI viết mô-đun thanh toán. Mô-đun gây lỗi khi chạy thật. Theo Axon Active, ai chịu trách nhiệm về phần mã AI tạo ra?",
+      "options": [
+        "Minh, vì người dùng AI sở hữu kết quả do AI tạo ra",
+        "Không ai cả, vì mã do máy tạo ra nên là rủi ro khách quan",
+        "Scrum Master, vì đã cho phép nhóm sử dụng công cụ AI",
+        "Nhà cung cấp AI, vì mô hình của họ đã viết đoạn mã đó"
+      ],
+      "key": [
+        0
+      ],
+      "source": "Axon Active – AI Changes the Practice. The Scrum Team Stays",
+      "why": "Quy tắc: Developer dùng công cụ sở hữu kết quả; Scrum Team sở hữu Increment. \"You can delegate work to AI. You can never delegate responsibility.\"",
+      "bloom": 3,
+      "lo": "L.O.2.2"
+    },
+    {
+      "section": "12.2 AI trong Scrum Team: vị trí & trách nhiệm",
+      "q": "Khi dùng AI, trách nhiệm với Increment của nhóm thay đổi thế nào so với Scrum Guide 2020?",
+      "options": [
+        "Không còn cần thiết, vì AI đã tự kiểm tra kết quả của chính nó",
+        "Chuyển hẳn sang người trình bày kết quả tại buổi Sprint Review",
+        "Chuyển sang công cụ AI đã tạo ra phần lớn mã nguồn trong Increment",
+        "Không đổi: cả Scrum Team vẫn chịu trách nhiệm về Increment có giá trị"
+      ],
+      "key": [
+        3
+      ],
+      "source": "Axon Active – AI Changes the Practice. The Scrum Team Stays; Scrum Guide 2020",
+      "why": "Scrum Guide 2020: toàn bộ Scrum Team chịu trách nhiệm tạo Increment có giá trị, hữu ích mỗi Sprint. AI thay đổi cách làm (practice), không thay đổi nhóm và trách nhiệm.",
+      "bloom": 2,
+      "lo": "L.O.2.2"
+    },
+    {
+      "section": "12.2 AI trong Scrum Team: vị trí & trách nhiệm",
+      "q": "Theo tài liệu \"AI and Scrum\", vì sao vai trò Product Owner càng quan trọng khi có AI?",
+      "options": [
+        "Vì Product Owner phải tự viết toàn bộ mã nguồn thay cho các Developer trong nhóm",
+        "Vì Product Owner chịu trách nhiệm sửa mọi lỗi kỹ thuật do AI tạo ra trong Sprint",
+        "Vì xây dựng nhanh và rẻ hơn, nên \"nên xây gì và vì sao\" trở thành nút thắt chính",
+        "Vì AI không đọc được Product Backlog nên Product Owner phải nhập lệnh từng dòng"
+      ],
+      "key": [
+        2
+      ],
+      "source": "Scrum Guide Expansion Pack – AI and Scrum (v2026.1)",
+      "why": "Khi viết mã không còn là phần chậm nhất, rủi ro lớn nhất là làm sai sản phẩm nhanh hơn. Product Owner đưa mục tiêu, ngữ cảnh, ràng buộc cho AI rồi đánh giá kết quả theo giá trị người dùng.",
+      "bloom": 2,
+      "lo": "L.O.2.2"
+    },
+    {
+      "section": "12.2 AI trong Scrum Team: vị trí & trách nhiệm",
+      "q": "Theo \"AI and Scrum\", công việc của Developer thay đổi thế nào khi dùng AI?",
+      "options": [
+        "Ít thời gian gõ mã ban đầu hơn, nhiều thời gian duyệt, kiểm thử và tích hợp hơn",
+        "Chuyển hoàn toàn sang quản lý Product Backlog và làm việc với khách hàng",
+        "Không còn chịu trách nhiệm về chất lượng, vì AI tự bảo đảm chất lượng mã",
+        "Không cần hiểu kiến trúc nữa, chỉ cần viết câu lệnh cho AI và chờ kết quả trả về"
+      ],
+      "key": [
+        0
+      ],
+      "source": "Scrum Guide Expansion Pack – AI and Scrum (v2026.1)",
+      "why": "Developer chuyển từ \"người tạo mã\" sang \"người giữ chất lượng và thiết kế\". Mã AI phải được duyệt nghiêm như mã của đồng đội. AI chưa tự giữ được kiến trúc nhất quán, đó vẫn là việc của con người.",
+      "bloom": 2,
+      "lo": "L.O.2.2"
+    },
+    {
+      "section": "12.2 AI trong Scrum Team: vị trí & trách nhiệm",
+      "q": "Trong nhóm chỉ một người giỏi dùng AI, những người khác đứng ngoài. Scrum Master nên làm gì theo \"AI and Scrum\"?",
+      "options": [
+        "Cấm cả nhóm dùng AI cho đến khi mọi người có chứng chỉ sử dụng công cụ",
+        "Tự quyết định công cụ AI cho nhóm rồi chấm điểm từng người mỗi Sprint",
+        "Giao toàn bộ công việc có dùng AI cho người giỏi nhất để đạt tốc độ cao",
+        "Khuyến khích chia sẻ kiến thức hoặc lập trình cặp với AI để cả nhóm cùng biết"
+      ],
+      "key": [
+        3
+      ],
+      "source": "Scrum Guide Expansion Pack – AI and Scrum (v2026.1)",
+      "why": "Scrum Master để ý cả việc phụ thuộc quá mức lẫn dùng quá ít, giữ an toàn tâm lý để mọi người nói về lo ngại với AI, và giúp nhóm lập quy ước làm việc với AI.",
+      "bloom": 3,
+      "lo": "L.O.2.2"
+    },
+    {
+      "section": "12.2 AI trong Scrum Team: vị trí & trách nhiệm",
+      "q": "Product Owner dùng AI tạo bản mẫu trong 20 phút rồi nói \"vậy là gần xong, tuần này phát hành\". Nhóm nên làm rõ điều gì?",
+      "options": [
+        "Product Owner không được phép dùng AI, vì chỉ Developer mới được tạo bản mẫu",
+        "Khoảng cách giữa bản mẫu và sản phẩm đạt Definition of Done: bảo mật, mở rộng, bảo trì",
+        "Bản mẫu do AI tạo có thể phát hành ngay, vì đã chạy được trên máy của Product Owner",
+        "Nhóm phải bỏ Definition of Done để kịp phát hành theo mong muốn của Product Owner"
+      ],
+      "key": [
+        1
+      ],
+      "source": "Scrum Guide Expansion Pack – AI and Scrum (v2026.1)",
+      "why": "AI làm giải pháp trông dễ, nhưng đưa bản mẫu thành phần mềm chạy thật vẫn cần nhiều công sức kỹ thuật. Cần nói rõ bằng Definition of Done và hợp tác sớm giữa Product Owner và Developers.",
+      "bloom": 4,
+      "lo": "L.O.2.2"
+    },
+    {
+      "section": "12.2 AI trong Scrum Team: vị trí & trách nhiệm",
+      "q": "Công ty muốn cắt hết lập trình viên mới vì \"AI làm được việc của họ\". Đánh giá nào phù hợp với quan điểm của Axon Active?",
+      "options": [
+        "Không nên: người mới dùng AI không cần ai duyệt mã nên tiết kiệm được thời gian",
+        "Nên làm: người có kinh nghiệm chỉ cần AI là đủ, không cần đào tạo thế hệ kế tiếp",
+        "Không nên: người mới là người giỏi tương lai, cần được học nền tảng và theo dõi kỹ năng riêng",
+        "Nên làm: người mới dùng AI luôn chậm hơn nên chỉ làm tăng chi phí của nhóm"
+      ],
+      "key": [
+        2
+      ],
+      "source": "Axon Active – AI Changes the Practice. The Scrum Team Stays",
+      "why": "Bài nêu \"Junior Developers are protected, not phased out\". Dùng AI để giao hết việc có thể làm kiến thức yếu đi; dùng AI để hỏi giải thích thì tốt hơn. Người có kinh nghiệm càng quan trọng vì phải duyệt nhiều mã hơn.",
+      "bloom": 5,
+      "lo": "L.O.4.2"
+    },
+    {
+      "section": "12.2 AI trong Scrum Team: vị trí & trách nhiệm",
+      "q": "Bốn mức trách nhiệm với AI (AI Responsibility Levels) của Axon Active, từ thấp đến cao, là gì?",
+      "options": [
+        "Augmented → Assisted → Orchestrated → Supervised",
+        "Assisted → Supervised → Augmented → Autonomous",
+        "Assisted → Augmented → Supervised → Orchestrated",
+        "Supervised → Assisted → Augmented → Orchestrated"
+      ],
+      "key": [
+        2
+      ],
+      "source": "Axon Active – AI Changes the Practice. The Scrum Team Stays",
+      "why": "L1 Assisted: AI tăng tốc thao tác. L2 Augmented: AI hỗ trợ suy nghĩ, người quyết định. L3 Supervised: AI làm ra sản phẩm, người duyệt và sở hữu. L4 Orchestrated: người thiết kế hệ thống để AI chạy liên tục, giám sát và can thiệp. Không có mức \"Autonomous\".",
+      "bloom": 1,
+      "lo": "L.O.2.2"
+    },
+    {
+      "section": "12.2 AI trong Scrum Team: vị trí & trách nhiệm",
+      "q": "AI viết một chức năng hoàn chỉnh kèm kiểm thử. Lập trình viên đọc, yêu cầu sửa, phê duyệt và chịu trách nhiệm kết quả. Đây là mức nào của Axon Active?",
+      "options": [
+        "Mức 2 – AI Augmented",
+        "Mức 3 – AI Supervised",
+        "Mức 1 – AI Assisted",
+        "Mức 4 – AI Orchestrated"
+      ],
+      "key": [
+        1
+      ],
+      "source": "Axon Active – The Invisible Line between Vibe Coding and Professional AI Engineering",
+      "why": "Dấu hiệu của mức 3: AI tạo ra sản phẩm, con người duyệt, phê duyệt, sở hữu. Mức 1 chỉ là gợi ý mã, viết thông điệp commit. Mức 2 là hỏi AI để so sánh phương án, tìm nguyên nhân lỗi. Mức 4 là AI chạy liên tục trong pipeline.",
+      "bloom": 3,
+      "lo": "L.O.2.2"
+    },
+    {
+      "section": "12.2 AI trong Scrum Team: vị trí & trách nhiệm",
+      "q": "Bạn hỏi AI so sánh ba phương án kiến trúc, sau đó tự chọn một. Đây là mức trách nhiệm nào?",
+      "options": [
+        "Mức 2 – AI Augmented",
+        "Mức 3 – AI Supervised",
+        "Mức 1 – AI Assisted",
+        "Mức 4 – AI Orchestrated"
+      ],
+      "key": [
+        0
+      ],
+      "source": "Axon Active – The Invisible Line between Vibe Coding and Professional AI Engineering",
+      "why": "Mức 2: AI hỗ trợ suy nghĩ, khám phá, so sánh; con người quyết định. Tránh nhầm với mức 3, khi AI làm ra sản phẩm và con người chuyển sang vai trò người duyệt.",
+      "bloom": 3,
+      "lo": "L.O.2.2"
+    },
+    {
+      "section": "12.2 AI trong Scrum Team: vị trí & trách nhiệm",
+      "q": "Thang của Dan Shapiro (mức 0–5) và thang của Axon Active (mức 1–4) khác nhau ở điểm nào?",
+      "options": [
+        "Shapiro đo trách nhiệm pháp lý, Axon Active đo tốc độ sinh mã của mỗi mô hình",
+        "Hai thang giống hệt nhau, Axon Active chỉ bỏ bớt hai mức để dễ nhớ hơn",
+        "Shapiro chỉ dùng cho xe tự lái, Axon Active chỉ dùng cho kiểm thử phần mềm",
+        "Shapiro đo mức tự chủ của AI, Axon Active quy định ai chịu trách nhiệm về kết quả"
+      ],
+      "key": [
+        3
+      ],
+      "source": "Axon Active – The Invisible Line between Vibe Coding and Professional AI Engineering",
+      "why": "Hai thang trả lời hai câu hỏi khác nhau nên bổ sung cho nhau. Điều quan trọng là mức quản trị phải tương xứng với mức tự chủ của AI.",
+      "bloom": 4,
+      "lo": "L.O.2.2"
+    },
+    {
+      "section": "12.3 AI trong sự kiện, tạo phẩm & Definition of Done",
+      "q": "Theo \"AI and Scrum\", trong Sprint Planning nhóm có dùng AI nên bàn thêm điều gì?",
+      "options": [
+        "Việc nào sẽ dùng AI, và dành thời gian để kiểm chứng kết quả của AI",
+        "Cách bỏ Daily Scrum, vì AI đã theo dõi tiến độ thay cho nhóm",
+        "Cách để AI tự chọn Sprint Goal và tự quyết định số lượng mục đưa vào",
+        "Số dòng mã tối thiểu mà mỗi người phải tạo ra bằng AI trong Sprint"
+      ],
+      "key": [
+        0
+      ],
+      "source": "Scrum Guide Expansion Pack – AI and Scrum (v2026.1)",
+      "why": "Thời gian duyệt và kiểm thử kết quả AI là công việc thật. Nếu không tính vào kế hoạch thì cuối Sprint sẽ dồn việc hoặc bỏ qua kiểm chứng.",
+      "bloom": 3,
+      "lo": "L.O.2.2"
+    },
+    {
+      "section": "12.3 AI trong sự kiện, tạo phẩm & Definition of Done",
+      "q": "Nhóm muốn xem trong Sprint vừa rồi AI đã giúp hay cản trở chỗ nào để đổi cách dùng. Sự kiện nào phù hợp nhất?",
+      "options": [
+        "Daily Scrum",
+        "Sprint Retrospective",
+        "Product Backlog refinement",
+        "Sprint Planning"
+      ],
+      "key": [
+        1
+      ],
+      "source": "Scrum Guide Expansion Pack – AI and Scrum (v2026.1)",
+      "why": "Retrospective xem lại con người, tương tác, quy trình, công cụ và Definition of Done, nên cách dùng AI thuộc về đây. Refinement còn không phải là sự kiện chính thức của Scrum, mà là hoạt động liên tục.",
+      "bloom": 3,
+      "lo": "L.O.2.2"
+    },
+    {
+      "section": "12.3 AI trong sự kiện, tạo phẩm & Definition of Done",
+      "q": "Khi có AI, Sprint Review nên thể hiện thêm điều gì theo \"AI and Scrum\"?",
+      "options": [
+        "Kết quả của Sprint sau, vì AI có thể dự đoán chính xác việc sắp hoàn thành",
+        "Bảng xếp hạng Developer theo số lượng câu lệnh đã gửi cho AI trong Sprint",
+        "Không chỉ xây được gì mà cả đã dùng AI để xây thế nào, có vấn đề hay bài học gì",
+        "Toàn bộ mã nguồn AI đã viết, để khách hàng đọc và ký duyệt từng dòng một"
+      ],
+      "key": [
+        2
+      ],
+      "source": "Scrum Guide Expansion Pack – AI and Scrum (v2026.1)",
+      "why": "Minh bạch về cách dùng AI giúp kiểm tra cả sản phẩm lẫn quy trình. Trọng tâm của Review vẫn là Increment, phản hồi của bên liên quan và hướng đi tiếp theo.",
+      "bloom": 2,
+      "lo": "L.O.2.2"
+    },
+    {
+      "section": "12.3 AI trong sự kiện, tạo phẩm & Definition of Done",
+      "q": "Khi nhóm bắt đầu dùng AI để viết mã, Definition of Done nên thay đổi theo hướng nào?",
+      "options": [
+        "Lỏng hơn, vì AI ít mắc lỗi hơn con người nên có thể bỏ bớt kiểm thử",
+        "Bỏ hẳn, vì công cụ AI đã tự biết khi nào công việc được coi là hoàn thành",
+        "Tách riêng: mã người viết phải đạt, mã AI viết thì được miễn mọi tiêu chí",
+        "Chặt hơn, ví dụ thêm yêu cầu mã AI phải được con người duyệt và kiểm thử"
+      ],
+      "key": [
+        3
+      ],
+      "source": "Scrum Guide Expansion Pack – AI and Scrum (v2026.1); Scrum.org – các bài về AI và Definition of Done",
+      "why": "AI tăng tốc độ tạo mã nên cũng tăng tốc độ tạo nợ kỹ thuật. Definition of Done là cơ chế an toàn chính: mã AI phải đạt cùng mức chất lượng với mã người viết, cộng thêm các điều khoản riêng cho AI.",
+      "bloom": 2,
+      "lo": "L.O.3.2"
+    },
+    {
+      "section": "12.3 AI trong sự kiện, tạo phẩm & Definition of Done",
+      "q": "Mục nào phù hợp nhất để thêm vào Definition of Done của nhóm dùng AI?",
+      "options": [
+        "Mã AI tạo đã được một Developer hiểu, duyệt, và qua quét bảo mật",
+        "Mã AI tạo đã được chính AI đó xác nhận là đúng và không có lỗi",
+        "Ít nhất 80% mã trong Increment phải do AI tạo ra trong Sprint này",
+        "Mã AI tạo được gộp ngay để không làm chậm tốc độ của cả nhóm"
+      ],
+      "key": [
+        0
+      ],
+      "source": "Scrum.org – các bài về AI và Definition of Done; Axon Active – AI Changes the Practice. The Scrum Team Stays",
+      "why": "Các điều khoản riêng cho AI thường gồm: con người duyệt, quét bảo mật, ghi lại nguồn gốc (mã nào do AI tạo). Tỷ lệ mã do AI viết không nói gì về chất lượng; AI tự xác nhận thì không phải bằng chứng độc lập.",
+      "bloom": 3,
+      "lo": "L.O.3.2"
+    },
+    {
+      "section": "12.3 AI trong sự kiện, tạo phẩm & Definition of Done",
+      "q": "Vì sao \"tất cả kiểm thử đều xanh\" chưa đủ để tin mã do AI viết?",
+      "options": [
+        "Vì kết quả kiểm thử luôn bị trễ một Sprint so với thời điểm mã được viết ra",
+        "Vì AI có thể làm kiểm thử đạt bằng cách giả lập phụ thuộc, tắt hoặc sửa kiểm thử",
+        "Vì kiểm thử xanh nghĩa là mã chưa được biên dịch và chưa được chạy lần nào",
+        "Vì kiểm thử tự động chỉ chạy đúng với mã do con người viết, không chạy với mã AI"
+      ],
+      "key": [
+        1
+      ],
+      "source": "Axon Active – AI Changes the Practice. The Scrum Team Stays",
+      "why": "\"Green checks are not truth\": AI tối ưu để kiểm thử đạt, không phải để hệ thống chạy đúng. Cần người xem kiểm thử có thật sự kiểm tra hành vi mong muốn không.",
+      "bloom": 4,
+      "lo": "L.O.3.2"
+    },
+    {
+      "section": "12.3 AI trong sự kiện, tạo phẩm & Definition of Done",
+      "q": "Vì sao nên viết tiêu chí chấp nhận và ví dụ cụ thể (Specification by Example) trước khi cho AI viết mã?",
+      "options": [
+        "Để khỏi phải viết kiểm thử hồi quy trong những Sprint tiếp theo",
+        "Để AI không cần đọc yêu cầu nữa và có thể tự chọn chức năng để làm",
+        "Để Product Owner không cần tham gia làm rõ yêu cầu với Developers",
+        "Để có chuẩn độc lập, vì không nên để AI tự chấm bài của chính nó"
+      ],
+      "key": [
+        3
+      ],
+      "source": "Scrum Guide Expansion Pack – AI and Scrum (v2026.1)",
+      "why": "Ví dụ chạy được là mốc rõ ràng cho cả người và AI. Nếu AI vừa viết mã vừa tự đặt kỳ vọng, nó có thể hiểu sai yêu cầu và kiểm thử cũng sai theo.",
+      "bloom": 2,
+      "lo": "L.O.3.1"
+    },
+    {
+      "section": "12.3 AI trong sự kiện, tạo phẩm & Definition of Done",
+      "q": "Sau khi dùng AI, velocity tăng gấp đôi nhưng số người dùng tích cực không đổi và lỗi tăng. Đánh giá nào đúng nhất?",
+      "options": [
+        "Thành công: velocity là thước đo chính xác nhất cho giá trị mà nhóm tạo ra",
+        "Thành công: lỗi tăng là bình thường khi nhóm viết được nhiều mã hơn trước",
+        "Chưa thành công: nhóm tăng đầu ra (output) nhưng không tăng kết quả (outcome)",
+        "Chưa thành công: nhóm cần tăng velocity gấp bốn thì người dùng mới tăng"
+      ],
+      "key": [
+        2
+      ],
+      "source": "Scrum Guide Expansion Pack – AI and Scrum (v2026.1)",
+      "why": "Đây là \"nhà máy chức năng\" (feature factory): làm nhiều nhưng không giải quyết đúng vấn đề. Phải đo tác động đến người dùng và chất lượng, không chỉ đếm chức năng đã làm.",
+      "bloom": 5,
+      "lo": "L.O.4.2"
+    },
+    {
+      "section": "12.3 AI trong sự kiện, tạo phẩm & Definition of Done",
+      "q": "Theo Axon Active, công việc có AI hỗ trợ được quản lý ở đâu so với Sprint?",
+      "options": [
+        "Trong cùng Sprint: cùng bảng, cùng Definition of Done, cùng chuẩn duyệt",
+        "Trong một Sprint riêng dành cho AI, chạy song song với Sprint của con người",
+        "Ngoài Sprint: chỉ đưa vào Sprint khi mã AI đã được phát hành cho khách hàng",
+        "Ngoài Sprint: có bảng riêng, vì tác tử AI làm việc không theo nhịp của nhóm"
+      ],
+      "key": [
+        0
+      ],
+      "source": "Axon Active – AI-Augmented Software Development",
+      "why": "\"AI-assisted work doesn't sit outside the sprint.\" Tách riêng sẽ làm mất minh bạch và tạo ra hai chuẩn chất lượng khác nhau.",
+      "bloom": 2,
+      "lo": "L.O.2.2"
+    },
+    {
+      "section": "12.3 AI trong sự kiện, tạo phẩm & Definition of Done",
+      "q": "Quy ước làm việc (working agreement) nào phù hợp khi nhóm bắt đầu dùng tác tử AI?",
+      "options": [
+        "AI được toàn quyền trên môi trường chạy thật để không phải chờ con người phê duyệt",
+        "Dữ liệu khách hàng được đưa vào công cụ AI công khai nếu điều đó giúp làm nhanh hơn",
+        "AI được làm việc trong phạm vi rõ ràng, có cách dừng khẩn cấp, con người chịu trách nhiệm",
+        "Mỗi người tự quyết định cách dùng AI và không cần cho nhóm biết mình đã dùng ở đâu"
+      ],
+      "key": [
+        2
+      ],
+      "source": "Scrum Guide Expansion Pack – AI and Scrum (v2026.1); Axon Active – AI Changes the Practice. The Scrum Team Stays",
+      "why": "Các quy tắc cơ bản của Axon Active: mã AI phải được người hiểu nó duyệt; thành phần quan trọng về bảo mật do người viết; dữ liệu khách hàng không đưa vào hệ thống AI công khai. Expansion Pack thêm: giám sát tác tử và có cơ chế dừng nhanh.",
+      "bloom": 3,
+      "lo": "L.O.2.2"
+    },
+    {
+      "section": "12.3 AI trong sự kiện, tạo phẩm & Definition of Done",
+      "q": "Bạn viết Definition of Done cho nhóm làm ứng dụng ngân hàng có dùng AI. Bộ tiêu chí nào tốt nhất?",
+      "options": [
+        "Mã được AI viết và AI duyệt; kiểm thử do AI tạo; phát hành ngay khi AI báo hoàn thành",
+        "Mã chạy được trên máy lập trình viên; khách hàng xem bản demo; kiểm thử để Sprint sau",
+        "Mã xác thực và mã hóa do AI tự viết; bỏ quét bảo mật; ghi lại tổng số dòng mã AI tạo",
+        "Mã được người hiểu nó duyệt; kiểm thử tự động đạt; quét bảo mật đạt; ghi rõ phần do AI tạo"
+      ],
+      "key": [
+        3
+      ],
+      "source": "Axon Active – AI Changes the Practice. The Scrum Team Stays; Scrum.org – các bài về AI và Definition of Done",
+      "why": "Bộ tốt phải kiểm chứng được, áp dụng cho mọi mục và có điều khoản riêng cho AI. Với ngân hàng, phần xác thực, mã hóa, thanh toán, nhật ký kiểm toán thuộc nhóm \"locked-down\": con người viết, muốn dùng AI phải được khách hàng đồng ý.",
+      "bloom": 6,
+      "lo": "L.O.3.2"
+    },
+    {
+      "section": "12.3 AI trong sự kiện, tạo phẩm & Definition of Done",
+      "q": "Vì sao ba trụ cột minh bạch, kiểm tra, thích nghi càng quan trọng khi có AI?",
+      "options": [
+        "Vì AI thay nhóm kiểm tra và thích nghi, còn con người chỉ cần giữ tính minh bạch",
+        "Vì AI tạo ra rất nhiều kết quả, nhóm dễ bị quá tải hoặc bị dẫn sai nếu không kiểm tra",
+        "Vì AI chỉ hoạt động được khi công ty đã có chứng chỉ Scrum cho toàn bộ nhân viên",
+        "Vì AI làm cho mọi yêu cầu trở nên cố định nên nhóm không cần thay đổi kế hoạch nữa"
+      ],
+      "key": [
+        1
+      ],
+      "source": "Scrum Guide Expansion Pack – AI and Scrum (v2026.1)",
+      "why": "Nên coi việc đưa AI vào là một thử nghiệm: đặt giả thuyết, thử ở quy mô nhỏ, xem kết quả, điều chỉnh. Tin mù quáng hay bỏ cuộc sau một lần thất bại đều là bỏ cách làm thực nghiệm.",
+      "bloom": 2,
+      "lo": "L.O.2.2"
+    },
+    {
+      "section": "12.4 AI-Ready User Story, đặc tả & ngữ cảnh",
+      "q": "Một đặc tả tốt cho tác tử AI theo Axon Active gồm sáu phần nào?",
+      "options": [
+        "Mục đích, ngân sách, nhân sự, lịch họp, tiêu chí thành công, danh sách công cụ sẽ dùng",
+        "Kịch bản, mã nguồn mẫu, sơ đồ lớp, số dòng mã, tên người viết, ngày phát hành",
+        "Yêu cầu, velocity, burndown, số điểm story, tên Scrum Master, biên bản Retrospective",
+        "Mục đích, kịch bản, yêu cầu, ràng buộc và trường hợp biên, tiêu chí thành công, câu hỏi mở"
+      ],
+      "key": [
+        3
+      ],
+      "source": "Axon Active – The Spec Is the Agent's Memory (AI Agent Governance)",
+      "why": "Purpose, Scenarios, Requirements, Constraints and edge cases, Success criteria, Open questions. Phần \"câu hỏi mở\" quan trọng: nêu chỗ chưa rõ để người trả lời, thay vì để AI tự giả định.",
+      "bloom": 1,
+      "lo": "L.O.1.1"
+    },
+    {
+      "section": "12.4 AI-Ready User Story, đặc tả & ngữ cảnh",
+      "q": "Câu \"The spec is the agent's memory\" có nghĩa là gì?",
+      "options": [
+        "Đặc tả giúp mô hình AI được huấn luyện lại sau mỗi Sprint của nhóm",
+        "Đặc tả phải được viết bằng ngôn ngữ máy để nạp thẳng vào bộ nhớ của AI",
+        "Đặc tả giữ ý định ổn định, để mọi phiên và mọi tác tử cùng đọc một nguồn",
+        "Đặc tả chỉ là tài liệu lưu trữ, được viết sau khi mã đã hoàn thành"
+      ],
+      "key": [
+        2
+      ],
+      "source": "Axon Active – The Spec Is the Agent's Memory (AI Agent Governance)",
+      "why": "Mô hình không tự nhớ giữa các phiên. Không có đặc tả, mỗi câu lệnh là một lần dựng lại ý định, và ý định trôi dần (context decay). Có đặc tả thì tác tử viết mã, kiểm thử, duyệt đều dựa trên cùng một nguồn.",
+      "bloom": 2,
+      "lo": "L.O.1.1"
+    },
+    {
+      "section": "12.4 AI-Ready User Story, đặc tả & ngữ cảnh",
+      "q": "User story nào \"sẵn sàng cho AI\" (AI-ready) nhất?",
+      "options": [
+        "Là khách hàng, tôi muốn đặt lại mật khẩu qua email. Liên kết hết hạn sau 15 phút, dùng một lần; email không tồn tại vẫn báo cùng một thông điệp",
+        "Là khách hàng, tôi muốn đặt lại mật khẩu thật nhanh và tiện lợi. Giao diện phải đẹp, hiện đại, an toàn, dễ dùng và làm hài lòng tất cả mọi người",
+        "Là lập trình viên, tôi muốn có bảng password_reset gồm năm cột. Các quy tắc còn lại sẽ được bổ sung sau khi chức năng đã được phát hành",
+        "Làm chức năng quên mật khẩu giống các trang web nổi tiếng. AI tự quyết định chi tiết còn thiếu và báo lại cho nhóm khi đã làm xong tất cả"
+      ],
+      "key": [
+        0
+      ],
+      "source": "Axon Active – The Spec Is the Agent's Memory (AI Agent Governance); Axon Active – AI-Augmented Software Development",
+      "why": "AI giỏi hoàn thiện mẫu nhưng không đọc được suy nghĩ. Story tốt có người dùng, mục tiêu, tiêu chí đo được, ràng buộc và trường hợp biên. \"Nhanh, đẹp, an toàn\" không kiểm chứng được. \"AI tự quyết định\" là mời nó đoán.",
+      "bloom": 3,
+      "lo": "L.O.1.1"
+    },
+    {
+      "section": "12.4 AI-Ready User Story, đặc tả & ngữ cảnh",
+      "q": "Tiêu chí chấp nhận nào kiểm chứng được và giúp AI ít phải đoán nhất?",
+      "options": [
+        "Hệ thống phải chặn kẻ xấu theo cách tốt nhất mà AI biết",
+        "Khi nhập sai mật khẩu 5 lần trong 10 phút, tài khoản bị khóa 30 phút",
+        "Khi nhập sai mật khẩu nhiều lần, hệ thống xử lý một cách hợp lý",
+        "Hệ thống đăng nhập phải an toàn và thân thiện với người dùng"
+      ],
+      "key": [
+        1
+      ],
+      "source": "Axon Active – The Spec Is the Agent's Memory (AI Agent Governance)",
+      "why": "Có điều kiện, con số và kết quả rõ ràng nên chuyển thẳng thành ca kiểm thử theo dạng Given – When – Then. Các phương án kia dùng từ mơ hồ, mỗi người và mỗi lần chạy AI sẽ hiểu một kiểu.",
+      "bloom": 3,
+      "lo": "L.O.1.1"
+    },
+    {
+      "section": "12.4 AI-Ready User Story, đặc tả & ngữ cảnh",
+      "q": "Trong phát triển dựa trên đặc tả (spec-driven development), Product Owner làm gì trước khi tác tử AI viết mã?",
+      "options": [
+        "Viết mã mẫu để tác tử AI sao chép cách đặt tên biến trong dự án",
+        "Chờ mã hoàn thành rồi mới viết đặc tả dựa trên những gì đã có",
+        "Xem và phê duyệt đặc tả, vì đặc tả đã duyệt trở thành \"hợp đồng\"",
+        "Giao toàn bộ quyền quyết định về yêu cầu cho tác tử viết đặc tả"
+      ],
+      "key": [
+        2
+      ],
+      "source": "Axon Active – The Spec Is the Agent's Memory (AI Agent Governance); Axon Active – AI-Augmented Software Development",
+      "why": "Tác tử có thể soạn nháp đặc tả, nhưng \"the proposal is never the decision\": con người xác nhận yêu cầu và tiêu chí. Sau đó đối chiếu kết quả với đặc tả: \"tiêu chí X chưa đạt\" chứ không phải \"tôi không thích\".",
+      "bloom": 2,
+      "lo": "L.O.1.1"
+    },
+    {
+      "section": "12.4 AI-Ready User Story, đặc tả & ngữ cảnh",
+      "q": "Kỹ nghệ ngữ cảnh (context engineering) là gì?",
+      "options": [
+        "Cung cấp cho AI càng nhiều tài liệu càng tốt, không cần chọn lọc nội dung",
+        "Huấn luyện lại mô hình từ đầu bằng toàn bộ mã nguồn mở có trên Internet",
+        "Viết câu lệnh thật dài và lịch sự để AI trả lời theo phong cách mong muốn",
+        "Cung cấp cho AI đúng thông tin cần cho công việc: mã, kiến trúc, quy tắc nghiệp vụ"
+      ],
+      "key": [
+        3
+      ],
+      "source": "Axon Active – AI-First Software Engineering",
+      "why": "\"The goal is not more context, but the right context for the task.\" Thiếu ngữ cảnh, AI tự lấp chỗ trống với vẻ rất tự tin. Axon Active coi ngữ cảnh là tài sản có phiên bản, lưu cùng mã nguồn.",
+      "bloom": 2,
+      "lo": "L.O.1.2"
+    },
+    {
+      "section": "12.4 AI-Ready User Story, đặc tả & ngữ cảnh",
+      "q": "Tác tử AI bỏ một đoạn kiểm tra \"thừa\" trong mã, sau đó hệ thống vi phạm quy định. Nguyên nhân gốc hợp lý nhất là gì?",
+      "options": [
+        "Thiếu ngữ cảnh: không ai ghi lại lý do nghiệp vụ của đoạn kiểm tra đó",
+        "Thiếu velocity: nhóm chưa hoàn thành đủ số điểm story trong Sprint này",
+        "Thiếu tốc độ: mô hình AI chạy chậm nên không kịp đọc hết đoạn mã nguồn",
+        "Thiếu nhân sự: nhóm cần thêm nhiều tác tử AI để cùng làm việc song song"
+      ],
+      "key": [
+        0
+      ],
+      "source": "Axon Active – The Spec Is the Agent's Memory (AI Agent Governance)",
+      "why": "AI đọc được mã nhưng không biết vì sao mã như vậy. Bản ghi quyết định kiến trúc (ADR) ghi bối cảnh, quyết định, phương án khác và lý do, nhờ đó người mới và tác tử đều hiểu.",
+      "bloom": 4,
+      "lo": "L.O.1.1"
+    },
+    {
+      "section": "12.4 AI-Ready User Story, đặc tả & ngữ cảnh",
+      "q": "ATDD (Acceptance Test Driven Development) với AI thay đổi thứ tự công việc thế nào?",
+      "options": [
+        "Kiểm thử chấp nhận chỉ do khách hàng thực hiện thủ công vào cuối dự án",
+        "Kiểm thử chấp nhận được tạo từ tiêu chí của đặc tả trước khi viết mã",
+        "Kiểm thử chấp nhận bị bỏ, vì đặc tả đã đủ để bảo đảm chất lượng của mã",
+        "Mã được viết trước, kiểm thử chấp nhận được tạo từ mã sau khi phát hành"
+      ],
+      "key": [
+        1
+      ],
+      "source": "Axon Active – The Spec Is the Agent's Memory (AI Agent Governance)",
+      "why": "Mỗi tiêu chí thành công trở thành một ca kiểm thử. Nếu sinh kiểm thử từ mã thì kiểm thử chỉ xác nhận mã đang làm gì, kể cả khi mã sai.",
+      "bloom": 2,
+      "lo": "L.O.3.1"
+    },
+    {
+      "section": "12.4 AI-Ready User Story, đặc tả & ngữ cảnh",
+      "q": "Theo vòng đời SDLC trong ghi chú môn học (Requirement → Design → Implement → Testing → Maintain), AI nên hỗ trợ pha phân tích yêu cầu thế nào?",
+      "options": [
+        "Tìm chỗ thiếu, mâu thuẫn trong yêu cầu; con người làm rõ và quyết định",
+        "Tự quyết định sản phẩm cần chức năng gì; con người chỉ ký xác nhận",
+        "Bỏ qua pha này; đi thẳng tới viết mã vì AI viết mã rất nhanh",
+        "Tự ước lượng rồi cam kết ngày giao hàng với khách thay cho nhóm"
+      ],
+      "key": [
+        0
+      ],
+      "source": "Note.txt (ghi chú buổi 7); Axon Active – AI-Augmented Software Development",
+      "why": "AI gom thông tin, tìm phụ thuộc, chỉ ra chỗ không nhất quán. Product Owner và Developers vẫn giải quyết chỗ mơ hồ, đặt ưu tiên và thống nhất thế nào là thành công.",
+      "bloom": 3,
+      "lo": "L.O.1.1"
+    },
+    {
+      "section": "12.4 AI-Ready User Story, đặc tả & ngữ cảnh",
+      "q": "\"AI-augmented\" và \"AI-first\" khác nhau ở điểm nào theo Axon Active?",
+      "options": [
+        "Augmented bỏ con người khỏi quy trình; first giữ nguyên mọi vai trò cũ",
+        "Augmented thêm AI vào quy trình sẵn có; first thiết kế lại quy trình quanh AI",
+        "Augmented chỉ dùng cho kiểm thử; first chỉ dùng cho viết mã nguồn",
+        "Augmented là tên cũ và first là tên mới của cùng một cách làm việc"
+      ],
+      "key": [
+        1
+      ],
+      "source": "Axon Active – AI-First Software Engineering",
+      "why": "AI-augmented: kỹ sư dùng AI cho việc của mình trong quy trình cũ. AI-first: đổi cách đặc tả, giao việc, thực hiện, duyệt. AI-native: AI là nền tảng của hệ thống kỹ thuật ngay từ đầu. Ở cả ba, con người vẫn chịu trách nhiệm.",
+      "bloom": 4,
+      "lo": "L.O.4.2"
+    },
+    {
+      "section": "12.5 Tác tử AI, harness & khung làm việc",
+      "q": "Theo Axon Active, một tác tử AI (AI agent) gồm những gì?",
+      "options": [
+        "Harness cộng với trình biên dịch",
+        "Câu lệnh cộng với cơ sở dữ liệu",
+        "Mô hình cộng với Product Owner",
+        "Mô hình cộng với harness"
+      ],
+      "key": [
+        3
+      ],
+      "source": "Axon Active – What Is an Agent Harness?; Axon Active – Multi-Agent Systems in Practice (CrewAI)",
+      "why": "\"An agent is a model plus a harness.\" Mô hình như động cơ, harness là phần còn lại của chiếc xe: chỉ dẫn, ngữ cảnh, công cụ, vòng lặp, rào chắn, kiểm chứng.",
+      "bloom": 1,
+      "lo": "L.O.1.2"
+    },
+    {
+      "section": "12.5 Tác tử AI, harness & khung làm việc",
+      "q": "Vòng lặp cơ bản của tác tử AI là gì?",
+      "options": [
+        "Biên dịch → liên kết → thực thi, lặp lại đến khi chương trình không còn lỗi",
+        "Thu thập → huấn luyện → triển khai, lặp lại đến khi mô hình đủ chính xác",
+        "Suy nghĩ → hành động → quan sát, lặp lại đến khi không cần gọi công cụ nữa",
+        "Lập kế hoạch → họp hằng ngày → đánh giá, lặp lại đến khi hết ngân sách"
+      ],
+      "key": [
+        2
+      ],
+      "source": "Axon Active – What Is an Agent Harness?",
+      "why": "Think, act, observe. Mô hình quyết định gọi công cụ nào, harness thực thi và trả kết quả về. \"Mô hình không tự chạy gì, harness không tự quyết định gì.\"",
+      "bloom": 1,
+      "lo": "L.O.1.2"
+    },
+    {
+      "section": "12.5 Tác tử AI, harness & khung làm việc",
+      "q": "Hai lập trình viên dùng cùng một mô hình AI nhưng kết quả khác xa nhau. Giải thích hợp lý nhất là gì?",
+      "options": [
+        "Mô hình cố ý trả lời tốt hơn cho người có nhiều năm kinh nghiệm hơn",
+        "Mô hình cùng tên nhưng luôn được huấn luyện riêng cho từng người",
+        "Harness khác nhau: chỉ dẫn dự án, ngữ cảnh, rào chắn, yêu cầu kiểm thử",
+        "Người có kết quả kém đã không trả đủ tiền cho nhà cung cấp mô hình"
+      ],
+      "key": [
+        2
+      ],
+      "source": "Axon Active – What Is an Agent Harness?",
+      "why": "Công sức đầu tư vào harness giữ được giá trị khi đổi mô hình, còn mẹo viết câu lệnh cho riêng một mô hình thường mất tác dụng ở phiên bản sau.",
+      "bloom": 4,
+      "lo": "L.O.1.2"
+    },
+    {
+      "section": "12.5 Tác tử AI, harness & khung làm việc",
+      "q": "Bạn muốn tác tử không bao giờ xóa thư mục, kể cả khi chạy ở chế độ tự động hoàn toàn. Cách nào chắc chắn nhất?",
+      "options": [
+        "Chọn mô hình lớn hơn vì nó sẽ hiểu ý bạn tốt hơn",
+        "Đặt luật cấm hoặc hook chặn lệnh xóa trong harness",
+        "Viết trong câu lệnh: \"làm ơn đừng xóa thư mục nào\"",
+        "Nhắc lại yêu cầu trong buổi Daily Scrum mỗi ngày"
+      ],
+      "key": [
+        1
+      ],
+      "source": "Axon Active – What Is an Agent Harness?",
+      "why": "Lời nhắc chỉ là gợi ý, mô hình có thể bỏ qua. Luật cấm (deny rule) và hook chạy trước mỗi lần gọi công cụ là giới hạn cứng do phần mềm thực thi, đúng ở mọi mức tự động.",
+      "bloom": 3,
+      "lo": "L.O.2.1"
+    },
+    {
+      "section": "12.5 Tác tử AI, harness & khung làm việc",
+      "q": "Ba lý do một lần gọi LLM đơn lẻ không đủ cho quy trình nhiều bước là gì?",
+      "options": [
+        "Không có giao diện, không có logo, không có tài liệu",
+        "Chạy quá nhanh, quá chính xác, không cần giám sát",
+        "Giá quá rẻ, trả lời quá ngắn, chỉ hỗ trợ tiếng Anh",
+        "Không nhớ trạng thái, bịa thông tin, lỗi lan truyền qua các bước"
+      ],
+      "key": [
+        3
+      ],
+      "source": "Axon Active – Multi-Agent Systems in Practice (CrewAI)",
+      "why": "Statelessness, hallucination, cascading risk. Ví dụ: một dữ kiện sai ở bước tìm hiểu đi vào bản nháp, qua bước sửa rồi được đăng lên. Vì vậy cần tác tử kiểm tra và điểm duyệt của con người.",
+      "bloom": 2,
+      "lo": "L.O.1.2"
+    },
+    {
+      "section": "12.5 Tác tử AI, harness & khung làm việc",
+      "q": "Trong quy trình nghiên cứu → viết → đăng bài của nhiều tác tử, nên đặt điểm duyệt của con người (human-in-the-loop) ở đâu là hiệu quả nhất?",
+      "options": [
+        "Sau bước nghiên cứu, trước khi kết quả được chuyển sang bước viết",
+        "Không cần đặt, vì các tác tử đã tự kiểm tra lẫn nhau rồi",
+        "Trước khi nhập chủ đề, khi chưa có kết quả nào để xem xét",
+        "Sau khi bài đã đăng công khai và đã có người đọc phản hồi"
+      ],
+      "key": [
+        0
+      ],
+      "source": "Axon Active – Multi-Agent Systems in Practice (CrewAI)",
+      "why": "Axon Active đặt điểm duyệt đúng nơi rủi ro lan truyền bắt đầu. Sai sót được chặn sớm thì các bước sau không bị ảnh hưởng. Vòng làm lại cũng nên có giới hạn số lần.",
+      "bloom": 3,
+      "lo": "L.O.1.2"
+    },
+    {
+      "section": "12.5 Tác tử AI, harness & khung làm việc",
+      "q": "Trong CrewAI, một tác tử (Agent) được định nghĩa bằng ba thuộc tính nào?",
+      "options": [
+        "Node, edge, state",
+        "Input, output, token",
+        "Sprint, story, point",
+        "Role, goal, backstory"
+      ],
+      "key": [
+        3
+      ],
+      "source": "Axon Active – Multi-Agent Systems in Practice (CrewAI)",
+      "why": "Vai trò, mục tiêu và bối cảnh. Tác tử nhận Task, dùng Tool, và được gom thành Crew chạy theo một quy trình (mặc định là tuần tự). Node, edge, state là khái niệm của khung dạng đồ thị như LangGraph.",
+      "bloom": 1,
+      "lo": "L.O.1.2"
+    },
+    {
+      "section": "12.5 Tác tử AI, harness & khung làm việc",
+      "q": "Đặc điểm nào mô tả đúng LangGraph?",
+      "options": [
+        "Mô hình hóa quy trình thành đồ thị có trạng thái, lưu được điểm kiểm tra",
+        "Tổ chức tác tử thành đội theo vai trò, mỗi vai trò có một câu chuyện nền",
+        "Là khung ưu tiên TypeScript, dành cho lập trình viên web xây tác tử",
+        "Hợp nhất AutoGen và Semantic Kernel thành một bộ công cụ của Microsoft"
+      ],
+      "key": [
+        0
+      ],
+      "source": "Tài liệu so sánh khung tác tử AI (Splunk, Speakeasy, Langfuse); Note.txt (ghi chú buổi 7)",
+      "why": "LangGraph: đồ thị, nút, cạnh, trạng thái, hợp với quy trình có nhánh và vòng lặp cần kiểm soát chặt. Các mô tả còn lại lần lượt là CrewAI, Microsoft Agent Framework và Mastra.",
+      "bloom": 2,
+      "lo": "L.O.1.2"
+    },
+    {
+      "section": "12.5 Tác tử AI, harness & khung làm việc",
+      "q": "Ghép nào đúng giữa khung và đặc điểm chính?",
+      "options": [
+        "OpenAI Agents SDK – ưu tiên TypeScript; Mastra – hợp nhất AutoGen và Semantic Kernel",
+        "OpenAI Agents SDK – chuyển giao giữa tác tử (handoffs); Mastra – ưu tiên TypeScript",
+        "Microsoft Agent Framework – chuyển giao của OpenAI; LangGraph – sản phẩm của Microsoft",
+        "Google ADK – đội theo vai trò và câu chuyện nền; CrewAI – sản phẩm của Google"
+      ],
+      "key": [
+        1
+      ],
+      "source": "Tài liệu so sánh khung tác tử AI (Splunk, Speakeasy, Langfuse); Note.txt (ghi chú buổi 7)",
+      "why": "Nhớ nhanh: LangGraph = đồ thị; CrewAI = đội theo vai trò; OpenAI Agents SDK = handoffs; Google ADK = bộ công cụ tác tử của Google; Microsoft Agent Framework = AutoGen + Semantic Kernel (.NET và Python); Mastra = TypeScript. Các khung này đổi nhanh, chỉ cần nắm ý chính.",
+      "bloom": 3,
+      "lo": "L.O.1.2"
+    },
+    {
+      "section": "12.5 Tác tử AI, harness & khung làm việc",
+      "q": "Nhóm cần quy trình duyệt khoản vay có nhiều nhánh, phải tạm dừng chờ người duyệt rồi chạy tiếp từ điểm cũ. Lựa chọn nào hợp lý nhất?",
+      "options": [
+        "Một đội tác tử toàn quyền, không có bước chờ người phê duyệt",
+        "Công cụ gợi ý mã trong trình soạn thảo như một trợ lý gõ phím",
+        "Khung dạng đồ thị có trạng thái và điểm kiểm tra như LangGraph",
+        "Một câu lệnh dài gửi cho mô hình, không lưu lại trạng thái nào"
+      ],
+      "key": [
+        2
+      ],
+      "source": "Tài liệu so sánh khung tác tử AI (Splunk, Speakeasy, Langfuse); Axon Active – Multi-Agent Systems in Practice (CrewAI)",
+      "why": "Yêu cầu là rẽ nhánh rõ ràng, tạm dừng, khôi phục và con người duyệt, đúng thế mạnh của đồ thị có trạng thái. CrewAI dễ bắt đầu; Axon Active cũng nói yêu cầu doanh nghiệp lớn hơn có thể hợp với LangGraph.",
+      "bloom": 5,
+      "lo": "L.O.1.2"
+    },
+    {
+      "section": "12.5 Tác tử AI, harness & khung làm việc",
+      "q": "MCP (Model Context Protocol) dùng để làm gì trong tác tử AI?",
+      "options": [
+        "Là thuật toán huấn luyện giúp mô hình không bao giờ bịa thông tin",
+        "Là cách chuẩn để gắn thêm công cụ và nguồn dữ liệu cho tác tử",
+        "Là quy trình họp chuẩn để con người trao đổi với tác tử hằng ngày",
+        "Là thước đo năng suất của tác tử tính theo số dòng mã đã viết ra"
+      ],
+      "key": [
+        1
+      ],
+      "source": "Axon Active – What Is an Agent Harness?",
+      "why": "Tác tử chỉ làm được những gì có trong danh sách công cụ. MCP là chuẩn để nối thêm, ví dụ đọc ticket từ Jira. Nối công cụ không làm mô hình hết bịa, vẫn cần kiểm chứng.",
+      "bloom": 2,
+      "lo": "L.O.1.2"
+    },
+    {
+      "section": "12.5 Tác tử AI, harness & khung làm việc",
+      "q": "Vai trò \"on the loop\" khác \"in the loop\" ở điểm nào?",
+      "options": [
+        "On the loop: người duyệt từng dòng mã; in the loop: người không xem kết quả nào",
+        "On the loop: người bỏ mặc AI hoàn toàn; in the loop: người viết toàn bộ mã nguồn",
+        "On the loop: người thiết kế và cải tiến harness; in the loop: người duyệt từng kết quả",
+        "On the loop: AI giám sát con người; in the loop: con người giám sát Scrum Master"
+      ],
+      "key": [
+        2
+      ],
+      "source": "Axon Active – The Spec Is the Agent's Memory (AI Agent Governance)",
+      "why": "Out of the loop là bỏ mặc (vibe coding). In the loop duyệt mọi thứ nên dễ thành nút thắt. On the loop kiểm soát bằng cách thiết kế rào chắn, đặc tả, điểm duyệt đúng chỗ. Trách nhiệm vẫn thuộc về con người.",
+      "bloom": 4,
+      "lo": "L.O.1.2"
+    },
+    {
+      "section": "12.6 Rủi ro, đo lường & năng lực dùng AI",
+      "q": "Điều gì phân biệt \"vibe coding\" với kỹ nghệ phần mềm chuyên nghiệp dùng AI?",
+      "options": [
+        "Có người hiểu, duyệt và chịu trách nhiệm về mã hay không",
+        "Mã được viết bằng Python hay bằng ngôn ngữ khác",
+        "Người viết câu lệnh có bằng đại học về tin học hay không",
+        "Có dùng công cụ AI để tạo ra mã nguồn hay không"
+      ],
+      "key": [
+        0
+      ],
+      "source": "Axon Active – The Invisible Line between Vibe Coding and Professional AI Engineering",
+      "why": "Ranh giới không phải là \"dùng AI\" hay \"không dùng AI\", mà là chấp nhận kết quả hay sở hữu kết quả. AI viết mọi dòng nhưng bạn đã duyệt, kiểm thử và hiểu hết thì không phải vibe coding.",
+      "bloom": 2,
+      "lo": "L.O.2.1"
+    },
+    {
+      "section": "12.6 Rủi ro, đo lường & năng lực dùng AI",
+      "q": "Trường hợp nào dùng vibe coding là chấp nhận được nhất?",
+      "options": [
+        "Dịch vụ đăng nhập dùng chung cho mọi sản phẩm của công ty",
+        "Mô-đun chuyển tiền của ứng dụng ngân hàng đang vận hành",
+        "Hệ thống lưu hồ sơ bệnh án của một bệnh viện tuyến tỉnh",
+        "Bản demo dùng một lần để xem ý tưởng có hấp dẫn không"
+      ],
+      "key": [
+        3
+      ],
+      "source": "Axon Active – The Invisible Line between Vibe Coding and Professional AI Engineering",
+      "why": "\"Start with vibes. Scale with engineering.\" Bản dùng một lần có rủi ro thấp. Phần mềm xử lý tiền, sức khỏe hay dữ liệu cá nhân cần đặc tả, duyệt, kiểm thử và quản trị.",
+      "bloom": 5,
+      "lo": "L.O.2.1"
+    },
+    {
+      "section": "12.6 Rủi ro, đo lường & năng lực dùng AI",
+      "q": "Vì sao mô hình ngôn ngữ lớn (LLM) bịa thông tin (hallucination)?",
+      "options": [
+        "Vì nó dự đoán từ tiếp theo có vẻ hợp lý, không có bước kiểm tra đúng sai",
+        "Vì nó cố ý đánh lừa người dùng khi được hỏi những câu hỏi quá khó",
+        "Vì nó bị lỗi lập trình và sẽ hết hẳn sau khi khởi động lại công cụ",
+        "Vì nó luôn tra cứu Internet nhưng lại chọn trang web có nhiều quảng cáo"
+      ],
+      "key": [
+        0
+      ],
+      "source": "Axon Active – Why LLMs Hallucinate and How Grounding Fixes It",
+      "why": "\"Hallucination is the machinery, not a bug.\" Hợp lý và đúng thường trùng nhau, nhưng khi khác nhau thì mô hình không nhận ra, và vẫn trả lời bằng giọng rất tự tin.",
+      "bloom": 2,
+      "lo": "L.O.2.1"
+    },
+    {
+      "section": "12.6 Rủi ro, đo lường & năng lực dùng AI",
+      "q": "Grounding (RAG) làm giảm bịa thông tin bằng cách nào?",
+      "options": [
+        "Huấn luyện lại mô hình từ đầu mỗi khi người dùng đặt câu hỏi mới",
+        "Yêu cầu mô hình trả lời ngắn hơn và dùng giọng văn tự tin hơn",
+        "Tìm nguồn đáng tin, đưa vào câu lệnh, rồi trả lời dựa trên nguồn đó",
+        "Cho mô hình tự chấm điểm câu trả lời của nó rồi giữ lại điểm cao"
+      ],
+      "key": [
+        2
+      ],
+      "source": "Axon Active – Why LLMs Hallucinate and How Grounding Fixes It",
+      "why": "RAG = Retrieve, Augment, Generate. Nó đổi đầu vào, không đổi mô hình. Rủi ro giảm nhiều nhưng không hết: nguồn có thể sai, và mô hình có thể đọc sai nguồn đúng.",
+      "bloom": 2,
+      "lo": "L.O.2.1"
+    },
+    {
+      "section": "12.6 Rủi ro, đo lường & năng lực dùng AI",
+      "q": "AI giúp viết mã nhanh hơn 40% nhưng khách hàng không nhận được sản phẩm nhanh hơn. Giải thích nào đúng nhất?",
+      "options": [
+        "Phép đo chắc chắn sai, vì viết mã nhanh hơn thì phải giao nhanh hơn",
+        "Nhóm cần dùng thêm nhiều AI để viết mã nhanh hơn nữa ở cùng khâu đó",
+        "Khách hàng không muốn nhận sản phẩm được tạo ra với sự hỗ trợ của AI",
+        "Nút thắt chuyển sang khâu khác như đặc tả, duyệt mã và nghiệm thu"
+      ],
+      "key": [
+        3
+      ],
+      "source": "Axon Active – The Spec Is the Agent's Memory (AI Agent Governance)",
+      "why": "\"The bottleneck moves. It never disappears.\" Tốc độ của cả chuỗi do khâu chậm nhất quyết định. Nhiều mã hơn mà khâu duyệt không đổi thì chỉ tạo hàng chờ dài hơn.",
+      "bloom": 4,
+      "lo": "L.O.4.2"
+    },
+    {
+      "section": "12.6 Rủi ro, đo lường & năng lực dùng AI",
+      "q": "AI ảnh hưởng thế nào đến một nhóm đang làm Scrum không kỷ luật, không có mục tiêu rõ?",
+      "options": [
+        "Biến nhóm thành nhóm hiệu suất cao chỉ sau một Sprint",
+        "Khuếch đại vấn đề sẵn có: làm sai nhanh hơn và nhiều hơn",
+        "Không có ảnh hưởng gì, vì AI chỉ tác động đến tốc độ gõ phím",
+        "Tự sửa mọi vấn đề của nhóm mà không cần thay đổi quy trình"
+      ],
+      "key": [
+        1
+      ],
+      "source": "Scrum Guide Expansion Pack – AI and Scrum (v2026.1)",
+      "why": "AI là bộ khuếch đại: làm mạnh thêm cả điểm mạnh lẫn điểm yếu. Hình ảnh trong tài liệu: la bàn hỏng thì chạy nhanh hơn chỉ khiến bạn lạc nhanh hơn.",
+      "bloom": 2,
+      "lo": "L.O.4.2"
+    },
+    {
+      "section": "12.6 Rủi ro, đo lường & năng lực dùng AI",
+      "q": "Muốn biết AI có thật sự giúp nhóm hay không, nên dùng cách đo nào?",
+      "options": [
+        "Số dòng mã AI viết ra mỗi ngày, số câu lệnh đã gửi, số giờ mở công cụ AI",
+        "Thời gian hoàn thành (cycle time), lỗi lọt ra, lượng mã còn tồn tại sau vài tháng",
+        "Số điểm story của nhóm này so với số điểm story của các nhóm khác",
+        "Cảm nhận của lập trình viên về việc họ đã làm nhanh hơn được bao nhiêu"
+      ],
+      "key": [
+        1
+      ],
+      "source": "Axon Active – AI Changes the Practice. The Scrum Team Stays",
+      "why": "\"We measure cycle time, not feelings.\" Có thử nghiệm cho thấy lập trình viên tưởng mình nhanh hơn trong khi thực tế chậm hơn. Số dòng mã dễ tăng nhưng không nói lên giá trị.",
+      "bloom": 3,
+      "lo": "L.O.4.2"
+    },
+    {
+      "section": "12.6 Rủi ro, đo lường & năng lực dùng AI",
+      "q": "\"Mệt mỏi vì phê duyệt\" (approval fatigue) gây nguy hiểm gì?",
+      "options": [
+        "Công cụ AI chạy chậm dần sau mỗi lần phê duyệt, nên nhóm bị trễ hạn",
+        "Người duyệt từ chối mọi thay đổi, nên AI không thể tạo ra được đoạn mã nào",
+        "Product Owner phải duyệt thay Developers, nên Product Backlog bị trống",
+        "Người duyệt bấm đồng ý theo thói quen, nên AI thực tế không còn được giám sát"
+      ],
+      "key": [
+        3
+      ],
+      "source": "Axon Active – AI Changes the Practice. The Scrum Team Stays",
+      "why": "Sau hàng trăm lần bấm \"Accept\", sự chú ý giảm. Vì vậy cần rào chắn bằng cấu trúc (luật cấm, kiểm thử, thành phần khóa), không chỉ dựa vào sự tập trung của người duyệt.",
+      "bloom": 2,
+      "lo": "L.O.2.1"
+    },
+    {
+      "section": "12.6 Rủi ro, đo lường & năng lực dùng AI",
+      "q": "Rủi ro dài hạn nào Axon Active coi là nghiêm trọng nhất khi giao quá nhiều việc cho AI?",
+      "options": [
+        "Mai một kỹ năng, khiến người không còn đủ khả năng đánh giá kết quả của AI",
+        "Khách hàng biết cách tự viết phần mềm, khiến nhóm không còn việc để làm",
+        "Scrum Guide bị thay đổi, khiến nhóm phải học lại toàn bộ các sự kiện",
+        "Giá máy tính tăng, khiến công ty không đủ tiền mua thiết bị cho lập trình viên"
+      ],
+      "key": [
+        0
+      ],
+      "source": "Axon Active – AI Changes the Practice. The Scrum Team Stays",
+      "why": "Skill atrophy. Biện pháp: bảo vệ thời gian duyệt của người giàu kinh nghiệm, người mới học nền tảng trước, và phải giải thích được mã AI viết thì mới được chấp nhận.",
+      "bloom": 4,
+      "lo": "L.O.4.2"
+    },
+    {
+      "section": "12.6 Rủi ro, đo lường & năng lực dùng AI",
+      "q": "Tác tử sửa một lỗi bốn lần vẫn sai và mã ngày càng rối. Theo quy tắc \"resets, not patches\", nên làm gì?",
+      "options": [
+        "Giữ nguyên mã rối và tắt các kiểm thử đang thất bại",
+        "Gộp mã vào nhánh chính rồi sửa tiếp trong Sprint sau",
+        "Quay về bản sạch, viết lại yêu cầu rõ hơn, tạo lại từ đầu",
+        "Tiếp tục yêu cầu sửa trong cùng phiên cho đến khi đạt"
+      ],
+      "key": [
+        2
+      ],
+      "source": "Axon Active – AI Changes the Practice. The Scrum Team Stays",
+      "why": "Phiên dài làm ngữ cảnh bị nén và trôi dần, vá thêm chỉ chồng lỗi lên lỗi. Nếu làm lại vẫn không tiến triển thì báo cho nhóm cùng xử lý thay vì tốn thêm thời gian.",
+      "bloom": 3,
+      "lo": "L.O.2.1"
+    },
+    {
+      "section": "12.6 Rủi ro, đo lường & năng lực dùng AI",
+      "q": "Theo Axon Active, thành phần nào AI không được động vào nếu chưa có người duyệt và khách hàng đồng ý?",
+      "options": [
+        "Mã lặp lại theo mẫu, dữ liệu giả cho bản demo",
+        "Tài liệu nháp, ghi chú họp, thông điệp commit",
+        "Xác thực, mã hóa, thanh toán, nhật ký kiểm toán",
+        "Trang giới thiệu, chân trang, màu nền, biểu tượng"
+      ],
+      "key": [
+        2
+      ],
+      "source": "Axon Active – AI Changes the Practice. The Scrum Team Stays; Axon Active – The Invisible Line between Vibe Coding and Professional AI Engineering",
+      "why": "Đây là \"locked-down components\": sai sót gây hậu quả lớn về bảo mật và tuân thủ. Mức tự chủ của AI phụ thuộc vào rủi ro của công việc.",
+      "bloom": 3,
+      "lo": "L.O.2.1"
+    },
+    {
+      "section": "12.6 Rủi ro, đo lường & năng lực dùng AI",
+      "q": "Bốn năng lực (4D) trong khung AI Fluency là gì?",
+      "options": [
+        "Delegation, Description, Discernment, Diligence",
+        "Define, Discover, Develop, Document",
+        "Design, Development, Delivery, Deployment",
+        "Data, Decision, Debugging, DevOps"
+      ],
+      "key": [
+        0
+      ],
+      "source": "AI Fluency Framework (Dakan & Feller); Note.txt (ghi chú buổi 7)",
+      "why": "Giao việc hợp lý, Mô tả rõ, Đánh giá kết quả, Cẩn trọng có trách nhiệm. Khung này nói về ba kiểu làm việc với AI: tự động hóa, tăng cường và tác tử (automation, augmentation, agency).",
+      "bloom": 1,
+      "lo": "L.O.2.1"
+    },
+    {
+      "section": "12.6 Rủi ro, đo lường & năng lực dùng AI",
+      "q": "Bạn đọc kỹ mã AI đưa ra và phát hiện nó gọi một hàm không tồn tại. Bạn đang dùng năng lực nào trong 4D?",
+      "options": [
+        "Description",
+        "Diligence",
+        "Delegation",
+        "Discernment"
+      ],
+      "key": [
+        3
+      ],
+      "source": "AI Fluency Framework (Dakan & Feller)",
+      "why": "Discernment: đánh giá đúng chất lượng kết quả và cách làm của AI. Delegation: quyết định có giao cho AI không và giao gì. Description: truyền đạt mục tiêu rõ. Diligence: minh bạch, chịu trách nhiệm về việc dùng AI.",
+      "bloom": 3,
+      "lo": "L.O.2.1"
+    },
+    {
+      "section": "12.6 Rủi ro, đo lường & năng lực dùng AI",
+      "q": "Trước khi nộp bài, bạn ghi rõ phần nào có AI hỗ trợ và tự chịu trách nhiệm nội dung. Đây là năng lực nào trong 4D?",
+      "options": [
+        "Description",
+        "Diligence",
+        "Discernment",
+        "Delegation"
+      ],
+      "key": [
+        1
+      ],
+      "source": "AI Fluency Framework (Dakan & Feller)",
+      "why": "Diligence là dùng AI có trách nhiệm: minh bạch và nhận trách nhiệm về sản phẩm. Dễ nhầm với Discernment, là đánh giá kết quả đúng hay sai.",
+      "bloom": 3,
+      "lo": "L.O.2.1"
+    },
+    {
+      "section": "12.6 Rủi ro, đo lường & năng lực dùng AI",
+      "q": "Bạn lập kế hoạch đưa AI vào một công ty có 10 nhóm Scrum. Trình tự nào hợp lý nhất?",
+      "options": [
+        "Đặt mục tiêu và số đo ban đầu → rào chắn, đào tạo → thử nhỏ → mở rộng cách hiệu quả → điều chỉnh liên tục",
+        "Mua công cụ cho cả 10 nhóm → bắt buộc dùng mỗi ngày → đếm số dòng mã → thưởng nhóm viết nhiều nhất",
+        "So sánh tất cả công cụ trong một năm → chờ mô hình hoàn hảo → triển khai một lần → giữ nguyên quy trình",
+        "Thử ở mọi nhóm cùng lúc → bỏ kiểm thử để tăng tốc → phát hành → viết quy định khi có sự cố xảy ra"
+      ],
+      "key": [
+        0
+      ],
+      "source": "Scrum Guide Expansion Pack – AI and Scrum (v2026.1)",
+      "why": "Expansion Pack: chuẩn bị nền tảng, thử nghiệm nhỏ nhưng nhìn toàn chuỗi giá trị, mở rộng cái có hiệu quả, liên tục thích nghi. Không có số đo ban đầu thì không biết AI giúp hay không. Chờ mãi cũng là sai lầm.",
+      "bloom": 6,
+      "lo": "L.O.4.2"
     }
   ],
   "outcomes": {
