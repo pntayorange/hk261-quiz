@@ -9416,6 +9416,567 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       "why": "Expansion Pack: chuẩn bị nền tảng, thử nghiệm nhỏ nhưng nhìn toàn chuỗi giá trị, mở rộng cái có hiệu quả, liên tục thích nghi. Không có số đo ban đầu thì không biết AI giúp hay không. Chờ mãi cũng là sai lầm.",
       "bloom": 6,
       "lo": "L.O.4.2"
+    },
+    {
+      "section": "6.1 Nguyên lý Agile & Tuyên ngôn Agile",
+      "q": "Theo Tuyên ngôn Agile, yếu tố nào được đánh giá cao hơn \"quy trình và công cụ\"?",
+      "options": [
+        "Phản hồi với thay đổi",
+        "Hợp tác với khách hàng",
+        "Cá nhân và sự tương tác",
+        "Phần mềm chạy tốt"
+      ],
+      "key": [
+        2
+      ],
+      "source": "Agile Manifesto – agilemanifesto.org & Ch3. Agile SW Dev.pdf (Slide 9)",
+      "why": "Bốn cặp giá trị: cá nhân và tương tác > quy trình và công cụ; phần mềm chạy tốt > tài liệu đầy đủ; hợp tác với khách hàng > đàm phán hợp đồng; phản hồi với thay đổi > bám theo kế hoạch. Cả bốn phương án đều là vế trái, nên phải nhớ đúng cặp.",
+      "bloom": 1,
+      "lo": "L.O.4.2"
+    },
+    {
+      "section": "6.1 Nguyên lý Agile & Tuyên ngôn Agile",
+      "q": "Theo Tuyên ngôn Agile, \"phần mềm chạy tốt\" được ưu tiên hơn điều gì?",
+      "options": [
+        "Bám theo kế hoạch",
+        "Đàm phán hợp đồng",
+        "Quy trình và công cụ",
+        "Tài liệu đầy đủ"
+      ],
+      "key": [
+        3
+      ],
+      "source": "Agile Manifesto – agilemanifesto.org & Ch3. Agile SW Dev.pdf (Slide 9)",
+      "why": "Working software over comprehensive documentation. Tài liệu vẫn có giá trị, chỉ là phần mềm chạy tốt được coi trọng hơn.",
+      "bloom": 1,
+      "lo": "L.O.4.2"
+    },
+    {
+      "section": "6.1 Nguyên lý Agile & Tuyên ngôn Agile",
+      "q": "Theo Tuyên ngôn Agile, \"hợp tác với khách hàng\" quan trọng hơn điều gì?",
+      "options": [
+        "Tài liệu đầy đủ",
+        "Đàm phán hợp đồng",
+        "Bám theo kế hoạch",
+        "Quy trình và công cụ"
+      ],
+      "key": [
+        1
+      ],
+      "source": "Agile Manifesto – agilemanifesto.org & Ch3. Agile SW Dev.pdf (Slide 9)",
+      "why": "Customer collaboration over contract negotiation. Hợp đồng vẫn cần, nhưng cùng khách hàng làm rõ nhu cầu có giá trị hơn là tranh luận điều khoản.",
+      "bloom": 1,
+      "lo": "L.O.4.2"
+    },
+    {
+      "section": "6.1 Nguyên lý Agile & Tuyên ngôn Agile",
+      "q": "Theo Tuyên ngôn Agile, điều gì được đánh giá cao hơn \"bám theo kế hoạch\"?",
+      "options": [
+        "Phản hồi với thay đổi",
+        "Hợp tác với khách hàng",
+        "Cá nhân và sự tương tác",
+        "Phần mềm chạy tốt"
+      ],
+      "key": [
+        0
+      ],
+      "source": "Agile Manifesto – agilemanifesto.org & Ch3. Agile SW Dev.pdf (Slide 9)",
+      "why": "Responding to change over following a plan. Agile vẫn lập kế hoạch, nhưng sẵn sàng đổi kế hoạch khi có thông tin mới.",
+      "bloom": 1,
+      "lo": "L.O.4.2"
+    },
+    {
+      "section": "6.1 Nguyên lý Agile & Tuyên ngôn Agile",
+      "q": "Theo 12 nguyên tắc Agile, ưu tiên cao nhất là gì?",
+      "options": [
+        "Hoàn thành đúng ngân sách và thời hạn đã ghi trong hợp đồng ban đầu",
+        "Thỏa mãn khách hàng bằng việc giao phần mềm có giá trị sớm và liên tục",
+        "Giữ nguyên yêu cầu từ đầu để nhóm phát triển làm việc ổn định",
+        "Viết đầy đủ tài liệu trước khi bắt đầu hiện thực các chức năng"
+      ],
+      "key": [
+        1
+      ],
+      "source": "12 nguyên tắc Agile – agilemanifesto.org/principles.html",
+      "why": "Nguyên tắc 1: \"Our highest priority is to satisfy the customer through early and continuous delivery of valuable software.\"",
+      "bloom": 1,
+      "lo": "L.O.4.2"
+    },
+    {
+      "section": "6.1 Nguyên lý Agile & Tuyên ngôn Agile",
+      "q": "Nguyên tắc Agile nào nói đúng về việc thay đổi yêu cầu?",
+      "options": [
+        "Dồn mọi yêu cầu thay đổi lại để xử lý một lần sau khi phát hành",
+        "Từ chối yêu cầu thay đổi nếu chúng không có trong hợp đồng ban đầu",
+        "Chỉ nhận yêu cầu thay đổi trước khi việc thiết kế hệ thống được hoàn thành",
+        "Chào đón yêu cầu thay đổi, kể cả khi đã ở giai đoạn muộn của quá trình phát triển"
+      ],
+      "key": [
+        3
+      ],
+      "source": "12 nguyên tắc Agile – agilemanifesto.org/principles.html",
+      "why": "\"Welcome changing requirements, even late in development\", để tạo lợi thế cạnh tranh cho khách hàng. Tránh nhầm: đề có thể viết \"chấp nhận mọi yêu cầu thay đổi\", hãy hiểu là sẵn sàng đón nhận. Trong Scrum, yêu cầu mới vẫn đi qua Product Owner và không được gây hại cho Sprint Goal.",
+      "bloom": 2,
+      "lo": "L.O.4.2"
+    },
+    {
+      "section": "6.1 Nguyên lý Agile & Tuyên ngôn Agile",
+      "q": "Theo 12 nguyên tắc Agile, thước đo chính của tiến độ là gì?",
+      "options": [
+        "Số dòng mã đã viết",
+        "Số giờ đã làm việc",
+        "Phần mềm chạy tốt",
+        "Số trang tài liệu"
+      ],
+      "key": [
+        2
+      ],
+      "source": "12 nguyên tắc Agile – agilemanifesto.org/principles.html",
+      "why": "\"Working software is the primary measure of progress.\" Thiết kế xong hay viết nhiều mã chưa nói lên tiến độ nếu phần mềm chưa chạy được.",
+      "bloom": 1,
+      "lo": "L.O.4.2"
+    },
+    {
+      "section": "6.1 Nguyên lý Agile & Tuyên ngôn Agile",
+      "q": "Theo 12 nguyên tắc Agile, cách hiệu quả nhất để truyền đạt thông tin trong nhóm phát triển là gì?",
+      "options": [
+        "Hội thoại trực tiếp mặt đối mặt",
+        "Tài liệu đặc tả được ký duyệt",
+        "Email gửi cho tất cả thành viên",
+        "Báo cáo tiến độ viết hằng tuần"
+      ],
+      "key": [
+        0
+      ],
+      "source": "12 nguyên tắc Agile – agilemanifesto.org/principles.html",
+      "why": "\"The most efficient and effective method of conveying information to and within a development team is face-to-face conversation.\"",
+      "bloom": 1,
+      "lo": "L.O.4.2"
+    },
+    {
+      "section": "6.1 Nguyên lý Agile & Tuyên ngôn Agile",
+      "q": "Theo 12 nguyên tắc Agile, sự chú ý liên tục đến điều gì sẽ làm tăng tính linh hoạt (agility)?",
+      "options": [
+        "Tốc độ viết mã và số giờ làm thêm",
+        "Hợp đồng rõ ràng và kế hoạch cố định",
+        "Tài liệu chi tiết và quy trình chặt chẽ",
+        "Kỹ thuật xuất sắc và thiết kế tốt"
+      ],
+      "key": [
+        3
+      ],
+      "source": "12 nguyên tắc Agile – agilemanifesto.org/principles.html",
+      "why": "\"Continuous attention to technical excellence and good design enhances agility.\" Thiết kế rối và nợ kỹ thuật làm mỗi thay đổi sau này chậm và đắt hơn.",
+      "bloom": 1,
+      "lo": "L.O.4.2"
+    },
+    {
+      "section": "6.1 Nguyên lý Agile & Tuyên ngôn Agile",
+      "q": "\"Sự đơn giản\" (simplicity) trong 12 nguyên tắc Agile được hiểu là gì?",
+      "options": [
+        "Nghệ thuật tối đa hóa lượng công việc không cần làm",
+        "Nghệ thuật tối đa hóa lượng công việc hoàn thành mỗi ngày",
+        "Nghệ thuật rút ngắn tối đa thời gian kiểm thử phần mềm",
+        "Nghệ thuật giảm tối đa số người tham gia vào dự án"
+      ],
+      "key": [
+        0
+      ],
+      "source": "12 nguyên tắc Agile – agilemanifesto.org/principles.html",
+      "why": "\"Simplicity – the art of maximizing the amount of work not done – is essential.\" Nghĩa là bỏ những việc không tạo giá trị. Tránh nhầm: chú ý chữ \"không\" trong \"công việc không cần làm\".",
+      "bloom": 2,
+      "lo": "L.O.4.2"
+    },
+    {
+      "section": "6.1 Nguyên lý Agile & Tuyên ngôn Agile",
+      "q": "Theo 12 nguyên tắc Agile, phần mềm chạy được nên được giao với tần suất nào?",
+      "options": [
+        "Mỗi năm một lần, sau khi đã kiểm thử toàn bộ hệ thống",
+        "Từ vài tuần đến vài tháng, ưu tiên khoảng thời gian ngắn hơn",
+        "Chỉ một lần duy nhất, khi mọi yêu cầu đã được hoàn thành",
+        "Bất cứ khi nào khách hàng thanh toán xong một đợt hợp đồng"
+      ],
+      "key": [
+        1
+      ],
+      "source": "12 nguyên tắc Agile – agilemanifesto.org/principles.html",
+      "why": "\"Deliver working software frequently, from a couple of weeks to a couple of months, with a preference to the shorter timescale.\"",
+      "bloom": 1,
+      "lo": "L.O.4.2"
+    },
+    {
+      "section": "6.1 Nguyên lý Agile & Tuyên ngôn Agile",
+      "q": "Theo 12 nguyên tắc Agile, người phụ trách nghiệp vụ và lập trình viên nên làm việc với nhau thế nào?",
+      "options": [
+        "Chỉ trao đổi thông qua tài liệu đặc tả yêu cầu",
+        "Gặp nhau khi ký hợp đồng và khi nghiệm thu",
+        "Cùng làm việc hằng ngày trong suốt dự án",
+        "Chỉ trao đổi khi có lỗi nghiêm trọng xảy ra"
+      ],
+      "key": [
+        2
+      ],
+      "source": "12 nguyên tắc Agile – agilemanifesto.org/principles.html",
+      "why": "\"Business people and developers must work together daily throughout the project.\" Trao đổi thường xuyên giúp hiểu sai yêu cầu được phát hiện sớm.",
+      "bloom": 1,
+      "lo": "L.O.4.2"
+    },
+    {
+      "section": "6.1 Nguyên lý Agile & Tuyên ngôn Agile",
+      "q": "Quản lý yêu cầu nhóm làm thêm đến 22 giờ mỗi ngày suốt ba tháng để kịp phát hành. Việc này trái với nguyên tắc Agile nào rõ nhất?",
+      "options": [
+        "Kiến trúc tốt nhất đến từ các nhóm tự tổ chức",
+        "Chào đón yêu cầu thay đổi kể cả khi đã muộn",
+        "Phát triển bền vững, giữ được nhịp độ ổn định lâu dài",
+        "Giao phần mềm chạy được một cách thường xuyên"
+      ],
+      "key": [
+        2
+      ],
+      "source": "12 nguyên tắc Agile – agilemanifesto.org/principles.html",
+      "why": "\"Agile processes promote sustainable development\": nhà tài trợ, lập trình viên và người dùng phải giữ được nhịp độ không đổi lâu dài. Làm quá sức dẫn đến lỗi và kiệt sức.",
+      "bloom": 3,
+      "lo": "L.O.4.2"
+    },
+    {
+      "section": "6.1 Nguyên lý Agile & Tuyên ngôn Agile",
+      "q": "Cách quản lý nào đi ngược nguyên tắc Agile \"xây dự án quanh những người có động lực, hỗ trợ và tin tưởng họ\"?",
+      "options": [
+        "Tạo điều kiện để thành viên trao đổi trực tiếp với nhau",
+        "Để nhóm tự chọn cách thực hiện công việc của mình",
+        "Hỗ trợ công cụ và gỡ bỏ trở ngại khi thành viên cần đến",
+        "Theo dõi từng thao tác và duyệt mọi quyết định nhỏ của thành viên"
+      ],
+      "key": [
+        3
+      ],
+      "source": "12 nguyên tắc Agile – agilemanifesto.org/principles.html",
+      "why": "\"Build projects around motivated individuals. Give them the environment and support they need, and trust them to get the job done.\" Quản lý vi mô là không tin tưởng.",
+      "bloom": 3,
+      "lo": "L.O.4.2"
+    },
+    {
+      "section": "6.1 Nguyên lý Agile & Tuyên ngôn Agile",
+      "q": "Theo 12 nguyên tắc Agile, kiến trúc, yêu cầu và thiết kế tốt nhất đến từ đâu?",
+      "options": [
+        "Từ các nhóm tự tổ chức",
+        "Từ bộ phận quản lý của công ty",
+        "Từ kiến trúc sư trưởng làm việc độc lập",
+        "Từ tài liệu mẫu của các dự án trước"
+      ],
+      "key": [
+        0
+      ],
+      "source": "12 nguyên tắc Agile – agilemanifesto.org/principles.html",
+      "why": "\"The best architectures, requirements, and designs emerge from self-organizing teams.\" Lưu ý: Tuyên ngôn Agile dùng từ \"self-organizing\", còn Scrum Guide 2020 dùng \"self-managing\".",
+      "bloom": 2,
+      "lo": "L.O.4.2"
+    },
+    {
+      "section": "6.1 Nguyên lý Agile & Tuyên ngôn Agile",
+      "q": "Nguyên tắc Agile \"định kỳ, nhóm nhìn lại để làm việc hiệu quả hơn rồi điều chỉnh\" được thể hiện rõ nhất ở sự kiện Scrum nào?",
+      "options": [
+        "Sprint Review",
+        "Sprint Retrospective",
+        "Sprint Planning",
+        "Daily Scrum"
+      ],
+      "key": [
+        1
+      ],
+      "source": "12 nguyên tắc Agile – agilemanifesto.org/principles.html; 2020-Scrum-Guide-US.pdf",
+      "why": "Retrospective lên kế hoạch tăng chất lượng và hiệu quả: xem lại con người, tương tác, quy trình, công cụ, Definition of Done. Sprint Review xem lại kết quả và sản phẩm.",
+      "bloom": 3,
+      "lo": "L.O.4.2"
+    },
+    {
+      "section": "11.2 Scrum Team & các trách nhiệm",
+      "q": "Theo Scrum Guide 2020, ai chịu trách nhiệm thiết lập Scrum đúng như Scrum Guide mô tả?",
+      "options": [
+        "Product Owner",
+        "Các bên liên quan",
+        "Developers",
+        "Scrum Master"
+      ],
+      "key": [
+        3
+      ],
+      "source": "2020-Scrum-Guide-US.pdf",
+      "why": "\"The Scrum Master is accountable for establishing Scrum as defined in the Scrum Guide.\" Tránh nhầm: Product Owner chịu trách nhiệm tối đa hóa giá trị sản phẩm và quản lý Product Backlog; cả Scrum Team chịu trách nhiệm tạo Increment có giá trị mỗi Sprint.",
+      "bloom": 1,
+      "lo": "L.O.2.2"
+    },
+    {
+      "section": "11.2 Scrum Team & các trách nhiệm",
+      "q": "Cách nói nào về Scrum Master đúng với Scrum Guide 2020?",
+      "options": [
+        "Là cấp trên của Developers, phân công và đánh giá họ",
+        "Là người thay Product Owner quyết định thứ tự công việc",
+        "Là lãnh đạo thực thụ, phục vụ Scrum Team và tổ chức",
+        "Là thư ký của nhóm, chỉ đặt lịch họp và viết biên bản"
+      ],
+      "key": [
+        2
+      ],
+      "source": "2020-Scrum-Guide-US.pdf",
+      "why": "\"Scrum Masters are true leaders who serve the Scrum Team and the larger organization.\" Tránh nhầm: bản cũ và nhiều tài liệu gọi là \"servant-leader\" (lãnh đạo phục vụ). Ý chính giống nhau, nên gặp phương án \"servant-leader\" trong đề thì vẫn chọn.",
+      "bloom": 2,
+      "lo": "L.O.2.2"
+    },
+    {
+      "section": "11.3 Các sự kiện Scrum",
+      "q": "Theo Scrum Guide 2020, một Sprint kéo dài bao lâu?",
+      "options": [
+        "Cố định, từ hai tháng trở xuống",
+        "Cố định, từ một tháng trở xuống",
+        "Luôn đúng hai tuần, không dài hoặc ngắn hơn",
+        "Thay đổi tùy theo khối lượng công việc còn lại"
+      ],
+      "key": [
+        1
+      ],
+      "source": "2020-Scrum-Guide-US.pdf",
+      "why": "\"Fixed length events of one month or less.\" Đề có thể viết \"1–4 tuần\", cách nói này phù hợp với giới hạn một tháng. Phương án vượt quá một tháng là sai.",
+      "bloom": 1,
+      "lo": "L.O.2.2"
+    },
+    {
+      "section": "11.3 Các sự kiện Scrum",
+      "q": "Thời lượng tối đa của Daily Scrum là bao nhiêu?",
+      "options": [
+        "15 phút",
+        "30 phút",
+        "60 phút",
+        "45 phút"
+      ],
+      "key": [
+        0
+      ],
+      "source": "2020-Scrum-Guide-US.pdf",
+      "why": "Daily Scrum là sự kiện 15 phút dành cho Developers, cùng giờ và cùng chỗ mỗi ngày làm việc. Con số này không đổi theo độ dài Sprint.",
+      "bloom": 1,
+      "lo": "L.O.2.2"
+    },
+    {
+      "section": "11.3 Các sự kiện Scrum",
+      "q": "Nhóm biến Sprint Review thành buổi chiếu slide một chiều, không ai góp ý. Theo Scrum Guide 2020, vấn đề là gì?",
+      "options": [
+        "Đây phải là buổi cải tiến quy trình làm việc trong nội bộ của Scrum Team",
+        "Đây phải là buổi họp kín, không có sự tham gia của các bên liên quan",
+        "Đây phải là buổi làm việc: xem kết quả, trao đổi và quyết định việc tiếp theo",
+        "Đây phải là buổi phê duyệt, nếu không đạt thì không được phép phát hành"
+      ],
+      "key": [
+        2
+      ],
+      "source": "2020-Scrum-Guide-US.pdf",
+      "why": "Trình bày phần mềm chạy được là một phần của Review, nhưng \"the Scrum Team should avoid limiting it to a presentation\". Mục chưa đạt Definition of Done thì không được trình bày. Cải tiến quy trình thuộc về Retrospective.",
+      "bloom": 2,
+      "lo": "L.O.2.2"
+    },
+    {
+      "section": "6.6 User Story, ước lượng & Planning Poker",
+      "q": "Trong mẫu user story \"As a…, I want to…, So that…\", phần \"So that\" nêu điều gì?",
+      "options": [
+        "Lợi ích hoặc giá trị mà người dùng nhận được",
+        "Vai trò của người dùng sẽ sử dụng chức năng",
+        "Hành động hoặc chức năng mà người dùng muốn",
+        "Cách lập trình viên sẽ hiện thực chức năng"
+      ],
+      "key": [
+        0
+      ],
+      "source": "Ghi chú ôn tập Agile/Scrum của môn học – User story",
+      "why": "As a = ai (vai trò), I want to = muốn gì (chức năng), So that = để làm gì (lợi ích). User story không nêu cách hiện thực.",
+      "bloom": 1,
+      "lo": "L.O.1.1"
+    },
+    {
+      "section": "6.6 User Story, ước lượng & Planning Poker",
+      "q": "User story nào viết đúng mẫu ba phần?",
+      "options": [
+        "Hệ thống phải hiển thị lịch thi trên điện thoại trong vòng hai giây",
+        "Là sinh viên, tôi muốn xem lịch thi trên điện thoại để không bỏ lỡ ca thi",
+        "Sinh viên đăng nhập, bấm vào thực đơn và chọn mục \"Lịch thi\"",
+        "Là lập trình viên, tôi muốn tạo bảng lich_thi có năm cột và một chỉ mục"
+      ],
+      "key": [
+        1
+      ],
+      "source": "Ghi chú ôn tập Agile/Scrum của môn học – User story",
+      "why": "Đủ vai trò (sinh viên), mong muốn (xem lịch thi trên điện thoại), lợi ích (không bỏ lỡ ca thi). Câu tạo bảng là việc kỹ thuật và thiếu lợi ích; câu \"trong vòng hai giây\" là yêu cầu hệ thống; câu \"đăng nhập, bấm vào thực đơn\" chỉ mô tả thao tác.",
+      "bloom": 3,
+      "lo": "L.O.1.1"
+    },
+    {
+      "section": "6.6 User Story, ước lượng & Planning Poker",
+      "q": "Thứ tự phân cấp công việc từ lớn đến nhỏ là gì?",
+      "options": [
+        "User story → Epic → Initiative → Task",
+        "Initiative → User story → Epic → Task",
+        "Epic → Initiative → Task → User story",
+        "Initiative → Epic → User story → Task"
+      ],
+      "key": [
+        3
+      ],
+      "source": "Ghi chú ôn tập Agile/Scrum của môn học – User story",
+      "why": "Initiative là sáng kiến lớn gồm nhiều epic; epic chia thành nhiều user story; user story chia thành các task hoặc subtask.",
+      "bloom": 1,
+      "lo": "L.O.1.1"
+    },
+    {
+      "section": "6.6 User Story, ước lượng & Planning Poker",
+      "q": "Phát biểu nào đúng nhất về epic?",
+      "options": [
+        "Một mục tiêu chiến lược của cả công ty, bao gồm nhiều initiative khác nhau",
+        "Một lỗi nghiêm trọng phải được sửa ngay trước khi Sprint hiện tại kết thúc",
+        "Một công việc kỹ thuật nhỏ mà một lập trình viên làm xong trong vài giờ",
+        "Một yêu cầu, chức năng hoặc luồng nghiệp vụ lớn, chia được thành nhiều user story"
+      ],
+      "key": [
+        3
+      ],
+      "source": "Ghi chú ôn tập Agile/Scrum của môn học – User story",
+      "why": "Epic quá lớn để làm xong trong một Sprint nên phải chia nhỏ. Công việc vài giờ là task; cấp nằm trên epic là initiative.",
+      "bloom": 2,
+      "lo": "L.O.1.1"
+    },
+    {
+      "section": "6.6 User Story, ước lượng & Planning Poker",
+      "q": "Trong hệ phân cấp công việc, những cấp nào được khuyến khích hoàn thành trong một Sprint?",
+      "options": [
+        "Epic và subtask",
+        "User story và subtask",
+        "Epic và initiative",
+        "Initiative và user story"
+      ],
+      "key": [
+        1
+      ],
+      "source": "Ghi chú ôn tập Agile/Scrum của môn học – User story",
+      "why": "Epic và initiative thường kéo dài qua nhiều Sprint. Nếu một user story không xong được trong một Sprint thì nên chia nhỏ tiếp. Scrum Guide cũng nói mục \"sẵn sàng\" là mục có thể hoàn thành trong một Sprint.",
+      "bloom": 2,
+      "lo": "L.O.1.1"
+    },
+    {
+      "section": "6.6 User Story, ước lượng & Planning Poker",
+      "q": "Trong mô hình 3C của user story, \"Conversation\" có nghĩa là gì?",
+      "options": [
+        "Ghi âm mọi cuộc họp để làm bằng chứng khi có tranh chấp",
+        "Viết story ngắn gọn lên thẻ để nhắc về nhu cầu của người dùng",
+        "Thảo luận liên tục giữa nhóm và người dùng để làm rõ story",
+        "Dùng tiêu chí chấp nhận để xác nhận story đã làm đúng"
+      ],
+      "key": [
+        2
+      ],
+      "source": "Ghi chú ôn tập Agile/Scrum của môn học – User story",
+      "why": "3C = Card (thẻ ghi ngắn gọn), Conversation (thảo luận liên tục), Confirmation (tiêu chí chấp nhận). Thẻ chỉ là lời nhắc; hiểu biết thật đến từ thảo luận.",
+      "bloom": 2,
+      "lo": "L.O.1.1"
+    },
+    {
+      "section": "6.6 User Story, ước lượng & Planning Poker",
+      "q": "Chữ N trong INVEST là viết tắt của từ nào?",
+      "options": [
+        "Negotiable (có thể thương lượng)",
+        "Nonfunctional (phi chức năng)",
+        "Necessary (cần thiết)",
+        "Numbered (được đánh số)"
+      ],
+      "key": [
+        0
+      ],
+      "source": "Ghi chú ôn tập Agile/Scrum của môn học – User story",
+      "why": "INVEST: Independent, Negotiable, Valuable, Estimable, Small, Testable. Negotiable nghĩa là story không phải hợp đồng cứng, chi tiết được bàn bạc giữa Product Owner và Developers.",
+      "bloom": 1,
+      "lo": "L.O.1.1"
+    },
+    {
+      "section": "6.6 User Story, ước lượng & Planning Poker",
+      "q": "Story \"Hệ thống phải dễ dùng và đẹp\" vi phạm tiêu chí nào của INVEST rõ nhất?",
+      "options": [
+        "Independent",
+        "Valuable",
+        "Negotiable",
+        "Testable"
+      ],
+      "key": [
+        3
+      ],
+      "source": "Ghi chú ôn tập Agile/Scrum của môn học – User story",
+      "why": "\"Dễ dùng\" và \"đẹp\" không có tiêu chí đo nên không biết khi nào đạt. Sửa: \"người dùng mới đặt được đơn trong 2 phút mà không cần hướng dẫn\".",
+      "bloom": 3,
+      "lo": "L.O.1.1"
+    },
+    {
+      "section": "6.6 User Story, ước lượng & Planning Poker",
+      "q": "Definition of Ready (DoR) là gì?",
+      "options": [
+        "Điều kiện để một user story có thể bắt đầu làm",
+        "Điều kiện để Product Owner được phép hủy Sprint",
+        "Điều kiện để một Increment được coi là hoàn thành",
+        "Điều kiện để một lập trình viên được vào nhóm"
+      ],
+      "key": [
+        0
+      ],
+      "source": "Ghi chú ôn tập Agile/Scrum của môn học – User story",
+      "why": "DoR = sẵn sàng để làm: rõ yêu cầu, có tiêu chí chấp nhận, đủ nhỏ. DoD = làm xong, là cam kết của Increment. Scrum Guide 2020 không quy định DoR; đây là thực hành bổ sung.",
+      "bloom": 1,
+      "lo": "L.O.1.1"
+    },
+    {
+      "section": "6.6 User Story, ước lượng & Planning Poker",
+      "q": "Vì sao nhóm Agile thường ước lượng bằng story point thay vì số giờ?",
+      "options": [
+        "Story point đổi được ra số giờ chính xác nên thuận tiện để tính lương hơn",
+        "Số giờ khó chính xác vì trình độ mỗi người khác nhau, và dễ gây áp lực tâm lý",
+        "Số giờ chỉ dùng được cho phần cứng, không dùng được cho dự án phần mềm",
+        "Story point giúp so sánh trực tiếp năng suất giữa các nhóm khác nhau"
+      ],
+      "key": [
+        1
+      ],
+      "source": "Ghi chú ôn tập Agile/Scrum của môn học – Ước lượng & Planning Poker",
+      "why": "Story point đo tương đối theo công sức, độ phức tạp và rủi ro, nên cả nhóm thống nhất được dù người làm nhanh, người làm chậm. Mỗi nhóm có thang riêng nên không dùng để so sánh các nhóm.",
+      "bloom": 2,
+      "lo": "L.O.2.2"
+    },
+    {
+      "section": "6.6 User Story, ước lượng & Planning Poker",
+      "q": "Trong Planning Poker, mọi người úp bài rồi cùng lật lên một lúc để làm gì?",
+      "options": [
+        "Giữ bí mật kết quả ước lượng với Product Owner và các bên liên quan",
+        "Chọn ra người ước lượng thấp nhất để giao cho người đó làm story",
+        "Triệt tiêu thiên kiến, tránh bị ảnh hưởng bởi ước lượng của người khác",
+        "Rút ngắn cuộc họp bằng cách bỏ qua hoàn toàn phần thảo luận"
+      ],
+      "key": [
+        2
+      ],
+      "source": "Ghi chú ôn tập Agile/Scrum của môn học – Ước lượng & Planning Poker",
+      "why": "Nếu một người nói số trước, người khác dễ chọn theo (hiệu ứng mỏ neo, anchoring), nhất là khi đó là người có kinh nghiệm. Lật cùng lúc giữ ý kiến độc lập.",
+      "bloom": 2,
+      "lo": "L.O.2.2"
+    },
+    {
+      "section": "6.6 User Story, ước lượng & Planning Poker",
+      "q": "Lật bài Planning Poker cho kết quả 2, 3, 3 và 13. Nhóm nên làm gì?",
+      "options": [
+        "Lấy trung bình cộng của bốn lá bài rồi ghi ngay kết quả vào Product Backlog",
+        "Để Scrum Master quyết định điểm cuối cùng nhằm tiết kiệm thời gian họp",
+        "Chọn điểm được nhiều người đưa ra nhất và bỏ qua các ý kiến khác biệt",
+        "Người cho điểm thấp nhất và cao nhất giải thích, nhóm thảo luận rồi đánh bài lại"
+      ],
+      "key": [
+        3
+      ],
+      "source": "Ghi chú ôn tập Agile/Scrum của môn học – Ước lượng & Planning Poker",
+      "why": "Chênh lệch lớn thường cho thấy có người biết rủi ro mà người khác chưa thấy, hoặc hiểu khác về phạm vi. Lấy trung bình sẽ che mất thông tin này. Developers là người chịu trách nhiệm ước lượng kích thước.",
+      "bloom": 3,
+      "lo": "L.O.2.2"
     }
   ],
   "outcomes": {
