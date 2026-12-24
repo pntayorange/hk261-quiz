@@ -17,7 +17,9 @@ window.QUIZ_SUBJECTS["CO3065"] = {
     "9": "Hệ của các hệ thống (Systems of Systems)",
     "10": "CI/CD & DevOps",
     "11": "Scrum Guide 2020",
-    "12": "AI-Driven Software Development với Scrum"
+    "12": "AI-Driven Software Development với Scrum",
+    "13": "Các cặp dễ nhầm",
+    "14": "Đề thi cuối kỳ HK251 (FINAL-251)"
   },
   "bank": [
     {
@@ -9977,6 +9979,866 @@ window.QUIZ_SUBJECTS["CO3065"] = {
       "why": "Chênh lệch lớn thường cho thấy có người biết rủi ro mà người khác chưa thấy, hoặc hiểu khác về phạm vi. Lấy trung bình sẽ che mất thông tin này. Developers là người chịu trách nhiệm ước lượng kích thước.",
       "bloom": 3,
       "lo": "L.O.2.2"
+    },
+    {
+      "section": "13.1 Definition of Done và Acceptance Criteria",
+      "q": "Khác nhau chính giữa Definition of Done (DoD) và Acceptance Criteria (AC) là gì?",
+      "options": [
+        "DoD riêng cho từng user story; AC áp dụng chung cho mọi Increment",
+        "DoD áp dụng chung cho mọi Increment; AC riêng cho từng user story",
+        "DoD chỉ kiểm tra chức năng; AC chỉ kiểm tra chất lượng mã nguồn",
+        "DoD do khách hàng viết khi nghiệm thu; AC do lập trình viên viết khi sửa lỗi"
+      ],
+      "key": [
+        1
+      ],
+      "source": "2020-Scrum-Guide-US.pdf; Acceptance Criteria theo ghi chú User story của môn học",
+      "why": "DoD hỏi \"đã làm đủ tốt để coi là xong chưa?\" (duyệt mã, kiểm thử, bảo mật). AC hỏi \"story này đã làm đúng điều cần làm chưa?\". Một mục phải đạt cả hai.",
+      "bloom": 2,
+      "lo": "L.O.1.1"
+    },
+    {
+      "section": "13.1 Definition of Done và Acceptance Criteria",
+      "q": "\"Khi nhập mã giảm giá hết hạn, hệ thống báo lỗi và giữ nguyên tổng tiền.\" Đây là gì?",
+      "options": [
+        "Definition of Done",
+        "Product Goal",
+        "Acceptance Criteria",
+        "Sprint Goal"
+      ],
+      "key": [
+        2
+      ],
+      "source": "2020-Scrum-Guide-US.pdf; Acceptance Criteria theo ghi chú User story của môn học",
+      "why": "Câu này chỉ mô tả hành vi của riêng story \"áp mã giảm giá\" nên là AC. DoD không nhắc đến chức năng cụ thể nào.",
+      "bloom": 3,
+      "lo": "L.O.1.1"
+    },
+    {
+      "section": "13.1 Definition of Done và Acceptance Criteria",
+      "q": "\"Mã đã được đồng đội duyệt, kiểm thử tự động đạt và tài liệu API được cập nhật.\" Đây là gì?",
+      "options": [
+        "Sprint Backlog",
+        "Definition of Ready",
+        "Acceptance Criteria",
+        "Definition of Done"
+      ],
+      "key": [
+        3
+      ],
+      "source": "2020-Scrum-Guide-US.pdf; Acceptance Criteria theo ghi chú User story của môn học",
+      "why": "Yêu cầu này áp dụng được cho mọi mục nên là DoD. Tránh nhầm với Definition of Ready: DoR là điều kiện để bắt đầu làm, DoD là điều kiện để coi là xong.",
+      "bloom": 3,
+      "lo": "L.O.3.2"
+    },
+    {
+      "section": "13.1 Definition of Done và Acceptance Criteria",
+      "q": "Một story đạt mọi Acceptance Criteria nhưng chưa quét bảo mật như Definition of Done yêu cầu. Kết luận nào đúng?",
+      "options": [
+        "Chưa xong: không phát hành, không trình bày ở Sprint Review, đưa về Product Backlog",
+        "Đã xong: Acceptance Criteria quan trọng hơn nên có thể phát hành cho khách hàng",
+        "Xong một phần: trình bày ở Sprint Review kèm ghi chú sẽ quét bảo mật sau",
+        "Đã xong nếu Scrum Master đồng ý bỏ qua yêu cầu quét bảo mật trong Sprint này"
+      ],
+      "key": [
+        0
+      ],
+      "source": "2020-Scrum-Guide-US.pdf; Acceptance Criteria theo ghi chú User story của môn học",
+      "why": "Scrum Guide 2020: mục không đạt DoD thì không thể phát hành, thậm chí không được trình bày ở Sprint Review; nó quay về Product Backlog. Đạt AC là chưa đủ.",
+      "bloom": 4,
+      "lo": "L.O.3.2"
+    },
+    {
+      "section": "13.2 Sprint Review và Sprint Retrospective",
+      "q": "Sprint Review và Sprint Retrospective khác nhau ở điểm nào?",
+      "options": [
+        "Review diễn ra ở đầu Sprint để chọn việc; Retrospective diễn ra ở giữa Sprint để đổi kế hoạch",
+        "Review xem kết quả Sprint cùng các bên liên quan; Retrospective xem cách làm việc của nhóm",
+        "Review xem cách làm việc của nhóm; Retrospective xem kết quả Sprint cùng các bên liên quan",
+        "Review chỉ dành cho Developers; Retrospective chỉ dành cho Product Owner và khách hàng"
+      ],
+      "key": [
+        1
+      ],
+      "source": "2020-Scrum-Guide-US.pdf",
+      "why": "Mẹo: Review = sản phẩm (what), Retrospective = cách làm (how). Review có các bên liên quan; Retrospective là của Scrum Team.",
+      "bloom": 2,
+      "lo": "L.O.2.2"
+    },
+    {
+      "section": "13.2 Sprint Review và Sprint Retrospective",
+      "q": "Khách hàng xem chức năng mới và đề nghị đổi hướng, Product Backlog được điều chỉnh. Việc này diễn ra ở sự kiện nào?",
+      "options": [
+        "Sprint Planning",
+        "Daily Scrum",
+        "Sprint Retrospective",
+        "Sprint Review"
+      ],
+      "key": [
+        3
+      ],
+      "source": "2020-Scrum-Guide-US.pdf",
+      "why": "Có các bên liên quan, xem kết quả và điều chỉnh Product Backlog là Sprint Review. Retrospective bàn về con người, tương tác, quy trình, công cụ và Definition of Done.",
+      "bloom": 3,
+      "lo": "L.O.2.2"
+    },
+    {
+      "section": "13.2 Sprint Review và Sprint Retrospective",
+      "q": "Nhóm nhận ra việc duyệt mã luôn chờ hai ngày và thống nhất đổi cách phân công người duyệt. Việc này phù hợp nhất với sự kiện nào?",
+      "options": [
+        "Sprint Retrospective",
+        "Daily Scrum",
+        "Sprint Review",
+        "Sprint Planning"
+      ],
+      "key": [
+        0
+      ],
+      "source": "2020-Scrum-Guide-US.pdf",
+      "why": "Đây là cải tiến quy trình nên thuộc Retrospective. Cải tiến có tác động lớn nhất được xử lý sớm nhất có thể, thậm chí đưa vào Sprint Backlog kế tiếp.",
+      "bloom": 3,
+      "lo": "L.O.2.2"
+    },
+    {
+      "section": "13.2 Sprint Review và Sprint Retrospective",
+      "q": "Thứ tự và thời lượng tối đa ở cuối Sprint một tháng là gì?",
+      "options": [
+        "Sprint Review (3 giờ) rồi Sprint Retrospective (4 giờ)",
+        "Sprint Retrospective (4 giờ) rồi Sprint Review (3 giờ)",
+        "Sprint Review (4 giờ) rồi Sprint Retrospective (3 giờ)",
+        "Sprint Retrospective (3 giờ) rồi Sprint Review (4 giờ)"
+      ],
+      "key": [
+        2
+      ],
+      "source": "2020-Scrum-Guide-US.pdf",
+      "why": "Review là sự kiện áp chót, Retrospective kết thúc Sprint. Mẹo: xem sản phẩm trước, xem cách làm sau; thời lượng giảm dần 8 – 4 – 3.",
+      "bloom": 1,
+      "lo": "L.O.2.2"
+    },
+    {
+      "section": "13.3 Fault, error, failure",
+      "q": "Thứ tự và ý nghĩa đúng của fault, error, failure là gì?",
+      "options": [
+        "Error: khiếm khuyết trong hệ thống → failure: trạng thái sai → fault: dịch vụ không như mong đợi",
+        "Failure: khiếm khuyết trong hệ thống → fault: trạng thái sai → error: dịch vụ không như mong đợi",
+        "Fault: dịch vụ không như mong đợi → error: khiếm khuyết trong hệ thống → failure: trạng thái sai",
+        "Fault: khiếm khuyết trong hệ thống → error: trạng thái sai → failure: dịch vụ không như mong đợi"
+      ],
+      "key": [
+        3
+      ],
+      "source": "Ch11 Reliability Engineering.pdf (Slide 4, 5)",
+      "why": "Đầu chuỗi còn có human error: con người mắc sai lầm, đưa fault vào hệ thống. Mẹo: fault nằm trong mã, error nằm trong trạng thái khi chạy, failure là điều người dùng thấy.",
+      "bloom": 2,
+      "lo": "L.O.1.1"
+    },
+    {
+      "section": "13.3 Fault, error, failure",
+      "q": "Lập trình viên viết \"tuổi > 18\" thay vì \"tuổi >= 18\". Dòng mã sai này là gì?",
+      "options": [
+        "System error",
+        "Human error",
+        "System fault",
+        "System failure"
+      ],
+      "key": [
+        2
+      ],
+      "source": "Ch11 Reliability Engineering.pdf (Slide 4, 5)",
+      "why": "Khiếm khuyết nằm trong mã là fault. Hành động gõ nhầm hoặc hiểu sai của lập trình viên mới là human error.",
+      "bloom": 3,
+      "lo": "L.O.1.1"
+    },
+    {
+      "section": "13.3 Fault, error, failure",
+      "q": "Do lỗi mã, biến \"số dư\" trong bộ nhớ đang mang giá trị âm sai, nhưng màn hình chưa hiển thị gì bất thường. Tình huống này là gì?",
+      "options": [
+        "System failure",
+        "System error",
+        "Human error",
+        "System fault"
+      ],
+      "key": [
+        1
+      ],
+      "source": "Ch11 Reliability Engineering.pdf (Slide 4, 5)",
+      "why": "Trạng thái bên trong đã sai nhưng người dùng chưa thấy hậu quả, nên là error. Nếu số dư sai được hiển thị hoặc dùng để giao dịch thì thành failure.",
+      "bloom": 3,
+      "lo": "L.O.1.1"
+    },
+    {
+      "section": "13.3 Fault, error, failure",
+      "q": "Khách rút tiền ở ATM và nhận sai số tiền do phần mềm. Sự kiện khách nhận sai tiền là gì?",
+      "options": [
+        "System failure",
+        "System error",
+        "Human error",
+        "System fault"
+      ],
+      "key": [
+        0
+      ],
+      "source": "Ch11 Reliability Engineering.pdf (Slide 4, 5)",
+      "why": "Hệ thống không cung cấp dịch vụ như người dùng mong đợi, và người dùng thấy được, nên là failure.",
+      "bloom": 3,
+      "lo": "L.O.1.1"
+    },
+    {
+      "section": "13.3 Fault, error, failure",
+      "q": "Vì sao một fault không phải lúc nào cũng dẫn đến failure?",
+      "options": [
+        "Mã lỗi có thể không được chạy, hoặc trạng thái sai được phát hiện và sửa kịp",
+        "Trình biên dịch luôn tự sửa mọi fault trước khi chương trình được chạy",
+        "Failure luôn xảy ra trước, sau đó mới tạo ra fault trong mã nguồn",
+        "Fault chỉ ảnh hưởng đến phần cứng nên người dùng phần mềm không bao giờ thấy"
+      ],
+      "key": [
+        0
+      ],
+      "source": "Ch11 Reliability Engineering.pdf (Slide 4, 5)",
+      "why": "Chuỗi có thể đứt ở hai chỗ: đầu vào không chạm đến đoạn mã lỗi, hoặc cơ chế phát hiện và bảo vệ sửa trạng thái sai trước khi người dùng bị ảnh hưởng. Đó là cơ sở của phát hiện lỗi và dung thứ lỗi.",
+      "bloom": 4,
+      "lo": "L.O.1.1"
+    },
+    {
+      "section": "13.4 Reliability và Availability",
+      "q": "Cách phân biệt đúng giữa reliability và availability là gì?",
+      "options": [
+        "Reliability: sửa chữa nhanh khi có sự cố; availability: ít người dùng cùng một lúc",
+        "Reliability: dùng được tại một thời điểm; availability: chạy không hỏng trong một khoảng thời gian",
+        "Reliability: chống được tấn công từ bên ngoài; availability: không gây hại cho con người",
+        "Reliability: chạy không hỏng trong một khoảng thời gian; availability: dùng được tại một thời điểm"
+      ],
+      "key": [
+        3
+      ],
+      "source": "Ch10 Dependable systems.pdf (Slide 8); Ch11 Reliability Engineering.pdf (Slide 10, 22)",
+      "why": "Mẹo: reliability quan tâm \"có hỏng không\", availability quan tâm \"lúc cần có dùng được không\". Availability có tính thời gian sửa chữa, khởi động lại.",
+      "bloom": 2,
+      "lo": "L.O.1.2"
+    },
+    {
+      "section": "13.4 Reliability và Availability",
+      "q": "Máy chủ khởi động lại mỗi giờ, mỗi lần 1 giây, và phiên làm việc đang mở bị mất. Đánh giá nào đúng?",
+      "options": [
+        "Availability và reliability đều thấp",
+        "Availability và reliability đều cao",
+        "Availability cao nhưng reliability thấp",
+        "Availability thấp nhưng reliability cao"
+      ],
+      "key": [
+        2
+      ],
+      "source": "Ch10 Dependable systems.pdf (Slide 8); Ch11 Reliability Engineering.pdf (Slide 10, 22)",
+      "why": "Ngừng 1 giây mỗi 3600 giây nên availability ≈ 0,9997. Nhưng cứ một giờ lại hỏng một lần, nên công việc dài hơn một giờ gần như chắc chắn bị gián đoạn: reliability thấp.",
+      "bloom": 3,
+      "lo": "L.O.1.2"
+    },
+    {
+      "section": "13.4 Reliability và Availability",
+      "q": "Hệ thống điều khiển chuyến bay kéo dài 10 giờ không thể sửa giữa chừng. Thuộc tính nào cần ưu tiên nhất và vì sao?",
+      "options": [
+        "Availability, vì có thể khởi động lại nhiều lần khi bay",
+        "Reliability, vì phải chạy không hỏng suốt chuyến bay",
+        "Availability, vì thời gian sửa chữa trung bình rất ngắn",
+        "Reliability, vì số người dùng đồng thời rất lớn"
+      ],
+      "key": [
+        1
+      ],
+      "source": "Ch10 Dependable systems.pdf (Slide 8); Ch11 Reliability Engineering.pdf (Slide 10, 22)",
+      "why": "Nhiệm vụ liên tục, không sửa được giữa chừng thì cần xác suất không hỏng cao trong cả khoảng thời gian. Tổng đài điện thoại thì ngược lại: gián đoạn ngắn chấp nhận được nhưng phải luôn sẵn sàng.",
+      "bloom": 4,
+      "lo": "L.O.1.2"
+    },
+    {
+      "section": "13.4 Reliability và Availability",
+      "q": "Giữ nguyên MTTF, nhóm giảm MTTR từ 4 giờ xuống 1 giờ. Thuộc tính nào được cải thiện?",
+      "options": [
+        "Cả hai đều tăng",
+        "Chỉ availability tăng",
+        "Chỉ reliability tăng",
+        "Cả hai không đổi"
+      ],
+      "key": [
+        1
+      ],
+      "source": "Ch10 Dependable systems.pdf (Slide 8); Ch11 Reliability Engineering.pdf (Slide 10, 22)",
+      "why": "A = MTTF / (MTTF + MTTR) nên MTTR giảm thì A tăng. Hệ thống vẫn hỏng thường xuyên như trước vì MTTF không đổi, nên reliability không đổi.",
+      "bloom": 3,
+      "lo": "L.O.1.2"
+    },
+    {
+      "section": "13.5 POFOD, ROCOF, MTTF, AVAIL",
+      "q": "POFOD và ROCOF khác nhau ở điểm nào?",
+      "options": [
+        "POFOD: thời gian trung bình đến khi hỏng; ROCOF: phần thời gian hệ thống dùng được",
+        "POFOD: thời gian trung bình để sửa; ROCOF: thời gian trung bình đến khi hỏng",
+        "POFOD: số lần hỏng trên một đơn vị thời gian; ROCOF: xác suất hỏng mỗi lần có yêu cầu",
+        "POFOD: xác suất hỏng mỗi lần có yêu cầu; ROCOF: số lần hỏng trên một đơn vị thời gian"
+      ],
+      "key": [
+        3
+      ],
+      "source": "Ch11 Reliability Engineering.pdf (Slide 19-23)",
+      "why": "Mẹo: chữ D trong POFOD là Demand (yêu cầu), chữ R trong ROCOF là Rate (tần suất). MTTF là nghịch đảo của ROCOF.",
+      "bloom": 2,
+      "lo": "L.O.1.2"
+    },
+    {
+      "section": "13.5 POFOD, ROCOF, MTTF, AVAIL",
+      "q": "Hệ thống tắt khẩn cấp lò phản ứng hiếm khi được gọi, nhưng khi gọi phải hoạt động. Độ đo nào phù hợp nhất?",
+      "options": [
+        "ROCOF",
+        "MTTF",
+        "POFOD",
+        "AVAIL"
+      ],
+      "key": [
+        2
+      ],
+      "source": "Ch11 Reliability Engineering.pdf (Slide 19-23)",
+      "why": "Dịch vụ được yêu cầu không thường xuyên và hậu quả khi hỏng rất nặng thì dùng POFOD. ROCOF dành cho hệ thống xử lý nhiều yêu cầu đều đặn.",
+      "bloom": 3,
+      "lo": "L.O.1.2"
+    },
+    {
+      "section": "13.5 POFOD, ROCOF, MTTF, AVAIL",
+      "q": "Hệ thống đặt vé máy bay xử lý hàng nghìn giao dịch tương tự nhau mỗi giờ. Độ đo nào phù hợp nhất?",
+      "options": [
+        "ROCOF",
+        "AVAIL",
+        "MTTR",
+        "POFOD"
+      ],
+      "key": [
+        0
+      ],
+      "source": "Ch11 Reliability Engineering.pdf (Slide 19-23)",
+      "why": "Slide 21: ROCOF dùng khi phải xử lý nhiều yêu cầu giống nhau trong thời gian ngắn, ví dụ xử lý thẻ tín dụng, đặt vé máy bay.",
+      "bloom": 3,
+      "lo": "L.O.1.2"
+    },
+    {
+      "section": "13.5 POFOD, ROCOF, MTTF, AVAIL",
+      "q": "Trong 1000 lần được gọi, hệ thống hỏng 2 lần. Trong 500 giờ chạy, một hệ thống khác hỏng 2 lần. Hai kết quả lần lượt là gì?",
+      "options": [
+        "POFOD = 0,004; ROCOF = 0,002 lần/giờ",
+        "ROCOF = 0,002 lần/giờ; POFOD = 0,004",
+        "POFOD = 0,002; ROCOF = 0,004 lần/giờ",
+        "POFOD = 0,02; ROCOF = 0,04 lần/giờ"
+      ],
+      "key": [
+        2
+      ],
+      "source": "Ch11 Reliability Engineering.pdf (Slide 19-23)",
+      "why": "Mẫu số là số lần gọi: POFOD = 2/1000 = 0,002. Mẫu số là thời gian: ROCOF = 2/500 = 0,004 lần/giờ, nên MTTF = 1/0,004 = 250 giờ.",
+      "bloom": 3,
+      "lo": "L.O.1.2"
+    },
+    {
+      "section": "13.5 POFOD, ROCOF, MTTF, AVAIL",
+      "q": "Kỹ sư dùng phần mềm CAD vẽ liên tục 6 giờ mới lưu xong một bản thiết kế. Nên đặt yêu cầu theo độ đo nào?",
+      "options": [
+        "AVAIL, và phải bằng đúng 6 giờ mỗi ngày",
+        "POFOD, và phải nhỏ hơn số bản vẽ mỗi ngày",
+        "ROCOF, và phải lớn hơn số phiên làm việc",
+        "MTTF, và phải dài hơn thời gian một phiên làm việc"
+      ],
+      "key": [
+        3
+      ],
+      "source": "Ch11 Reliability Engineering.pdf (Slide 19-23)",
+      "why": "Slide 21: MTTF phù hợp với hệ thống có giao dịch dài, và phải dài hơn thời lượng giao dịch dự kiến. Nếu MTTF chỉ 5 giờ thì phiên 6 giờ rất dễ bị mất dữ liệu.",
+      "bloom": 3,
+      "lo": "L.O.1.2"
+    },
+    {
+      "section": "14.1 Câu 1 – Độ tin cậy, dự phòng, đa dạng",
+      "q": "Lý do nào giải thích đúng nhất vì sao độ tin cậy quan trọng trong hệ thống kỹ thuật – xã hội?",
+      "options": [
+        "Hệ thống tin cậy luôn có chi phí phát triển thấp hơn các hệ thống thông thường",
+        "Hỏng hóc ảnh hưởng nhiều người và có thể gây thiệt hại lớn, khiến người dùng từ chối hệ thống",
+        "Phần mềm hoạt động độc lập nên lỗi không bao giờ lan sang con người và quy trình",
+        "Pháp luật cấm sử dụng mọi phần mềm từng có lỗi trong quá trình phát triển"
+      ],
+      "key": [
+        1
+      ],
+      "source": "Đề FINAL-251, câu 1 (đáp án tự soạn theo slide)",
+      "why": "Bốn ý nên viết trong bài: ảnh hưởng nhiều người, người dùng từ chối, chi phí hỏng hóc cao, mất thông tin. Độ tin cậy cao thực tế làm chi phí phát triển tăng.",
+      "bloom": 2,
+      "lo": "L.O.1.2",
+      "exam": 1
+    },
+    {
+      "section": "14.1 Câu 1 – Độ tin cậy, dự phòng, đa dạng",
+      "q": "Hai máy chủ giống hệt nhau, cùng phần mềm, cùng bị một lỗi khiến cả hai sập một lúc. Hệ thống đang có gì và thiếu gì?",
+      "options": [
+        "Có dự phòng, thiếu đa dạng",
+        "Có đa dạng, thiếu dự phòng",
+        "Thiếu cả dự phòng lẫn đa dạng",
+        "Có cả dự phòng lẫn đa dạng"
+      ],
+      "key": [
+        0
+      ],
+      "source": "Đề FINAL-251, câu 1 (đáp án tự soạn theo slide)",
+      "why": "Có bản thay thế là dự phòng. Nhưng hai bản giống nhau nên hỏng theo cùng một kiểu; muốn tránh cần đa dạng, ví dụ hệ điều hành hoặc phần mềm khác nhau.",
+      "bloom": 4,
+      "lo": "L.O.1.2",
+      "exam": 1
+    },
+    {
+      "section": "14.2 Câu 2 – Kiến trúc chịu lỗi",
+      "q": "Đặc điểm chung của các kiến trúc chịu lỗi là gì?",
+      "options": [
+        "Dựa trên dự phòng và đa dạng để tiếp tục hoạt động khi có lỗi",
+        "Dựa trên việc chứng minh rằng phần mềm không còn lỗi nào",
+        "Tắt toàn bộ hệ thống ngay khi phát hiện bất kỳ lỗi nào",
+        "Chỉ dùng một thành phần duy nhất để giảm độ phức tạp"
+      ],
+      "key": [
+        0
+      ],
+      "source": "Đề FINAL-251, câu 2 (đáp án tự soạn theo slide)",
+      "why": "Kiến trúc chịu lỗi chấp nhận rằng lỗi vẫn còn và thiết kế để hệ thống tiếp tục chạy. Ba kiểu: hệ thống bảo vệ, tự giám sát, N phiên bản.",
+      "bloom": 2,
+      "lo": "L.O.1.2",
+      "exam": 2
+    },
+    {
+      "section": "14.2 Câu 2 – Kiến trúc chịu lỗi",
+      "q": "Kiến trúc nào phù hợp nhất cho tổng đài cần sẵn sàng 24/7 nhưng không an toàn tối quan trọng?",
+      "options": [
+        "Một máy chủ mạnh duy nhất, được bảo trì vào mỗi cuối tuần",
+        "Hệ thống bảo vệ, tự tắt tổng đài khi phát hiện tình huống bất thường",
+        "Tự giám sát, nhiều hệ thống chạy song song để chuyển đổi khi có lỗi",
+        "N phiên bản với năm nhóm độc lập viết năm phần mềm khác nhau"
+      ],
+      "key": [
+        2
+      ],
+      "source": "Đề FINAL-251, câu 2 (đáp án tự soạn theo slide)",
+      "why": "Tự giám sát phát hiện lỗi rồi chuyển sang kênh khác nên dịch vụ không ngừng. Hệ thống bảo vệ ưu tiên tắt. N phiên bản nhiều nhóm rất tốn, thường chỉ đáng với hệ thống tối quan trọng.",
+      "bloom": 5,
+      "lo": "L.O.1.2",
+      "exam": 2
+    },
+    {
+      "section": "14.2 Câu 2 – Kiến trúc chịu lỗi",
+      "q": "Vì sao hệ thống bảo vệ (protection system) không phù hợp với yêu cầu 24/7 của tổng đài?",
+      "options": [
+        "Vì nó bắt buộc phải có ít nhất năm phiên bản phần mềm cùng bỏ phiếu theo đa số",
+        "Vì nó đưa hệ thống về trạng thái an toàn, thường là tắt, nên làm mất tính sẵn sàng",
+        "Vì nó chỉ dùng được cho phần mềm văn phòng, không dùng cho thiết bị phần cứng",
+        "Vì nó không theo dõi được môi trường và trạng thái của hệ thống đang vận hành"
+      ],
+      "key": [
+        1
+      ],
+      "source": "Đề FINAL-251, câu 2 (đáp án tự soạn theo slide)",
+      "why": "Hệ thống bảo vệ hợp với lò phản ứng, tàu hỏa: dừng lại là an toàn. Với tổng đài, dừng lại chính là hỏng dịch vụ.",
+      "bloom": 4,
+      "lo": "L.O.1.2",
+      "exam": 2
+    },
+    {
+      "section": "14.3 Câu 3 – Bảo mật và an toàn",
+      "q": "Lý do nào cho thấy bảo mật khó hơn an toàn?",
+      "options": [
+        "Sự cố an toàn không bao giờ gây thiệt hại nên không cần phân tích",
+        "Hệ thống bảo mật không thể kiểm thử bằng bất kỳ phương pháp nào",
+        "Tắt hệ thống luôn giải quyết được mọi vấn đề về bảo mật",
+        "Có kẻ tấn công cố ý, hiểu điểm yếu của hệ thống và có thể che giấu nguyên nhân"
+      ],
+      "key": [
+        3
+      ],
+      "source": "Đề FINAL-251, câu 3 (đáp án tự soạn theo slide)",
+      "why": "Bốn khác biệt nên nêu: ngẫu nhiên và cố ý; tìm được nguyên nhân và bị che giấu; tắt máy là an toàn và tắt máy là mục đích tấn công; kẻ tấn công thông minh.",
+      "bloom": 4,
+      "lo": "L.O.1.1",
+      "exam": 3
+    },
+    {
+      "section": "14.3 Câu 3 – Bảo mật và an toàn",
+      "q": "Kẻ tấn công sửa số dư trong CSDL. Chiều bảo mật nào bị vi phạm trực tiếp?",
+      "options": [
+        "Tin cậy (reliability)",
+        "Bí mật (confidentiality)",
+        "Toàn vẹn (integrity)",
+        "Sẵn sàng (availability)"
+      ],
+      "key": [
+        2
+      ],
+      "source": "Đề FINAL-251, câu 3 (đáp án tự soạn theo slide)",
+      "why": "Sửa dữ liệu trái phép là vi phạm toàn vẹn. Đọc trộm là vi phạm bí mật; làm ngừng dịch vụ là vi phạm sẵn sàng.",
+      "bloom": 3,
+      "lo": "L.O.1.1",
+      "exam": 3
+    },
+    {
+      "section": "14.3 Câu 3 – Bảo mật và an toàn",
+      "q": "Nhân viên dán mật khẩu lên màn hình máy tính. Vấn đề này thuộc cấp độ bảo mật nào?",
+      "options": [
+        "Bảo mật vận hành",
+        "Bảo mật dữ liệu",
+        "Bảo mật ứng dụng",
+        "Bảo mật hạ tầng"
+      ],
+      "key": [
+        0
+      ],
+      "source": "Đề FINAL-251, câu 3 (đáp án tự soạn theo slide)",
+      "why": "Vận hành liên quan đến cách con người dùng hệ thống. Hạ tầng là hệ điều hành, mạng, CSDL. Ứng dụng là phần mềm được phát triển. \"Bảo mật dữ liệu\" không phải một trong ba cấp độ của slide.",
+      "bloom": 3,
+      "lo": "L.O.1.1",
+      "exam": 3
+    },
+    {
+      "section": "14.4 Câu 4 – Sản phẩm an toàn và bơm insulin",
+      "q": "Nhóm nào gồm toàn sản phẩm tiêu dùng có khả năng dùng phần mềm an toàn tối quan trọng?",
+      "options": [
+        "Máy tính bỏ túi, máy đọc sách, khung ảnh số",
+        "Lò vi sóng, ô tô có ABS, máy giặt khóa cửa tự động",
+        "Máy nghe nhạc, máy ảnh, đồng hồ treo tường",
+        "Bàn phím, chuột máy tính, loa không dây"
+      ],
+      "key": [
+        1
+      ],
+      "source": "Đề FINAL-251, câu 4 (đáp án tự soạn theo slide)",
+      "why": "Hỏi \"nếu phần mềm hỏng thì người dùng có thể bị thương không?\". Lò vi sóng chạy khi mở cửa, ABS không hoạt động, cửa máy giặt mở khi đang quay đều có thể gây thương tích.",
+      "bloom": 3,
+      "lo": "L.O.1.1",
+      "exam": 4
+    },
+    {
+      "section": "14.4 Câu 4 – Sản phẩm an toàn và bơm insulin",
+      "q": "Người dùng gõ nhầm liều tối đa 50 thay vì 5. Yêu cầu an toàn nào chặn lỗi này tốt nhất?",
+      "options": [
+        "Hệ thống phải ghi giá trị vừa nhập vào nhật ký để bác sĩ xem lại vào lần khám sau",
+        "Hệ thống phải hiển thị giá trị bằng chữ lớn hơn, màu sắc rõ hơn trên màn hình",
+        "Hệ thống phải cho nhập nhanh hơn để người dùng không mất thời gian khi cần tiêm",
+        "Hệ thống không được nhận liều vượt giới hạn đã đặt trước và phải yêu cầu xác nhận thay đổi"
+      ],
+      "key": [
+        3
+      ],
+      "source": "Đề FINAL-251, câu 4 (đáp án tự soạn theo slide)",
+      "why": "Yêu cầu tốt phải chặn được tai nạn trước khi xảy ra. Ghi nhật ký chỉ giúp điều tra sau; chữ lớn giảm nhầm lẫn nhưng không chặn giá trị nguy hiểm.",
+      "bloom": 3,
+      "lo": "L.O.1.1",
+      "exam": 4
+    },
+    {
+      "section": "14.4 Câu 4 – Sản phẩm an toàn và bơm insulin",
+      "q": "Người dùng lắp kim không đúng nên insulin rò ra ngoài. Yêu cầu nào phù hợp nhất?",
+      "options": [
+        "Hệ thống phải tắt âm thanh cảnh báo để người dùng không bị hoảng sợ",
+        "Hệ thống phải giảm liều tối đa trong ngày của người dùng xuống còn một nửa",
+        "Hệ thống phải tự tăng gấp đôi liều kế tiếp để bù lại phần thuốc đã bị rò ra",
+        "Hệ thống phải phát hiện rò hoặc tắc, báo chuông và ngừng bơm đến khi được xử lý"
+      ],
+      "key": [
+        3
+      ],
+      "source": "Đề FINAL-251, câu 4 (đáp án tự soạn theo slide)",
+      "why": "Mỗi yêu cầu cần khớp đúng lỗi. Tự tăng liều để bù là rất nguy hiểm vì không biết đã rò bao nhiêu, có thể gây quá liều.",
+      "bloom": 3,
+      "lo": "L.O.1.1",
+      "exam": 4
+    },
+    {
+      "section": "14.5 Câu 5 – Thẩm định mật khẩu, phục hồi trước tấn công",
+      "q": "Nhóm độc lập đóng vai kẻ tấn công, thử dò mật khẩu và chiếm phiên đăng nhập. Đây là phương pháp thẩm định nào?",
+      "options": [
+        "Phân tích bằng công cụ",
+        "Kiểm thử chấp nhận",
+        "Kiểm thử xâm nhập",
+        "Kiểm chứng hình thức"
+      ],
+      "key": [
+        2
+      ],
+      "source": "Đề FINAL-251, câu 5 (đáp án tự soạn theo slide)",
+      "why": "Bốn phương pháp thẩm định bảo mật: dựa trên kinh nghiệm, xâm nhập, phân tích bằng công cụ, kiểm chứng hình thức. Dấu hiệu của kiểm thử xâm nhập là mô phỏng tấn công thật.",
+      "bloom": 3,
+      "lo": "L.O.3.2",
+      "exam": 5
+    },
+    {
+      "section": "14.5 Câu 5 – Thẩm định mật khẩu, phục hồi trước tấn công",
+      "q": "Kế hoạch thẩm định hệ thống mật khẩu nào đầy đủ nhất?",
+      "options": [
+        "Thử mật khẩu yếu, giới hạn số lần sai, cách lưu và truyền, hết phiên, đặt lại mật khẩu",
+        "Thử đổi màu nút đăng nhập, vị trí ô nhập và phông chữ trên máy tính và điện thoại",
+        "Thử đăng nhập bằng mật khẩu đúng trên ba trình duyệt khác nhau và đo thời gian phản hồi",
+        "Thử đăng nhập đúng một lần, sau đó hỏi người dùng có hài lòng với giao diện không"
+      ],
+      "key": [
+        0
+      ],
+      "source": "Đề FINAL-251, câu 5 (đáp án tự soạn theo slide)",
+      "why": "Phải kiểm tra điều hệ thống không được cho phép, không chỉ đường đi đúng. Bao phủ cả vòng đời mật khẩu: tạo, lưu, truyền, dùng, đặt lại.",
+      "bloom": 5,
+      "lo": "L.O.3.2",
+      "exam": 5
+    },
+    {
+      "section": "14.5 Câu 5 – Thẩm định mật khẩu, phục hồi trước tấn công",
+      "q": "Mã độc mã hóa dữ liệu bệnh viện, nhưng việc khám vẫn tiếp tục nhờ bản sao lưu và quy trình giấy. Ví dụ này cho thấy điều gì?",
+      "options": [
+        "Khả năng phục hồi giúp ngăn mọi cuộc tấn công trước khi chúng xảy ra",
+        "Khả năng phục hồi giúp duy trì dịch vụ quan trọng dù tấn công đã thành công",
+        "Khả năng phục hồi làm cho hệ thống không cần các biện pháp bảo mật nữa",
+        "Khả năng phục hồi chỉ liên quan đến phần cứng, không liên quan đến quy trình"
+      ],
+      "key": [
+        1
+      ],
+      "source": "Đề FINAL-251, câu 5 (đáp án tự soạn theo slide)",
+      "why": "Resilience giả định rằng sự cố sẽ xảy ra. Trọng tâm là giữ dịch vụ quan trọng và phục hồi nhanh, gồm cả quy trình của con người.",
+      "bloom": 4,
+      "lo": "L.O.1.2",
+      "exam": 5
+    },
+    {
+      "section": "14.6 Câu 6 – Chính sách hình sự hóa ở bệnh viện",
+      "q": "Chính sách truy cứu hình sự mọi nhân viên gây sự cố thuộc cách tiếp cận nào với lỗi con người?",
+      "options": [
+        "Tiếp cận giản lược",
+        "Tiếp cận hình thức",
+        "Tiếp cận cá nhân",
+        "Tiếp cận hệ thống"
+      ],
+      "key": [
+        2
+      ],
+      "source": "Đề FINAL-251, câu 6 (đáp án tự soạn theo slide)",
+      "why": "Tiếp cận cá nhân coi lỗi do bất cẩn và dùng kỷ luật. Tiếp cận hệ thống coi con người luôn có thể mắc lỗi và thiết kế hàng rào để lỗi không thành tai nạn.",
+      "bloom": 2,
+      "lo": "L.O.1.2",
+      "exam": 6
+    },
+    {
+      "section": "14.6 Câu 6 – Chính sách hình sự hóa ở bệnh viện",
+      "q": "Hậu quả nào khiến chính sách này làm giảm khả năng phục hồi của bệnh viện nhiều nhất?",
+      "options": [
+        "Phần mềm của bệnh viện chạy chậm hơn nên phải nâng cấp máy chủ",
+        "Nhân viên báo cáo quá nhiều sự cố nên tổ chức có thêm dữ liệu",
+        "Bệnh nhân đến khám nhiều hơn nên bệnh viện phải tuyển thêm người",
+        "Nhân viên giấu sự cố nên tổ chức không nhận biết và học hỏi kịp"
+      ],
+      "key": [
+        3
+      ],
+      "source": "Đề FINAL-251, câu 6 (đáp án tự soạn theo slide)",
+      "why": "Nhận biết là bước đầu của 4R. Không ai báo thì các lần suýt xảy ra không được phân tích, lỗ hổng vẫn còn đó.",
+      "bloom": 4,
+      "lo": "L.O.1.2",
+      "exam": 6
+    },
+    {
+      "section": "14.6 Câu 6 – Chính sách hình sự hóa ở bệnh viện",
+      "q": "Biện pháp thay thế nào tốt nhất để tăng an toàn cho bệnh nhân?",
+      "options": [
+        "Tăng mức phạt để nhân viên sợ hơn và cẩn thận hơn trong mỗi ca trực",
+        "Báo cáo không đổ lỗi, tìm nguyên nhân hệ thống, thêm nhiều lớp kiểm tra khác nhau",
+        "Bỏ mọi quy trình kiểm tra để bác sĩ và điều dưỡng có thêm thời gian cho bệnh nhân",
+        "Công khai tên người mắc lỗi trên bảng tin để những người khác tự rút kinh nghiệm"
+      ],
+      "key": [
+        1
+      ],
+      "source": "Đề FINAL-251, câu 6 (đáp án tự soạn theo slide)",
+      "why": "Theo mô hình phô mai Thụy Sĩ, nhiều lớp khác loại làm lỗ hổng khó thẳng hàng. Hành vi cố ý gây hại vẫn xử lý theo luật.",
+      "bloom": 5,
+      "lo": "L.O.1.2",
+      "exam": 6
+    },
+    {
+      "section": "14.7 Câu 7 – Fault, error, failure của hệ thống giống Lazada",
+      "q": "Trong hệ thống bán hàng, phát biểu nào là một system fault?",
+      "options": [
+        "Mã trừ tồn kho thiếu bước khóa khi nhiều người mua cùng lúc",
+        "Khách đặt mua thành công món hàng đã hết",
+        "Số lượng tồn kho trong CSDL đang là −3",
+        "Lập trình viên hiểu sai yêu cầu về tồn kho"
+      ],
+      "key": [
+        0
+      ],
+      "source": "Đề FINAL-251, câu 7 (đáp án tự soạn theo slide)",
+      "why": "Fault nằm trong mã hoặc cấu hình. Tồn kho −3 là error (trạng thái sai); khách đặt được hàng đã hết là failure; hiểu sai yêu cầu là human error.",
+      "bloom": 3,
+      "lo": "L.O.1.1",
+      "exam": 7
+    },
+    {
+      "section": "14.7 Câu 7 – Fault, error, failure của hệ thống giống Lazada",
+      "q": "Trong hệ thống bán hàng, phát biểu nào là một system error?",
+      "options": [
+        "Khách hàng bị trừ tiền hai lần cho một đơn hàng",
+        "Mã không kiểm tra trùng khi cổng thanh toán gọi lại",
+        "Một đơn hàng có hai bản ghi thanh toán trong CSDL",
+        "Người vận hành cấu hình sai địa chỉ cổng thanh toán"
+      ],
+      "key": [
+        2
+      ],
+      "source": "Đề FINAL-251, câu 7 (đáp án tự soạn theo slide)",
+      "why": "Error là trạng thái sai bên trong khi chạy. Mã thiếu kiểm tra trùng là fault; khách bị trừ tiền hai lần là failure; người vận hành làm sai là human error.",
+      "bloom": 3,
+      "lo": "L.O.1.1",
+      "exam": 7
+    },
+    {
+      "section": "14.7 Câu 7 – Fault, error, failure của hệ thống giống Lazada",
+      "q": "Chuỗi nào ghép đúng fault → error → failure?",
+      "options": [
+        "Quên giải phóng kết nối CSDL → kết nối đạt mức tối đa → khách không mở được trang",
+        "Kết nối đạt mức tối đa → khách không mở được trang → quên giải phóng kết nối CSDL",
+        "Quên giải phóng kết nối CSDL → khách không mở được trang → kết nối đạt mức tối đa",
+        "Khách không mở được trang → quên giải phóng kết nối CSDL → kết nối đạt mức tối đa"
+      ],
+      "key": [
+        0
+      ],
+      "source": "Đề FINAL-251, câu 7 (đáp án tự soạn theo slide)",
+      "why": "Đi từ mã, sang trạng thái, rồi đến điều người dùng thấy. Khi làm bài nên viết 5 chuỗi như vậy để đủ 5 fault, 5 error, 5 failure khớp nhau.",
+      "bloom": 4,
+      "lo": "L.O.1.1",
+      "exam": 7
+    },
+    {
+      "section": "14.8 Câu 8 – Tài sản, mối đe dọa, yêu cầu bảo mật",
+      "q": "Với hệ thống giống Lazada, nhóm nào gồm toàn tài sản (asset) cần bảo vệ?",
+      "options": [
+        "SQL injection, dò mật khẩu, từ chối dịch vụ",
+        "CSDL khách hàng, dữ liệu thanh toán, dịch vụ bán hàng",
+        "Mật khẩu yếu, thiếu kiểm tra đầu vào, phân quyền sai",
+        "Mã hóa dữ liệu, xác thực hai bước, ghi nhật ký"
+      ],
+      "key": [
+        1
+      ],
+      "source": "Đề FINAL-251, câu 8 (đáp án tự soạn theo slide)",
+      "why": "Tài sản là thứ có giá trị. Ba nhóm còn lại lần lượt là mối đe dọa hoặc kiểu tấn công, biện pháp kiểm soát, và lỗ hổng.",
+      "bloom": 3,
+      "lo": "L.O.1.1",
+      "exam": 8
+    },
+    {
+      "section": "14.8 Câu 8 – Tài sản, mối đe dọa, yêu cầu bảo mật",
+      "q": "Mối đe dọa: kẻ xấu làm quá tải trang vào ngày khuyến mãi. Yêu cầu bảo mật nào tương ứng nhất?",
+      "options": [
+        "Hệ thống phải ghi nhật ký mỗi lần nhân viên thay đổi giá",
+        "Hệ thống phải bắt khách đổi mật khẩu sau mỗi ba tháng",
+        "Hệ thống phải mã hóa số thẻ của khách khi lưu vào CSDL",
+        "Hệ thống phải giới hạn tần suất yêu cầu, lọc và phân tải lưu lượng"
+      ],
+      "key": [
+        3
+      ],
+      "source": "Đề FINAL-251, câu 8 (đáp án tự soạn theo slide)",
+      "why": "Đây là tấn công vào tính sẵn sàng. Ba yêu cầu còn lại đều hữu ích nhưng chống các mối đe dọa khác: lộ dữ liệu, đánh cắp tài khoản, gian lận nội bộ.",
+      "bloom": 3,
+      "lo": "L.O.1.1",
+      "exam": 8
+    },
+    {
+      "section": "14.8 Câu 8 – Tài sản, mối đe dọa, yêu cầu bảo mật",
+      "q": "Mối đe dọa: nhân viên nội bộ xem dữ liệu khách hàng không thuộc phận sự. Yêu cầu nào tương ứng nhất?",
+      "options": [
+        "Khóa tài khoản khách hàng sau năm lần đăng nhập sai",
+        "Phân tải lưu lượng qua nhiều máy chủ ở nhiều nơi",
+        "Mã hóa đường truyền giữa trình duyệt và máy chủ",
+        "Cấp quyền tối thiểu theo vai trò và ghi nhật ký truy cập"
+      ],
+      "key": [
+        3
+      ],
+      "source": "Đề FINAL-251, câu 8 (đáp án tự soạn theo slide)",
+      "why": "Người nội bộ đã đăng nhập hợp lệ nên mã hóa đường truyền hay khóa đăng nhập không ngăn được. Cần giới hạn quyền và để lại dấu vết.",
+      "bloom": 3,
+      "lo": "L.O.1.1",
+      "exam": 8
+    },
+    {
+      "section": "14.9 Câu 9 – Thiết kế lại kiến trúc phục hồi",
+      "q": "Điểm yếu lớn nhất về khả năng phục hồi trong kiến trúc ở hình là gì?",
+      "options": [
+        "Máy chủ xác thực được tách riêng khỏi máy chủ dịch vụ và máy chủ thư",
+        "Mỗi máy chủ và CSDL chỉ có một bản, hỏng một phần là mất dịch vụ tương ứng",
+        "Dữ liệu dịch vụ và dữ liệu người dùng được lưu ở hai CSDL khác nhau",
+        "Có quá nhiều người dùng cùng truy cập hệ thống thông qua mạng Internet"
+      ],
+      "key": [
+        1
+      ],
+      "source": "Đề FINAL-251, câu 9 (đáp án tự soạn theo slide)",
+      "why": "Đó là các điểm lỗi đơn (SPOF). Tách máy chủ và tách CSDL không phải điểm yếu: tách ra còn giúp hạn chế lan truyền sự cố.",
+      "bloom": 4,
+      "lo": "L.O.1.2",
+      "exam": 9
+    },
+    {
+      "section": "14.9 Câu 9 – Thiết kế lại kiến trúc phục hồi",
+      "q": "Theo hình, nếu User Database hỏng thì chức năng nào bị ảnh hưởng trực tiếp?",
+      "options": [
+        "Chỉ thư điện tử",
+        "Chỉ Service Database",
+        "Xác thực và thư điện tử",
+        "Chỉ kết nối Internet"
+      ],
+      "key": [
+        2
+      ],
+      "source": "Đề FINAL-251, câu 9 (đáp án tự soạn theo slide)",
+      "why": "Trong hình, Authentication Server và Mail Server cùng nối với User Database. Dịch vụ chính cũng bị ảnh hưởng gián tiếp vì người dùng không đăng nhập được.",
+      "bloom": 4,
+      "lo": "L.O.1.2",
+      "exam": 9
+    },
+    {
+      "section": "14.9 Câu 9 – Thiết kế lại kiến trúc phục hồi",
+      "q": "Bản thiết kế lại nào tăng khả năng phục hồi nhiều nhất?",
+      "options": [
+        "Cân bằng tải, mỗi máy chủ ít nhất hai bản, CSDL có bản sao, sao lưu nơi khác, có giám sát",
+        "Gộp ba máy chủ và hai CSDL vào một máy mạnh, đặt trong phòng khóa kín, có người trực",
+        "Giữ nguyên kiến trúc, tăng gấp đôi bộ nhớ và tốc độ xử lý cho từng máy chủ hiện có",
+        "Bỏ máy chủ xác thực, cho người dùng truy cập thẳng vào CSDL để giảm số thành phần"
+      ],
+      "key": [
+        0
+      ],
+      "source": "Đề FINAL-251, câu 9 (đáp án tự soạn theo slide)",
+      "why": "Nên giải thích theo 4R: giám sát để nhận biết; tường lửa và dự phòng để kháng cự; bản sao, sao lưu để phục hồi; diễn tập để khôi phục hoàn toàn. Máy mạnh hơn vẫn là một điểm lỗi đơn.",
+      "bloom": 6,
+      "lo": "L.O.1.2",
+      "exam": 9
+    },
+    {
+      "section": "14.9 Câu 9 – Thiết kế lại kiến trúc phục hồi",
+      "q": "Trong thiết kế mới, thành phần nào giúp phục hồi các giao dịch gần nhất sau khi CSDL bị hỏng?",
+      "options": [
+        "Bản sao lưu kết hợp nhật ký giao dịch",
+        "Tường lửa đặt giữa Internet và máy chủ",
+        "Bộ cân bằng tải đặt trước máy chủ dịch vụ",
+        "Hàng đợi thư đặt trước máy chủ thư điện tử"
+      ],
+      "key": [
+        0
+      ],
+      "source": "Đề FINAL-251, câu 9 (đáp án tự soạn theo slide)",
+      "why": "Bản sao lưu chỉ có dữ liệu đến thời điểm chụp; nhật ký giao dịch cho phép thực hiện lại các thay đổi sau đó (slide 38 chương Resilience).",
+      "bloom": 3,
+      "lo": "L.O.1.2",
+      "exam": 9
     }
   ],
   "outcomes": {
@@ -9988,5 +10850,72 @@ window.QUIZ_SUBJECTS["CO3065"] = {
     "L.O.3.2": "Thực thi unit test và integration test cho đoạn mã của mình (Test Execution & CI/CD Testing)",
     "L.O.4.1": "Phát biểu được nguyên lý của việc tiến hoá phần mềm (Software Evolution & Reuse Principles)",
     "L.O.4.2": "Giải thích được vai trò của tiến hoá phần mềm trong phát triển phần mềm (Role of Evolution & Adaptation)"
-  }
+  },
+  "exams": [
+    {
+      "n": 1,
+      "lo": "L.O.1",
+      "vi": "Vì sao độ tin cậy (dependability) quan trọng trong hầu hết các hệ thống kỹ thuật – xã hội? Dự phòng (redundancy) và đa dạng (diversity) là gì, và chúng khác nhau thế nào?",
+      "en": "What is the dependability is important in most sociotechnical systems? What are redundancy, diversity, and the difference between them?",
+      "model": "1) Vì sao độ tin cậy quan trọng\n• Hỏng hóc có thể ảnh hưởng đến rất nhiều người.\n• Hệ thống không tin cậy, không an toàn, không bảo mật thường bị người dùng từ chối.\n• Chi phí khi hỏng có thể rất cao: thiệt hại kinh tế, thương tích, hại môi trường.\n• Mất thông tin có thể gây chi phí phục hồi lớn.\n• Trong hệ thống kỹ thuật – xã hội, phần cứng, phần mềm, quy trình và con người phụ thuộc nhau, nên một lỗi có thể lan sang các lớp khác.\n\n2) Định nghĩa\n• Redundancy: có nhiều hơn một phiên bản của thành phần quan trọng, hỏng một thì còn cái khác. Ví dụ: hai máy chủ CSDL, máy chủ dự phòng.\n• Diversity: cung cấp cùng chức năng theo những cách khác nhau, để không hỏng theo cùng một kiểu. Ví dụ: hai máy chủ chạy hệ điều hành khác nhau.\n\n3) Khác nhau\n• Redundancy trả lời \"có bản thay thế không\", diversity trả lời \"bản thay thế có khác đi không\".\n• Nhiều bản giống hệt nhau cùng chứa một lỗi thiết kế thì sẽ cùng hỏng; diversity giảm rủi ro này.\n• Cả hai làm hệ thống phức tạp và tốn kém hơn."
+    },
+    {
+      "n": 2,
+      "lo": "L.O.1",
+      "vi": "Kiến trúc chịu lỗi (fault-tolerant architecture) là gì và có đặc điểm gì? Bạn phụ trách thiết kế một tổng đài chuyển mạch cần sẵn sàng 24/7 nhưng không phải hệ thống an toàn tối quan trọng. Nên dùng kiểu kiến trúc nào? Giải thích.",
+      "en": "What are fault-tolerant architectures and their characteristics? You are responsible for the design of a communications switch that has to provide 24/7 availability but that is not safety-critical. What is the architectural style that might be used for this system? Explain why?",
+      "model": "1) Kiến trúc chịu lỗi\n• Là kiến trúc giúp hệ thống tiếp tục hoạt động dù có lỗi phần cứng hoặc phần mềm. Dùng khi yêu cầu sẵn sàng cao hoặc chi phí hỏng rất lớn.\n• Đặc điểm chung: dựa trên dự phòng và đa dạng, có cơ chế phát hiện lỗi và chuyển đổi hoặc bỏ phiếu.\n• Ba kiểu trong slide:\n  – Hệ thống bảo vệ: theo dõi hệ thống khác và đưa về trạng thái an toàn khi có sự cố.\n  – Tự giám sát: nhiều kênh cùng tính, so sánh kết quả; khác nhau nghĩa là có lỗi.\n  – N phiên bản (N-version): số lẻ phiên bản khác nhau, bỏ phiếu theo đa số.\n\n2) Lựa chọn cho tổng đài\n• Chọn kiến trúc tự giám sát có nhiều hệ thống chạy song song (hoặc có bản dự phòng nóng).\n• Lý do:\n  – Một kênh phát hiện lỗi thì chuyển ngay sang hệ thống còn lại, nên dịch vụ không gián đoạn.\n  – Hệ thống bảo vệ không phù hợp: nó ưu tiên tắt để an toàn, trong khi tổng đài cần luôn chạy.\n  – N phiên bản tốn kém vì phải viết nhiều phần mềm khác nhau; hệ thống không an toàn tối quan trọng nên thường không đáng chi phí đó.\n• Có thể nói thêm: cuộc gọi bị rớt thì người dùng gọi lại được, nên ưu tiên availability và khôi phục nhanh."
+    },
+    {
+      "n": 3,
+      "lo": "L.O.1",
+      "vi": "Giải thích vì sao bảo mật được xem là bài toán khó hơn an toàn. Mô tả các chiều bảo mật và các cấp độ bảo mật cần xét trong kỹ nghệ hệ thống bảo mật.",
+      "en": "Explain why security is considered a more challenging problem than safety in a system? Describe the security dimensions and security levels that have to be considered in secure system engineering?",
+      "model": "1) Vì sao bảo mật khó hơn an toàn\n• Sự cố an toàn là ngẫu nhiên; bảo mật có kẻ tấn công cố ý và hiểu điểm yếu của hệ thống.\n• Sự cố an toàn tìm được nguyên nhân gốc; kẻ tấn công có thể che giấu dấu vết.\n• Tắt hệ thống có thể tránh tai nạn; nhưng làm hệ thống ngừng lại có thể chính là mục đích của kẻ tấn công.\n• Kẻ tấn công thông minh, dò thử và học dần theo thời gian.\n\n2) Ba chiều bảo mật\n• Bí mật (confidentiality): thông tin không bị lộ cho người không được phép.\n• Toàn vẹn (integrity): thông tin không bị sửa hoặc làm hỏng.\n• Sẵn sàng (availability): hệ thống và dữ liệu dùng được khi cần.\n\n3) Ba cấp độ bảo mật\n• Hạ tầng: hệ điều hành, mạng, CSDL, phần mềm dùng chung.\n• Ứng dụng: bảo mật của từng ứng dụng, là bài toán của kỹ nghệ phần mềm.\n• Vận hành: con người sử dụng hệ thống an toàn, ví dụ không chia sẻ mật khẩu."
+    },
+    {
+      "n": 4,
+      "lo": "L.O.2",
+      "vi": "Nêu sáu sản phẩm tiêu dùng có khả năng được điều khiển bởi phần mềm an toàn tối quan trọng. Với bơm insulin, người dùng phải thay kim và thuốc định kỳ, và có thể đổi liều đơn tối đa, liều ngày tối đa. Nêu ba lỗi người dùng có thể xảy ra và đề xuất ba yêu cầu an toàn để các lỗi đó không dẫn đến tai nạn.",
+      "en": "Identify six consumer products that are likely to be controlled by safety-critical software systems? In the insulin pump system, the user has to change the needle and insulin supply at regular intervals and may also change the maximum single dose and the maximum daily dose that may be administered. Suggest three user errors that might occur and propose 3 safety requirements that would avoid these errors resulting in an accident.",
+      "model": "1) Sáu sản phẩm\nÔ tô (phanh ABS, túi khí), lò vi sóng, bếp gas hoặc bếp từ, máy giặt (khóa cửa khi quay), bình nước nóng, máy sưởi. Có thể thay bằng xe điện, thang máy gia đình, máy cắt cỏ.\n\n2) Ba lỗi người dùng và ba yêu cầu an toàn\n• Lỗi 1: nhập liều tối đa quá cao, ví dụ 50 thay vì 5.\n  Yêu cầu 1: hệ thống không được chấp nhận liều tối đa vượt giới hạn do bác sĩ đặt; mọi thay đổi phải được xác nhận lại.\n• Lỗi 2: thay thuốc sai loại hoặc lắp ống thuốc không đúng.\n  Yêu cầu 2: hệ thống không được bơm khi chưa nhận dạng đúng ống thuốc và chưa kiểm tra lắp đặt thành công.\n• Lỗi 3: quên thay kim hoặc lắp kim sai, thuốc không vào cơ thể.\n  Yêu cầu 3: hệ thống phải phát chuông và hiển thị cảnh báo khi kim quá hạn, bị tắc hoặc rò, và ngừng bơm cho đến khi được xử lý.\n\nMẹo trình bày: mỗi yêu cầu nên viết dạng \"hệ thống không được…\" hoặc \"hệ thống phải…\" và khớp đúng với một lỗi."
+    },
+    {
+      "n": 5,
+      "lo": "L.O.2",
+      "vi": "Bạn sẽ thẩm định hệ thống bảo vệ bằng mật khẩu của một ứng dụng mình đã phát triển như thế nào? Dùng 2 ví dụ để giải thích vì sao khả năng phục hồi trước tấn công mạng là đặc tính rất quan trọng của độ tin cậy.",
+      "en": "Suggest how you would go about validating a password protection system for an application that you have developed? Explain with 2 examples why resilience to cyber attacks is a very important characteristic of system dependability?",
+      "model": "1) Thẩm định hệ thống mật khẩu\n• Kiểm thử dựa trên kinh nghiệm: thử các kiểu tấn công đã biết như mật khẩu mặc định, SQL injection ở ô đăng nhập.\n• Kiểm thử xâm nhập: nhóm độc lập thử dò mật khẩu, vượt đăng nhập, chiếm phiên làm việc.\n• Phân tích bằng công cụ: dùng công cụ kiểm tra độ mạnh mật khẩu, quét mã nguồn.\n• Kiểm chứng hình thức: nếu cần mức bảo đảm rất cao.\n• Danh sách cần kiểm tra: từ chối mật khẩu yếu; khóa sau nhiều lần sai; mật khẩu được băm có muối, truyền qua kênh mã hóa; tự hết phiên; quy trình đặt lại mật khẩu an toàn; thông báo lỗi không tiết lộ tài khoản có tồn tại hay không.\n\n2) Hai ví dụ về khả năng phục hồi\n• Mã độc tống tiền mã hóa hồ sơ của bệnh viện: nếu có bản sao lưu tách riêng và quy trình thay thế, bác sĩ vẫn khám được và dữ liệu được phục hồi. Không có thì dịch vụ cấp cứu bị ngừng.\n• Tấn công từ chối dịch vụ vào trang bán hàng: nếu có phân tải, lọc lưu lượng và máy chủ dự phòng, khách vẫn mua được. Không có thì hệ thống mất sẵn sàng.\n• Kết luận: không thể ngăn mọi cuộc tấn công, nên hệ thống tin cậy phải duy trì được dịch vụ quan trọng và phục hồi nhanh."
+    },
+    {
+      "n": 6,
+      "lo": "L.O.4",
+      "vi": "Bệnh viện đề xuất: nhân viên y tế nào thực hiện hoặc cho phép hành động làm bệnh nhân bị thương sẽ bị truy cứu hình sự. Giải thích vì sao đây là ý tưởng không tốt, khó cải thiện an toàn cho bệnh nhân và có thể làm giảm khả năng phục hồi của tổ chức.",
+      "en": "A hospital proposes to introduce a policy that any member of clinical staff (doctors or nurses) who takes or authorizes actions that leads to a patient being injured will be subject to criminal charges. Explain why this is a bad idea, which is unlikely to improve patient safety, and why it is likely to adversely affect the resilience of the organization?",
+      "model": "1) Vì sao là ý tưởng không tốt\n• Đây là cách tiếp cận cá nhân: coi lỗi là do bất cẩn và dùng hình phạt.\n• Cách tiếp cận hệ thống cho rằng con người luôn có thể mắc lỗi; lỗi thường do áp lực, thiết kế hệ thống, quy trình hoặc thiếu nhân lực.\n\n2) Vì sao khó cải thiện an toàn\n• Hình phạt không loại bỏ nguyên nhân gốc, người khác vẫn mắc lại lỗi đó.\n• Nhân viên sợ nên giấu sự cố và các lần suýt xảy ra, tổ chức mất cơ hội học hỏi.\n• Có thể dẫn đến né tránh ca khó hoặc chỉ định xét nghiệm thừa để tự bảo vệ.\n\n3) Vì sao giảm khả năng phục hồi\n• Nhận biết sự cố chậm hơn vì không ai báo.\n• Nhân viên không dám linh hoạt xử lý tình huống bất thường.\n• Người giỏi nghỉ việc, tổ chức mất kinh nghiệm.\n\n4) Nên làm gì\n• Khuyến khích báo cáo không đổ lỗi, phân tích nguyên nhân hệ thống.\n• Thêm nhiều lớp bảo vệ khác nhau (mô hình phô mai Thụy Sĩ): kiểm tra chéo, cảnh báo của phần mềm, đào tạo.\n• Hành vi cố ý gây hại vẫn xử lý theo luật."
+    },
+    {
+      "n": 7,
+      "lo": "L.O.3",
+      "vi": "Nêu 5 system fault, 5 system error và 5 system failure của một hệ thống tương tự Lazada (như bài tập trên lớp).",
+      "en": "Identify 5 system faults, 5 system errors, 5 system failures of a system that is very similar to Lazada (as in the exercise session)?",
+      "model": "Trình bày theo chuỗi để fault, error và failure khớp nhau:\n\n1. Fault: mã trừ tồn kho không khóa khi nhiều người mua cùng lúc. → Error: tồn kho thành −3. → Failure: khách đặt được món đã hết hàng.\n2. Fault: công thức cộng dồn hai mã giảm giá bị sai. → Error: biến tổng tiền mang giá trị âm. → Failure: khách bị tính sai tiền.\n3. Fault: thiếu kiểm tra trùng khi cổng thanh toán gọi lại hai lần. → Error: một đơn có hai bản ghi thanh toán. → Failure: khách bị trừ tiền hai lần.\n4. Fault: quên giải phóng kết nối CSDL. → Error: số kết nối đang dùng đạt mức tối đa. → Failure: trang web báo lỗi, không mở được.\n5. Fault: câu truy vấn thiếu điều kiện mã người dùng. → Error: phiên làm việc giữ dữ liệu của người khác. → Failure: khách thấy đơn hàng của người khác.\n\nMẹo: fault viết về mã hoặc cấu hình (\"thiếu\", \"sai công thức\"); error viết về giá trị hoặc trạng thái khi chạy; failure viết về điều khách hàng thấy."
+    },
+    {
+      "n": 8,
+      "lo": "L.O.3",
+      "vi": "Nêu 3 tài sản cần bảo vệ, 5 mối đe dọa và 5 yêu cầu bảo mật cho một hệ thống tương tự Lazada.",
+      "en": "Identify 3 assets that we need to protect, 5 threats, and 5 security requirements for a system that is very similar to Lazada?",
+      "model": "1) Ba tài sản\n• CSDL khách hàng (tài khoản, địa chỉ, lịch sử mua).\n• Dữ liệu đơn hàng và thanh toán.\n• Dịch vụ bán hàng trực tuyến (máy chủ, mã nguồn).\n\n2) Năm mối đe dọa và năm yêu cầu bảo mật tương ứng\n1. Đánh cắp tài khoản bằng dò mật khẩu. → Hệ thống phải khóa tạm sau 5 lần đăng nhập sai và hỗ trợ xác thực hai bước.\n2. SQL injection để lấy dữ liệu khách hàng. → Hệ thống phải kiểm tra mọi đầu vào và chỉ dùng truy vấn có tham số.\n3. Nghe lén dữ liệu thanh toán trên đường truyền. → Mọi dữ liệu phải được mã hóa khi truyền; không lưu mã bảo mật của thẻ.\n4. Tấn công từ chối dịch vụ trong ngày khuyến mãi. → Hệ thống phải giới hạn tần suất yêu cầu, lọc và phân tải lưu lượng.\n5. Nhân viên nội bộ sửa giá hoặc xem dữ liệu trái phép. → Chỉ cấp quyền tối thiểu theo vai trò và ghi nhật ký mọi thay đổi.\n\nMẹo: tài sản là thứ có giá trị; mối đe dọa là điều có thể gây hại; yêu cầu là điều hệ thống phải làm để giảm rủi ro."
+    },
+    {
+      "n": 9,
+      "lo": "L.O.4",
+      "vi": "Một công ty có hệ thống phần mềm được thiết kế như hình. Hãy thiết kế lại kiến trúc có xét đến khả năng phục hồi (resilience).",
+      "en": "Consider a software system for a company that is currently designed as follows (figure). Let redesign the architecture to take the resilience into consideration.",
+      "img": "./data/final-251-q9.png",
+      "model": "1) Điểm yếu của thiết kế hiện tại\n• Mỗi máy chủ (Service, Authentication, Mail) và mỗi CSDL chỉ có một bản, là các điểm lỗi đơn (SPOF).\n• Máy chủ tiếp xúc thẳng với Internet, dễ bị tấn công từ chối dịch vụ.\n• User Database hỏng thì cả đăng nhập và mail đều ngừng.\n• Hình không có sao lưu, giám sát hay kiểm tra toàn vẹn.\n\n2) Thiết kế mới\nNgười dùng → Internet → Tường lửa/WAF, chống DoS → Bộ cân bằng tải (2 bản)\n→ Service Server (≥ 2) | Authentication Server (≥ 2) | Mail Server (≥ 2, có hàng đợi thư)\n→ Service DB: chính + bản sao | User DB: chính + bản sao\n→ Máy chủ sao lưu ở nơi khác + nhật ký giao dịch\nKèm theo: giám sát, cảnh báo và kiểm tra toàn vẹn chạy nền.\n\n3) Giải thích theo 4R\n• Nhận biết (recognition): giám sát, kiểm tra toàn vẹn dữ liệu, cảnh báo đăng nhập bất thường.\n• Kháng cự (resistance): tường lửa, tách mạng, máy chủ và CSDL dự phòng, mã hóa.\n• Phục hồi (recovery): tự chuyển sang bản sao, khôi phục từ bản sao lưu và nhật ký giao dịch; ưu tiên dịch vụ quan trọng trước.\n• Khôi phục hoàn toàn (reinstatement): đưa mọi dịch vụ trở lại, diễn tập định kỳ.\n\n4) Dịch vụ quan trọng khi có sự cố\n• Mail hỏng thì thư được giữ trong hàng đợi, dịch vụ chính vẫn chạy.\n• CSDL chính hỏng thì cho đọc từ bản sao trong khi chuyển đổi.\n\nMẹo: vẽ lại hình, đánh dấu phần thêm vào và ghi mỗi phần giải quyết điểm yếu nào."
+    }
+  ],
+  "examChapter": 14
 };
