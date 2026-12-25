@@ -9832,7 +9832,11 @@ window.QUIZ_SUBJECTS["CO3049"] = {
     }
    ],
    "expect": "Bảng có hàng tiêu đề ID, Tên sản phẩm, Giá và mỗi sản phẩm một hàng.",
-   "why": "**Khung 4 bước phải thuộc:**\n1. Kết nối: `mysqli_connect(host, user, pass, db)`\n2. Truy vấn: `mysqli_query($conn, $sql)`\n3. Lặp lấy từng dòng: `while ($row = mysqli_fetch_assoc($result))`\n4. Đóng: `mysqli_close($conn)`\nTừ PHP 8.1, kết nối thất bại sẽ ném exception thay vì trả về `false`. Khi thi, viết `if (!$conn) die(...)` như slide là đủ.\nBarem các năm: kết nối 0,5 điểm, lấy dữ liệu và hiện ra 0,5 điểm."
+   "why": "**Khung 4 bước phải thuộc:**\n1. Kết nối: `mysqli_connect(host, user, pass, db)`\n2. Truy vấn: `mysqli_query($conn, $sql)`\n3. Lặp lấy từng dòng: `while ($row = mysqli_fetch_assoc($result))`\n4. Đóng: `mysqli_close($conn)`\nTừ PHP 8.1, kết nối thất bại sẽ ném exception thay vì trả về `false`. Khi thi, viết `if (!$conn) die(...)` như slide là đủ.\nBarem các năm: kết nối 0,5 điểm, lấy dữ liệu và hiện ra 0,5 điểm.",
+   "lang": [
+    "PHP",
+    "SQL"
+   ]
   },
   {
    "id": "get-post",
@@ -9887,7 +9891,12 @@ window.QUIZ_SUBJECTS["CO3049"] = {
     }
    ],
    "expect": "Trả lời đủ: vị trí dữ liệu, giới hạn, bảo mật, bookmark/cache, khi nào dùng; và 2 form kèm mã nhận `$_GET`, `$_POST`.",
-   "why": "Nên trình bày thành từng cặp ý để người chấm dễ cho điểm. Ý **\"POST không tự mã hóa\"** hay bị viết sai.\nRequest GET gửi đi trông như sau:\n```text\nGET /demo.php?q=an HTTP/1.1\n```\nRequest POST:\n```text\nPOST /demo.php HTTP/1.1\nContent-Type: application/x-www-form-urlencoded\n\nuser=an&pw=123\n```"
+   "why": "Nên trình bày thành từng cặp ý để người chấm dễ cho điểm. Ý **\"POST không tự mã hóa\"** hay bị viết sai.\nRequest GET gửi đi trông như sau:\n```text\nGET /demo.php?q=an HTTP/1.1\n```\nRequest POST:\n```text\nPOST /demo.php HTTP/1.1\nContent-Type: application/x-www-form-urlencoded\n\nuser=an&pw=123\n```",
+   "lang": [
+    "HTML",
+    "PHP",
+    "Lý thuyết"
+   ]
   },
   {
    "id": "mvc",
@@ -9958,7 +9967,235 @@ window.QUIZ_SUBJECTS["CO3049"] = {
     }
    ],
    "expect": "Nêu đủ 3 vai trò, luồng xử lý và lợi ích. Mã gồm Model, View, Controller và index.php.",
-   "why": "Slide lưu dữ liệu sẵn trong Model để minh họa, bài thật thì Model chạy câu SQL.\nBiến `$books` tạo trong Controller dùng được trong View, vì `include` chạy tệp trong **cùng phạm vi** với hàm đang gọi."
+   "why": "Slide lưu dữ liệu sẵn trong Model để minh họa, bài thật thì Model chạy câu SQL.\nBiến `$books` tạo trong Controller dùng được trong View, vì `include` chạy tệp trong **cùng phạm vi** với hàm đang gọi.",
+   "lang": [
+    "PHP",
+    "Lý thuyết"
+   ]
+  },
+  {
+   "id": "full-contact",
+   "group": "Phối hợp nhiều ngôn ngữ",
+   "lo": "L.O.4.1",
+   "kind": "php",
+   "title": "Một yêu cầu, năm ngôn ngữ: form liên hệ",
+   "source": "Bài tổng hợp (tự soạn)",
+   "prompt": "Viết chức năng \"Liên hệ\" hoàn chỉnh:\n1. **SQL:** tạo bảng `contacts` gồm id tự tăng, name, email, message, created_at (mặc định là lúc thêm).\n2. **HTML:** form POST gồm họ tên, email, nội dung, nút Gửi.\n3. **CSS:** form rộng 400px nằm giữa trang; ô nhập rộng 100%.\n4. **JavaScript:** không cho gửi nếu có ô trống, hiện `alert`.\n5. **PHP:** kiểm tra lại dữ liệu, lưu vào CSDL `shop`, hiện \"Đã gửi\" hoặc \"Lỗi dữ liệu\".",
+   "checks": [
+    {
+     "t": "SQL: `CREATE TABLE contacts` có khóa chính tự tăng",
+     "r": "create\\s+table\\s+contacts[\\s\\S]*auto_increment"
+    },
+    {
+     "t": "HTML: form `method=\"post\"`, ô nhập có `name`",
+     "r": "<form[^>]*method=[\"']post[\"'][\\s\\S]*name="
+    },
+    {
+     "t": "CSS: rộng 400px và canh giữa",
+     "r": "400px[\\s\\S]*auto|auto[\\s\\S]*400px"
+    },
+    {
+     "t": "JS: chặn gửi bằng `preventDefault` hoặc `return false`",
+     "r": "preventDefault|return false"
+    },
+    {
+     "t": "PHP: kiểm tra lại ở server",
+     "r": "\\$_POST[\\s\\S]*(FILTER_VALIDATE_EMAIL|==\\s*[\"']{2})"
+    },
+    {
+     "t": "PHP: prepared statement với `INSERT`",
+     "r": "prepare\\([\\s\\S]*insert\\s+into\\s+contacts"
+    },
+    {
+     "t": "Hiện hai thông báo",
+     "r": "(?=[\\s\\S]*Đã gửi)(?=[\\s\\S]*Lỗi dữ liệu)"
+    }
+   ],
+   "files": [
+    {
+     "name": "contacts.sql",
+     "code": "CREATE TABLE contacts (\n  id INT AUTO_INCREMENT PRIMARY KEY,\n  name VARCHAR(50) NOT NULL,\n  email VARCHAR(100) NOT NULL,\n  message TEXT NOT NULL,\n  created_at DATETIME DEFAULT CURRENT_TIMESTAMP\n);"
+    },
+    {
+     "name": "contact.php",
+     "code": "<?php\n$msg = \"\";\nif ($_SERVER[\"REQUEST_METHOD\"] == \"POST\") {\n    $name    = trim($_POST[\"name\"] ?? \"\");\n    $email   = trim($_POST[\"email\"] ?? \"\");\n    $message = trim($_POST[\"message\"] ?? \"\");\n\n    if ($name == \"\" || $message == \"\" || !filter_var($email, FILTER_VALIDATE_EMAIL)) {\n        $msg = \"Lỗi dữ liệu\";\n    } else {\n        $conn = mysqli_connect(\"localhost\", \"root\", \"\", \"shop\");\n        if (!$conn) die(\"Lỗi kết nối: \" . mysqli_connect_error());\n        mysqli_set_charset($conn, \"utf8mb4\");\n        $st = $conn->prepare(\"INSERT INTO contacts (name, email, message) VALUES (?, ?, ?)\");\n        $st->bind_param(\"sss\", $name, $email, $message);\n        $st->execute();\n        $msg = \"Đã gửi\";\n    }\n}\n?>\n<!DOCTYPE html>\n<html lang=\"vi\">\n<head>\n  <meta charset=\"UTF-8\">\n  <title>Liên hệ</title>\n  <link rel=\"stylesheet\" href=\"style.css\">\n</head>\n<body>\n  <form id=\"f\" method=\"post\" action=\"contact.php\">\n    <h2>Liên hệ</h2>\n    <p><?= $msg ?></p>\n    <label for=\"name\">Họ tên</label>\n    <input type=\"text\" id=\"name\" name=\"name\">\n    <label for=\"email\">Email</label>\n    <input type=\"text\" id=\"email\" name=\"email\">\n    <label for=\"message\">Nội dung</label>\n    <textarea id=\"message\" name=\"message\" rows=\"4\"></textarea>\n    <button type=\"submit\">Gửi</button>\n  </form>\n  <script src=\"script.js\"></script>\n</body>\n</html>"
+    },
+    {
+     "name": "style.css",
+     "code": "* { box-sizing: border-box; }\nform { width: 400px; margin: 0 auto; }\ninput, textarea { width: 100%; padding: 6px; margin-bottom: 10px; }"
+    },
+    {
+     "name": "script.js",
+     "code": "var f = document.getElementById(\"f\");\nf.addEventListener(\"submit\", function (e) {\n  if (f.elements[\"name\"].value.trim() === \"\" ||\n      f.elements[\"email\"].value.trim() === \"\" ||\n      f.elements[\"message\"].value.trim() === \"\") {\n    e.preventDefault();\n    alert(\"Vui lòng nhập đủ thông tin\");\n  }\n});"
+    }
+   ],
+   "expect": "Bỏ trống ô → alert, form không gửi. Email sai → \"Lỗi dữ liệu\". Hợp lệ → thêm một dòng, hiện \"Đã gửi\".",
+   "why": "**Mỗi ngôn ngữ một việc:**\n• SQL: nơi chứa dữ liệu.\n• HTML: cấu trúc và ô nhập.\n• CSS: hình thức.\n• JavaScript: phản hồi ngay cho người dùng.\n• PHP: kiểm tra **bắt buộc** và lưu.\n**Bẫy:** với ô có `name=\"name\"`, viết `f.name` dễ nhầm với thuộc tính `name` của chính form. Dùng `f.elements[\"name\"]` cho chắc.\nKhi thi, viết tên tệp phía trên mỗi đoạn mã để người chấm dễ theo dõi.",
+   "lang": [
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "PHP",
+    "SQL"
+   ]
+  },
+  {
+   "id": "cart-session",
+   "group": "Phối hợp nhiều ngôn ngữ",
+   "lo": "L.O.2.2",
+   "kind": "php",
+   "title": "Giỏ hàng bằng session",
+   "source": "Bài tổng hợp (tự soạn)",
+   "prompt": "Viết `cart.php` quản lý giỏ hàng trong `$_SESSION[\"cart\"]` dạng `mã sản phẩm => số lượng`:\n1. Có sẵn mảng 3 sản phẩm: mã, tên, giá. Mỗi sản phẩm có nút \"Thêm vào giỏ\" (POST).\n2. Thêm lần nữa thì tăng số lượng.\n3. Hiện bảng giỏ hàng: tên, số lượng, thành tiền, nút Xóa; dòng cuối là **tổng tiền**.",
+   "checks": [
+    {
+     "t": "`session_start()` đầu tệp",
+     "r": "^\\s*<\\?php[\\s\\S]*session_start"
+    },
+    {
+     "t": "Khởi tạo giỏ hàng",
+     "r": "\\$_SESSION\\[[\"']cart[\"']\\]\\s*(\\?\\?)?="
+    },
+    {
+     "t": "Tăng số lượng",
+     "r": "\\+\\s*1|\\+\\+"
+    },
+    {
+     "t": "Kiểm tra mã sản phẩm có tồn tại",
+     "r": "isset\\(\\s*\\$\\w+\\[|array_key_exists"
+    },
+    {
+     "t": "Xóa bằng `unset`",
+     "r": "unset\\(\\s*\\$_SESSION"
+    },
+    {
+     "t": "Tính tổng trong vòng lặp",
+     "r": "\\+=[\\s\\S]*\\*|\\*[\\s\\S]*\\+="
+    },
+    {
+     "t": "Chuyển hướng sau POST",
+     "r": "header\\(\\s*[\"']Location"
+    }
+   ],
+   "files": [
+    {
+     "name": "cart.php",
+     "code": "<?php\nsession_start();\n$sp = array(\n    1 => array(\"ten\" => \"Bút\", \"gia\" => 5000),\n    2 => array(\"ten\" => \"Vở\", \"gia\" => 12000),\n    3 => array(\"ten\" => \"Thước\", \"gia\" => 8000)\n);\nif (!isset($_SESSION[\"cart\"])) {\n    $_SESSION[\"cart\"] = array();\n}\n\nif ($_SERVER[\"REQUEST_METHOD\"] == \"POST\") {\n    $id = (int)($_POST[\"id\"] ?? 0);\n    if (isset($_POST[\"them\"]) && isset($sp[$id])) {\n        $_SESSION[\"cart\"][$id] = ($_SESSION[\"cart\"][$id] ?? 0) + 1;\n    }\n    if (isset($_POST[\"xoa\"])) {\n        unset($_SESSION[\"cart\"][$id]);\n    }\n    header(\"Location: cart.php\");\n    exit;\n}\n$tong = 0;\n?>\n<!DOCTYPE html>\n<html lang=\"vi\">\n<head><meta charset=\"UTF-8\"><title>Giỏ hàng</title></head>\n<body>\n  <?php foreach ($sp as $id => $p): ?>\n    <form method=\"post\">\n      <?= $p[\"ten\"] ?> - <?= $p[\"gia\"] ?>\n      <input type=\"hidden\" name=\"id\" value=\"<?= $id ?>\">\n      <button name=\"them\" value=\"1\">Thêm vào giỏ</button>\n    </form>\n  <?php endforeach; ?>\n\n  <table border=\"1\">\n    <tr><th>Tên</th><th>Số lượng</th><th>Thành tiền</th><th></th></tr>\n    <?php foreach ($_SESSION[\"cart\"] as $id => $sl):\n        $tien = $sp[$id][\"gia\"] * $sl;\n        $tong += $tien; ?>\n      <tr>\n        <td><?= $sp[$id][\"ten\"] ?></td><td><?= $sl ?></td><td><?= $tien ?></td>\n        <td>\n          <form method=\"post\">\n            <input type=\"hidden\" name=\"id\" value=\"<?= $id ?>\">\n            <button name=\"xoa\" value=\"1\">Xóa</button>\n          </form>\n        </td>\n      </tr>\n    <?php endforeach; ?>\n    <tr><td colspan=\"4\">Tổng: <?= $tong ?></td></tr>\n  </table>\n</body>\n</html>"
+    }
+   ],
+   "expect": "Thêm Bút (5000) hai lần và Vở (12000) một lần → Bút 2 – 10000; Vở 1 – 12000; Tổng: 22000.",
+   "why": "Dùng **mã sản phẩm làm khóa** nên thêm trùng chỉ cần tăng số lượng, không phải tìm.\nGiá luôn lấy từ server (`$sp` hoặc CSDL), không nhận giá từ form, vì người dùng sửa được ô ẩn.",
+   "lang": [
+    "PHP"
+   ]
+  },
+  {
+   "id": "sql-schema",
+   "group": "SQL",
+   "lo": "L.O.3.1",
+   "kind": "php",
+   "title": "Thiết kế CSDL bán hàng",
+   "source": "Đề cương L.O.3.1; bài tập lớn",
+   "prompt": "Viết lệnh SQL tạo các bảng cho trang bán hàng:\n1. `users`: username và email không trùng nhau, mật khẩu.\n2. `products`: tên, giá, tồn kho.\n3. `orders`: thuộc về một người dùng, ngày đặt.\n4. Một đơn có nhiều sản phẩm, một sản phẩm nằm trong nhiều đơn; lưu số lượng và giá lúc mua.\nCó đủ khóa chính, khóa ngoại.",
+   "checks": [
+    {
+     "t": "Khóa chính tự tăng",
+     "r": "auto_increment\\s+primary\\s+key|primary\\s+key\\s+auto_increment|auto_increment[\\s\\S]*primary\\s+key\\s*\\("
+    },
+    {
+     "t": "`UNIQUE` cho username và email",
+     "r": "(unique[\\s\\S]*){2}"
+    },
+    {
+     "t": "Mật khẩu đủ dài cho chuỗi băm",
+     "r": "password\\s+varchar\\s*\\(\\s*(255|[6-9]\\d|1\\d\\d|2\\d\\d)"
+    },
+    {
+     "t": "Giá dùng `DECIMAL` hoặc `INT`",
+     "r": "price\\s+(decimal|int)"
+    },
+    {
+     "t": "Khóa ngoại từ `orders` tới `users`",
+     "r": "references\\s+users"
+    },
+    {
+     "t": "Bảng trung gian có hai khóa ngoại",
+     "r": "references\\s+orders[\\s\\S]*references\\s+products|references\\s+products[\\s\\S]*references\\s+orders"
+    },
+    {
+     "t": "Khóa chính ghép của bảng trung gian",
+     "r": "primary\\s+key\\s*\\(\\s*\\w+\\s*,\\s*\\w+\\s*\\)"
+    }
+   ],
+   "files": [
+    {
+     "name": "schema.sql",
+     "code": "CREATE TABLE users (\n  id INT AUTO_INCREMENT PRIMARY KEY,\n  username VARCHAR(20) NOT NULL UNIQUE,\n  email VARCHAR(100) NOT NULL UNIQUE,\n  password VARCHAR(255) NOT NULL\n);\n\nCREATE TABLE products (\n  id INT AUTO_INCREMENT PRIMARY KEY,\n  name VARCHAR(40) NOT NULL,\n  price DECIMAL(10,2) NOT NULL,\n  stock INT NOT NULL DEFAULT 0\n);\n\nCREATE TABLE orders (\n  id INT AUTO_INCREMENT PRIMARY KEY,\n  user_id INT NOT NULL,\n  created_at DATETIME DEFAULT CURRENT_TIMESTAMP,\n  FOREIGN KEY (user_id) REFERENCES users(id)\n);\n\nCREATE TABLE order_items (\n  order_id INT NOT NULL,\n  product_id INT NOT NULL,\n  quantity INT NOT NULL,\n  price DECIMAL(10,2) NOT NULL,\n  PRIMARY KEY (order_id, product_id),\n  FOREIGN KEY (order_id) REFERENCES orders(id),\n  FOREIGN KEY (product_id) REFERENCES products(id)\n);"
+    }
+   ],
+   "expect": "4 bảng: users, products, orders, order_items. Quan hệ: users 1–N orders; orders N–N products qua order_items.",
+   "why": "1. Quan hệ 1–N: khóa ngoại ở **phía N** (`orders.user_id`).\n2. Quan hệ N–N: cần **bảng trung gian** `order_items`.\n3. Lưu lại `price` lúc mua, vì giá sản phẩm có thể đổi sau này.\n4. Bảng được tham chiếu phải tạo **trước**.",
+   "lang": [
+    "SQL"
+   ]
+  },
+  {
+   "id": "sql-queries",
+   "group": "SQL",
+   "lo": "L.O.3.2",
+   "kind": "php",
+   "title": "Tám câu truy vấn hay gặp",
+   "source": "Đề cương L.O.3.2; slide chương 5",
+   "prompt": "Dùng các bảng ở bài trước, viết câu SQL:\n1. Thêm sản phẩm \"Bàn phím\", giá 200000, tồn 10.\n2. Tăng giá 10% cho mọi sản phẩm có giá dưới 100000.\n3. Xóa sản phẩm có id 7.\n4. Sản phẩm có tên chứa \"chuột\", sắp giá giảm dần, lấy 5 dòng.\n5. Trang thứ 3 của danh sách sản phẩm, mỗi trang 10 dòng.\n6. Tên người dùng và số đơn hàng, **kể cả người chưa đặt đơn nào**.\n7. Tổng tiền của từng đơn hàng.\n8. Sản phẩm bán được trên 100 cái, kèm tổng số lượng.",
+   "checks": [
+    {
+     "t": "INSERT có tên cột",
+     "r": "insert\\s+into\\s+products\\s*\\("
+    },
+    {
+     "t": "UPDATE có `SET` và `WHERE`",
+     "r": "update\\s+products\\s+set[\\s\\S]*?where"
+    },
+    {
+     "t": "DELETE có `WHERE`",
+     "r": "delete\\s+from\\s+products\\s+where"
+    },
+    {
+     "t": "`LIKE '%...%'`",
+     "r": "like\\s+'%"
+    },
+    {
+     "t": "Sắp giảm dần và `LIMIT`",
+     "r": "order\\s+by\\s+price\\s+desc\\s+limit"
+    },
+    {
+     "t": "Trang 3: `LIMIT 10 OFFSET 20` hoặc `LIMIT 20, 10`",
+     "r": "limit\\s+10\\s+offset\\s+20|limit\\s+20\\s*,\\s*10"
+    },
+    {
+     "t": "`LEFT JOIN` cho câu 6",
+     "r": "left\\s+join"
+    },
+    {
+     "t": "`SUM(quantity * price)`",
+     "r": "sum\\([^)]*\\*"
+    },
+    {
+     "t": "`GROUP BY` với `HAVING`",
+     "r": "group\\s+by[\\s\\S]*having"
+    }
+   ],
+   "files": [
+    {
+     "name": "queries.sql",
+     "code": "-- 1\nINSERT INTO products (name, price, stock) VALUES ('Bàn phím', 200000, 10);\n-- 2\nUPDATE products SET price = price * 1.1 WHERE price < 100000;\n-- 3\nDELETE FROM products WHERE id = 7;\n-- 4\nSELECT * FROM products WHERE name LIKE '%chuột%' ORDER BY price DESC LIMIT 5;\n-- 5\nSELECT * FROM products ORDER BY id LIMIT 10 OFFSET 20;\n-- 6\nSELECT u.username, COUNT(o.id) AS so_don\nFROM users u LEFT JOIN orders o ON o.user_id = u.id\nGROUP BY u.id, u.username;\n-- 7\nSELECT order_id, SUM(quantity * price) AS tong\nFROM order_items\nGROUP BY order_id;\n-- 8\nSELECT p.name, SUM(i.quantity) AS da_ban\nFROM products p JOIN order_items i ON i.product_id = p.id\nGROUP BY p.id, p.name\nHAVING SUM(i.quantity) > 100;"
+    }
+   ],
+   "expect": "Mỗi yêu cầu một câu SQL, kết thúc bằng dấu chấm phẩy.",
+   "why": "**Câu 6:** phải `COUNT(o.id)`, không phải `COUNT(*)`. Người chưa có đơn vẫn có một dòng toàn NULL, `COUNT(*)` sẽ đếm thành 1.\n**Câu 8:** điều kiện trên tổng phải đặt ở `HAVING`, vì `WHERE` chạy trước khi gom nhóm.\n**Thứ tự mệnh đề:** SELECT, FROM, JOIN, WHERE, GROUP BY, HAVING, ORDER BY, LIMIT.",
+   "lang": [
+    "SQL"
+   ]
   },
   {
    "id": "table-form",
@@ -10013,7 +10250,10 @@ window.QUIZ_SUBJECTS["CO3049"] = {
     }
    ],
    "expect": "",
-   "why": "**Hay bị trừ điểm vì:** quên `name` ở ô nhập, đặt `<title>` ngoài `<head>`, quên đóng `</tr>`.\n`label for` phải trùng `id` của ô nhập."
+   "why": "**Hay bị trừ điểm vì:** quên `name` ở ô nhập, đặt `<title>` ngoài `<head>`, quên đóng `</tr>`.\n`label for` phải trùng `id` của ô nhập.",
+   "lang": [
+    "HTML"
+   ]
   },
   {
    "id": "css-three-ways",
@@ -10056,7 +10296,11 @@ window.QUIZ_SUBJECTS["CO3049"] = {
     }
    ],
    "expect": "",
-   "why": "Thứ tự mạnh yếu: inline mạnh nhất. Internal và external ngang nhau, cái viết **sau** thắng nếu cùng độ ưu tiên."
+   "why": "Thứ tự mạnh yếu: inline mạnh nhất. Internal và external ngang nhau, cái viết **sau** thắng nếu cùng độ ưu tiên.",
+   "lang": [
+    "HTML",
+    "CSS"
+   ]
   },
   {
    "id": "layout-float",
@@ -10107,7 +10351,11 @@ window.QUIZ_SUBJECTS["CO3049"] = {
     }
    ],
    "expect": "",
-   "why": "1. `width` + `margin: 0 auto` đưa cả khung ra giữa.\n2. 180 + 340 + 180 = 700, vừa khít. Thêm border cho cột thì phải dùng `box-sizing: border-box`.\n3. `clear: both` ở footer để không bị kéo lên cạnh các cột.\n**Barem các năm:** HTML đúng bố cục, danh sách và bảng, ảnh, CSS căn chỉnh. Mỗi phần khoảng 0,5–0,75 điểm."
+   "why": "1. `width` + `margin: 0 auto` đưa cả khung ra giữa.\n2. 180 + 340 + 180 = 700, vừa khít. Thêm border cho cột thì phải dùng `box-sizing: border-box`.\n3. `clear: both` ở footer để không bị kéo lên cạnh các cột.\n**Barem các năm:** HTML đúng bố cục, danh sách và bảng, ảnh, CSS căn chỉnh. Mỗi phần khoảng 0,5–0,75 điểm.",
+   "lang": [
+    "HTML",
+    "CSS"
+   ]
   },
   {
    "id": "layout-flex",
@@ -10154,7 +10402,114 @@ window.QUIZ_SUBJECTS["CO3049"] = {
     }
    ],
    "expect": "",
-   "why": "• `justify-content: space-between`: phần tử đầu sát trái, phần tử cuối sát phải.\n• `flex: 1` cho cả ba mục: chia đều chiều rộng.\nĐáp án của trường dùng `float`. Cả hai cách đều được, nhưng trong một bài nên dùng thống nhất một cách."
+   "why": "• `justify-content: space-between`: phần tử đầu sát trái, phần tử cuối sát phải.\n• `flex: 1` cho cả ba mục: chia đều chiều rộng.\nĐáp án của trường dùng `float`. Cả hai cách đều được, nhưng trong một bài nên dùng thống nhất một cách.",
+   "lang": [
+    "HTML",
+    "CSS"
+   ]
+  },
+  {
+   "id": "find-html-errors",
+   "group": "Lab 01 – HTML và CSS",
+   "lo": "L.O.4.2",
+   "kind": "web",
+   "title": "Tìm và sửa lỗi HTML",
+   "source": "Đề HK191, HK212, HK221 câu 1 (1 điểm)",
+   "prompt": "Tài liệu trong ô `index.html` có **4 lỗi**. Hãy sửa trực tiếp cho đúng chuẩn HTML5. Khi thi, nhớ **nêu tên từng lỗi** trước khi viết lại.",
+   "checks": [
+    {
+     "t": "`<title>` nằm trong `<head>`",
+     "r": "<head>[\\s\\S]*<title>[\\s\\S]*</head>"
+    },
+    {
+     "t": "Dùng `background-color`",
+     "r": "background-color\\s*:\\s*yellow"
+    },
+    {
+     "t": "`target=\"_blank\"`",
+     "r": "target=[\"']_blank[\"']"
+    },
+    {
+     "t": "`</p>` đóng trước `</div>`",
+     "r": "</a>\\s*</p>\\s*</div>"
+    }
+   ],
+   "files": [
+    {
+     "name": "index.html",
+     "code": "<!DOCTYPE html>\n<html>\n<head>\n  <title>Trường Đại Học Bách Khoa</title>\n  <meta charset=\"UTF-8\">\n  <style type=\"text/css\">\n    a:link { color: blue }\n    .wrapper { background-color: yellow; }\n  </style>\n</head>\n<body>\n  <div class=\"wrapper\">\n    <h1>Khoa KH&amp;KT Máy Tính</h1>\n    <p>\n      <a href=\"https://cse.hcmut.edu.vn\" target=\"_blank\">Trang chủ</a>\n    </p>\n  </div>\n</body>\n</html>"
+    }
+   ],
+   "starter": {
+    "index.html": "<!DOCTYPE html>\n<html>\n<title>Trường Đại Học Bách Khoa</title>\n<head>\n  <meta charset=\"UTF-8\">\n  <style type=\"text/css\">\n    a:link { color: blue }\n    .wrapper { bgcolor: yellow; }\n  </style>\n</head>\n<body>\n  <div class=\"wrapper\">\n    <h1>Khoa KH&amp;KT Máy Tính</h1>\n    <p>\n      <a href=\"https://cse.hcmut.edu.vn\" target=\"blank\">Trang chủ</a>\n  </div>\n  </p>\n</body>\n</html>"
+   },
+   "expect": "",
+   "why": "4 lỗi: `<title>` ngoài `<head>`; `bgcolor` không phải thuộc tính CSS; `target` thiếu dấu gạch dưới; `<p>` và `<div>` đóng chéo.\n**Danh sách soát lỗi khi thi:** vị trí `<title>` → tên thuộc tính CSS → `href`/`src` đúng thẻ → thẻ mở và đóng khớp nhau → `&` viết thành `&amp;` → thẻ đóng thiếu dấu `/`.",
+   "lang": [
+    "HTML"
+   ]
+  },
+  {
+   "id": "seo-page",
+   "group": "Lab 01 – HTML và CSS",
+   "lo": "L.O.1.3",
+   "kind": "web",
+   "title": "Trang bài viết chuẩn SEO, robots.txt và sitemap.xml",
+   "source": "Slide SEO; slide PHP – MVC",
+   "prompt": "Viết ba tệp cho trang bài viết \"Cách chọn bàn phím cơ\" tại `https://example.com/cach-chon-ban-phim-co`:\n1. `index.html`: có title, meta description, viewport, canonical; thẻ ngữ nghĩa; một `<h1>` và ít nhất hai `<h2>`; ảnh có `alt`; liên kết có chữ mô tả rõ.\n2. `robots.txt`: cho phép mọi bot, chặn `/admin/`, khai báo sitemap.\n3. `sitemap.xml`: khai báo URL của bài viết.",
+   "checks": [
+    {
+     "t": "`<title>` có từ khóa",
+     "r": "<title>[^<]*bàn phím"
+    },
+    {
+     "t": "`<meta name=\"description\">`",
+     "r": "<meta[^>]+name=[\"']description[\"']"
+    },
+    {
+     "t": "`rel=\"canonical\"`",
+     "r": "rel=[\"']canonical[\"']"
+    },
+    {
+     "t": "Thẻ ngữ nghĩa `header`, `main`/`article`, `footer`",
+     "r": "<header[\\s\\S]*<(main|article)[\\s\\S]*<footer"
+    },
+    {
+     "t": "Một `<h1>` và hai `<h2>`",
+     "r": "^(?=[\\s\\S]*<h1)(?![\\s\\S]*<h1[\\s\\S]*<h1)[\\s\\S]*<h2[\\s\\S]*<h2"
+    },
+    {
+     "t": "Ảnh có `alt`",
+     "r": "<img[^>]+alt=[\"'][^\"']+"
+    },
+    {
+     "t": "robots.txt: `User-agent` và `Disallow`",
+     "r": "User-agent:\\s*\\*[\\s\\S]*Disallow:\\s*/admin/"
+    },
+    {
+     "t": "sitemap.xml: `<urlset>`, `<url>`, `<loc>`",
+     "r": "<urlset[\\s\\S]*<url>[\\s\\S]*<loc>"
+    }
+   ],
+   "files": [
+    {
+     "name": "index.html",
+     "code": "<!DOCTYPE html>\n<html lang=\"vi\">\n<head>\n  <meta charset=\"UTF-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n  <title>Cách chọn bàn phím cơ cho người mới</title>\n  <meta name=\"description\" content=\"Hướng dẫn chọn switch, kích thước và mức giá bàn phím cơ cho người mới.\">\n  <link rel=\"canonical\" href=\"https://example.com/cach-chon-ban-phim-co\">\n</head>\n<body>\n  <header>\n    <nav><a href=\"/\">Trang chủ</a></nav>\n  </header>\n  <main>\n    <article>\n      <h1>Cách chọn bàn phím cơ</h1>\n      <h2>Chọn switch</h2>\n      <p>Switch quyết định cảm giác gõ và độ ồn.</p>\n      <img src=\"ban-phim-co-87-phim.jpg\" alt=\"Bàn phím cơ 87 phím màu trắng\">\n      <h2>Chọn kích thước</h2>\n      <p>Xem thêm <a href=\"/so-sanh-kich-thuoc-ban-phim\">so sánh các kích thước bàn phím</a>.</p>\n    </article>\n  </main>\n  <footer>Liên hệ: <a href=\"mailto:shop@example.com\">shop@example.com</a></footer>\n</body>\n</html>"
+    },
+    {
+     "name": "robots.txt",
+     "code": "User-agent: *\nDisallow: /admin/\nSitemap: https://example.com/sitemap.xml"
+    },
+    {
+     "name": "sitemap.xml",
+     "code": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\">\n  <url>\n    <loc>https://example.com/cach-chon-ban-phim-co</loc>\n    <lastmod>2026-12-25</lastmod>\n    <changefreq>monthly</changefreq>\n    <priority>0.8</priority>\n  </url>\n</urlset>"
+    }
+   ],
+   "expect": "",
+   "why": "Slide dùng khai báo sitemap cũ của Google (0.84), chuẩn hiện nay là `sitemaps.org/schemas/sitemap/0.9`.\nKhông nhảy cấp tiêu đề (h2 rồi h4). Tên tệp ảnh cũng nên chứa từ khóa.",
+   "lang": [
+    "HTML"
+   ]
   },
   {
    "id": "rwd-menu",
@@ -10205,7 +10560,12 @@ window.QUIZ_SUBJECTS["CO3049"] = {
     }
    ],
    "expect": "",
-   "why": "1. Khối `@media` phải viết **sau** CSS thường thì mới đè được.\n2. `#menu.mo` có độ ưu tiên cao hơn `#menu` nên hiện được menu khi có class `mo`."
+   "why": "1. Khối `@media` phải viết **sau** CSS thường thì mới đè được.\n2. `#menu.mo` có độ ưu tiên cao hơn `#menu` nên hiện được menu khi có class `mo`.",
+   "lang": [
+    "HTML",
+    "CSS",
+    "JavaScript"
+   ]
   },
   {
    "id": "todo",
@@ -10264,7 +10624,10 @@ window.QUIZ_SUBJECTS["CO3049"] = {
     }
    ],
    "expect": "",
-   "why": "1. Gán `textContent` **trước** khi thêm nút, vì gán `textContent` sẽ xóa mọi phần tử con.\n2. Không có `stopPropagation()` thì click nút Xóa sẽ lan lên `<li>`.\n3. Dùng `textContent` thay cho `innerHTML` để tránh XSS."
+   "why": "1. Gán `textContent` **trước** khi thêm nút, vì gán `textContent` sẽ xóa mọi phần tử con.\n2. Không có `stopPropagation()` thì click nút Xóa sẽ lan lên `<li>`.\n3. Dùng `textContent` thay cho `innerHTML` để tránh XSS.",
+   "lang": [
+    "JavaScript"
+   ]
   },
   {
    "id": "calc-js",
@@ -10323,7 +10686,10 @@ window.QUIZ_SUBJECTS["CO3049"] = {
     }
    ],
    "expect": "",
-   "why": "**Ba lỗi mất điểm nhiều nhất:**\n1. Không đổi sang số nên `2 + 4` ra `24`.\n2. Quên kiểm tra rỗng, vì `isNaN(\"\")` là `false`.\n3. Quên `break` trong `switch`.\nNút \"Tính\" phải là `type=\"button\"`; nếu để mặc định là submit thì trang tải lại và mất kết quả."
+   "why": "**Ba lỗi mất điểm nhiều nhất:**\n1. Không đổi sang số nên `2 + 4` ra `24`.\n2. Quên kiểm tra rỗng, vì `isNaN(\"\")` là `false`.\n3. Quên `break` trong `switch`.\nNút \"Tính\" phải là `type=\"button\"`; nếu để mặc định là submit thì trang tải lại và mất kết quả.",
+   "lang": [
+    "JavaScript"
+   ]
   },
   {
    "id": "register-js",
@@ -10378,7 +10744,11 @@ window.QUIZ_SUBJECTS["CO3049"] = {
     }
    ],
    "expect": "",
-   "why": "• `f.first` lấy ô có `name=\"first\"` trong form, viết gọn hơn `getElementById`.\n• Gom lỗi vào mảng để hiện **tất cả** lỗi một lần.\n• `novalidate` tắt kiểm tra có sẵn của HTML5, đúng yêu cầu Lab."
+   "why": "• `f.first` lấy ô có `name=\"first\"` trong form, viết gọn hơn `getElementById`.\n• Gom lỗi vào mảng để hiện **tất cả** lỗi một lần.\n• `novalidate` tắt kiểm tra có sẵn của HTML5, đúng yêu cầu Lab.",
+   "lang": [
+    "HTML",
+    "JavaScript"
+   ]
   },
   {
    "id": "carousel",
@@ -10421,7 +10791,11 @@ window.QUIZ_SUBJECTS["CO3049"] = {
     }
    ],
    "expect": "",
-   "why": "`(i + buoc + n) % n` giúp đi vòng: cộng thêm `n` để khi lùi từ 0 không ra số âm."
+   "why": "`(i + buoc + n) % n` giúp đi vòng: cộng thêm `n` để khi lùi từ 0 không ra số âm.",
+   "lang": [
+    "CSS",
+    "JavaScript"
+   ]
   },
   {
    "id": "php-expr",
@@ -10456,7 +10830,10 @@ window.QUIZ_SUBJECTS["CO3049"] = {
     }
    ],
    "expect": "10 + 7 = 17\n10 - 7 = 3\n10 * 7 = 70\n10 / 7 = 1.4285714285714\n10 % 7 = 3",
-   "why": "Phải có **ngoặc tròn** quanh phép tính. Biến trong nháy kép được thay giá trị, nhưng phép tính trong chuỗi thì không chạy."
+   "why": "Phải có **ngoặc tròn** quanh phép tính. Biến trong nháy kép được thay giá trị, nhưng phép tính trong chuỗi thì không chạy.",
+   "lang": [
+    "PHP"
+   ]
   },
   {
    "id": "php-switch",
@@ -10499,7 +10876,10 @@ window.QUIZ_SUBJECTS["CO3049"] = {
     }
    ],
    "expect": "I'm doing well, thank you\n(vì 7 chia 5 dư 2)",
-   "why": "Chuỗi có `I'm` nên bọc bằng nháy kép, hoặc viết `'I\\'m ...'`. Quên `break` sẽ in dồn các case sau."
+   "why": "Chuỗi có `I'm` nên bọc bằng nháy kép, hoặc viết `'I\\'m ...'`. Quên `break` sẽ in dồn các case sau.",
+   "lang": [
+    "PHP"
+   ]
   },
   {
    "id": "php-loops",
@@ -10542,7 +10922,10 @@ window.QUIZ_SUBJECTS["CO3049"] = {
     }
    ],
    "expect": "1 3 5 7 ... 97 99 (in 2 lần), sau đó là bảng 7 hàng, 7 cột:\nhàng 1: 1 2 3 4 5 6 7\nhàng 2: 2 4 6 8 10 12 14\n...\nhàng 7: 7 14 21 28 35 42 49",
-   "why": "Trong chuỗi nháy kép, dùng nháy đơn cho thuộc tính HTML: `border='1'`. Nhớ gán lại `$i = 1` trước vòng `while`."
+   "why": "Trong chuỗi nháy kép, dùng nháy đơn cho thuộc tính HTML: `border='1'`. Nhớ gán lại `$i = 1` trước vòng `while`.",
+   "lang": [
+    "PHP"
+   ]
   },
   {
    "id": "php-tasks-file",
@@ -10601,7 +10984,10 @@ window.QUIZ_SUBJECTS["CO3049"] = {
     }
    ],
    "expect": "Thêm \"Học PHP\" và \"Làm lab\" thì `tasks.txt` có 2 dòng, trang hiện 2 mục kèm liên kết Xóa. Bấm Xóa ở mục đầu thì còn \"Làm lab\".",
-   "why": "1. `explode` trên chuỗi rỗng trả về mảng có **một phần tử rỗng**, nên phải kiểm tra trước.\n2. `array_splice` đánh lại chỉ số, nên `id` trên trang luôn khớp với mảng.\n3. Chuyển hướng sau POST để F5 không thêm trùng.\n4. Lab gợi ý `htmlspecialchars` khi lưu; tốt hơn là lưu nguyên văn và mã hóa **khi in ra**."
+   "why": "1. `explode` trên chuỗi rỗng trả về mảng có **một phần tử rỗng**, nên phải kiểm tra trước.\n2. `array_splice` đánh lại chỉ số, nên `id` trên trang luôn khớp với mảng.\n3. Chuyển hướng sau POST để F5 không thêm trùng.\n4. Lab gợi ý `htmlspecialchars` khi lưu; tốt hơn là lưu nguyên văn và mã hóa **khi in ra**.",
+   "lang": [
+    "PHP"
+   ]
   },
   {
    "id": "calc-php",
@@ -10648,7 +11034,10 @@ window.QUIZ_SUBJECTS["CO3049"] = {
     }
    ],
    "expect": "a = 2, b = 8, phép lũy thừa → Kết quả: 256\na = 5, b = 0, phép chia → Lỗi dữ liệu\na = 4, nghịch đảo → Kết quả: 0.25 (không cần b)",
-   "why": "`$_POST[\"a\"] ?? \"\"` nghĩa là: có thì lấy, không có thì dùng chuỗi rỗng. Nhờ vậy lần mở đầu không bị warning.\nTrong PHP 8, chia cho 0 làm dừng script, nên phải kiểm tra trước."
+   "why": "`$_POST[\"a\"] ?? \"\"` nghĩa là: có thì lấy, không có thì dùng chuỗi rỗng. Nhờ vậy lần mở đầu không bị warning.\nTrong PHP 8, chia cho 0 làm dừng script, nên phải kiểm tra trước.",
+   "lang": [
+    "PHP"
+   ]
   },
   {
    "id": "register-php",
@@ -10695,7 +11084,10 @@ window.QUIZ_SUBJECTS["CO3049"] = {
     }
    ],
    "expect": "Để trống tất cả → hiện danh sách lỗi.\nNgày 31/2/2005 → lỗi \"Ngày sinh không hợp lệ\".\nĐúng hết → Complete!",
-   "why": "• `$loi[] = \"...\"` thêm một phần tử vào cuối mảng.\n• Thứ tự của `checkdate` là **tháng, ngày, năm**.\n• Dùng vòng lặp để in các `<option>` thay vì gõ tay 31 dòng."
+   "why": "• `$loi[] = \"...\"` thêm một phần tử vào cuối mảng.\n• Thứ tự của `checkdate` là **tháng, ngày, năm**.\n• Dùng vòng lặp để in các `<option>` thay vì gõ tay 31 dòng.",
+   "lang": [
+    "PHP"
+   ]
   },
   {
    "id": "db-detail",
@@ -10742,7 +11134,10 @@ window.QUIZ_SUBJECTS["CO3049"] = {
     }
    ],
    "expect": "`detail.php?id=5` → thông tin sản phẩm 5.\n`detail.php?id=abc` → Không tìm thấy sản phẩm.",
-   "why": "Chỉ lấy một dòng nên dùng `fetch_assoc()` một lần, không cần vòng lặp.\n`(int)\"abc\"` = 0, không có sản phẩm nào có id 0, nên đi vào nhánh 404."
+   "why": "Chỉ lấy một dòng nên dùng `fetch_assoc()` một lần, không cần vòng lặp.\n`(int)\"abc\"` = 0, không có sản phẩm nào có id 0, nên đi vào nhánh 404.",
+   "lang": [
+    "PHP"
+   ]
   },
   {
    "id": "db-search-page",
@@ -10793,7 +11188,11 @@ window.QUIZ_SUBJECTS["CO3049"] = {
     }
    ],
    "expect": "`a.php?q=chuột&page=2` hiện sản phẩm thứ 11–20 khớp \"chuột\". Liên kết trang có dạng `?q=chu%E1%BB%99t&page=1`.",
-   "why": "1. Tìm kiếm dùng **GET** để chia sẻ và bookmark được.\n2. Dấu `%` nằm trong **giá trị**, không nằm trong câu SQL cạnh dấu `?`.\n3. Trang `p` bỏ qua `(p − 1) × 10` dòng."
+   "why": "1. Tìm kiếm dùng **GET** để chia sẻ và bookmark được.\n2. Dấu `%` nằm trong **giá trị**, không nằm trong câu SQL cạnh dấu `?`.\n3. Trang `p` bỏ qua `(p − 1) × 10` dòng.",
+   "lang": [
+    "PHP",
+    "SQL"
+   ]
   },
   {
    "id": "db-insert",
@@ -10844,7 +11243,11 @@ window.QUIZ_SUBJECTS["CO3049"] = {
     }
    ],
    "expect": "name = \"Bút\" → lỗi \"Tên phải từ 5-40 ký tự\", các ô khác giữ nguyên giá trị.\nDữ liệu hợp lệ → thêm một dòng và chuyển về danh sách.",
-   "why": "`\"ssds\"`: name (s), description (s), price (d), image (s). Số ký tự phải bằng số dấu `?`.\n`<textarea>` giữ dữ liệu bằng cách in **giữa hai thẻ**, không dùng `value`."
+   "why": "`\"ssds\"`: name (s), description (s), price (d), image (s). Số ký tự phải bằng số dấu `?`.\n`<textarea>` giữ dữ liệu bằng cách in **giữa hai thẻ**, không dùng `value`.",
+   "lang": [
+    "PHP",
+    "SQL"
+   ]
   },
   {
    "id": "db-update-delete",
@@ -10899,7 +11302,11 @@ window.QUIZ_SUBJECTS["CO3049"] = {
     }
    ],
    "expect": "Mở `c.php?id=5` thấy tên và giá hiện tại. Bấm Lưu thì chỉ sản phẩm 5 thay đổi.\nBấm Xóa → hộp thoại xác nhận → chỉ xóa đúng một dòng.",
-   "why": "**Quên `WHERE id = ?`** là lỗi nặng nhất: sửa hoặc xóa cả bảng.\nForm không có `action` thì gửi về đúng URL hiện tại, nên `?id=5` vẫn còn.\n`onsubmit=\"return confirm(...)\"`: bấm Cancel trả về `false` thì form không gửi."
+   "why": "**Quên `WHERE id = ?`** là lỗi nặng nhất: sửa hoặc xóa cả bảng.\nForm không có `action` thì gửi về đúng URL hiện tại, nên `?id=5` vẫn còn.\n`onsubmit=\"return confirm(...)\"`: bấm Cancel trả về `false` thì form không gửi.",
+   "lang": [
+    "PHP",
+    "SQL"
+   ]
   },
   {
    "id": "ajax-search",
@@ -10958,7 +11365,69 @@ window.QUIZ_SUBJECTS["CO3049"] = {
     }
    ],
    "expect": "Gõ \"chu\" → gọi `search.php?q=chu` → danh sách hiện \"Chuột – 100\".",
-   "why": "• XHR: phải tự kiểm tra `readyState`, `status` và tự `JSON.parse`.\n• `fetch`: không báo lỗi khi gặp 404, nên phải kiểm tra `res.ok`.\n• jQuery: ngắn nhất, tự đổi JSON và tự mã hóa tham số.\nKhi thi, thuộc chắc **một** cách là đủ, trừ khi đề chỉ định."
+   "why": "• XHR: phải tự kiểm tra `readyState`, `status` và tự `JSON.parse`.\n• `fetch`: không báo lỗi khi gặp 404, nên phải kiểm tra `res.ok`.\n• jQuery: ngắn nhất, tự đổi JSON và tự mã hóa tham số.\nKhi thi, thuộc chắc **một** cách là đủ, trừ khi đề chỉ định.",
+   "lang": [
+    "JavaScript",
+    "jQuery"
+   ]
+  },
+  {
+   "id": "jquery-table",
+   "group": "Lab 03 – PHP, MySQL, AJAX",
+   "lo": "L.O.1.2",
+   "kind": "web",
+   "title": "Bảng điểm bằng jQuery",
+   "source": "Slide chương 6 (jQuery)",
+   "prompt": "Dùng **jQuery** viết trang:\n1. Hai ô Tên, Điểm và nút \"Thêm\": thêm một hàng vào bảng. Tên trống hoặc điểm không nằm trong 0–10 thì hiện \"Lỗi dữ liệu\".\n2. Mỗi hàng có nút \"Xóa\", hoạt động với cả hàng thêm sau.\n3. Hàng có điểm dưới 5 chữ màu đỏ. Hiện điểm trung bình bên dưới bảng.\nKhung chạy thử cần có mạng để tải jQuery.",
+   "checks": [
+    {
+     "t": "Nhúng thư viện jQuery",
+     "r": "<script[^>]+jquery"
+    },
+    {
+     "t": "Chờ trang sẵn sàng `$(function` hoặc `$(document).ready`",
+     "r": "\\$\\(\\s*function|\\$\\(document\\)\\.ready"
+    },
+    {
+     "t": "Lấy giá trị bằng `.val()`",
+     "r": "\\.val\\(\\)"
+    },
+    {
+     "t": "Thêm hàng bằng `append` hoặc `appendTo`",
+     "r": "\\.append(To)?\\("
+    },
+    {
+     "t": "Xóa dùng ủy quyền sự kiện `.on(\"click\", \"...\", fn)`",
+     "r": "\\.on\\(\\s*[\"']click[\"']\\s*,\\s*[\"']"
+    },
+    {
+     "t": "Tìm hàng chứa nút bằng `closest(\"tr\")` hoặc `parents`",
+     "r": "closest\\(|parents?\\("
+    },
+    {
+     "t": "Đổi màu bằng `.css` hoặc `.addClass`",
+     "r": "\\.css\\(|\\.addClass\\("
+    },
+    {
+     "t": "Duyệt bằng `.each` để tính trung bình",
+     "r": "\\.each\\("
+    }
+   ],
+   "files": [
+    {
+     "name": "index.html",
+     "code": "<!DOCTYPE html>\n<html lang=\"vi\">\n<head>\n  <meta charset=\"UTF-8\">\n  <title>Bảng điểm</title>\n  <style>.rot { color: red; }</style>\n  <script src=\"https://code.jquery.com/jquery-3.7.1.min.js\"></script>\n</head>\n<body>\n  <input id=\"ten\" placeholder=\"Tên\">\n  <input id=\"diem\" placeholder=\"Điểm\">\n  <button id=\"them\">Thêm</button>\n  <p id=\"loi\"></p>\n  <table border=\"1\" id=\"bang\">\n    <tr><th>Tên</th><th>Điểm</th><th></th></tr>\n  </table>\n  <p>Trung bình: <span id=\"tb\">0</span></p>\n  <script src=\"script.js\"></script>\n</body>\n</html>"
+    },
+    {
+     "name": "script.js",
+     "code": "$(function () {\n  function tinhTB() {\n    var tong = 0, n = 0;\n    $(\"#bang .diem\").each(function () {\n      tong += Number($(this).text());\n      n++;\n    });\n    $(\"#tb\").text(n ? (tong / n).toFixed(2) : 0);\n  }\n\n  $(\"#them\").click(function () {\n    var ten = $(\"#ten\").val().trim();\n    var d = $(\"#diem\").val().trim();\n    if (ten === \"\" || d === \"\" || isNaN(d) || d < 0 || d > 10) {\n      $(\"#loi\").text(\"Lỗi dữ liệu\");\n      return;\n    }\n    $(\"#loi\").text(\"\");\n    var tr = $(\"<tr>\");\n    $(\"<td>\").text(ten).appendTo(tr);\n    $(\"<td>\").addClass(\"diem\").text(d).appendTo(tr);\n    $(\"<td>\").html(\"<button class='xoa'>Xóa</button>\").appendTo(tr);\n    if (Number(d) < 5) tr.addClass(\"rot\");\n    $(\"#bang\").append(tr);\n    $(\"#ten, #diem\").val(\"\");\n    tinhTB();\n  });\n\n  $(\"#bang\").on(\"click\", \".xoa\", function () {\n    $(this).closest(\"tr\").remove();\n    tinhTB();\n  });\n});"
+    }
+   ],
+   "expect": "",
+   "why": "`$(\".xoa\").click(...)` chỉ gắn cho nút **đang có**. Hàng thêm sau phải dùng `$(\"#bang\").on(\"click\", \".xoa\", ...)`.\nTrong `each` và hàm xử lý sự kiện, `this` là phần tử DOM, phải bọc `$(this)` mới dùng được hàm jQuery.",
+   "lang": [
+    "jQuery"
+   ]
   },
   {
    "id": "cookie-js",
@@ -11005,7 +11474,10 @@ window.QUIZ_SUBJECTS["CO3049"] = {
     }
    ],
    "expect": "",
-   "why": "1. `document.cookie` đọc ra **một chuỗi** dạng `a=1; b=2`, nên phải tách.\n2. Gán `document.cookie` chỉ thêm hoặc sửa một cookie. Trùng tên và `path` thì là sửa.\n3. Không có lệnh xóa: đặt `max-age=0`, và `path` phải **giống** lúc tạo.\nCookie `HttpOnly` không hiện trong danh sách này vì JavaScript không đọc được."
+   "why": "1. `document.cookie` đọc ra **một chuỗi** dạng `a=1; b=2`, nên phải tách.\n2. Gán `document.cookie` chỉ thêm hoặc sửa một cookie. Trùng tên và `path` thì là sửa.\n3. Không có lệnh xóa: đặt `max-age=0`, và `path` phải **giống** lúc tạo.\nCookie `HttpOnly` không hiện trong danh sách này vì JavaScript không đọc được.",
+   "lang": [
+    "JavaScript"
+   ]
   },
   {
    "id": "local-storage",
@@ -11052,7 +11524,10 @@ window.QUIZ_SUBJECTS["CO3049"] = {
     }
    ],
    "expect": "",
-   "why": "`getItem` trả về `null` khi chưa có khóa; `JSON.parse(null)` cũng là `null`, nên `|| []` cho mảng rỗng.\n`localStorage` chỉ lưu chuỗi, vì vậy phải `stringify` khi ghi và `parse` khi đọc."
+   "why": "`getItem` trả về `null` khi chưa có khóa; `JSON.parse(null)` cũng là `null`, nên `|| []` cho mảng rỗng.\n`localStorage` chỉ lưu chuỗi, vì vậy phải `stringify` khi ghi và `parse` khi đọc.",
+   "lang": [
+    "JavaScript"
+   ]
   },
   {
    "id": "login-session",
@@ -11111,7 +11586,10 @@ window.QUIZ_SUBJECTS["CO3049"] = {
     }
    ],
    "expect": "Mở `info.php` khi chưa đăng nhập → về `login.php`.\nĐăng nhập đúng → \"Xin chào an\". Đăng xuất → mở `info.php` lại bị chuyển về `login.php`.",
-   "why": "**5 ý phải có:** `session_start()` ở mọi tệp, prepared statement, `password_verify`, `$_SESSION`, `header` + `exit`.\n`session_regenerate_id(true)` chống Session Fixation.\nKhông báo riêng \"sai tên\" hay \"sai mật khẩu\", để kẻ tấn công không dò được tên có tồn tại.\nNếu đề không nhắc `password_hash`, bạn vẫn nên dùng và ghi chú một dòng."
+   "why": "**5 ý phải có:** `session_start()` ở mọi tệp, prepared statement, `password_verify`, `$_SESSION`, `header` + `exit`.\n`session_regenerate_id(true)` chống Session Fixation.\nKhông báo riêng \"sai tên\" hay \"sai mật khẩu\", để kẻ tấn công không dò được tên có tồn tại.\nNếu đề không nhắc `password_hash`, bạn vẫn nên dùng và ghi chú một dòng.",
+   "lang": [
+    "PHP"
+   ]
   },
   {
    "id": "remember-me",
@@ -11162,7 +11640,10 @@ window.QUIZ_SUBJECTS["CO3049"] = {
     }
    ],
    "expect": "Đóng trình duyệt, mở lại `info.php`: session đã mất nhưng vẫn vào được nhờ cookie. Sửa cookie thành giá trị khác thì bị chuyển về `login.php`.",
-   "why": "**Cách hoạt động:** session mất khi đóng trình duyệt, còn cookie 30 ngày thì ở lại. Server băm token trong cookie rồi so với CSDL; khớp thì tạo session mới.\n• Lưu **bản băm** để lộ CSDL cũng không dùng được token.\n• Tuyệt đối không lưu mật khẩu trong cookie.\n• Khi đăng xuất: xóa cookie và đặt `remember_hash` về NULL.\n• `secure => true` cần HTTPS; khi thử trên `http://localhost` có trình duyệt vẫn nhận, nếu không thì tạm bỏ."
+   "why": "**Cách hoạt động:** session mất khi đóng trình duyệt, còn cookie 30 ngày thì ở lại. Server băm token trong cookie rồi so với CSDL; khớp thì tạo session mới.\n• Lưu **bản băm** để lộ CSDL cũng không dùng được token.\n• Tuyệt đối không lưu mật khẩu trong cookie.\n• Khi đăng xuất: xóa cookie và đặt `remember_hash` về NULL.\n• `secure => true` cần HTTPS; khi thử trên `http://localhost` có trình duyệt vẫn nhận, nếu không thì tạm bỏ.",
+   "lang": [
+    "PHP"
+   ]
   },
   {
    "id": "hit-counter",
@@ -11205,7 +11686,10 @@ window.QUIZ_SUBJECTS["CO3049"] = {
     }
    ],
    "expect": "Tải lần 1: \"1 lần\", \"Đây là lần đầu bạn ghé thăm\". Tải lần 2: \"2 lần\" và giờ của lần 1.",
-   "why": "`$_COOKIE` chỉ chứa giá trị trình duyệt **gửi lên**, nên đọc giá trị cũ vẫn đúng dù đã gọi `setcookie`.\nMọi lệnh gửi header (`session_start`, `setcookie`) phải đứng trước HTML."
+   "why": "`$_COOKIE` chỉ chứa giá trị trình duyệt **gửi lên**, nên đọc giá trị cũ vẫn đúng dù đã gọi `setcookie`.\nMọi lệnh gửi header (`session_start`, `setcookie`) phải đứng trước HTML.",
+   "lang": [
+    "PHP"
+   ]
   },
   {
    "id": "rest-api",
@@ -11256,7 +11740,11 @@ window.QUIZ_SUBJECTS["CO3049"] = {
     }
    ],
    "expect": "POST {\"name\":\"Bút\",\"price\":5000} → 400 {\"error\":\"Dữ liệu không hợp lệ\"} (tên dưới 5 ký tự)\nPOST {\"name\":\"Bàn phím\",\"price\":200000} → 201 {\"id\":12}\nPATCH → 405",
-   "why": "• PHP không có `$_PUT` hay `$_DELETE`, nên đọc body từ `php://input`.\n• Hàm `tra()` có `exit` nên không cần `break` sau mỗi case.\n• Mã trả về: 200 thành công, 201 đã tạo, 204 không có nội dung, 400 dữ liệu sai, 404 không thấy, 405 sai phương thức."
+   "why": "• PHP không có `$_PUT` hay `$_DELETE`, nên đọc body từ `php://input`.\n• Hàm `tra()` có `exit` nên không cần `break` sau mỗi case.\n• Mã trả về: 200 thành công, 201 đã tạo, 204 không có nội dung, 400 dữ liệu sai, 404 không thấy, 405 sai phương thức.",
+   "lang": [
+    "PHP",
+    "SQL"
+   ]
   },
   {
    "id": "rest-client",
@@ -11307,7 +11795,10 @@ window.QUIZ_SUBJECTS["CO3049"] = {
     }
    ],
    "expect": "Thêm và xóa sản phẩm mà trang không tải lại. Tên quá ngắn → alert \"Dữ liệu không hợp lệ\".",
-   "why": "`await` chờ kết quả rồi mới chạy dòng sau, chỉ dùng trong hàm `async`. Viết bằng `.then()` cũng được điểm như nhau.\nDELETE trả 204 không có body nên **không** gọi `res.json()`."
+   "why": "`await` chờ kết quả rồi mới chạy dòng sau, chỉ dùng trong hàm `async`. Viết bằng `.then()` cũng được điểm như nhau.\nDELETE trả 204 không có body nên **không** gọi `res.json()`.",
+   "lang": [
+    "JavaScript"
+   ]
   },
   {
    "id": "rest-soap",
@@ -11346,7 +11837,10 @@ window.QUIZ_SUBJECTS["CO3049"] = {
     }
    ],
    "expect": "",
-   "why": "Mẹo trả lời: viết thành bảng hoặc từng cặp ý để dễ được điểm từng phần."
+   "why": "Mẹo trả lời: viết thành bảng hoặc từng cặp ý để dễ được điểm từng phần.",
+   "lang": [
+    "Lý thuyết"
+   ]
   },
   {
    "id": "cookie-session",
@@ -11389,7 +11883,10 @@ window.QUIZ_SUBJECTS["CO3049"] = {
     }
    ],
    "expect": "",
-   "why": "Câu này dễ ra dạng giải thích. Ý hay thiếu là **cách hai cơ chế phối hợp** qua `PHPSESSID`."
+   "why": "Câu này dễ ra dạng giải thích. Ý hay thiếu là **cách hai cơ chế phối hợp** qua `PHPSESSID`.",
+   "lang": [
+    "Lý thuyết"
+   ]
   },
   {
    "id": "fix-xss",
@@ -11432,7 +11929,10 @@ window.QUIZ_SUBJECTS["CO3049"] = {
     }
    ],
    "expect": "Dòng đầu: Reflected XSS. Vòng lặp: Stored XSS. Sau khi sửa, nhập `<script>alert(1)</script>` chỉ hiện ra chữ, không chạy.",
-   "why": "`htmlspecialchars` đổi `<` thành `&lt;`, `\"` thành `&quot;`, nên trình duyệt coi là chữ.\n**Không đủ:** xóa chuỗi `<script>` bằng `str_replace`. Có thể lách bằng `<img src=x onerror=alert(1)>`."
+   "why": "`htmlspecialchars` đổi `<` thành `&lt;`, `\"` thành `&quot;`, nên trình duyệt coi là chữ.\n**Không đủ:** xóa chuỗi `<script>` bằng `str_replace`. Có thể lách bằng `<img src=x onerror=alert(1)>`.",
+   "lang": [
+    "PHP"
+   ]
   },
   {
    "id": "fix-sqli",
@@ -11479,7 +11979,11 @@ window.QUIZ_SUBJECTS["CO3049"] = {
     }
    ],
    "expect": "Nhập `admin' -- ` (có dấu cách cuối) thì phần kiểm tra mật khẩu thành chú thích.",
-   "why": "Prepared statement gửi **câu lệnh** và **dữ liệu** riêng nhau, nên `admin' -- ` chỉ là một cái tên lạ, không tìm thấy ai.\nMật khẩu đã băm nên không so trong SQL được, phải lấy ra rồi `password_verify`."
+   "why": "Prepared statement gửi **câu lệnh** và **dữ liệu** riêng nhau, nên `admin' -- ` chỉ là một cái tên lạ, không tìm thấy ai.\nMật khẩu đã băm nên không so trong SQL được, phải lấy ra rồi `password_verify`.",
+   "lang": [
+    "PHP",
+    "SQL"
+   ]
   },
   {
    "id": "csrf-token",
@@ -11526,7 +12030,10 @@ window.QUIZ_SUBJECTS["CO3049"] = {
     }
    ],
    "expect": "Trang khác gửi form tới mà không có token → \"403 – Yêu cầu không hợp lệ\".",
-   "why": "Trang giả mạo làm trình duyệt gửi kèm cookie phiên được, nhưng **không đọc được token** trong trang của mình, nên request bị từ chối.\nNên thêm ô \"Mật khẩu hiện tại\" như mức Impossible của DVWA."
+   "why": "Trang giả mạo làm trình duyệt gửi kèm cookie phiên được, nhưng **không đọc được token** trong trang của mình, nên request bị từ chối.\nNên thêm ô \"Mật khẩu hiện tại\" như mức Impossible của DVWA.",
+   "lang": [
+    "PHP"
+   ]
   },
   {
    "id": "safe-upload",
@@ -11573,7 +12080,10 @@ window.QUIZ_SUBJECTS["CO3049"] = {
     }
    ],
    "expect": "Đổi đuôi `shell.php` thành `shell.jpg` rồi tải lên → \"Tệp không phải ảnh\". Ảnh thật → lưu với tên dạng `a1b2....jpg`.",
-   "why": "• `getimagesize` đọc nội dung thật của tệp; phần tử `[2]` là loại ảnh.\n• Đuôi tệp do **server** quyết định theo loại ảnh, nên không thể lưu ra `.php`.\n• Thuộc tính `accept` chỉ để tiện chọn tệp, không phải bảo mật.\n• Nên cấm chạy PHP trong `uploads/`."
+   "why": "• `getimagesize` đọc nội dung thật của tệp; phần tử `[2]` là loại ảnh.\n• Đuôi tệp do **server** quyết định theo loại ảnh, nên không thể lưu ra `.php`.\n• Thuộc tính `accept` chỉ để tiện chọn tệp, không phải bảo mật.\n• Nên cấm chạy PHP trong `uploads/`.",
+   "lang": [
+    "PHP"
+   ]
   },
   {
    "id": "fix-command-include",
@@ -11624,7 +12134,10 @@ window.QUIZ_SUBJECTS["CO3049"] = {
     }
    ],
    "expect": "1. Nhập `127.0.0.1; cat /etc/passwd` không chạy được lệnh thứ hai.\n2. `?page=../../../etc/passwd` hiện trang 404.",
-   "why": "Đường dẫn tệp lấy từ **mảng do mình viết**, không ghép từ dữ liệu người dùng, nên không có cách nào thoát ra thư mục khác."
+   "why": "Đường dẫn tệp lấy từ **mảng do mình viết**, không ghép từ dữ liệu người dùng, nên không có cách nào thoát ra thư mục khác.",
+   "lang": [
+    "PHP"
+   ]
   },
   {
    "id": "layout-two-col",
@@ -11679,7 +12192,11 @@ window.QUIZ_SUBJECTS["CO3049"] = {
     }
    ],
    "expect": "",
-   "why": "**Bẫy:** 200 + 500 = 700 đã vừa khít. Thêm viền 1px mà không có `box-sizing: border-box` thì cột phải rớt xuống dòng.\n`display: block` cho ảnh để không có khe hở phía dưới."
+   "why": "**Bẫy:** 200 + 500 = 700 đã vừa khít. Thêm viền 1px mà không có `box-sizing: border-box` thì cột phải rớt xuống dòng.\n`display: block` cho ảnh để không có khe hở phía dưới.",
+   "lang": [
+    "HTML",
+    "CSS"
+   ]
   },
   {
    "id": "rwd-colors",
@@ -11725,7 +12242,10 @@ window.QUIZ_SUBJECTS["CO3049"] = {
     "index.html": "<h1>Bộ môn Hệ thống &amp; Mạng máy tính</h1>\n<article id=\"teaching-list\">\n  <h2>Giảng dạy</h2>\n  <ul>\n    <li>Mạng máy tính</li>\n    <li>Mật mã và An ninh mạng</li>\n    <li>Lập trình web</li>\n  </ul>\n</article>\n<p class=\"contact\">Khoa KH &amp; KT Máy tính</p>"
    },
    "expect": "",
-   "why": "Mỗi ý 0,25 điểm. Lỗi hay gặp: quên cặp ngoặc nhọn **ngoài** của `@media`, viết `@media` trước quy tắc nền trắng, dùng `bgcolor`."
+   "why": "Mỗi ý 0,25 điểm. Lỗi hay gặp: quên cặp ngoặc nhọn **ngoài** của `@media`, viết `@media` trước quy tắc nền trắng, dùng `bgcolor`.",
+   "lang": [
+    "CSS"
+   ]
   },
   {
    "id": "max-three",
@@ -11764,7 +12284,10 @@ window.QUIZ_SUBJECTS["CO3049"] = {
     }
    ],
    "expect": "",
-   "why": "`oninput` chạy ở **mỗi lần gõ**; `onchange` chỉ chạy khi rời ô.\nNếu tự so sánh bằng `if` thì phải đổi sang số: chuỗi `\"9\" > \"10\"` là đúng.\nÔ trống được tính là 0. Muốn chặt hơn, chỉ tính khi cả ba ô đã có số."
+   "why": "`oninput` chạy ở **mỗi lần gõ**; `onchange` chỉ chạy khi rời ô.\nNếu tự so sánh bằng `if` thì phải đổi sang số: chuỗi `\"9\" > \"10\"` là đúng.\nÔ trống được tính là 0. Muốn chặt hơn, chỉ tính khi cả ba ô đã có số.",
+   "lang": [
+    "JavaScript"
+   ]
   },
   {
    "id": "articles",
@@ -11815,7 +12338,11 @@ window.QUIZ_SUBJECTS["CO3049"] = {
     }
    ],
    "expect": "Để trống Tiêu đề, nhập Tác giả \"Nguyễn Văn A\": hiện \"Lỗi dữ liệu\", ô Tác giả vẫn còn \"Nguyễn Văn A\".",
-   "why": "Dạng \"danh sách + form thêm + báo lỗi\" ra gần như mỗi năm (articles, movies, students). Thuộc khung này là làm được cả ba đề.\nĐáp án của trường ghép chuỗi vào SQL. Bạn dùng prepared statement thì an toàn hơn."
+   "why": "Dạng \"danh sách + form thêm + báo lỗi\" ra gần như mỗi năm (articles, movies, students). Thuộc khung này là làm được cả ba đề.\nĐáp án của trường ghép chuỗi vào SQL. Bạn dùng prepared statement thì an toàn hơn.",
+   "lang": [
+    "PHP",
+    "SQL"
+   ]
   },
   {
    "id": "movies",
@@ -11862,7 +12389,11 @@ window.QUIZ_SUBJECTS["CO3049"] = {
     }
    ],
    "expect": "Chọn năm 2015, xếp hạng 4, bỏ trống tên → \"Lỗi dữ liệu\", năm vẫn là 2015 và nút 4 vẫn được chọn.",
-   "why": "**select** giữ lựa chọn bằng `selected`, **radio/checkbox** bằng `checked`. Đáp án đề HK212 lớp CN ghi nhầm `selected` cho radio, đừng học theo.\nMẫu ngắn: `<?= $i == $year ? \"selected\" : \"\" ?>`."
+   "why": "**select** giữ lựa chọn bằng `selected`, **radio/checkbox** bằng `checked`. Đáp án đề HK212 lớp CN ghi nhầm `selected` cho radio, đừng học theo.\nMẫu ngắn: `<?= $i == $year ? \"selected\" : \"\" ?>`.",
+   "lang": [
+    "PHP",
+    "SQL"
+   ]
   },
   {
    "id": "quiz-app",
@@ -11913,7 +12444,11 @@ window.QUIZ_SUBJECTS["CO3049"] = {
     }
    ],
    "expect": "5 câu, trả lời đúng 3 câu, bỏ trống 1 câu → \"Kết quả: 3/5 đáp án đúng\".",
-   "why": "1. Mỗi câu phải có `name` riêng (`tl_1`, `tl_2`…), nếu không cả bài chỉ chọn được một nút.\n2. Đặt tên theo **id câu hỏi** an toàn hơn theo số thứ tự.\n3. Không in `dapan` ra HTML, vì người làm bài có thể xem mã nguồn trang.\nBarem: kết nối 0,5; lấy dữ liệu 0,5; trình bày 0,5; tính điểm 1,0."
+   "why": "1. Mỗi câu phải có `name` riêng (`tl_1`, `tl_2`…), nếu không cả bài chỉ chọn được một nút.\n2. Đặt tên theo **id câu hỏi** an toàn hơn theo số thứ tự.\n3. Không in `dapan` ra HTML, vì người làm bài có thể xem mã nguồn trang.\nBarem: kết nối 0,5; lấy dữ liệu 0,5; trình bày 0,5; tính điểm 1,0.",
+   "lang": [
+    "PHP",
+    "SQL"
+   ]
   },
   {
    "id": "register-db",
@@ -11964,7 +12499,11 @@ window.QUIZ_SUBJECTS["CO3049"] = {
     }
    ],
    "expect": "Trùng username đã có → \"Lỗi dữ liệu\". Hai mật khẩu khác nhau → \"Lỗi dữ liệu\". Hợp lệ → thêm một dòng, mật khẩu đã được băm.",
-   "why": "Đáp án của trường dùng `md5` và ghép chuỗi SQL. `password_hash` và prepared statement an toàn hơn và vẫn đúng yêu cầu.\nBarem: giao diện 0,5; kết nối 0,5; kiểm tra dữ liệu 0,5; kiểm tra trùng 0,5; thêm vào CSDL 0,5; thông báo 0,5."
+   "why": "Đáp án của trường dùng `md5` và ghép chuỗi SQL. `password_hash` và prepared statement an toàn hơn và vẫn đúng yêu cầu.\nBarem: giao diện 0,5; kết nối 0,5; kiểm tra dữ liệu 0,5; kiểm tra trùng 0,5; thêm vào CSDL 0,5; thông báo 0,5.",
+   "lang": [
+    "PHP",
+    "SQL"
+   ]
   }
  ]
 };

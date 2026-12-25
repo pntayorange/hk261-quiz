@@ -139,10 +139,10 @@ code{font:.9em var(--mono);background:var(--li1);padding:1px 5px;overflow-wrap:a
 .keys{margin:-40px 0 34px}
 @media(max-width:860px){.top{margin:10px 0}#subjects a b{display:none}.stat td,.stat th{padding:4px 5px;font-size:13.5px}.stat td:first-child,.stat th:first-child{min-width:0}.stat .mini{padding:4px 5px}#subjects a{padding:5px 2px}#tabs{width:100%}#tabs a{padding:6px 3px;font-size:12.5px}.strip:not(.pickbtn){padding:7px 10px}.settitle{flex-basis:100%}.tools{gap:5px}.mini{font-size:11.5px;padding:5px 7px}
 .inside{padding:12px 14px 0}.nav.bot{margin:12px -14px 0;padding:5px 14px 9px}.txt{font-size:18px}.nav{gap:8px}.wlist .go{white-space:normal}}
-.wide{grid-row:1/3}.code{padding-bottom:20px}.code h3{font-size:16px;margin:18px 0 4px}.ed{display:block;width:100%;min-height:120px;resize:vertical;font:500 14px/1.5 var(--mono);color:#fff5df;background:#2b2338;border:1px solid var(--ln2);padding:10px 12px;tab-size:2;white-space:pre;overflow:auto}.ed:focus-visible{outline:3px solid var(--foc)}
+.wide{grid-row:1/3}.langs{display:flex;flex-wrap:wrap;gap:5px;padding:9px 10px 4px}.code{padding-bottom:20px}.code h3{font-size:16px;margin:18px 0 4px}.ed{display:block;width:100%;min-height:120px;resize:vertical;font:500 14px/1.5 var(--mono);color:#fff5df;background:#2b2338;border:1px solid var(--ln2);padding:10px 12px;tab-size:2;white-space:pre;overflow:auto}.ed:focus-visible{outline:3px solid var(--foc)}
 .fn{display:inline-block;margin-top:10px;font:700 12.5px var(--mono);background:var(--li1);border:1px solid var(--ln2);border-bottom:0;padding:3px 9px}.fr iframe{display:block;width:100%;height:380px;margin-top:10px;border:1px solid var(--ln2);background:#fff;color-scheme:light;resize:vertical}
 .ck{list-style:none;padding:0}.ck label{display:flex;gap:9px;align-items:flex-start;padding:4px 0}.ck input{margin-top:6px;flex:none}a.act{text-decoration:none;color:inherit;text-align:center}.act.off{opacity:.45;pointer-events:none}.code .blk{background:#2b2338;color:#fff5df}.code .nav{flex-wrap:wrap}.code .act{flex:1 1 150px}
-@media(max-width:860px){.wide{grid-row:auto}.ed{font-size:16px}#tabs a{padding:6px 2px}}
+@media(max-width:860px){.pick:not(.open) .langs{display:none}.wide{grid-row:auto}.ed{font-size:16px}#tabs a{padding:6px 2px}}
 </style>
 </head>
 <body>
@@ -155,7 +155,7 @@ const SUBJECTS=[
   {id:'CO1007',short:'CTRR',title:'Cấu trúc rời rạc',src:'data/co1007.js?v=1'},
   {id:'CO3017',short:'KTPM',title:'Kiến trúc phần mềm',src:'data/co3017.js?v=1'},
   {id:'CO3029',short:'Data Mining',title:'Khai phá dữ liệu',src:'data/co3029.js?v=1'},
-  {id:'CO3049',short:'LT Web',title:'Lập trình Web',src:'data/co3049.js?v=2',code:true,
+  {id:'CO3049',short:'LT Web',title:'Lập trình Web',src:'data/co3049.js?v=3',code:true,
     exams:[
       {id:'hk251',g:'Đề trắc nghiệm',title:'HK251 (24/12/2025)',info:'90 phút · 30 câu trắc nghiệm và 3 câu tự luận. Câu 31–33 nằm ở mục Tự luận. Đề gốc bằng tiếng Anh, do sinh viên chép lại, không kèm đáp án.',src:'self'},
       {id:'hk211',g:'Đề trắc nghiệm',title:'HK211 (23/12/2021)',info:'60 câu trắc nghiệm trên LMS. Đáp án suy ra từ kết quả chấm của LMS, câu nào không xác định được thì ghi rõ trong lời giải.',src:'key'},
@@ -357,7 +357,10 @@ const codeOf=id=>{if(codeSub!==sub){codeAll=get(CODE+sub,{});codeSub=sub}return 
 const saveCode=()=>put(CODE+sub,codeAll);
 const cItem=()=>S.essays.find(e=>e.id===cur.id);
 const EXT=f=>f.split('.').pop();
-function codeList(){let g='';return S.essays.map((e,i)=>{const h=e.group!==g?`<h3>${esc(g=e.group)}</h3>`:'',s=codeOf(e.id);return h+`<a href="${hash(sub,'code',e.id)}"${e.id===cur.id?' aria-current="page"':''}><span class="no">${String(i+1).padStart(2,'0')}</span><span class="nm">${esc(e.title)}</span><span class="pr">${s.d?'✓ xong':Object.values(s.f).some(x=>x.trim())?'đang làm':''}</span></a>`}).join('')}
+const langs=()=>[...new Set(['HTML','CSS','JavaScript','jQuery','PHP','SQL','Lý thuyết'])].filter(l=>S.essays.some(e=>e.lang.includes(l)));
+const shown=()=>{const l=pref.lang,L=l?S.essays.filter(e=>e.lang.includes(l)):S.essays;return L.length?L:S.essays};
+const langBar=()=>`<div class="langs" role="group" aria-label="Lọc theo ngôn ngữ">${['',...langs()].map(l=>`<button type="button" class="mini" data-lang="${l}" aria-pressed="${(pref.lang||'')===l}">${l||'Tất cả'} <small>${l?S.essays.filter(e=>e.lang.includes(l)).length:S.essays.length}</small></button>`).join('')}</div>`;
+function codeList(){let g='';return shown().map(e=>{const i=S.essays.indexOf(e);const h=e.group!==g?`<h3>${esc(g=e.group)}</h3>`:'',s=codeOf(e.id);return h+`<a href="${hash(sub,'code',e.id)}"${e.id===cur.id?' aria-current="page"':''}><span class="no">${String(i+1).padStart(2,'0')}</span><span class="nm">${esc(e.title)}</span><span class="pr">${s.d?'✓ xong':Object.values(s.f).some(x=>x.trim())?'đang làm':''}</span></a>`}).join('')}
 // Ghép các tệp thành một trang chạy trong khung cách ly. Khung không đọc được dữ liệu của trang ôn thi.
 const SHIM='<script>(function(){var m={},c={};var ls={getItem:function(k){return k in m?m[k]:null},setItem:function(k,v){m[k]=String(v)},removeItem:function(k){delete m[k]},clear:function(){m={}},key:function(i){return Object.keys(m)[i]||null}};Object.defineProperty(ls,"length",{get:function(){return Object.keys(m).length}});try{Object.defineProperty(window,"localStorage",{value:ls});Object.defineProperty(window,"sessionStorage",{value:ls})}catch(e){}try{Object.defineProperty(document,"cookie",{get:function(){return Object.keys(c).map(function(k){return k+"="+c[k]}).join("; ")},set:function(s){var p=String(s).split(";"),i=p[0].indexOf("="),k=p[0].slice(0,i).trim(),v=p[0].slice(i+1).trim(),d=/max-age\\s*=\\s*(-?\\d+)/i.exec(s),x=/expires\\s*=\\s*([^;]+)/i.exec(s);if(d&&+d[1]<=0||!d&&x&&new Date(x[1])<new Date())delete c[k];else c[k]=v}})}catch(e){}function out(a,bad){var p=document.getElementById("__c");if(!p){p=document.createElement("pre");p.id="__c";p.style.cssText="margin:12px 0 0;padding:8px;background:#2b2338;color:#fff5df;font:13px monospace;white-space:pre-wrap";(document.body||document.documentElement).appendChild(p)}p.textContent+=(bad?"Lỗi: ":"> ")+a+"\\n"}var L=console.log;console.log=function(){L.apply(console,arguments);out([].map.call(arguments,function(x){return typeof x==="object"&&x?JSON.stringify(x):String(x)}).join(" "))};window.onerror=function(m){out(m,1)};document.addEventListener("submit",function(e){setTimeout(function(){},0);if(!e.defaultPrevented){e.preventDefault();out("Form được gửi đi (khung chạy thử không có máy chủ).")}})})()<\/script>';
 function page(files){
@@ -372,11 +375,11 @@ function page(files){
   return d}
 function frame(box,files,label){box.innerHTML=`<iframe title="${label}" sandbox="allow-scripts allow-modals allow-forms"></iframe>`;box.firstChild.srcdoc=page(files)}
 function codeView(){
-  const e=cItem(),s=codeOf(e.id),i=S.essays.indexOf(e),O=S.outcomes||{},N=e.files.map(f=>f.name),web=e.kind==='web',m=meta(sub);
+  const e=cItem(),s=codeOf(e.id),V=shown().includes(e)?shown():S.essays,i=V.indexOf(e),O=S.outcomes||{},N=e.files.map(f=>f.name),web=e.kind==='web',m=meta(sub);
   document.title=e.title+' · '+sub+' '+m.title;tabsBar();
-  $('#body').innerHTML=`<aside class="pick panel"><button type="button" class="strip pickbtn" data-do="pick" aria-expanded="false"><span>Chọn bài</span><span class="now">${esc(e.title)}</span></button><nav id="list" aria-label="Chọn bài">${codeList()}</nav></aside>
-  <section class="play panel wide"><div class="strip"><span class="settitle">Bài ${i+1} / ${S.essays.length}</span><div class="tools"><button type="button" class="mini" data-code="done" aria-pressed="${!!s.d}">${s.d?'✓ Đã xong':'Đánh dấu đã xong'}</button></div></div>
-  <div class="inside code"><p class="meta"><button type="button" class="lo" data-do="lo" aria-expanded="false" title="${esc(O[e.lo]||'')}">${e.lo}</button> ${esc(e.source)}<span class="lod" hidden>${esc(O[e.lo]||'')}</span></p>
+  $('#body').innerHTML=`<aside class="pick panel"><button type="button" class="strip pickbtn" data-do="pick" aria-expanded="false"><span>Chọn bài</span><span class="now">${esc(e.title)}</span></button>${langBar()}<nav id="list" aria-label="Chọn bài">${codeList()}</nav></aside>
+  <section class="play panel wide"><div class="strip"><span class="settitle">Bài ${i+1} / ${V.length}${V===S.essays?'':' · '+pref.lang}</span><div class="tools"><button type="button" class="mini" data-code="done" aria-pressed="${!!s.d}">${s.d?'✓ Đã xong':'Đánh dấu đã xong'}</button></div></div>
+  <div class="inside code"><p class="meta"><button type="button" class="lo" data-do="lo" aria-expanded="false" title="${esc(O[e.lo]||'')}">${e.lo}</button> ${e.lang.map(l=>`<b>${l}</b>`).join('')} ${esc(e.source)}<span class="lod" hidden>${esc(O[e.lo]||'')}</span></p>
   <h2>${esc(e.title)}</h2><div class="pre">${fmt(e.prompt)}</div>
   ${web?'<details class="reveal target"><summary>Kết quả cần đạt</summary><div class="fr" data-fr="target"></div></details>':e.expect?`<details class="reveal"><summary>Kết quả mong đợi</summary><div class="sol pre">${fmt(e.expect)}</div></details>`:''}
   <h3>Bài làm của bạn</h3><p class="hint">Khi thi phải viết tay, nên hãy tự viết trước khi mở bài mẫu. Bài được lưu trên trình duyệt này.</p>
@@ -385,10 +388,11 @@ function codeView(){
   <div class="fr" data-fr="mine"></div>
   <h3>Các ý cần có</h3><p class="hint" id="ckn">Tự đánh dấu, hoặc bấm "Kiểm tra ý chính" để trang dò trong bài làm.</p><ul class="ck">${e.checks.map((c,k)=>`<li><label><input type="checkbox" data-ck="${k}"${s.k[k]?' checked':''}> <span>${fmt(c.t)}</span></label></li>`).join('')}</ul>
   <details class="reveal model"><summary>Bài mẫu và giải thích</summary><div class="sol">${e.files.map(f=>`<h3>${esc(f.name)}</h3>${e.kind==='text'?`<p class="pre">${fmt(f.code)}</p>`:`<code class="blk">${esc(f.code)}</code>`}`).join('')}${e.why?`<h3>Giải thích</h3><p class="pre">${fmt(e.why)}</p>`:''}</div></details>
-  <div class="nav last"><a class="act ghost${i?'':' off'}" ${i?`href="${hash(sub,'code',S.essays[i-1].id)}"`:'aria-disabled="true"'}>← Bài trước</a><a class="act${i<S.essays.length-1?'':' off'}" ${i<S.essays.length-1?`href="${hash(sub,'code',S.essays[i+1].id)}"`:'aria-disabled="true"'}>Bài tiếp theo →</a></div></div></section>`;
+  <div class="nav last"><a class="act ghost${i?'':' off'}" ${i?`href="${hash(sub,'code',V[i-1].id)}"`:'aria-disabled="true"'}>← Bài trước</a><a class="act${i<V.length-1?'':' off'}" ${i<V.length-1?`href="${hash(sub,'code',V[i+1].id)}"`:'aria-disabled="true"'}>Bài tiếp theo →</a></div></div></section>`;
   const t=$('.target');if(t)t.addEventListener('toggle',()=>{const b=$('[data-fr=target]');if(t.open&&!b.firstChild)frame(b,Object.fromEntries(e.files.map(f=>[f.name,f.code])),'Kết quả của bài mẫu')});
   const nav=$('#list'),on=nav.querySelector('[aria-current]');if(on)nav.scrollTop=on.offsetTop-nav.offsetTop-nav.clientHeight/2;top()}
 const mine=()=>Object.fromEntries($$('.ed').map(x=>[x.dataset.f,x.value]));
+function setLang(l){pref.lang=l;savePref();const L=shown();if(!L.includes(cItem()))return location.hash=hash(sub,'code',L[0].id);const o=$('.pick').classList.contains('open');codeView();if(o)$('.pick').classList.add('open')}
 function codeAct(a,b){
   const e=cItem(),s=codeOf(e.id);
   if(a==='run')return frame($('[data-fr=mine]'),mine(),'Kết quả chạy thử');
@@ -509,6 +513,7 @@ document.addEventListener('click',e=>{
   if(e.target.closest('#list a'))$('.pick').classList.remove('open');
   const b=e.target.closest('button');if(!b)return;const d=b.dataset;
   if(d.code)return codeAct(d.code,b);
+  if('lang'in d)return setLang(d.lang);
   if(d.g){mode='practice';run=null;return go(+d.g)}
   if(d.dr){drawer=drawer===d.dr?'':d.dr;return drawerView()}
   if(d.r)return mode==='search'?openQ(found[+d.r]):retry([viewList()[+d.r]]);
